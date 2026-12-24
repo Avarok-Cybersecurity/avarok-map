@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Avarok city: the software city, measured live</title>
+<meta name="description" content="Live download, star, dependent and release statistics for every Avarok open-source project, collected from crates.io, npm, PyPI, Docker Hub and GitHub.">
+<link rel="canonical" href="<!-- site-url -->">
+<meta name="theme-color" content="#e9ecf8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#070a17" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/bricolage-grotesque-latin-wght.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/api/city" as="fetch" crossorigin>
+<link rel="modulepreload" href="/view.js">
+<link rel="stylesheet" href="/theme.css">
+<link rel="stylesheet" href="/parts.css">
+<!-- json-ld -->
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-launched" viewBox="0 0 20 20"><circle cx="10" cy="10" r="8.2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M6.3 10.3l2.6 2.6 4.9-5.4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-active" viewBox="0 0 20 20"><circle cx="10" cy="10" r="8.2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M13.6 8.2A4 4 0 0 0 6.5 8M6.4 11.8a4 4 0 0 0 7.1.2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M13.9 5.6v2.8h-2.8M6.1 14.4v-2.8h2.8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-pending" viewBox="0 0 20 20"><circle cx="10" cy="10" r="8.2" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="10" cy="10" r="4.6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M10 7.6V10l1.7 1.2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-up" viewBox="0 0 12 12"><path d="M6 10V2M2.5 5.5L6 2l3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-down" viewBox="0 0 12 12"><path d="M6 2v8M2.5 6.5L6 10l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-theme" viewBox="0 0 20 20"><circle cx="10" cy="10" r="7" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10 3a7 7 0 0 1 0 14z" fill="currentColor"/></symbol>
+</svg>
+
+<div class="wrap">
+  <div class="bar glass">
+    <a class="brand" href="#top" aria-label="Avarok city, top of page">
+      <svg viewBox="0 0 26 26" aria-hidden="true"><rect x="1" y="12" width="6" height="13" rx="1.5" fill="currentColor" opacity=".45"/><rect x="10" y="3" width="6" height="22" rx="1.5" fill="currentColor"/><rect x="19" y="8" width="6" height="17" rx="1.5" fill="currentColor" opacity=".7"/></svg>
+      Avarok <span>city</span>
+    </a>
+    <nav aria-label="Sections">
+      <a href="#totals">Totals</a><a href="#trends">Trends</a><a href="#skyline">Skyline</a><a href="#projects">Projects</a><a href="#project">One project</a><a href="#roads">Replaces</a><a href="#sources">Sources</a>
+    </nav>
+    <span class="spacer"></span>
+    <span class="fresh" title="When this data was collected"><i aria-hidden="true"></i><span id="fresh-text">Loading</span></span>
+    <button class="iconbtn" id="theme" type="button" aria-label="Switch between dark and light theme"><svg><use href="#i-theme"/></svg></button>
+  </div>
+
+  <header class="intro" id="top">
+    <div>
+      <h1>The software city, measured live</h1>
+      <p class="lede">Every Avarok open-source project is a building. This page looks over all of them at once: downloads, stars, dependents, releases, and the package each one replaces.</p>
+    </div>
+    <div>
+      <div class="legend-status" id="status-legend"></div>
+      <p class="note" id="preview-note">Collected every 15 minutes from crates.io, npm, pypistats.org, Docker Hub and GitHub, a slice at a time.</p>
+      <p class="note load-error" id="load-error" role="alert" hidden></p>
+      <noscript><p class="note">The charts need JavaScript. The same data is at <a href="/api/city">/api/city</a>.</p></noscript>
+    </div>
+  </header>
+
+  <div class="kpis" id="kpis" aria-label="Summary"></div>
+
+  <section id="totals" aria-labelledby="h-totals">
+    <div class="grid">
+      <div class="glass card s8">
+        <header>
+          <h2 id="h-totals">City downloads</h2>
+          <div class="controls">
+            <div class="seg" role="group" aria-label="Measure">
+              <button type="button" id="m-cum" aria-pressed="true">Cumulative</button>
+              <button type="button" id="m-day" aria-pressed="false">Daily</button>
+            </div>
+            <div class="seg" role="group" aria-label="Range">
+              <button type="button" id="r-30" aria-pressed="false">30 days</button>
+              <button type="button" id="r-90" aria-pressed="true">90 days</button>
+            </div>
+          </div>
+          <p id="totals-sub"></p>
+        </header>
+        <div class="legend" id="totals-legend"></div>
+        <div class="chart" id="totals-chart"></div>
+        <details class="table"><summary>Show as a table</summary><div class="tablewrap" id="totals-table"></div></details>
+      </div>
+      <div class="glass card s4">
+        <header><h2>By registry</h2><p>All-time downloads and pulls. Each sparkline has its own scale.</p></header>
+        <div class="regbar" id="regbar" role="img"></div>
+        <div id="regs"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="trends" aria-labelledby="h-trends">
+    <div class="sec-head"><h2 id="h-trends">Trends</h2><p id="trends-sub"></p></div>
+    <div class="grid">
+      <div class="glass card s5">
+        <header><h3>Week over week</h3><p>City downloads per week, last 12 complete weeks.</p></header>
+        <div class="chart" id="wow-chart"></div>
+        <details class="table"><summary>Show as a table</summary><div class="tablewrap" id="wow-table"></div></details>
+      </div>
+      <div class="glass card s4">
+        <header><h3>Top movers</h3><p>Change in downloads, last 7 days against the 7 before.</p></header>
+        <div class="tablewrap" style="max-height:none"><table class="movers" id="movers"></table></div>
+      </div>
+      <div class="glass card s3">
+        <header><h3>Summary statistics</h3></header>
+        <dl class="dl" id="summary"></dl>
+      </div>
+    </div>
+  </section>
+
+  <section id="skyline" aria-labelledby="h-sky">
+    <div class="glass card">
+      <header>
+        <h2 id="h-sky">Skyline</h2>
+        <p>One building per project, grouped by district. Height is all-time downloads and pulls on a log scale. Projects without a registry package stand as a plaza; projects in development are an empty lot. Select a building to open it.</p>
+      </header>
+      <div class="skyscroll" tabindex="0" role="group" aria-label="Skyline, scrolls sideways on small screens"><svg class="skyline" id="sky" role="group" aria-label="Skyline of projects"></svg></div>
+    </div>
+  </section>
+
+  <section id="projects" aria-labelledby="h-projects">
+    <div class="glass card">
+      <header><h2 id="h-projects">Every building</h2><p>Sparklines show daily downloads over 90 days, each on its own scale. Projects in development are listed by name only.</p></header>
+      <div style="overflow-x:auto"><table class="ptable" id="ptable"></table></div>
+    </div>
+  </section>
+
+  <section id="project" aria-labelledby="h-project">
+    <div class="glass card">
+      <header>
+        <h2 id="h-project">One building</h2>
+        <label><span class="sr">Project</span><select id="project-select"></select></label>
+      </header>
+      <div id="pdetail"></div>
+    </div>
+  </section>
+
+  <section id="roads" aria-labelledby="h-roads">
+    <div class="glass card">
+      <header>
+        <h2 id="h-roads">Roads into the city</h2>
+        <p>Each road runs from a package people already look for to the building that replaces it, and on to the crates that depend on that building. Reasons and licences are quoted from each project's README.</p>
+      </header>
+      <div class="roads" id="roadmap"></div>
+      <p class="roadnote" id="roadnote"></p>
+    </div>
+  </section>
+
+  <section id="sources" aria-labelledby="h-sources">
+    <div class="glass card">
+      <header><h2 id="h-sources">Sources and gaps</h2><p>Where each number comes from, how old it is, and what the source does not provide.</p></header>
+      <div class="tablewrap" style="max-height:none"><table class="srcs" id="srcs"></table></div>
+    </div>
+  </section>
+
+  <footer>
+    <span id="foot-left"></span>
+    <span>Data: <a href="/api">read-only API</a> · <a href="https://github.com/Avarok-Cybersecurity/avarok-map">source</a> · font: Bricolage Grotesque (<a href="/fonts/OFL.txt">OFL</a>) · by <!-- author --></span>
+  </footer>
+</div>
+<script type="module" src="/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,162 @@
+name: Worker
+
+# city.avarok.net (worker/): test and measure the page with Lighthouse on every
+# change; on main, find or create the D1 database, apply migrations, deploy with
+# wrangler and measure the live page. data/portfolio.json supplies the author.
+on:
+  push:
+    branches: [main]
+    paths: ['worker/**', 'data/portfolio.json', '.github/workflows/worker.yml']
+  pull_request:
+    paths: ['worker/**', 'data/portfolio.json', '.github/workflows/worker.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: worker-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+env:
+  WRANGLER_VERSION: 4.177.0
+  WRANGLER_SEND_METRICS: 'false'
+  WRANGLER_HIDE_BANNER: 'true'
+  LIGHTHOUSE_VERSION: 12.8.2
+  LIGHTHOUSE_MIN: '0.99'
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: worker
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 20
+          cache: npm
+          cache-dependency-path: worker/package-lock.json
+      - run: npm ci
+      - run: npm test
+
+  lighthouse:
+    # The built page on a local Worker, over the documents a collection of the
+    # recorded test answers builds: no registry is reached.
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: worker
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: worker/package-lock.json
+      - run: npm ci
+      - run: npm run build
+      - name: Seed a local D1 and start the Worker
+        run: |
+          set -euo pipefail
+          wr() { npx --yes "wrangler@${WRANGLER_VERSION}" "$@"; }
+          node scripts/deploy-config.mjs 00000000-0000-4000-8000-000000000000
+          node test/seed-local.mjs "$RUNNER_TEMP/seed.sql"
+          wr d1 migrations apply avarok-city --local --persist-to "$RUNNER_TEMP/d1" --config wrangler.json
+          wr d1 execute avarok-city --local --persist-to "$RUNNER_TEMP/d1" --config wrangler.json --file "$RUNNER_TEMP/seed.sql"
+          nohup npx --yes "wrangler@${WRANGLER_VERSION}" dev --local --persist-to "$RUNNER_TEMP/d1" --config wrangler.json --ip 127.0.0.1 --port 8787 > "$RUNNER_TEMP/dev.log" 2>&1 &
+          for i in $(seq 1 60); do
+            curl -fsS -o /dev/null http://127.0.0.1:8787/api/city && curl -fsS -o /dev/null http://127.0.0.1:8787/ && exit 0
+            sleep 2
+          done
+          cat "$RUNNER_TEMP/dev.log"
+          exit 1
+      - name: Lighthouse, three runs each on mobile and desktop
+        run: |
+          set -euo pipefail
+          for i in 1 2 3; do
+            for form in mobile desktop; do
+              preset=(); [ "$form" = desktop ] && preset=(--preset=desktop)
+              npx --yes "lighthouse@${LIGHTHOUSE_VERSION}" http://127.0.0.1:8787/ "${preset[@]}" --quiet \
+                --chrome-flags="--headless=new --no-sandbox" --output=json --output-path="$RUNNER_TEMP/lh-$form-$i.json"
+            done
+          done
+          node scripts/lighthouse-gate.mjs "$LIGHTHOUSE_MIN" "$RUNNER_TEMP"/lh-*.json
+
+  deploy:
+    needs: [test, lighthouse]
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    concurrency:
+      group: worker-deploy
+      cancel-in-progress: false
+    defaults:
+      run:
+        working-directory: worker
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 22
+      - name: Build the page
+        run: npm run build
+      - name: Find or create the D1 database
+        run: |
+          set -euo pipefail
+          wr() { npx --yes "wrangler@${WRANGLER_VERSION}" "$@"; }
+          find_id() { wr d1 list --json | jq -r '.[] | select(.name == "avarok-city") | .uuid'; }
+          id="$(find_id)"
+          if [ -z "$id" ]; then
+            wr d1 create avarok-city
+            id="$(find_id)"
+          fi
+          test -n "$id"
+          node scripts/deploy-config.mjs "$id"
+      - name: Apply migrations
+        run: npx --yes "wrangler@${WRANGLER_VERSION}" d1 migrations apply avarok-city --remote --config wrangler.json
+      - name: Deploy
+        uses: cloudflare/wrangler-action@953926a2e2182532811c01a25e53647d93bf07c0 # v4.1.3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          wranglerVersion: ${{ env.WRANGLER_VERSION }}
+          workingDirectory: worker
+          command: deploy --config wrangler.json
+      - name: Check the live API
+        run: |
+          set -euo pipefail
+          for i in $(seq 1 30); do
+            if body="$(curl -fsS https://city.avarok.net/api/health)"; then
+              echo "$body"
+              echo "$body" | jq -e '.ok == true' >/dev/null && exit 0
+            fi
+            sleep 10
+          done
+          echo "city.avarok.net/api/health did not answer within 5 minutes" >&2
+          exit 1
+      - name: Lighthouse on the live page, once the first collection has data
+        run: |
+          set -euo pipefail
+          for i in $(seq 1 120); do
+            curl -fsS -o /dev/null https://city.avarok.net/api/city && break
+            [ "$i" = 120 ] && { echo "no data on city.avarok.net/api/city after 20 minutes" >&2; exit 1; }
+            sleep 10
+          done
+          for i in 1 2 3; do
+            for form in mobile desktop; do
+              preset=(); [ "$form" = desktop ] && preset=(--preset=desktop)
+              npx --yes "lighthouse@${LIGHTHOUSE_VERSION}" https://city.avarok.net/ "${preset[@]}" --quiet \
+                --chrome-flags="--headless=new --no-sandbox" --output=json --output-path="$RUNNER_TEMP/live-$form-$i.json"
+            done
+          done
+          node scripts/lighthouse-gate.mjs "$LIGHTHOUSE_MIN" "$RUNNER_TEMP"/live-*.json

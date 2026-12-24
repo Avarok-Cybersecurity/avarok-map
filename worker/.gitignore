@@ -1,0 +1,6 @@
+node_modules/
+.wrangler/
+# Written at deploy time by scripts/deploy-config.mjs.
+wrangler.json
+# Built by scripts/build-site.mjs.
+dist/
