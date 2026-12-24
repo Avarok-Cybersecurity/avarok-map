@@ -40,8 +40,8 @@ Post-quantum, peer-to-peer communication
 
 Fast, pure-Rust and Node.js building blocks
 
-- [vortex](https://vortex.avarok.net): Throughput 1.3–5.2× piscina 5.3.2's in every benchmark cell. Launched, in active development; source: https://github.com/Avarok-Cybersecurity/vortex.
-- [zstd-rs](https://zstd-rs.avarok.net): Pure-Rust, no_std Zstandard; level 1 compresses 2.8-7x faster than ruzstd. Launched, in active development; source: https://github.com/Avarok-Cybersecurity/zstd-rs.
+- [vortex](https://vortex.avarok.net): Throughput 1.3–5.2× piscina 5.3.2's in every benchmark cell. Launched, in active development; replaces piscina 5.3.2 · MIT; source: https://github.com/Avarok-Cybersecurity/vortex.
+- [zstd-rs](https://zstd-rs.avarok.net): Pure-Rust, no_std Zstandard; level 1 compresses 2.8-7x faster than ruzstd. Launched, in active development; replaces zstd 1.5.7 · BSD-3-Clause OR GPL-2.0; source: https://github.com/Avarok-Cybersecurity/zstd-rs.
 - [rsadb](https://github.com/tbraun96/rsadb): Pure-Rust Android Debug Bridge (ADB) client: USB and TCP, no adb binary, no C. Launched, in active development.
 - [lattice-db](https://avarok-cybersecurity.github.io/lattice-db/): Graph and vector database; 2-2.5x faster than Qdrant over HTTP. Launched; source: https://github.com/Avarok-Cybersecurity/lattice-db.
 - [rillz](https://github.com/Avarok-Cybersecurity/rillz): rillz: a no_std small-frame lossless codec for structured messages (CBOR, JSON, Yjs, markdown) — LZ77 over a trained dictionary + primed range coder; wasm32-unknown-unknown with zero imports. Launched.

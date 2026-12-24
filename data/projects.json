@@ -732,7 +732,31 @@
           "version": "0.1.1"
         }
       ],
-      "replaces": [],
+      "replaces": [
+        {
+          "benchmark": {
+            "headline": "Throughput 1.3–5.2× piscina 5.3.2's in every benchmark cell",
+            "source": "https://github.com/Avarok-Cybersecurity/vortex/blob/895208c845b71ce5ac0f11c45336b618858e92ef/README.md"
+          },
+          "license": "MIT",
+          "name": "piscina",
+          "reasons_obsoleted": [
+            {
+              "kind": "speed",
+              "source": "https://github.com/Avarok-Cybersecurity/vortex/blob/895208c845b71ce5ac0f11c45336b618858e92ef/README.md",
+              "text": "Throughput 1.3–5.2× piscina's in every benchmark cell"
+            },
+            {
+              "kind": "api-compat",
+              "source": "https://github.com/Avarok-Cybersecurity/vortex/blob/895208c845b71ce5ac0f11c45336b618858e92ef/README.md",
+              "text": "Same API, options and events; piscina's own test suite runs against it unmodified and passes"
+            }
+          ],
+          "reference_version": "5.3.2",
+          "registry": "npm:piscina",
+          "url": "https://www.npmjs.com/package/piscina"
+        }
+      ],
       "repo": "https://github.com/Avarok-Cybersecurity/vortex",
       "site": "https://vortex.avarok.net",
       "status": "active",
@@ -756,7 +780,23 @@
           "version": "0.1.0"
         }
       ],
-      "replaces": [],
+      "replaces": [
+        {
+          "benchmark": null,
+          "license": "BSD-3-Clause OR GPL-2.0",
+          "name": "zstd",
+          "reasons_obsoleted": [
+            {
+              "kind": "pure-rust",
+              "source": "https://github.com/Avarok-Cybersecurity/zstd-rs/blob/3d276a737b3e248d9e08c2c8abe08e27bd42e446/README.md",
+              "text": "Pure-Rust, no_std Zstandard whose frames interoperate with the C reference library in both directions"
+            }
+          ],
+          "reference_version": "1.5.7",
+          "registry": "github:facebook/zstd",
+          "url": "https://github.com/facebook/zstd"
+        }
+      ],
       "repo": "https://github.com/Avarok-Cybersecurity/zstd-rs",
       "site": "https://zstd-rs.avarok.net",
       "status": "active",

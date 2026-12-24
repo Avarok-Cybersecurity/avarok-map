@@ -298,7 +298,8 @@
         },
         "registry": {
           "type": "string",
-          "pattern": "^(crates\\.io|npm|pypi|docker):\\S+$"
+          "pattern": "^(crates\\.io|npm|pypi|docker|github):\\S+$",
+          "description": "Where the replaced software is published; github:<owner>/<repo> when it is on no package registry"
         },
         "license": {
           "$ref": "#/$defs/text"

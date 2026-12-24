@@ -174,7 +174,23 @@
       "version": "0.1.0"
     }
   ],
-  "replaces": [],
+  "replaces": [
+    {
+      "benchmark": null,
+      "license": "BSD-3-Clause OR GPL-2.0",
+      "name": "zstd",
+      "reasons_obsoleted": [
+        {
+          "kind": "pure-rust",
+          "source": "https://github.com/Avarok-Cybersecurity/zstd-rs/blob/3d276a737b3e248d9e08c2c8abe08e27bd42e446/README.md",
+          "text": "Pure-Rust, no_std Zstandard whose frames interoperate with the C reference library in both directions"
+        }
+      ],
+      "reference_version": "1.5.7",
+      "registry": "github:facebook/zstd",
+      "url": "https://github.com/facebook/zstd"
+    }
+  ],
   "site_design": {
     "density": "compact",
     "glass": {

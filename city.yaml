@@ -557,7 +557,22 @@ projects:
       text: "Throughput 1.3–5.2× piscina 5.3.2's in every benchmark cell"
       source: https://github.com/Avarok-Cybersecurity/vortex/blob/895208c845b71ce5ac0f11c45336b618858e92ef/README.md
     packages: []
-    replaces: []
+    replaces:
+      - name: "piscina"
+        url: https://www.npmjs.com/package/piscina
+        registry: "npm:piscina"
+        license: "MIT"
+        reference_version: "5.3.2"
+        benchmark:
+          headline: "Throughput 1.3–5.2× piscina 5.3.2's in every benchmark cell"
+          source: https://github.com/Avarok-Cybersecurity/vortex/blob/895208c845b71ce5ac0f11c45336b618858e92ef/README.md
+        reasons_obsoleted:
+          - kind: speed
+            text: "Throughput 1.3–5.2× piscina's in every benchmark cell"
+            source: https://github.com/Avarok-Cybersecurity/vortex/blob/895208c845b71ce5ac0f11c45336b618858e92ef/README.md
+          - kind: api-compat
+            text: "Same API, options and events; piscina's own test suite runs against it unmodified and passes"
+            source: https://github.com/Avarok-Cybersecurity/vortex/blob/895208c845b71ce5ac0f11c45336b618858e92ef/README.md
     site_design: {"template": "reeded", "seed": 3631615513, "mode": "auto", "palette": {"accent": {"light": "#08745a", "dark": "#3fd6a8"}, "brand": {"light": "#5b47a0", "dark": "#a998f7"}, "neutral": "cool"}, "type": "bricolage", "hero": "chart", "texture": {"grain": "coarse", "field": "rays"}, "glass": {"blur": "high", "tint": "clear", "pattern": "reeded"}, "shape": {"radius": "sharp", "border": "strong"}, "density": "airy", "motion": "subtle"}
 
   - id: zstd-rs
@@ -572,7 +587,17 @@ projects:
       text: "Pure-Rust, no_std Zstandard; level 1 compresses 2.8-7x faster than ruzstd"
       source: https://github.com/Avarok-Cybersecurity/zstd-rs/blob/3d276a737b3e248d9e08c2c8abe08e27bd42e446/README.md
     packages: []
-    replaces: []
+    replaces:
+      - name: "zstd"
+        url: https://github.com/facebook/zstd
+        registry: "github:facebook/zstd"
+        license: "BSD-3-Clause OR GPL-2.0"
+        reference_version: "1.5.7"
+        benchmark: null
+        reasons_obsoleted:
+          - kind: pure-rust
+            text: "Pure-Rust, no_std Zstandard whose frames interoperate with the C reference library in both directions"
+            source: https://github.com/Avarok-Cybersecurity/zstd-rs/blob/3d276a737b3e248d9e08c2c8abe08e27bd42e446/README.md
     site_design: {"template": "aurora", "seed": 4293187282, "mode": "auto", "palette": {"accent": {"light": "#b03a0b", "dark": "#fb923c"}, "brand": {"light": "#6e59a5", "dark": "#9b87f5"}, "neutral": "cool"}, "type": "syne", "hero": "number", "texture": {"grain": "coarse", "field": "rays"}, "glass": {"blur": "mid", "tint": "smoke", "pattern": "reeded"}, "shape": {"radius": "sharp", "border": "hairline"}, "density": "compact", "motion": "lively"}
 
   - id: rsadb
