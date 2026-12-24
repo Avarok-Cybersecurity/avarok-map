@@ -188,7 +188,7 @@
       "topics": []
     },
     "contourist": {
-      "accent": "#fb923c",
+      "accent": "#f0e68c",
       "description": "Bitmap to SVG tracing for Node.js: a drop-in replacement for potrace 2.1 with byte-identical SVG, 2.2x faster, a Rust core in WebAssembly. MIT OR Apache-2.0.",
       "evidence": {
         "deployed": true,
@@ -197,7 +197,7 @@
       },
       "last_commit": {
         "date": "2026-12-24",
-        "sha": "0dae99ff7609016677206584279a00b5292f50be"
+        "sha": "da7c42cd206c2856cda49d6194df7fa8de2ef430"
       },
       "latest_release": {
         "date": "2026-12-24",
@@ -206,7 +206,7 @@
       "logo": {
         "media_type": "image/svg+xml",
         "path": "assets/mark-ondark.svg",
-        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" role=\"img\" aria-label=\"contourist\">\n  <title>contourist</title>\n  <rect x=\"8\" y=\"44\" width=\"8\" height=\"8\" rx=\"1.5\" fill=\"#9B87F5\" opacity=\"0.85\"/>\n  <rect x=\"18\" y=\"44\" width=\"8\" height=\"8\" rx=\"1.5\" fill=\"#9B87F5\" opacity=\"0.85\"/>\n  <rect x=\"18\" y=\"34\" width=\"8\" height=\"8\" rx=\"1.5\" fill=\"#9B87F5\" opacity=\"0.85\"/>\n  <rect x=\"28\" y=\"34\" width=\"8\" height=\"8\" rx=\"1.5\" fill=\"#9B87F5\" opacity=\"0.85\"/>\n  <rect x=\"28\" y=\"24\" width=\"8\" height=\"8\" rx=\"1.5\" fill=\"#9B87F5\" opacity=\"0.85\"/>\n  <rect x=\"38\" y=\"24\" width=\"8\" height=\"8\" rx=\"1.5\" fill=\"#9B87F5\" opacity=\"0.85\"/>\n  <rect x=\"38\" y=\"14\" width=\"8\" height=\"8\" rx=\"1.5\" fill=\"#9B87F5\" opacity=\"0.85\"/>\n  <path d=\"M8 56 C 26 56, 34 8, 56 8\" fill=\"none\" stroke=\"#fb923c\" stroke-width=\"6\" stroke-linecap=\"round\"/>\n</svg>"
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" role=\"img\" aria-label=\"contourist\">\n  <title>contourist</title>\n  <rect x=\"8\" y=\"44\" width=\"8\" height=\"8\" rx=\"1.5\" fill=\"#9B87F5\" opacity=\"0.85\"/>\n  <rect x=\"18\" y=\"44\" width=\"8\" height=\"8\" rx=\"1.5\" fill=\"#9B87F5\" opacity=\"0.85\"/>\n  <rect x=\"18\" y=\"34\" width=\"8\" height=\"8\" rx=\"1.5\" fill=\"#9B87F5\" opacity=\"0.85\"/>\n  <rect x=\"28\" y=\"34\" width=\"8\" height=\"8\" rx=\"1.5\" fill=\"#9B87F5\" opacity=\"0.85\"/>\n  <rect x=\"28\" y=\"24\" width=\"8\" height=\"8\" rx=\"1.5\" fill=\"#9B87F5\" opacity=\"0.85\"/>\n  <rect x=\"38\" y=\"24\" width=\"8\" height=\"8\" rx=\"1.5\" fill=\"#9B87F5\" opacity=\"0.85\"/>\n  <rect x=\"38\" y=\"14\" width=\"8\" height=\"8\" rx=\"1.5\" fill=\"#9B87F5\" opacity=\"0.85\"/>\n  <path d=\"M8 56 C 26 56, 34 8, 56 8\" fill=\"none\" stroke=\"#f0e68c\" stroke-width=\"6\" stroke-linecap=\"round\"/>\n</svg>"
       },
       "packages": [
         {
@@ -271,7 +271,7 @@
       "description": "figtrim: a drop-in replacement for the dtoa-short crate (Rust). Formats f32/f64 to short decimal text with byte-identical output. MIT OR Apache-2.0.",
       "evidence": {
         "deployed": false,
-        "published": false,
+        "published": true,
         "released": false
       },
       "last_commit": {
@@ -284,7 +284,15 @@
         "path": "assets/mark-ondark.svg",
         "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" role=\"img\" aria-label=\"figtrim\">\n  <title>figtrim</title>\n  <circle cx=\"7\" cy=\"52\" r=\"4.5\" fill=\"#facc15\"/>\n  <rect x=\"13.5\" y=\"12\" width=\"5.5\" height=\"44\" rx=\"1.5\" fill=\"#a5b4fc\"/>\n  <rect x=\"21.7\" y=\"12\" width=\"5.5\" height=\"44\" rx=\"1.5\" fill=\"#a5b4fc\"/>\n  <rect x=\"29.9\" y=\"12\" width=\"5.5\" height=\"44\" rx=\"1.5\" fill=\"#a5b4fc\"/>\n  <rect x=\"38.1\" y=\"12\" width=\"5.5\" height=\"44\" rx=\"1.5\" fill=\"#a5b4fc\"/>\n  <rect x=\"53.5\" y=\"40\" width=\"3.5\" height=\"16\" rx=\"1.5\" fill=\"#a5b4fc\" opacity=\"0.45\"/>\n  <rect x=\"59.5\" y=\"46\" width=\"3.5\" height=\"10\" rx=\"1.5\" fill=\"#a5b4fc\" opacity=\"0.45\"/>\n  <line x1=\"46.5\" y1=\"7\" x2=\"50.5\" y2=\"59\" stroke=\"#facc15\" stroke-width=\"3.5\" stroke-linecap=\"round\"/>\n</svg>"
       },
-      "packages": [],
+      "packages": [
+        {
+          "date": "2026-12-24",
+          "name": "figtrim",
+          "registry": "crates.io",
+          "url": "https://crates.io/crates/figtrim",
+          "version": "0.1.0"
+        }
+      ],
       "repo": "https://github.com/Avarok-Cybersecurity/figtrim",
       "site": "https://figtrim.avarok.net",
       "topics": [
@@ -893,7 +901,7 @@
       },
       "last_commit": {
         "date": "2026-12-24",
-        "sha": "3d8a24cdd5373012e6b4f7330801e302bb26ca06"
+        "sha": "92b3df86c8c30acf9a4d7bf1e61998b297a84d74"
       },
       "latest_release": {
         "date": "2026-12-24",

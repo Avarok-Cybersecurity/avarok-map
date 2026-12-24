@@ -43,5 +43,9 @@
     "name": "Avarok",
     "url": "https://avarok.net"
   },
+  "sameAs": [
+    "https://crates.io/crates/figtrim"
+  ],
+  "softwareVersion": "0.1.0",
   "url": "https://github.com/Avarok-Cybersecurity/figtrim"
 }
