@@ -1,0 +1,24 @@
+{
+  "name": "avarok-map",
+  "version": "0.1.0",
+  "private": true,
+  "description": "One infographic of every Avarok project, by category, generated from a JSON file.",
+  "license": "MIT OR Apache-2.0",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "collect": "node scripts/collect.mjs",
+    "collect:record": "node scripts/collect.mjs --record fixtures/http",
+    "collect:replay": "node scripts/collect.mjs --replay fixtures/http",
+    "build-city": "node scripts/build-city.mjs",
+    "test": "node --test test/"
+  },
+  "dependencies": {
+    "@resvg/resvg-js": "2.6.2",
+    "ajv": "8.20.0",
+    "opentype.js": "1.3.4",
+    "yaml": "2.9.1"
+  }
+}

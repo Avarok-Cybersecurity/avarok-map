@@ -1,0 +1,32 @@
+{
+  "@context": "https://schema.org",
+  "@id": "https://zstd-rs.avarok.net#software",
+  "@type": [
+    "SoftwareApplication",
+    "Product"
+  ],
+  "applicationCategory": "DeveloperApplication",
+  "brand": {
+    "@type": "Brand",
+    "name": "Avarok"
+  },
+  "dateModified": "2026-12-24",
+  "description": "Pure-Rust, no_std Zstandard; level 1 compresses 2.8-7x faster than ruzstd",
+  "name": "zstd-rs",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Avarok",
+    "url": "https://avarok.net"
+  },
+  "sameAs": [
+    "https://github.com/Avarok-Cybersecurity/zstd-rs",
+    "https://crates.io/crates/zstd-rs"
+  ],
+  "softwareVersion": "0.1.0",
+  "url": "https://zstd-rs.avarok.net"
+}

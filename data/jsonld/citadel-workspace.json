@@ -1,0 +1,31 @@
+{
+  "@context": "https://schema.org",
+  "@id": "https://work.avarok.net#software",
+  "@type": [
+    "SoftwareApplication",
+    "Product"
+  ],
+  "applicationCategory": "DeveloperApplication",
+  "brand": {
+    "@type": "Brand",
+    "name": "Avarok"
+  },
+  "dateModified": "2026-12-24",
+  "description": "A post-quantum, peer-to-peer collaborative workspace",
+  "name": "Citadel Workspace",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Avarok",
+    "url": "https://avarok.net"
+  },
+  "sameAs": [
+    "https://github.com/Avarok-Cybersecurity/citadel-workspace"
+  ],
+  "softwareVersion": "agent-v0.15.36",
+  "url": "https://work.avarok.net"
+}

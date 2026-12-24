@@ -1,0 +1,31 @@
+{
+  "@context": "https://schema.org",
+  "@id": "https://github.com/Avarok-Cybersecurity/rillz#software",
+  "@type": [
+    "SoftwareApplication",
+    "Product"
+  ],
+  "applicationCategory": "DeveloperApplication",
+  "brand": {
+    "@type": "Brand",
+    "name": "Avarok"
+  },
+  "dateModified": "2026-09-28",
+  "description": "rillz: a no_std small-frame lossless codec for structured messages (CBOR, JSON, Yjs, markdown) — LZ77 over a trained dictionary + primed range coder; wasm32-unknown-unknown with zero imports",
+  "name": "rillz",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Avarok",
+    "url": "https://avarok.net"
+  },
+  "sameAs": [
+    "https://crates.io/crates/rillz"
+  ],
+  "softwareVersion": "0.1.0",
+  "url": "https://github.com/Avarok-Cybersecurity/rillz"
+}

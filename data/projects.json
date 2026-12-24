@@ -1,0 +1,909 @@
+{
+  "as_of": "2026-12-24",
+  "projects": [
+    {
+      "category": "copyleft",
+      "description": "PDF to Markdown and text extraction in pure Rust: a drop-in for pymupdf4llm's to_markdown and PyMuPDF's get_text, for Python, Rust and WebAssembly. MIT OR Apache-2.0.",
+      "headline": "106×–401× faster than pymupdf4llm 2.3 on one thread",
+      "id": "leafmark",
+      "latest_release": {
+        "date": "2026-12-24",
+        "tag": "v0.1.1"
+      },
+      "name": "leafmark",
+      "packages": [
+        {
+          "name": "leafmark",
+          "registry": "crates.io",
+          "url": "https://crates.io/crates/leafmark",
+          "version": "0.1.1"
+        },
+        {
+          "name": "@avarok/leafmark",
+          "registry": "npm",
+          "url": "https://www.npmjs.com/package/@avarok/leafmark",
+          "version": "0.1.1"
+        },
+        {
+          "name": "leafmark",
+          "registry": "pypi",
+          "url": "https://pypi.org/project/leafmark/",
+          "version": "0.1.1"
+        }
+      ],
+      "replaces": [
+        {
+          "benchmark": {
+            "headline": "106×–401× faster on one thread and 125×–1,071× faster on 16 cores",
+            "source": "https://github.com/Avarok-Cybersecurity/leafmark/blob/16787ec95b9d26c466d5e2649df6ec3c3ee5f81c/README.md"
+          },
+          "license": "AGPL-3.0 or commercial",
+          "name": "pymupdf4llm",
+          "reasons_obsoleted": [
+            {
+              "kind": "license",
+              "source": "https://github.com/Avarok-Cybersecurity/leafmark/blob/16787ec95b9d26c466d5e2649df6ec3c3ee5f81c/README.md",
+              "text": "MIT OR Apache-2.0; pymupdf4llm and PyMuPDF wrap MuPDF, which is AGPL-3.0"
+            },
+            {
+              "kind": "speed",
+              "source": "https://github.com/Avarok-Cybersecurity/leafmark/blob/16787ec95b9d26c466d5e2649df6ec3c3ee5f81c/README.md",
+              "text": "106×–401× faster than pymupdf4llm 2.3 on one thread"
+            },
+            {
+              "kind": "pure-rust",
+              "source": "https://github.com/Avarok-Cybersecurity/leafmark/blob/16787ec95b9d26c466d5e2649df6ec3c3ee5f81c/README.md",
+              "text": "Pure Rust: no MuPDF"
+            },
+            {
+              "kind": "wasm",
+              "source": "https://github.com/Avarok-Cybersecurity/leafmark/blob/16787ec95b9d26c466d5e2649df6ec3c3ee5f81c/README.md",
+              "text": "Builds for wasm32-unknown-unknown, packaged for Node, bundlers and the web"
+            },
+            {
+              "kind": "api-compat",
+              "source": "https://github.com/Avarok-Cybersecurity/leafmark/blob/16787ec95b9d26c466d5e2649df6ec3c3ee5f81c/README.md",
+              "text": "A drop-in for pymupdf4llm's to_markdown with the classic engine"
+            }
+          ],
+          "reference_version": "2.3",
+          "registry": "pypi:pymupdf4llm",
+          "url": "https://pypi.org/project/pymupdf4llm/"
+        }
+      ],
+      "repo": "https://github.com/Avarok-Cybersecurity/leafmark",
+      "site": "https://leafmark.avarok.net",
+      "status": "active",
+      "tagline": "PDF to Markdown"
+    },
+    {
+      "category": "copyleft",
+      "description": "HTML to Markdown-structured text for Python: a drop-in replacement for html2text 2025.4 with a Rust core. Same API, same output, 15.8x faster.",
+      "headline": "15.8× faster than html2text 2025.4.15 on one thread",
+      "id": "scribal",
+      "latest_release": {
+        "date": "2026-12-24",
+        "tag": "v0.1.1"
+      },
+      "name": "scribal",
+      "packages": [
+        {
+          "name": "scribal-md",
+          "registry": "pypi",
+          "url": "https://pypi.org/project/scribal-md/",
+          "version": "0.1.1"
+        }
+      ],
+      "replaces": [
+        {
+          "benchmark": {
+            "headline": "15.8× faster on one thread and 117× faster on 16 threads",
+            "source": "https://github.com/Avarok-Cybersecurity/scribal/blob/901d5e5fb487aa30fa907045512a8cf5b3117eee/README.md"
+          },
+          "license": "GPL-3.0-or-later",
+          "name": "html2text",
+          "reasons_obsoleted": [
+            {
+              "kind": "license",
+              "source": "https://github.com/Avarok-Cybersecurity/scribal/blob/901d5e5fb487aa30fa907045512a8cf5b3117eee/README.md",
+              "text": "MIT OR Apache-2.0; html2text is GPL-3.0-or-later"
+            },
+            {
+              "kind": "speed",
+              "source": "https://github.com/Avarok-Cybersecurity/scribal/blob/901d5e5fb487aa30fa907045512a8cf5b3117eee/README.md",
+              "text": "15.8× faster than html2text 2025.4.15 on one thread"
+            },
+            {
+              "kind": "api-compat",
+              "source": "https://github.com/Avarok-Cybersecurity/scribal/blob/901d5e5fb487aa30fa907045512a8cf5b3117eee/README.md",
+              "text": "A drop-in replacement: import scribal as html2text gives the same function"
+            }
+          ],
+          "reference_version": "2025.4.15",
+          "registry": "pypi:html2text",
+          "url": "https://pypi.org/project/html2text/"
+        }
+      ],
+      "repo": "https://github.com/Avarok-Cybersecurity/scribal",
+      "site": "https://scribal.avarok.net",
+      "status": "active",
+      "tagline": "HTML to Markdown"
+    },
+    {
+      "category": "copyleft",
+      "description": "Persistent collections for Rust: a drop-in replacement for im and im-rc 15.1. HashMap, HashSet, OrdMap, OrdSet and an RRB Vector with O(1) clone; Vector concat 28.7x faster than imbl. MIT OR Apache-2.0, no unsafe.",
+      "headline": "Vector concatenation 28.7× faster than imbl 7.0.2 and 41.5× faster than im-rc 15.1.0",
+      "id": "perennial",
+      "latest_release": {
+        "date": "2026-12-02",
+        "tag": "v0.1.0"
+      },
+      "name": "perennial",
+      "packages": [
+        {
+          "name": "perennial",
+          "registry": "crates.io",
+          "url": "https://crates.io/crates/perennial",
+          "version": "0.1.0"
+        }
+      ],
+      "replaces": [
+        {
+          "benchmark": null,
+          "license": "MPL-2.0+",
+          "name": "im",
+          "reasons_obsoleted": [
+            {
+              "kind": "maintenance",
+              "source": "https://github.com/Avarok-Cybersecurity/perennial/blob/bd50b85c865d514dcd4ac3b9b07a27315ef5597b/README.md",
+              "text": "im is unmaintained (RUSTSEC advisories), and so is sized-chunks, which it is built on"
+            },
+            {
+              "kind": "license",
+              "source": "https://crates.io/crates/im/15.1.0",
+              "text": "MIT OR Apache-2.0; im 15.1.0 is MPL-2.0+"
+            },
+            {
+              "kind": "api-compat",
+              "source": "https://github.com/Avarok-Cybersecurity/perennial/blob/bd50b85c865d514dcd4ac3b9b07a27315ef5597b/README.md",
+              "text": "A drop-in replacement for im 15.1: rename the dependency"
+            },
+            {
+              "kind": "no_std",
+              "source": "https://github.com/Avarok-Cybersecurity/perennial/blob/bd50b85c865d514dcd4ac3b9b07a27315ef5597b/README.md",
+              "text": "no_std + alloc; builds for wasm32-unknown-unknown and thumbv7em-none-eabi in CI"
+            }
+          ],
+          "reference_version": "15.1.0",
+          "registry": "crates.io:im",
+          "url": "https://crates.io/crates/im"
+        },
+        {
+          "benchmark": {
+            "headline": "Vector concatenation 41.5× faster at n = 100,000",
+            "source": "https://github.com/Avarok-Cybersecurity/perennial/blob/bd50b85c865d514dcd4ac3b9b07a27315ef5597b/README.md"
+          },
+          "license": "MPL-2.0+",
+          "name": "im-rc",
+          "reasons_obsoleted": [
+            {
+              "kind": "speed",
+              "source": "https://github.com/Avarok-Cybersecurity/perennial/blob/bd50b85c865d514dcd4ac3b9b07a27315ef5597b/README.md",
+              "text": "Vector concatenation 41.5× faster than im-rc 15.1.0"
+            },
+            {
+              "kind": "maintenance",
+              "source": "https://github.com/Avarok-Cybersecurity/perennial/blob/bd50b85c865d514dcd4ac3b9b07a27315ef5597b/README.md",
+              "text": "im-rc is unmaintained (RUSTSEC advisories), and so is sized-chunks, which it is built on"
+            },
+            {
+              "kind": "license",
+              "source": "https://crates.io/crates/im-rc/15.1.0",
+              "text": "MIT OR Apache-2.0; im-rc 15.1.0 is MPL-2.0+"
+            },
+            {
+              "kind": "api-compat",
+              "source": "https://github.com/Avarok-Cybersecurity/perennial/blob/bd50b85c865d514dcd4ac3b9b07a27315ef5597b/README.md",
+              "text": "A drop-in replacement for im-rc 15.1: rename the dependency"
+            },
+            {
+              "kind": "no_std",
+              "source": "https://github.com/Avarok-Cybersecurity/perennial/blob/bd50b85c865d514dcd4ac3b9b07a27315ef5597b/README.md",
+              "text": "no_std + alloc; builds for wasm32-unknown-unknown and thumbv7em-none-eabi in CI"
+            }
+          ],
+          "reference_version": "15.1.0",
+          "registry": "crates.io:im-rc",
+          "url": "https://crates.io/crates/im-rc"
+        }
+      ],
+      "repo": "https://github.com/Avarok-Cybersecurity/perennial",
+      "site": "https://perennial.avarok.net",
+      "status": "active",
+      "tagline": "persistent collections"
+    },
+    {
+      "category": "copyleft",
+      "description": "Terminal colours and styles for Rust: a drop-in replacement for the colored crate 3.1 with the same API and output bytes, formatting without allocation. 5.11× faster than colored 3.1.1 (build + format, one thread). MIT OR Apache-2.0.",
+      "headline": "5.11× faster than colored 3.1.1 on one thread",
+      "id": "tinto",
+      "latest_release": {
+        "date": "2026-12-24",
+        "tag": "v0.1.0"
+      },
+      "name": "tinto",
+      "packages": [
+        {
+          "name": "tinto",
+          "registry": "crates.io",
+          "url": "https://crates.io/crates/tinto",
+          "version": "0.1.0"
+        }
+      ],
+      "replaces": [
+        {
+          "benchmark": {
+            "headline": "5.11× faster building and formatting on one thread; 6.64× faster formatting a built value",
+            "source": "https://github.com/Avarok-Cybersecurity/tinto/blob/ae26ea9e4b2fc0a00d26f13c103c65483b8726e6/README.md"
+          },
+          "license": "MPL-2.0",
+          "name": "colored",
+          "reasons_obsoleted": [
+            {
+              "kind": "license",
+              "source": "https://github.com/Avarok-Cybersecurity/tinto/blob/ae26ea9e4b2fc0a00d26f13c103c65483b8726e6/README.md",
+              "text": "MIT OR Apache-2.0; colored is MPL-2.0"
+            },
+            {
+              "kind": "speed",
+              "source": "https://github.com/Avarok-Cybersecurity/tinto/blob/ae26ea9e4b2fc0a00d26f13c103c65483b8726e6/README.md",
+              "text": "5.11× faster than colored 3.1.1 on one thread"
+            },
+            {
+              "kind": "api-compat",
+              "source": "https://github.com/Avarok-Cybersecurity/tinto/blob/ae26ea9e4b2fc0a00d26f13c103c65483b8726e6/README.md",
+              "text": "A drop-in replacement: colored's integration test and examples pass unmodified"
+            }
+          ],
+          "reference_version": "3.1.1",
+          "registry": "crates.io:colored",
+          "url": "https://crates.io/crates/colored"
+        }
+      ],
+      "repo": "https://github.com/Avarok-Cybersecurity/tinto",
+      "site": "https://tinto.avarok.net",
+      "status": "active",
+      "tagline": "terminal colours"
+    },
+    {
+      "category": "copyleft",
+      "description": "Pure-Rust HEIC/HEIF image decoder — no libheif, no C toolchain, no unsafe. Decodes iPhone and macOS HEIC photographs (grid tiles, 8/10-bit, 4:2:0/4:2:2/4:4:4) to RGB. no_std + WebAssembly ready, MIT OR Apache-2.0, and 4.28× faster than the heic crate. A CertifiedCopy crate (certified.sh).",
+      "headline": "Pure-Rust HEIC decoding, 4.28× faster than the heic crate",
+      "id": "heic-rs",
+      "latest_release": {
+        "date": "2026-12-22",
+        "tag": "v0.2.0"
+      },
+      "name": "heic-rs",
+      "packages": [
+        {
+          "name": "heic-rs",
+          "registry": "crates.io",
+          "url": "https://crates.io/crates/heic-rs",
+          "version": "0.2.0"
+        }
+      ],
+      "replaces": [
+        {
+          "benchmark": {
+            "headline": "4.28× faster decoding a 2048×1536 image of twelve tiles",
+            "source": "https://github.com/tbraun96/heic-rs/blob/fac0a5b36e41ce4c4cb4ed239e026951482c22b3/README.md"
+          },
+          "license": "AGPL-3.0-only or commercial",
+          "name": "heic",
+          "reasons_obsoleted": [
+            {
+              "kind": "license",
+              "source": "https://github.com/tbraun96/heic-rs/blob/fac0a5b36e41ce4c4cb4ed239e026951482c22b3/README.md",
+              "text": "MIT OR Apache-2.0; the heic crate is AGPL-3.0"
+            },
+            {
+              "kind": "speed",
+              "source": "https://github.com/tbraun96/heic-rs/blob/fac0a5b36e41ce4c4cb4ed239e026951482c22b3/README.md",
+              "text": "4.28× faster than the heic crate on a twelve-tile image"
+            },
+            {
+              "kind": "no-c-toolchain",
+              "source": "https://github.com/tbraun96/heic-rs/blob/fac0a5b36e41ce4c4cb4ed239e026951482c22b3/README.md",
+              "text": "No C toolchain and no unsafe"
+            },
+            {
+              "kind": "wasm",
+              "source": "https://github.com/tbraun96/heic-rs/blob/fac0a5b36e41ce4c4cb4ed239e026951482c22b3/README.md",
+              "text": "no_std-friendly and wasm-ready"
+            }
+          ],
+          "reference_version": "0.1.6",
+          "registry": "crates.io:heic",
+          "url": "https://crates.io/crates/heic"
+        }
+      ],
+      "repo": "https://github.com/tbraun96/heic-rs",
+      "site": "https://heic-rs.avarok.net",
+      "status": "active",
+      "tagline": "HEIC codec"
+    },
+    {
+      "category": "copyleft",
+      "description": "Indexed priority queues for Rust (change priority, remove by item): a drop-in replacement for the priority-queue crate 2.7 whose own test suite passes unmodified. Pops 3.38x faster at one million items. No unsafe, no_std, MIT OR Apache-2.0.",
+      "headline": "pop 3.38× faster than priority-queue 2.7.0 at one million elements",
+      "id": "heapdex",
+      "latest_release": {
+        "date": "2026-12-23",
+        "tag": "v0.1.0"
+      },
+      "name": "heapdex",
+      "packages": [
+        {
+          "name": "heapdex",
+          "registry": "crates.io",
+          "url": "https://crates.io/crates/heapdex",
+          "version": "0.1.0"
+        }
+      ],
+      "replaces": [
+        {
+          "benchmark": {
+            "headline": "pop 3.38× faster at one million elements",
+            "source": "https://github.com/Avarok-Cybersecurity/heapdex/blob/beac6259228788b8b8384b5f46033646dc8185f7/README.md"
+          },
+          "license": "LGPL-3.0-or-later OR MPL-2.0",
+          "name": "priority-queue",
+          "reasons_obsoleted": [
+            {
+              "kind": "license",
+              "source": "https://github.com/Avarok-Cybersecurity/heapdex/blob/beac6259228788b8b8384b5f46033646dc8185f7/README.md",
+              "text": "MIT OR Apache-2.0; priority-queue is LGPL-3.0-or-later OR MPL-2.0"
+            },
+            {
+              "kind": "speed",
+              "source": "https://github.com/Avarok-Cybersecurity/heapdex/blob/beac6259228788b8b8384b5f46033646dc8185f7/README.md",
+              "text": "pop 3.38× faster than priority-queue 2.7.0 at one million elements"
+            },
+            {
+              "kind": "api-compat",
+              "source": "https://github.com/Avarok-Cybersecurity/heapdex/blob/beac6259228788b8b8384b5f46033646dc8185f7/README.md",
+              "text": "The same module paths, type names, method signatures, trait impls and features as priority-queue 2.7"
+            },
+            {
+              "kind": "no_std",
+              "source": "https://github.com/Avarok-Cybersecurity/heapdex/blob/beac6259228788b8b8384b5f46033646dc8185f7/README.md",
+              "text": "no_std + alloc, and no unsafe"
+            }
+          ],
+          "reference_version": "2.7.0",
+          "registry": "crates.io:priority-queue",
+          "url": "https://crates.io/crates/priority-queue"
+        }
+      ],
+      "repo": "https://github.com/Avarok-Cybersecurity/heapdex",
+      "site": "https://heapdex.avarok.net",
+      "status": "active",
+      "tagline": "indexed priority queue"
+    },
+    {
+      "category": "copyleft",
+      "description": "An accessibility testing engine with axe-core 4.14.1's window.axe API and results object, its rules in Rust compiled to WebAssembly over a one-pass page snapshot. Clean-room, MIT OR Apache-2.0.",
+      "headline": "axe.run 1.4–3.0× faster than axe-core 4.14.1",
+      "id": "glance",
+      "latest_release": {
+        "date": "2026-12-22",
+        "tag": "v0.1.2"
+      },
+      "name": "glance",
+      "packages": [
+        {
+          "name": "@avarok/glance",
+          "registry": "npm",
+          "url": "https://www.npmjs.com/package/@avarok/glance",
+          "version": "0.1.2"
+        }
+      ],
+      "replaces": [
+        {
+          "benchmark": {
+            "headline": "axe.run 1.4–3.0× faster under the same rules, exact mode",
+            "source": "https://github.com/Avarok-Cybersecurity/glance/blob/7f4e2a1158f075e477e8881da720a30032928f47/README.md"
+          },
+          "license": "MPL-2.0",
+          "name": "axe-core",
+          "reasons_obsoleted": [
+            {
+              "kind": "license",
+              "source": "https://github.com/Avarok-Cybersecurity/glance/blob/7f4e2a1158f075e477e8881da720a30032928f47/README.md",
+              "text": "MIT OR Apache-2.0; axe-core is MPL-2.0"
+            },
+            {
+              "kind": "speed",
+              "source": "https://github.com/Avarok-Cybersecurity/glance/blob/7f4e2a1158f075e477e8881da720a30032928f47/README.md",
+              "text": "axe.run 1.4–3.0× faster than axe-core 4.14.1 under the same rules"
+            },
+            {
+              "kind": "api-compat",
+              "source": "https://github.com/Avarok-Cybersecurity/glance/blob/7f4e2a1158f075e477e8881da720a30032928f47/README.md",
+              "text": "The same window.axe API, options and results object for the rules it implements"
+            },
+            {
+              "kind": "wasm",
+              "source": "https://github.com/Avarok-Cybersecurity/glance/blob/7f4e2a1158f075e477e8881da720a30032928f47/README.md",
+              "text": "Rules run in a no_std Rust core compiled to wasm32-unknown-unknown"
+            }
+          ],
+          "reference_version": "4.14.1",
+          "registry": "npm:axe-core",
+          "url": "https://www.npmjs.com/package/axe-core"
+        }
+      ],
+      "repo": "https://github.com/Avarok-Cybersecurity/glance",
+      "site": "https://glance.avarok.net/",
+      "status": "active",
+      "tagline": "accessibility checker"
+    },
+    {
+      "category": "copyleft",
+      "description": "Pure-Rust drop-in for the libvips crate 2.3: thumbnails, resize, crop, blur, sharpen, colour conversion and JPEG/PNG/WebP, behaving like libvips 8.19 with no C library. Builds for wasm32. Faster than libvips on one thread (1.17-2.21x) and up to 8.9x on all cores (Apple M3 Max). MIT OR Apache-2.0.",
+      "headline": "1.17×–2.21× faster than libvips 8.19 on one thread",
+      "id": "swath",
+      "latest_release": {
+        "date": "2026-12-24",
+        "tag": "v0.2.0"
+      },
+      "name": "swath",
+      "packages": [
+        {
+          "name": "swath",
+          "registry": "crates.io",
+          "url": "https://crates.io/crates/swath",
+          "version": "0.2.0"
+        }
+      ],
+      "replaces": [
+        {
+          "benchmark": {
+            "headline": "1.17×–2.21× faster than libvips 8.19 on one thread",
+            "source": "https://github.com/Avarok-Cybersecurity/swath/blob/9d1afdd756b4e22111443c1a8cf86b4877351ed6/README.md"
+          },
+          "license": "LGPL-2.1-or-later (library), MIT (bindings)",
+          "name": "libvips",
+          "reasons_obsoleted": [
+            {
+              "kind": "license",
+              "source": "https://github.com/Avarok-Cybersecurity/swath/blob/9d1afdd756b4e22111443c1a8cf86b4877351ed6/README.md",
+              "text": "MIT OR Apache-2.0; libvips is LGPL-2.1-or-later"
+            },
+            {
+              "kind": "speed",
+              "source": "https://github.com/Avarok-Cybersecurity/swath/blob/9d1afdd756b4e22111443c1a8cf86b4877351ed6/README.md",
+              "text": "1.17×–2.21× faster than libvips 8.19 on one thread"
+            },
+            {
+              "kind": "no-c-toolchain",
+              "source": "https://github.com/Avarok-Cybersecurity/swath/blob/9d1afdd756b4e22111443c1a8cf86b4877351ed6/README.md",
+              "text": "Pure Rust, with no C dependency"
+            },
+            {
+              "kind": "wasm",
+              "source": "https://github.com/Avarok-Cybersecurity/swath/blob/9d1afdd756b4e22111443c1a8cf86b4877351ed6/README.md",
+              "text": "Builds for wasm32-unknown-unknown; libvips does not"
+            },
+            {
+              "kind": "api-compat",
+              "source": "https://github.com/Avarok-Cybersecurity/swath/blob/9d1afdd756b4e22111443c1a8cf86b4877351ed6/README.md",
+              "text": "A drop-in for the libvips crate 2.3's operations for thumbnails, resizing and JPEG/PNG/WebP"
+            }
+          ],
+          "reference_version": "2.3.0",
+          "registry": "crates.io:libvips",
+          "url": "https://crates.io/crates/libvips"
+        }
+      ],
+      "repo": "https://github.com/Avarok-Cybersecurity/swath",
+      "site": "https://swath.avarok.net",
+      "status": "active",
+      "tagline": "image processing"
+    },
+    {
+      "category": "copyleft",
+      "description": "Pure-Rust H.264/AVC encoder, compatible with the x264 crate API. MIT OR Apache-2.0.",
+      "headline": "Pure-Rust H.264/AVC encoder, compatible with the x264 crate API. MIT OR Apache-2.0.",
+      "id": "avocet",
+      "latest_release": null,
+      "name": "avocet",
+      "packages": [],
+      "replaces": [
+        {
+          "benchmark": null,
+          "license": "GPL (libx264), MIT (bindings)",
+          "name": "x264",
+          "reasons_obsoleted": [
+            {
+              "kind": "license",
+              "source": "https://github.com/Avarok-Cybersecurity/avocet/blob/bc862bc1cedbeed37435aaf2729a6515498fb7fd/compat/x264-api/reference/Cargo.toml",
+              "text": "MIT OR Apache-2.0; the x264 crate links libx264, which is GPL"
+            },
+            {
+              "kind": "api-compat",
+              "source": "https://github.com/Avarok-Cybersecurity/avocet/blob/bc862bc1cedbeed37435aaf2729a6515498fb7fd/compat/x264-api/reference/Cargo.toml",
+              "text": "The x264 crate's own API tests are run against it"
+            }
+          ],
+          "reference_version": "0.5.0",
+          "registry": "crates.io:x264",
+          "url": "https://crates.io/crates/x264"
+        }
+      ],
+      "repo": "https://github.com/Avarok-Cybersecurity/avocet",
+      "site": null,
+      "status": "pending",
+      "tagline": "H.264 encoder"
+    },
+    {
+      "category": "copyleft",
+      "description": "Bitmap to SVG tracing for Node.js: a drop-in replacement for potrace 2.1 with byte-identical SVG, 2.2x faster, a Rust core in WebAssembly. MIT OR Apache-2.0.",
+      "headline": "Bitmap to SVG tracing for JavaScript, compatible with potrace 2.1 (work in progress).",
+      "id": "contourist",
+      "latest_release": null,
+      "name": "contourist",
+      "packages": [],
+      "replaces": [
+        {
+          "benchmark": null,
+          "license": "GPL-2.0",
+          "name": "potrace",
+          "reasons_obsoleted": [
+            {
+              "kind": "license",
+              "source": "https://github.com/Avarok-Cybersecurity/contourist/blob/3cb5d287122343b9ed90e9038519702b3c5b2cdd/docs/spec/00-overview.md",
+              "text": "MIT OR Apache-2.0; potrace 2.1.8 is GPL-2.0"
+            },
+            {
+              "kind": "api-compat",
+              "source": "https://github.com/Avarok-Cybersecurity/contourist/blob/3cb5d287122343b9ed90e9038519702b3c5b2cdd/docs/spec/00-overview.md",
+              "text": "Written from a black-box specification of potrace 2.1.8"
+            }
+          ],
+          "reference_version": "2.1.8",
+          "registry": "npm:potrace",
+          "url": "https://www.npmjs.com/package/potrace"
+        }
+      ],
+      "repo": "https://github.com/Avarok-Cybersecurity/contourist",
+      "site": "https://contourist.avarok.net",
+      "status": "active",
+      "tagline": "bitmap to SVG tracing"
+    },
+    {
+      "category": "ai",
+      "description": "Pure Rust Inference Engine",
+      "headline": "LLM inference engine in pure Rust and CUDA, with an OpenAI-compatible server",
+      "id": "atlas",
+      "latest_release": null,
+      "name": "atlas",
+      "packages": [],
+      "replaces": [],
+      "repo": "https://github.com/Avarok-Cybersecurity/atlas",
+      "site": "https://atlasinference.io",
+      "status": "launched",
+      "tagline": "LLM inference engine"
+    },
+    {
+      "category": "ai",
+      "description": "A dedicated effort to make an optimized, bleeding edge vLLM image using Docker to support DGX comprehensively",
+      "headline": "A dedicated effort to make an optimized, bleeding edge vLLM image using Docker to support DGX comprehensively",
+      "id": "dgx-vllm",
+      "latest_release": null,
+      "name": "dgx-vllm",
+      "packages": [
+        {
+          "name": "avarok/dgx-vllm-nvfp4-kernel",
+          "registry": "docker",
+          "url": "https://hub.docker.com/r/avarok/dgx-vllm-nvfp4-kernel",
+          "version": "latest"
+        }
+      ],
+      "replaces": [],
+      "repo": "https://github.com/Avarok-Cybersecurity/dgx-vllm",
+      "site": null,
+      "status": "launched",
+      "tagline": "vLLM for DGX"
+    },
+    {
+      "category": "ai",
+      "description": "Orchestrated and composable AI topologies",
+      "headline": "Orchestrated and composable AI topologies",
+      "id": "llmnet",
+      "latest_release": {
+        "date": "2025-12-31",
+        "tag": "v-0.2.0"
+      },
+      "name": "llmnet",
+      "packages": [],
+      "replaces": [],
+      "repo": "https://github.com/Avarok-Cybersecurity/llmnet",
+      "site": null,
+      "status": "launched",
+      "tagline": "composable AI topologies"
+    },
+    {
+      "category": "security",
+      "description": "A highly encrypted workspace for messaging, file-sharing, and general communication",
+      "headline": "A post-quantum, peer-to-peer collaborative workspace",
+      "id": "citadel-workspace",
+      "latest_release": {
+        "date": "2026-12-24",
+        "tag": "agent-v0.15.36"
+      },
+      "name": "Citadel Workspace",
+      "packages": [],
+      "replaces": [],
+      "repo": "https://github.com/Avarok-Cybersecurity/citadel-workspace",
+      "site": "https://work.avarok.net",
+      "status": "active",
+      "tagline": "post-quantum workspace"
+    },
+    {
+      "category": "security",
+      "description": "Post-quantum endpoint-to-endpoint encryption for messaging, file-sharing, and secret remote file storage SDK",
+      "headline": "Post-quantum endpoint-to-endpoint encryption for messaging, file-sharing, and secret remote file storage SDK",
+      "id": "citadel-protocol",
+      "latest_release": {
+        "date": "2026-12-16",
+        "tag": "ts-v0.15.7"
+      },
+      "name": "Citadel Protocol SDK",
+      "packages": [
+        {
+          "name": "citadel_sdk",
+          "registry": "crates.io",
+          "url": "https://crates.io/crates/citadel_sdk",
+          "version": "0.15.0"
+        }
+      ],
+      "replaces": [],
+      "repo": "https://github.com/Avarok-Cybersecurity/Citadel-Protocol",
+      "site": "https://avarok.net",
+      "status": "active",
+      "tagline": "post-quantum encryption SDK"
+    },
+    {
+      "category": "security",
+      "description": "A metastable messenger that allows reliability between peers when peers go offline, are unreliable, and facing intermittent network conditions",
+      "headline": "A metastable messenger that allows reliability between peers when peers go offline, are unreliable, and facing intermittent network conditions",
+      "id": "intersession-layer-messaging",
+      "latest_release": null,
+      "name": "intersession-layer-messaging",
+      "packages": [],
+      "replaces": [],
+      "repo": "https://github.com/Avarok-Cybersecurity/intersession-layer-messaging",
+      "site": null,
+      "status": "pending",
+      "tagline": "reliable peer messaging"
+    },
+    {
+      "category": "security",
+      "description": "PKE For Kyber - Encrypt and Decrypt Arbitrary Inputs",
+      "headline": "PKE For Kyber - Encrypt and Decrypt Arbitrary Inputs",
+      "id": "kyber-pke",
+      "latest_release": null,
+      "name": "kyber-pke",
+      "packages": [],
+      "replaces": [],
+      "repo": "https://github.com/Avarok-Cybersecurity/kyber-pke",
+      "site": null,
+      "status": "pending",
+      "tagline": "Kyber public-key encryption"
+    },
+    {
+      "category": "performance",
+      "description": "Drop-in replacement for piscina 5.3.2: a Node.js worker thread pool with a lock-free shared-memory core, in plain JS (default) or Rust/WebAssembly, passing piscina's own test suite unmodified.",
+      "headline": "Throughput 1.3–5.2× piscina 5.3.2's in every benchmark cell",
+      "id": "vortex",
+      "latest_release": {
+        "date": "2026-11-29",
+        "tag": "v0.1.1"
+      },
+      "name": "vortex",
+      "packages": [
+        {
+          "name": "@avarok/vortex",
+          "registry": "npm",
+          "url": "https://www.npmjs.com/package/@avarok/vortex",
+          "version": "0.1.1"
+        }
+      ],
+      "replaces": [],
+      "repo": "https://github.com/Avarok-Cybersecurity/vortex",
+      "site": "https://vortex.avarok.net",
+      "status": "active",
+      "tagline": "worker pool"
+    },
+    {
+      "category": "performance",
+      "description": "Pure-Rust, no_std, wasm32-ready Zstandard (RFC 8878) compressor and decompressor with dictionary support; interoperates with the reference C zstd in both directions",
+      "headline": "Pure-Rust, no_std Zstandard; level 1 compresses 2.8-7x faster than ruzstd",
+      "id": "zstd-rs",
+      "latest_release": {
+        "date": "2026-09-28",
+        "tag": "v0.1.0"
+      },
+      "name": "zstd-rs",
+      "packages": [
+        {
+          "name": "zstd-rs",
+          "registry": "crates.io",
+          "url": "https://crates.io/crates/zstd-rs",
+          "version": "0.1.0"
+        }
+      ],
+      "replaces": [],
+      "repo": "https://github.com/Avarok-Cybersecurity/zstd-rs",
+      "site": "https://zstd-rs.avarok.net",
+      "status": "active",
+      "tagline": "Zstandard codec"
+    },
+    {
+      "category": "performance",
+      "description": "Pure-Rust Android Debug Bridge (ADB) client library and CLI: USB and TCP, no adb binary, no adb server, no libusb, no C. Async (tokio), MIT OR Apache-2.0.",
+      "headline": "Pure-Rust Android Debug Bridge (ADB) client: USB and TCP, no adb binary, no C",
+      "id": "rsadb",
+      "latest_release": {
+        "date": "2026-09-12",
+        "tag": "v0.1.1"
+      },
+      "name": "rsadb",
+      "packages": [
+        {
+          "name": "rsadb",
+          "registry": "crates.io",
+          "url": "https://crates.io/crates/rsadb",
+          "version": "0.1.1"
+        }
+      ],
+      "replaces": [],
+      "repo": "https://github.com/tbraun96/rsadb",
+      "site": null,
+      "status": "active",
+      "tagline": "Android Debug Bridge client"
+    },
+    {
+      "category": "performance",
+      "description": "🦀 A high-performance WASM-compatible Hybrid Graph/Vector DB that can run in the frontend to power AI apps",
+      "headline": "Graph and vector database; 2-2.5x faster than Qdrant over HTTP",
+      "id": "lattice-db",
+      "latest_release": {
+        "date": "2026-11-19",
+        "tag": "v0.5.1"
+      },
+      "name": "lattice-db",
+      "packages": [],
+      "replaces": [],
+      "repo": "https://github.com/Avarok-Cybersecurity/lattice-db",
+      "site": "https://avarok-cybersecurity.github.io/lattice-db/",
+      "status": "launched",
+      "tagline": "graph and vector database"
+    },
+    {
+      "category": "performance",
+      "description": "rillz: a no_std small-frame lossless codec for structured messages (CBOR, JSON, Yjs, markdown) — LZ77 over a trained dictionary + primed range coder; wasm32-unknown-unknown with zero imports",
+      "headline": "rillz: a no_std small-frame lossless codec for structured messages (CBOR, JSON, Yjs, markdown) — LZ77 over a trained dictionary + primed range coder; wasm32-unknown-unknown with zero imports",
+      "id": "rillz",
+      "latest_release": {
+        "date": "2026-09-28",
+        "tag": "v0.1.0"
+      },
+      "name": "rillz",
+      "packages": [
+        {
+          "name": "rillz",
+          "registry": "crates.io",
+          "url": "https://crates.io/crates/rillz",
+          "version": "0.1.0"
+        }
+      ],
+      "replaces": [],
+      "repo": "https://github.com/Avarok-Cybersecurity/rillz",
+      "site": null,
+      "status": "launched",
+      "tagline": "small-frame lossless codec"
+    },
+    {
+      "category": "performance",
+      "description": "Await GPU work as a memory descriptor: no_std completion port, wait plans, deadline estimator and a FILL executor; CUDA, HIP and Metal backends.",
+      "headline": "Await GPU work as a memory descriptor: no_std completion port, wait plans, deadline estimator and a FILL executor; CUDA, HIP and Metal backends.",
+      "id": "gpu-async-reactor",
+      "latest_release": {
+        "date": "2026-11-18",
+        "tag": "v0.1.2"
+      },
+      "name": "gpu-async-reactor",
+      "packages": [
+        {
+          "name": "gpu-async-reactor",
+          "registry": "crates.io",
+          "url": "https://crates.io/crates/gpu-async-reactor",
+          "version": "0.1.2"
+        }
+      ],
+      "replaces": [],
+      "repo": "https://github.com/Avarok-Cybersecurity/gpu-async-reactor",
+      "site": null,
+      "status": "launched",
+      "tagline": "async GPU completion"
+    },
+    {
+      "category": "tools",
+      "description": "Build, make agent-ready (markdown twins, robots/llms/sitemap), gate on Lighthouse 100 + GEO score, and deploy any site to Cloudflare on the free plan.",
+      "headline": "Build, make agent-ready (markdown twins, robots/llms/sitemap), gate on Lighthouse 100 + GEO score, and deploy any site to Cloudflare on the free plan.",
+      "id": "geoharness",
+      "latest_release": null,
+      "name": "geoharness",
+      "packages": [],
+      "replaces": [],
+      "repo": "https://github.com/Avarok-Cybersecurity/geoharness",
+      "site": "https://geo.avarok.net",
+      "status": "active",
+      "tagline": "site build and deploy"
+    },
+    {
+      "category": "tools",
+      "description": "CCOX, the Code Compliance Oracle: a GitHub Action that checks a PR diff against Markdown compliance definitions with an LLM and fails on violations.",
+      "headline": "CCOX, the Code Compliance Oracle: a GitHub Action that checks a PR diff against Markdown compliance definitions with an LLM and fails on violations.",
+      "id": "ccox",
+      "latest_release": {
+        "date": "2026-10-12",
+        "tag": "v1.1.0"
+      },
+      "name": "ccox",
+      "packages": [],
+      "replaces": [],
+      "repo": "https://github.com/Avarok-Cybersecurity/ccox",
+      "site": null,
+      "status": "launched",
+      "tagline": "code compliance checks"
+    },
+    {
+      "category": "tools",
+      "description": "Deterministic, evidence-carrying resume scorer in pure Rust, shipped as a GitHub Action. Docs: ats.express",
+      "headline": "Deterministic, evidence-carrying resume scorer in pure Rust, shipped as a GitHub Action. Docs: ats.express",
+      "id": "atsgate",
+      "latest_release": {
+        "date": "2026-11-21",
+        "tag": "v0.1.0"
+      },
+      "name": "atsgate",
+      "packages": [],
+      "replaces": [],
+      "repo": "https://github.com/Avarok-Cybersecurity/atsgate",
+      "site": "https://ats.express",
+      "status": "launched",
+      "tagline": "resume scorer"
+    },
+    {
+      "category": "tools",
+      "description": "Declare the ports between an application and its services; check code, profiles and deployments against them.",
+      "headline": "Declare the ports between an application and its services; check code, profiles and deployments against them.",
+      "id": "portolan",
+      "latest_release": null,
+      "name": "portolan",
+      "packages": [],
+      "replaces": [],
+      "repo": "https://github.com/Avarok-Cybersecurity/portolan",
+      "site": null,
+      "status": "pending",
+      "tagline": "service port declarations"
+    }
+  ],
+  "schema_version": 1,
+  "source": "https://github.com/Avarok-Cybersecurity/avarok-map",
+  "title": "The Avarok portfolio"
+}

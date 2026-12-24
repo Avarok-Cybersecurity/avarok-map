@@ -1,0 +1,32 @@
+{
+  "@context": "https://schema.org",
+  "@id": "https://avarok.net#software",
+  "@type": [
+    "SoftwareApplication",
+    "Product"
+  ],
+  "applicationCategory": "DeveloperApplication",
+  "brand": {
+    "@type": "Brand",
+    "name": "Avarok"
+  },
+  "dateModified": "2026-12-16",
+  "description": "Post-quantum endpoint-to-endpoint encryption for messaging, file-sharing, and secret remote file storage SDK",
+  "name": "Citadel Protocol SDK",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Avarok",
+    "url": "https://avarok.net"
+  },
+  "sameAs": [
+    "https://github.com/Avarok-Cybersecurity/Citadel-Protocol",
+    "https://crates.io/crates/citadel_sdk"
+  ],
+  "softwareVersion": "0.15.0",
+  "url": "https://avarok.net"
+}

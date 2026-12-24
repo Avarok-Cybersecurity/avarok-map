@@ -1,0 +1,52 @@
+{
+  "@context": "https://schema.org",
+  "@id": "https://glance.avarok.net#software",
+  "@type": [
+    "SoftwareApplication",
+    "Product"
+  ],
+  "applicationCategory": "DeveloperApplication",
+  "brand": {
+    "@type": "Brand",
+    "name": "Avarok"
+  },
+  "dateModified": "2026-12-24",
+  "description": "axe.run 1.4–3.0× faster than axe-core 4.14.1",
+  "isSimilarTo": [
+    {
+      "@type": [
+        "SoftwareApplication",
+        "Product"
+      ],
+      "name": "axe-core",
+      "url": "https://www.npmjs.com/package/axe-core"
+    }
+  ],
+  "mentions": [
+    {
+      "@type": [
+        "SoftwareApplication",
+        "Product"
+      ],
+      "name": "axe-core",
+      "url": "https://www.npmjs.com/package/axe-core"
+    }
+  ],
+  "name": "glance",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Avarok",
+    "url": "https://avarok.net"
+  },
+  "sameAs": [
+    "https://github.com/Avarok-Cybersecurity/glance",
+    "https://www.npmjs.com/package/@avarok/glance"
+  ],
+  "softwareVersion": "0.1.2",
+  "url": "https://glance.avarok.net/"
+}

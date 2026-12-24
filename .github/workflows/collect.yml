@@ -1,0 +1,50 @@
+name: Collect
+
+# Daily: re-collect every project's public metadata into data/collected.json,
+# rebuild every generated file, test, and commit to main if anything changed. Uses only the
+# default GITHUB_TOKEN (public reads, plus the commit).
+on:
+  schedule:
+    - cron: '17 6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: collect
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci
+      - name: Collect
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: npm run collect
+      - name: Build the city
+        run: npm run build-city
+      - name: Test
+        env:
+          NEVER_PUBLIC: ${{ secrets.NEVER_PUBLIC }}
+        run: npm test
+      - name: Commit what changed
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          changed=$(git diff --name-only -- data/ out/)
+          if [ -z "$changed" ]; then
+            echo "no change"
+          else
+            echo "$changed"
+            node scripts/commit-via-api.mjs "collect: update the city" $changed
+          fi

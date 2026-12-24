@@ -1,0 +1,593 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Avarok-Cybersecurity/avarok-map/schema/city.schema.json",
+  "title": "city.yaml",
+  "description": "The single source of truth for the Avarok software city. lib/city/load.mjs validates city.yaml against this schema, then checks what a schema cannot: category references, unique ids, and that figures cite a pinned source.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "city",
+    "collect",
+    "categories",
+    "projects"
+  ],
+  "properties": {
+    "city": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "title",
+        "subtitle",
+        "publisher",
+        "author",
+        "active_window_days"
+      ],
+      "properties": {
+        "title": {
+          "$ref": "#/$defs/text"
+        },
+        "subtitle": {
+          "$ref": "#/$defs/text"
+        },
+        "active_window_days": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "publisher": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "name",
+            "url"
+          ],
+          "properties": {
+            "name": {
+              "$ref": "#/$defs/text"
+            },
+            "url": {
+              "$ref": "#/$defs/https"
+            }
+          }
+        },
+        "author": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "name",
+            "career"
+          ],
+          "properties": {
+            "name": {
+              "$ref": "#/$defs/text"
+            },
+            "career": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "repo",
+                "path"
+              ],
+              "properties": {
+                "repo": {
+                  "type": "string",
+                  "pattern": "^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$"
+                },
+                "path": {
+                  "$ref": "#/$defs/text"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "collect": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "site_check",
+        "user_agent"
+      ],
+      "properties": {
+        "site_check": {
+          "type": "boolean"
+        },
+        "user_agent": {
+          "$ref": "#/$defs/text"
+        }
+      }
+    },
+    "categories": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "title",
+          "subtitle"
+        ],
+        "properties": {
+          "id": {
+            "$ref": "#/$defs/id"
+          },
+          "title": {
+            "$ref": "#/$defs/text"
+          },
+          "subtitle": {
+            "$ref": "#/$defs/text"
+          }
+        }
+      }
+    },
+    "projects": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/project"
+      }
+    }
+  },
+  "$defs": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]*$"
+    },
+    "text": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "https": {
+      "type": "string",
+      "pattern": "^https://\\S+$"
+    },
+    "status": {
+      "enum": [
+        "launched",
+        "active",
+        "pending"
+      ]
+    },
+    "registry": {
+      "enum": [
+        "crates.io",
+        "npm",
+        "pypi",
+        "docker"
+      ]
+    },
+    "project": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "name",
+        "tagline",
+        "repo",
+        "site",
+        "category",
+        "order",
+        "status",
+        "headline",
+        "packages",
+        "replaces",
+        "site_design"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "name": {
+          "$ref": "#/$defs/text"
+        },
+        "tagline": {
+          "$ref": "#/$defs/text",
+          "description": "A short noun phrase, e.g. \"HTML to Markdown\"; used in the more-software footers"
+        },
+        "repo": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$",
+          "description": "Required and public: unreleased work is never written in this repository"
+        },
+        "site": {
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "$ref": "#/$defs/https"
+            }
+          ],
+          "description": "The project's site when its GitHub homepage does not name it; null to use the homepage"
+        },
+        "category": {
+          "$ref": "#/$defs/id"
+        },
+        "order": {
+          "type": "integer"
+        },
+        "status": {
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "$ref": "#/$defs/status"
+            }
+          ]
+        },
+        "headline": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "text",
+            "source"
+          ],
+          "properties": {
+            "text": {
+              "$ref": "#/$defs/text"
+            },
+            "source": {
+              "$ref": "#/$defs/https"
+            }
+          }
+        },
+        "packages": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "registry",
+              "name"
+            ],
+            "properties": {
+              "registry": {
+                "$ref": "#/$defs/registry"
+              },
+              "name": {
+                "$ref": "#/$defs/text"
+              }
+            }
+          }
+        },
+        "replaces": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/replacement"
+          }
+        },
+        "site_design": {
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "$ref": "#/$defs/site_design"
+            }
+          ],
+          "description": "The GeoHarness site design; null when the project has no generated site"
+        }
+      }
+    },
+    "replacement": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "name",
+        "url",
+        "registry",
+        "license",
+        "reference_version",
+        "benchmark",
+        "reasons_obsoleted"
+      ],
+      "properties": {
+        "name": {
+          "$ref": "#/$defs/text"
+        },
+        "url": {
+          "$ref": "#/$defs/https"
+        },
+        "registry": {
+          "type": "string",
+          "pattern": "^(crates\\.io|npm|pypi|docker):\\S+$"
+        },
+        "license": {
+          "$ref": "#/$defs/text"
+        },
+        "reference_version": {
+          "$ref": "#/$defs/text"
+        },
+        "benchmark": {
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "headline",
+                "source"
+              ],
+              "properties": {
+                "headline": {
+                  "$ref": "#/$defs/text"
+                },
+                "source": {
+                  "$ref": "#/$defs/https"
+                }
+              }
+            }
+          ]
+        },
+        "reasons_obsoleted": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "kind",
+              "text",
+              "source"
+            ],
+            "properties": {
+              "kind": {
+                "enum": [
+                  "license",
+                  "speed",
+                  "pure-rust",
+                  "no-c-toolchain",
+                  "wasm",
+                  "no_std",
+                  "maintenance",
+                  "api-compat"
+                ]
+              },
+              "text": {
+                "$ref": "#/$defs/text"
+              },
+              "source": {
+                "$ref": "#/$defs/https"
+              }
+            }
+          }
+        }
+      }
+    },
+    "hex": {
+      "type": "string",
+      "pattern": "^#[0-9a-f]{6}$"
+    },
+    "colour_pair": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "light",
+        "dark"
+      ],
+      "properties": {
+        "light": {
+          "$ref": "#/$defs/hex"
+        },
+        "dark": {
+          "$ref": "#/$defs/hex"
+        }
+      }
+    },
+    "site_design": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "template",
+        "seed",
+        "mode",
+        "palette",
+        "type",
+        "hero",
+        "texture",
+        "shape",
+        "density",
+        "motion"
+      ],
+      "properties": {
+        "template": {
+          "enum": [
+            "aurora",
+            "reeded",
+            "gazette",
+            "blueprint"
+          ]
+        },
+        "seed": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 4294967295
+        },
+        "mode": {
+          "enum": [
+            "auto",
+            "light",
+            "dark"
+          ]
+        },
+        "palette": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "accent",
+            "brand",
+            "neutral"
+          ],
+          "properties": {
+            "accent": {
+              "$ref": "#/$defs/colour_pair"
+            },
+            "brand": {
+              "$ref": "#/$defs/colour_pair"
+            },
+            "neutral": {
+              "enum": [
+                "cool",
+                "warm"
+              ]
+            }
+          }
+        },
+        "type": {
+          "enum": [
+            "bricolage",
+            "fraunces",
+            "newsreader",
+            "martian",
+            "sora",
+            "unbounded",
+            "syne"
+          ]
+        },
+        "hero": {
+          "enum": [
+            "chart",
+            "code",
+            "number",
+            "logo"
+          ]
+        },
+        "texture": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "grain",
+            "field"
+          ],
+          "properties": {
+            "grain": {
+              "enum": [
+                "none",
+                "fine",
+                "coarse"
+              ]
+            },
+            "field": {
+              "enum": [
+                "mesh",
+                "aurora",
+                "contour",
+                "grid",
+                "rays",
+                "none"
+              ]
+            }
+          }
+        },
+        "glass": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "blur",
+            "tint",
+            "pattern"
+          ],
+          "properties": {
+            "blur": {
+              "enum": [
+                "low",
+                "mid",
+                "high"
+              ]
+            },
+            "tint": {
+              "enum": [
+                "clear",
+                "milk",
+                "smoke"
+              ]
+            },
+            "pattern": {
+              "enum": [
+                "plain",
+                "reeded",
+                "frosted"
+              ]
+            }
+          }
+        },
+        "shape": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "radius",
+            "border"
+          ],
+          "properties": {
+            "radius": {
+              "enum": [
+                "sharp",
+                "soft",
+                "round"
+              ]
+            },
+            "border": {
+              "enum": [
+                "none",
+                "hairline",
+                "strong"
+              ]
+            }
+          }
+        },
+        "density": {
+          "enum": [
+            "compact",
+            "regular",
+            "airy"
+          ]
+        },
+        "motion": {
+          "enum": [
+            "none",
+            "subtle",
+            "lively"
+          ]
+        }
+      },
+      "description": "Every key required; glass is required for aurora and reeded and forbidden for gazette and blueprint.",
+      "if": {
+        "properties": {
+          "template": {
+            "enum": [
+              "aurora",
+              "reeded"
+            ]
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "glass": {
+            "$ref": "#/$defs/site_design/properties/glass"
+          }
+        },
+        "required": [
+          "glass"
+        ]
+      },
+      "else": {
+        "not": {
+          "properties": {
+            "glass": {
+              "$ref": "#/$defs/site_design/properties/glass"
+            }
+          },
+          "required": [
+            "glass"
+          ]
+        }
+      }
+    }
+  }
+}

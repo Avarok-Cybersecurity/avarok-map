@@ -1,0 +1,152 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Avarok-Cybersecurity/avarok-map/schema/projects.schema.json",
+  "title": "data/projects.json",
+  "description": "Public subset of data/portfolio.json, for other sites to serve. Additive changes keep schema_version 1; a removal or change of meaning bumps it.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "as_of",
+    "title",
+    "source",
+    "projects"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "as_of": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "title": {
+      "type": "string"
+    },
+    "source": {
+      "const": "https://github.com/Avarok-Cybersecurity/avarok-map"
+    },
+    "projects": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "name",
+          "tagline",
+          "category",
+          "headline",
+          "description",
+          "site",
+          "repo",
+          "packages",
+          "replaces",
+          "status",
+          "latest_release"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "category": {
+            "type": "string"
+          },
+          "headline": {
+            "type": "string"
+          },
+          "description": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "site": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "repo": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "packages": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "registry",
+                "name",
+                "url",
+                "version"
+              ],
+              "properties": {
+                "registry": {
+                  "enum": [
+                    "crates.io",
+                    "npm",
+                    "pypi",
+                    "docker"
+                  ]
+                },
+                "name": {
+                  "type": "string"
+                },
+                "url": {
+                  "type": "string"
+                },
+                "version": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "status": {
+            "enum": [
+              "active",
+              "launched",
+              "pending"
+            ]
+          },
+          "latest_release": {
+            "type": [
+              "object",
+              "null"
+            ],
+            "additionalProperties": false,
+            "required": [
+              "tag",
+              "date"
+            ],
+            "properties": {
+              "tag": {
+                "type": "string"
+              },
+              "date": {
+                "type": "string"
+              }
+            }
+          },
+          "replaces": {
+            "type": "array",
+            "description": "What the project replaces, as in city.yaml: schema/city.schema.json#/$defs/replacement",
+            "items": {
+              "$ref": "city.schema.json#/$defs/replacement"
+            }
+          },
+          "tagline": {
+            "type": "string",
+            "description": "A short noun phrase, e.g. \"HTML to Markdown\""
+          }
+        }
+      }
+    }
+  }
+}

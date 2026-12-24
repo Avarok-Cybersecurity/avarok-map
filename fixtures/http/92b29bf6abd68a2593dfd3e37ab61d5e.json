@@ -1,0 +1,7 @@
+{
+ "url": "https://api.github.com/repos/Avarok-Cybersecurity/rillz/contents/Cargo.toml?ref=5c3160d2876a77a09b7fc9650b2236aebd7eed8f",
+ "accept": "application/vnd.github.raw+json",
+ "status": 200,
+ "contentType": "application/vnd.github.raw+json; charset=utf-8",
+ "bodyBase64": "W3dvcmtzcGFjZV0KcmVzb2x2ZXIgPSAiMiIKbWVtYmVycyA9IFsicmlsbHoiLCAicmlsbHotZXhlYyIsICJyaWxsei13YXNtIiwgInRvb2xzIiwgImJlbmNoIl0KIyBiZW5jaC13YXNtLyBhbmQgcmlsbHovZnV6ei8gYXJlIHNlcGFyYXRlIHdvcmtzcGFjZXMgKHdhc20tb25seSBhbmQgbmlnaHRseS1vbmx5KS4KZXhjbHVkZSA9IFsiYmVuY2gtd2FzbSIsICJyaWxsei9mdXp6Il0KClt3b3Jrc3BhY2UucGFja2FnZV0KdmVyc2lvbiA9ICIwLjEuMCIKZWRpdGlvbiA9ICIyMDIxIgpydXN0LXZlcnNpb24gPSAiMS44NSIKbGljZW5zZSA9ICJNSVQgT1IgQXBhY2hlLTIuMCIKcmVwb3NpdG9yeSA9ICJodHRwczovL2dpdGh1Yi5jb20vQXZhcm9rLUN5YmVyc2VjdXJpdHkvcmlsbHoiCgpbcHJvZmlsZS5yZWxlYXNlXQpvcHQtbGV2ZWwgPSAzCmRlYnVnID0gZmFsc2UKY29kZWdlbi11bml0cyA9IDEKbHRvID0gInRoaW4iCg=="
+}

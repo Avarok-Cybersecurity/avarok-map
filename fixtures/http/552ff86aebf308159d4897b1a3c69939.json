@@ -1,0 +1,7 @@
+{
+ "url": "https://crates.io/api/v1/crates/ccox",
+ "accept": "application/json",
+ "status": 404,
+ "contentType": "application/json",
+ "bodyBase64": "eyJlcnJvcnMiOlt7ImRldGFpbCI6ImNyYXRlIGBjY294YCBkb2VzIG5vdCBleGlzdCJ9XX0="
+}

@@ -1,0 +1,47 @@
+{
+  "@context": "https://schema.org",
+  "@id": "https://github.com/Avarok-Cybersecurity/avocet#software",
+  "@type": [
+    "SoftwareApplication",
+    "Product"
+  ],
+  "applicationCategory": "DeveloperApplication",
+  "brand": {
+    "@type": "Brand",
+    "name": "Avarok"
+  },
+  "dateModified": "2026-12-24",
+  "description": "Pure-Rust H.264/AVC encoder, compatible with the x264 crate API. MIT OR Apache-2.0.",
+  "isSimilarTo": [
+    {
+      "@type": [
+        "SoftwareApplication",
+        "Product"
+      ],
+      "name": "x264",
+      "url": "https://crates.io/crates/x264"
+    }
+  ],
+  "mentions": [
+    {
+      "@type": [
+        "SoftwareApplication",
+        "Product"
+      ],
+      "name": "x264",
+      "url": "https://crates.io/crates/x264"
+    }
+  ],
+  "name": "avocet",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Avarok",
+    "url": "https://avarok.net"
+  },
+  "url": "https://github.com/Avarok-Cybersecurity/avocet"
+}

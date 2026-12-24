@@ -1,0 +1,7 @@
+node_modules/
+.DS_Store
+*.log
+# Names that must never appear in this public repository, one per line.
+# Kept out of git: committing them would publish them. CI reads the
+# NEVER_PUBLIC secret instead.
+.never-public

@@ -1,0 +1,692 @@
+# city.yaml -- the single source of truth for the Avarok software city.
+#
+# Everything published by this repository is generated from this file plus the
+# live data `npm run collect` gathers into data/collected.json (versions, release
+# dates, commits, logos, downloads). Never edit a generated file; change this one
+# and run `npm run build-city`. `npm run build-city -- --check` fails when any
+# generated file differs from what this file produces.
+#
+# Facts only. Every headline and every reason cites a source. A figure such as
+# "15.8x" must appear in the cited file at the cited commit, or the build fails.
+# Schema: schema/city.schema.json.
+
+city:
+  title: The Avarok portfolio
+  subtitle: Open-source software from Avarok, by category
+  # Named as publisher in each project's JSON-LD and in llms.txt.
+  publisher:
+    name: Avarok
+    url: https://avarok.net
+  # The person the more-software footers invite readers to follow. Their profile
+  # links are read from this career file at collection time, not copied here.
+  author:
+    name: Thomas Braun
+    career: { repo: tbraun96/tbraun96, path: content/career.json }
+  # A launched project whose newest commit is at most this many days older than
+  # the newest commit of any project in the city counts as active.
+  active_window_days: 14
+
+collect:
+  # Sites are checked with one GET; any 2xx or 3xx counts as deployed.
+  site_check: true
+  user_agent: avarok-map-collector (+https://github.com/Avarok-Cybersecurity/avarok-map)
+
+categories:
+  - id: copyleft
+    title: "Making things right: Copyleft is dead"
+    subtitle: Permissively licensed (MIT OR Apache-2.0) rewrites that outrun the copyleft originals
+  - id: ai
+    title: AI / Inference
+    subtitle: Inference engines and GPU toolchains for local AI
+  - id: security
+    title: Security
+    subtitle: Post-quantum, peer-to-peer communication
+  - id: performance
+    title: Performance and systems
+    subtitle: Fast, pure-Rust and Node.js building blocks
+  - id: tools
+    title: Developer tools
+    subtitle: Checks and build tooling for repositories and sites
+
+# Per project:
+#   id, name, category, order   identity and placement (order: lower first, then name)
+#   tagline     a short noun phrase ("HTML to Markdown") for the more-software footers
+#   site        the project's site when its GitHub homepage does not name it, else null
+#   repo        owner/name on GitHub. Required: work that is not public is never
+#               written in this repository, not even by name
+#   status      null to derive it from the collected data, or an override:
+#               launched | active | pending
+#   headline    { text, source }: one line; source is the file at a pinned commit
+#               (https://github.com/<repo>/blob/<40-hex sha>/<path>) when the text
+#               has a figure, or the repo URL for its GitHub description
+#   packages    registry names the collector cannot guess or verify itself
+#   replaces    the packages this project replaces, with sourced reasons
+#   site_design the GeoHarness site design (template, palette, type, ...), or null
+#               while the project has no generated site
+projects:
+
+  # Making things right: Copyleft is dead
+  - id: leafmark
+    name: leafmark
+    tagline: PDF to Markdown
+    repo: Avarok-Cybersecurity/leafmark
+    site: null
+    category: copyleft
+    order: 1
+    status: null
+    headline:
+      text: "106×–401× faster than pymupdf4llm 2.3 on one thread"
+      source: https://github.com/Avarok-Cybersecurity/leafmark/blob/16787ec95b9d26c466d5e2649df6ec3c3ee5f81c/README.md
+    packages: []
+    replaces:
+      - name: "pymupdf4llm"
+        url: https://pypi.org/project/pymupdf4llm/
+        registry: "pypi:pymupdf4llm"
+        license: "AGPL-3.0 or commercial"
+        reference_version: "2.3"
+        benchmark:
+          headline: "106×–401× faster on one thread and 125×–1,071× faster on 16 cores"
+          source: https://github.com/Avarok-Cybersecurity/leafmark/blob/16787ec95b9d26c466d5e2649df6ec3c3ee5f81c/README.md
+        reasons_obsoleted:
+          - kind: license
+            text: "MIT OR Apache-2.0; pymupdf4llm and PyMuPDF wrap MuPDF, which is AGPL-3.0"
+            source: https://github.com/Avarok-Cybersecurity/leafmark/blob/16787ec95b9d26c466d5e2649df6ec3c3ee5f81c/README.md
+          - kind: speed
+            text: "106×–401× faster than pymupdf4llm 2.3 on one thread"
+            source: https://github.com/Avarok-Cybersecurity/leafmark/blob/16787ec95b9d26c466d5e2649df6ec3c3ee5f81c/README.md
+          - kind: pure-rust
+            text: "Pure Rust: no MuPDF"
+            source: https://github.com/Avarok-Cybersecurity/leafmark/blob/16787ec95b9d26c466d5e2649df6ec3c3ee5f81c/README.md
+          - kind: wasm
+            text: "Builds for wasm32-unknown-unknown, packaged for Node, bundlers and the web"
+            source: https://github.com/Avarok-Cybersecurity/leafmark/blob/16787ec95b9d26c466d5e2649df6ec3c3ee5f81c/README.md
+          - kind: api-compat
+            text: "A drop-in for pymupdf4llm's to_markdown with the classic engine"
+            source: https://github.com/Avarok-Cybersecurity/leafmark/blob/16787ec95b9d26c466d5e2649df6ec3c3ee5f81c/README.md
+    site_design: null
+
+  - id: scribal
+    name: scribal
+    tagline: HTML to Markdown
+    repo: Avarok-Cybersecurity/scribal
+    site: null
+    category: copyleft
+    order: 2
+    status: null
+    headline:
+      text: "15.8× faster than html2text 2025.4.15 on one thread"
+      source: https://github.com/Avarok-Cybersecurity/scribal/blob/901d5e5fb487aa30fa907045512a8cf5b3117eee/README.md
+    packages: [{ registry: pypi, name: scribal-md }]
+    replaces:
+      - name: "html2text"
+        url: https://pypi.org/project/html2text/
+        registry: "pypi:html2text"
+        license: "GPL-3.0-or-later"
+        reference_version: "2025.4.15"
+        benchmark:
+          headline: "15.8× faster on one thread and 117× faster on 16 threads"
+          source: https://github.com/Avarok-Cybersecurity/scribal/blob/901d5e5fb487aa30fa907045512a8cf5b3117eee/README.md
+        reasons_obsoleted:
+          - kind: license
+            text: "MIT OR Apache-2.0; html2text is GPL-3.0-or-later"
+            source: https://github.com/Avarok-Cybersecurity/scribal/blob/901d5e5fb487aa30fa907045512a8cf5b3117eee/README.md
+          - kind: speed
+            text: "15.8× faster than html2text 2025.4.15 on one thread"
+            source: https://github.com/Avarok-Cybersecurity/scribal/blob/901d5e5fb487aa30fa907045512a8cf5b3117eee/README.md
+          - kind: api-compat
+            text: "A drop-in replacement: import scribal as html2text gives the same function"
+            source: https://github.com/Avarok-Cybersecurity/scribal/blob/901d5e5fb487aa30fa907045512a8cf5b3117eee/README.md
+    site_design: null
+
+  - id: perennial
+    name: perennial
+    tagline: persistent collections
+    repo: Avarok-Cybersecurity/perennial
+    site: null
+    category: copyleft
+    order: 3
+    status: null
+    headline:
+      text: "Vector concatenation 28.7× faster than imbl 7.0.2 and 41.5× faster than im-rc 15.1.0"
+      source: https://github.com/Avarok-Cybersecurity/perennial/blob/bd50b85c865d514dcd4ac3b9b07a27315ef5597b/README.md
+    packages: []
+    replaces:
+      - name: "im"
+        url: https://crates.io/crates/im
+        registry: "crates.io:im"
+        license: "MPL-2.0+"
+        reference_version: "15.1.0"
+        benchmark: null
+        reasons_obsoleted:
+          - kind: maintenance
+            text: "im is unmaintained (RUSTSEC advisories), and so is sized-chunks, which it is built on"
+            source: https://github.com/Avarok-Cybersecurity/perennial/blob/bd50b85c865d514dcd4ac3b9b07a27315ef5597b/README.md
+          - kind: license
+            text: "MIT OR Apache-2.0; im 15.1.0 is MPL-2.0+"
+            source: https://crates.io/crates/im/15.1.0
+          - kind: api-compat
+            text: "A drop-in replacement for im 15.1: rename the dependency"
+            source: https://github.com/Avarok-Cybersecurity/perennial/blob/bd50b85c865d514dcd4ac3b9b07a27315ef5597b/README.md
+          - kind: no_std
+            text: "no_std + alloc; builds for wasm32-unknown-unknown and thumbv7em-none-eabi in CI"
+            source: https://github.com/Avarok-Cybersecurity/perennial/blob/bd50b85c865d514dcd4ac3b9b07a27315ef5597b/README.md
+      - name: "im-rc"
+        url: https://crates.io/crates/im-rc
+        registry: "crates.io:im-rc"
+        license: "MPL-2.0+"
+        reference_version: "15.1.0"
+        benchmark:
+          headline: "Vector concatenation 41.5× faster at n = 100,000"
+          source: https://github.com/Avarok-Cybersecurity/perennial/blob/bd50b85c865d514dcd4ac3b9b07a27315ef5597b/README.md
+        reasons_obsoleted:
+          - kind: speed
+            text: "Vector concatenation 41.5× faster than im-rc 15.1.0"
+            source: https://github.com/Avarok-Cybersecurity/perennial/blob/bd50b85c865d514dcd4ac3b9b07a27315ef5597b/README.md
+          - kind: maintenance
+            text: "im-rc is unmaintained (RUSTSEC advisories), and so is sized-chunks, which it is built on"
+            source: https://github.com/Avarok-Cybersecurity/perennial/blob/bd50b85c865d514dcd4ac3b9b07a27315ef5597b/README.md
+          - kind: license
+            text: "MIT OR Apache-2.0; im-rc 15.1.0 is MPL-2.0+"
+            source: https://crates.io/crates/im-rc/15.1.0
+          - kind: api-compat
+            text: "A drop-in replacement for im-rc 15.1: rename the dependency"
+            source: https://github.com/Avarok-Cybersecurity/perennial/blob/bd50b85c865d514dcd4ac3b9b07a27315ef5597b/README.md
+          - kind: no_std
+            text: "no_std + alloc; builds for wasm32-unknown-unknown and thumbv7em-none-eabi in CI"
+            source: https://github.com/Avarok-Cybersecurity/perennial/blob/bd50b85c865d514dcd4ac3b9b07a27315ef5597b/README.md
+    site_design: null
+
+  - id: tinto
+    name: tinto
+    tagline: terminal colours
+    repo: Avarok-Cybersecurity/tinto
+    site: null
+    category: copyleft
+    order: 4
+    status: null
+    headline:
+      text: "5.11× faster than colored 3.1.1 on one thread"
+      source: https://github.com/Avarok-Cybersecurity/tinto/blob/ae26ea9e4b2fc0a00d26f13c103c65483b8726e6/README.md
+    packages: []
+    replaces:
+      - name: "colored"
+        url: https://crates.io/crates/colored
+        registry: "crates.io:colored"
+        license: "MPL-2.0"
+        reference_version: "3.1.1"
+        benchmark:
+          headline: "5.11× faster building and formatting on one thread; 6.64× faster formatting a built value"
+          source: https://github.com/Avarok-Cybersecurity/tinto/blob/ae26ea9e4b2fc0a00d26f13c103c65483b8726e6/README.md
+        reasons_obsoleted:
+          - kind: license
+            text: "MIT OR Apache-2.0; colored is MPL-2.0"
+            source: https://github.com/Avarok-Cybersecurity/tinto/blob/ae26ea9e4b2fc0a00d26f13c103c65483b8726e6/README.md
+          - kind: speed
+            text: "5.11× faster than colored 3.1.1 on one thread"
+            source: https://github.com/Avarok-Cybersecurity/tinto/blob/ae26ea9e4b2fc0a00d26f13c103c65483b8726e6/README.md
+          - kind: api-compat
+            text: "A drop-in replacement: colored's integration test and examples pass unmodified"
+            source: https://github.com/Avarok-Cybersecurity/tinto/blob/ae26ea9e4b2fc0a00d26f13c103c65483b8726e6/README.md
+    site_design: null
+
+  - id: heic-rs
+    name: heic-rs
+    tagline: HEIC codec
+    repo: tbraun96/heic-rs
+    site: null
+    category: copyleft
+    order: 5
+    status: null
+    headline:
+      text: "Pure-Rust HEIC decoding, 4.28× faster than the heic crate"
+      source: https://github.com/tbraun96/heic-rs/blob/fac0a5b36e41ce4c4cb4ed239e026951482c22b3/README.md
+    packages: []
+    replaces:
+      - name: "heic"
+        url: https://crates.io/crates/heic
+        registry: "crates.io:heic"
+        license: "AGPL-3.0-only or commercial"
+        reference_version: "0.1.6"
+        benchmark:
+          headline: "4.28× faster decoding a 2048×1536 image of twelve tiles"
+          source: https://github.com/tbraun96/heic-rs/blob/fac0a5b36e41ce4c4cb4ed239e026951482c22b3/README.md
+        reasons_obsoleted:
+          - kind: license
+            text: "MIT OR Apache-2.0; the heic crate is AGPL-3.0"
+            source: https://github.com/tbraun96/heic-rs/blob/fac0a5b36e41ce4c4cb4ed239e026951482c22b3/README.md
+          - kind: speed
+            text: "4.28× faster than the heic crate on a twelve-tile image"
+            source: https://github.com/tbraun96/heic-rs/blob/fac0a5b36e41ce4c4cb4ed239e026951482c22b3/README.md
+          - kind: no-c-toolchain
+            text: "No C toolchain and no unsafe"
+            source: https://github.com/tbraun96/heic-rs/blob/fac0a5b36e41ce4c4cb4ed239e026951482c22b3/README.md
+          - kind: wasm
+            text: "no_std-friendly and wasm-ready"
+            source: https://github.com/tbraun96/heic-rs/blob/fac0a5b36e41ce4c4cb4ed239e026951482c22b3/README.md
+    site_design: null
+
+  - id: heapdex
+    name: heapdex
+    tagline: indexed priority queue
+    repo: Avarok-Cybersecurity/heapdex
+    site: null
+    category: copyleft
+    order: 6
+    status: null
+    headline:
+      text: "pop 3.38× faster than priority-queue 2.7.0 at one million elements"
+      source: https://github.com/Avarok-Cybersecurity/heapdex/blob/beac6259228788b8b8384b5f46033646dc8185f7/README.md
+    packages: []
+    replaces:
+      - name: "priority-queue"
+        url: https://crates.io/crates/priority-queue
+        registry: "crates.io:priority-queue"
+        license: "LGPL-3.0-or-later OR MPL-2.0"
+        reference_version: "2.7.0"
+        benchmark:
+          headline: "pop 3.38× faster at one million elements"
+          source: https://github.com/Avarok-Cybersecurity/heapdex/blob/beac6259228788b8b8384b5f46033646dc8185f7/README.md
+        reasons_obsoleted:
+          - kind: license
+            text: "MIT OR Apache-2.0; priority-queue is LGPL-3.0-or-later OR MPL-2.0"
+            source: https://github.com/Avarok-Cybersecurity/heapdex/blob/beac6259228788b8b8384b5f46033646dc8185f7/README.md
+          - kind: speed
+            text: "pop 3.38× faster than priority-queue 2.7.0 at one million elements"
+            source: https://github.com/Avarok-Cybersecurity/heapdex/blob/beac6259228788b8b8384b5f46033646dc8185f7/README.md
+          - kind: api-compat
+            text: "The same module paths, type names, method signatures, trait impls and features as priority-queue 2.7"
+            source: https://github.com/Avarok-Cybersecurity/heapdex/blob/beac6259228788b8b8384b5f46033646dc8185f7/README.md
+          - kind: no_std
+            text: "no_std + alloc, and no unsafe"
+            source: https://github.com/Avarok-Cybersecurity/heapdex/blob/beac6259228788b8b8384b5f46033646dc8185f7/README.md
+    site_design: null
+
+  - id: glance
+    name: glance
+    tagline: accessibility checker
+    repo: Avarok-Cybersecurity/glance
+    site: null
+    category: copyleft
+    order: 7
+    status: null
+    headline:
+      text: "axe.run 1.4–3.0× faster than axe-core 4.14.1"
+      source: https://github.com/Avarok-Cybersecurity/glance/blob/7f4e2a1158f075e477e8881da720a30032928f47/README.md
+    packages: []
+    replaces:
+      - name: "axe-core"
+        url: https://www.npmjs.com/package/axe-core
+        registry: "npm:axe-core"
+        license: "MPL-2.0"
+        reference_version: "4.14.1"
+        benchmark:
+          headline: "axe.run 1.4–3.0× faster under the same rules, exact mode"
+          source: https://github.com/Avarok-Cybersecurity/glance/blob/7f4e2a1158f075e477e8881da720a30032928f47/README.md
+        reasons_obsoleted:
+          - kind: license
+            text: "MIT OR Apache-2.0; axe-core is MPL-2.0"
+            source: https://github.com/Avarok-Cybersecurity/glance/blob/7f4e2a1158f075e477e8881da720a30032928f47/README.md
+          - kind: speed
+            text: "axe.run 1.4–3.0× faster than axe-core 4.14.1 under the same rules"
+            source: https://github.com/Avarok-Cybersecurity/glance/blob/7f4e2a1158f075e477e8881da720a30032928f47/README.md
+          - kind: api-compat
+            text: "The same window.axe API, options and results object for the rules it implements"
+            source: https://github.com/Avarok-Cybersecurity/glance/blob/7f4e2a1158f075e477e8881da720a30032928f47/README.md
+          - kind: wasm
+            text: "Rules run in a no_std Rust core compiled to wasm32-unknown-unknown"
+            source: https://github.com/Avarok-Cybersecurity/glance/blob/7f4e2a1158f075e477e8881da720a30032928f47/README.md
+    site_design: null
+
+  - id: swath
+    name: swath
+    tagline: image processing
+    repo: Avarok-Cybersecurity/swath
+    site: null
+    category: copyleft
+    order: 8
+    status: null
+    headline:
+      text: "1.17×–2.21× faster than libvips 8.19 on one thread"
+      source: https://github.com/Avarok-Cybersecurity/swath/blob/9d1afdd756b4e22111443c1a8cf86b4877351ed6/README.md
+    packages: []
+    replaces:
+      - name: "libvips"
+        url: https://crates.io/crates/libvips
+        registry: "crates.io:libvips"
+        license: "LGPL-2.1-or-later (library), MIT (bindings)"
+        reference_version: "2.3.0"
+        benchmark:
+          headline: "1.17×–2.21× faster than libvips 8.19 on one thread"
+          source: https://github.com/Avarok-Cybersecurity/swath/blob/9d1afdd756b4e22111443c1a8cf86b4877351ed6/README.md
+        reasons_obsoleted:
+          - kind: license
+            text: "MIT OR Apache-2.0; libvips is LGPL-2.1-or-later"
+            source: https://github.com/Avarok-Cybersecurity/swath/blob/9d1afdd756b4e22111443c1a8cf86b4877351ed6/README.md
+          - kind: speed
+            text: "1.17×–2.21× faster than libvips 8.19 on one thread"
+            source: https://github.com/Avarok-Cybersecurity/swath/blob/9d1afdd756b4e22111443c1a8cf86b4877351ed6/README.md
+          - kind: no-c-toolchain
+            text: "Pure Rust, with no C dependency"
+            source: https://github.com/Avarok-Cybersecurity/swath/blob/9d1afdd756b4e22111443c1a8cf86b4877351ed6/README.md
+          - kind: wasm
+            text: "Builds for wasm32-unknown-unknown; libvips does not"
+            source: https://github.com/Avarok-Cybersecurity/swath/blob/9d1afdd756b4e22111443c1a8cf86b4877351ed6/README.md
+          - kind: api-compat
+            text: "A drop-in for the libvips crate 2.3's operations for thumbnails, resizing and JPEG/PNG/WebP"
+            source: https://github.com/Avarok-Cybersecurity/swath/blob/9d1afdd756b4e22111443c1a8cf86b4877351ed6/README.md
+    site_design: null
+
+  - id: avocet
+    name: avocet
+    tagline: H.264 encoder
+    repo: Avarok-Cybersecurity/avocet
+    site: null
+    category: copyleft
+    order: 9
+    status: null
+    headline:
+      text: "Pure-Rust H.264/AVC encoder, compatible with the x264 crate API. MIT OR Apache-2.0."
+      source: https://github.com/Avarok-Cybersecurity/avocet
+    packages: []
+    replaces:
+      - name: "x264"
+        url: https://crates.io/crates/x264
+        registry: "crates.io:x264"
+        license: "GPL (libx264), MIT (bindings)"
+        reference_version: "0.5.0"
+        benchmark: null
+        reasons_obsoleted:
+          - kind: license
+            text: "MIT OR Apache-2.0; the x264 crate links libx264, which is GPL"
+            source: https://github.com/Avarok-Cybersecurity/avocet/blob/bc862bc1cedbeed37435aaf2729a6515498fb7fd/compat/x264-api/reference/Cargo.toml
+          - kind: api-compat
+            text: "The x264 crate's own API tests are run against it"
+            source: https://github.com/Avarok-Cybersecurity/avocet/blob/bc862bc1cedbeed37435aaf2729a6515498fb7fd/compat/x264-api/reference/Cargo.toml
+    site_design: null
+
+  - id: contourist
+    name: contourist
+    tagline: bitmap to SVG tracing
+    repo: Avarok-Cybersecurity/contourist
+    site: null
+    category: copyleft
+    order: 10
+    status: null
+    headline:
+      text: "Bitmap to SVG tracing for JavaScript, compatible with potrace 2.1 (work in progress)."
+      source: https://github.com/Avarok-Cybersecurity/contourist
+    packages: []
+    replaces:
+      - name: "potrace"
+        url: https://www.npmjs.com/package/potrace
+        registry: "npm:potrace"
+        license: "GPL-2.0"
+        reference_version: "2.1.8"
+        benchmark: null
+        reasons_obsoleted:
+          - kind: license
+            text: "MIT OR Apache-2.0; potrace 2.1.8 is GPL-2.0"
+            source: https://github.com/Avarok-Cybersecurity/contourist/blob/3cb5d287122343b9ed90e9038519702b3c5b2cdd/docs/spec/00-overview.md
+          - kind: api-compat
+            text: "Written from a black-box specification of potrace 2.1.8"
+            source: https://github.com/Avarok-Cybersecurity/contourist/blob/3cb5d287122343b9ed90e9038519702b3c5b2cdd/docs/spec/00-overview.md
+    site_design: null
+
+  # AI / Inference
+  - id: atlas
+    name: atlas
+    tagline: LLM inference engine
+    repo: Avarok-Cybersecurity/atlas
+    site: null
+    category: ai
+    order: 1
+    status: null
+    headline:
+      text: "LLM inference engine in pure Rust and CUDA, with an OpenAI-compatible server"
+      source: https://github.com/Avarok-Cybersecurity/atlas/blob/eae65c07a0daa8073a9edff77199a45254bfa34a/README.md
+    packages: []
+    replaces: []
+    site_design: null
+
+  - id: dgx-vllm
+    name: dgx-vllm
+    tagline: vLLM for DGX
+    repo: Avarok-Cybersecurity/dgx-vllm
+    site: null
+    category: ai
+    order: 4
+    status: null
+    headline:
+      text: "A dedicated effort to make an optimized, bleeding edge vLLM image using Docker to support DGX comprehensively"
+      source: https://github.com/Avarok-Cybersecurity/dgx-vllm
+    packages: [{ registry: docker, name: avarok/dgx-vllm-nvfp4-kernel }]
+    replaces: []
+    site_design: null
+
+  - id: llmnet
+    name: llmnet
+    tagline: composable AI topologies
+    repo: Avarok-Cybersecurity/llmnet
+    site: null
+    category: ai
+    order: 5
+    status: null
+    headline:
+      text: "Orchestrated and composable AI topologies"
+      source: https://github.com/Avarok-Cybersecurity/llmnet
+    packages: []
+    replaces: []
+    site_design: null
+
+  # Security
+  - id: citadel-workspace
+    name: Citadel Workspace
+    tagline: post-quantum workspace
+    repo: Avarok-Cybersecurity/citadel-workspace
+    site: null
+    category: security
+    order: 1
+    status: null
+    headline:
+      text: "A post-quantum, peer-to-peer collaborative workspace"
+      source: https://github.com/Avarok-Cybersecurity/citadel-workspace/blob/1821ed2182e28fb995f9ed7edc738702c85ea7c2/README.md
+    packages: []
+    replaces: []
+    site_design: null
+
+  - id: citadel-protocol
+    name: Citadel Protocol SDK
+    tagline: post-quantum encryption SDK
+    repo: Avarok-Cybersecurity/Citadel-Protocol
+    site: null
+    category: security
+    order: 2
+    status: null
+    headline:
+      text: "Post-quantum endpoint-to-endpoint encryption for messaging, file-sharing, and secret remote file storage SDK"
+      source: https://github.com/Avarok-Cybersecurity/Citadel-Protocol
+    packages: [{ registry: crates.io, name: citadel_sdk }]
+    replaces: []
+    site_design: null
+
+  - id: intersession-layer-messaging
+    name: intersession-layer-messaging
+    tagline: reliable peer messaging
+    repo: Avarok-Cybersecurity/intersession-layer-messaging
+    site: null
+    category: security
+    order: 3
+    status: null
+    headline:
+      text: "A metastable messenger that allows reliability between peers when peers go offline, are unreliable, and facing intermittent network conditions"
+      source: https://github.com/Avarok-Cybersecurity/intersession-layer-messaging
+    packages: []
+    replaces: []
+    site_design: null
+
+  - id: kyber-pke
+    name: kyber-pke
+    tagline: Kyber public-key encryption
+    repo: Avarok-Cybersecurity/kyber-pke
+    site: null
+    category: security
+    order: 4
+    status: null
+    headline:
+      text: "PKE For Kyber - Encrypt and Decrypt Arbitrary Inputs"
+      source: https://github.com/Avarok-Cybersecurity/kyber-pke
+    packages: []
+    replaces: []
+    site_design: null
+
+  # Performance and systems
+  - id: vortex
+    name: vortex
+    tagline: worker pool
+    repo: Avarok-Cybersecurity/vortex
+    site: null
+    category: performance
+    order: 1
+    status: null
+    headline:
+      text: "Throughput 1.3–5.2× piscina 5.3.2's in every benchmark cell"
+      source: https://github.com/Avarok-Cybersecurity/vortex/blob/895208c845b71ce5ac0f11c45336b618858e92ef/README.md
+    packages: []
+    replaces: []
+    site_design: null
+
+  - id: zstd-rs
+    name: zstd-rs
+    tagline: Zstandard codec
+    repo: Avarok-Cybersecurity/zstd-rs
+    site: null
+    category: performance
+    order: 2
+    status: null
+    headline:
+      text: "Pure-Rust, no_std Zstandard; level 1 compresses 2.8-7x faster than ruzstd"
+      source: https://github.com/Avarok-Cybersecurity/zstd-rs/blob/3d276a737b3e248d9e08c2c8abe08e27bd42e446/README.md
+    packages: []
+    replaces: []
+    site_design: null
+
+  - id: rsadb
+    name: rsadb
+    tagline: Android Debug Bridge client
+    repo: tbraun96/rsadb
+    site: null
+    category: performance
+    order: 3
+    status: null
+    headline:
+      text: "Pure-Rust Android Debug Bridge (ADB) client: USB and TCP, no adb binary, no C"
+      source: https://github.com/tbraun96/rsadb
+    packages: []
+    replaces: []
+    site_design: null
+
+  - id: lattice-db
+    name: lattice-db
+    tagline: graph and vector database
+    repo: Avarok-Cybersecurity/lattice-db
+    site: https://avarok-cybersecurity.github.io/lattice-db/
+    category: performance
+    order: 4
+    status: null
+    headline:
+      text: "Graph and vector database; 2-2.5x faster than Qdrant over HTTP"
+      source: https://github.com/Avarok-Cybersecurity/lattice-db/blob/6631a825178ec7cfd396e54b20552ee5b32d91cc/README.md
+    packages: []
+    replaces: []
+    site_design: null
+
+  - id: rillz
+    name: rillz
+    tagline: small-frame lossless codec
+    repo: Avarok-Cybersecurity/rillz
+    site: null
+    category: performance
+    order: 5
+    status: null
+    headline:
+      text: "rillz: a no_std small-frame lossless codec for structured messages (CBOR, JSON, Yjs, markdown) — LZ77 over a trained dictionary + primed range coder; wasm32-unknown-unknown with zero imports"
+      source: https://github.com/Avarok-Cybersecurity/rillz
+    packages: []
+    replaces: []
+    site_design: null
+
+  - id: gpu-async-reactor
+    name: gpu-async-reactor
+    tagline: async GPU completion
+    repo: Avarok-Cybersecurity/gpu-async-reactor
+    site: null
+    category: performance
+    order: 6
+    status: null
+    headline:
+      text: "Await GPU work as a memory descriptor: no_std completion port, wait plans, deadline estimator and a FILL executor; CUDA, HIP and Metal backends."
+      source: https://github.com/Avarok-Cybersecurity/gpu-async-reactor
+    packages: []
+    replaces: []
+    site_design: null
+
+  # Developer tools
+  - id: geoharness
+    name: geoharness
+    tagline: site build and deploy
+    repo: Avarok-Cybersecurity/geoharness
+    site: https://geo.avarok.net
+    category: tools
+    order: 1
+    status: null
+    headline:
+      text: "Build, make agent-ready (markdown twins, robots/llms/sitemap), gate on Lighthouse 100 + GEO score, and deploy any site to Cloudflare on the free plan."
+      source: https://github.com/Avarok-Cybersecurity/geoharness
+    packages: []
+    replaces: []
+    site_design: null
+
+  - id: ccox
+    name: ccox
+    tagline: code compliance checks
+    repo: Avarok-Cybersecurity/ccox
+    site: null
+    category: tools
+    order: 2
+    status: null
+    headline:
+      text: "CCOX, the Code Compliance Oracle: a GitHub Action that checks a PR diff against Markdown compliance definitions with an LLM and fails on violations."
+      source: https://github.com/Avarok-Cybersecurity/ccox
+    packages: []
+    replaces: []
+    site_design: null
+
+  - id: atsgate
+    name: atsgate
+    tagline: resume scorer
+    repo: Avarok-Cybersecurity/atsgate
+    site: https://ats.express
+    category: tools
+    order: 3
+    status: null
+    headline:
+      text: "Deterministic, evidence-carrying resume scorer in pure Rust, shipped as a GitHub Action. Docs: ats.express"
+      source: https://github.com/Avarok-Cybersecurity/atsgate
+    packages: []
+    replaces: []
+    site_design: null
+
+  - id: portolan
+    name: portolan
+    tagline: service port declarations
+    repo: Avarok-Cybersecurity/portolan
+    site: null
+    category: tools
+    order: 4
+    status: null
+    headline:
+      text: "Declare the ports between an application and its services; check code, profiles and deployments against them."
+      source: https://github.com/Avarok-Cybersecurity/portolan
+    packages: []
+    replaces: []
+    site_design: null

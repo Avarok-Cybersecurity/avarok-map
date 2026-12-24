@@ -1,0 +1,438 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Avarok-Cybersecurity/avarok-map/schema/portfolio.schema.json",
+  "title": "data/portfolio.json",
+  "description": "Every Avarok project by category. Keys are sorted; there are no wall-clock timestamps. as_of is the newest commit date among the sources.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "title",
+    "subtitle",
+    "publisher",
+    "author",
+    "as_of",
+    "config",
+    "generated_from",
+    "totals",
+    "categories",
+    "projects"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 2
+    },
+    "title": {
+      "type": "string"
+    },
+    "subtitle": {
+      "type": "string"
+    },
+    "as_of": {
+      "$ref": "#/$defs/date"
+    },
+    "config": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "active_window_days"
+      ],
+      "properties": {
+        "active_window_days": {
+          "type": "integer",
+          "minimum": 1
+        }
+      }
+    },
+    "generated_from": {
+      "description": "owner/repo -> the default-branch commit the data was read at",
+      "type": "object",
+      "additionalProperties": {
+        "type": "string",
+        "pattern": "^[0-9a-f]{40}$"
+      }
+    },
+    "totals": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "projects",
+        "active",
+        "launched",
+        "pending"
+      ],
+      "properties": {
+        "projects": {
+          "type": "integer"
+        },
+        "active": {
+          "type": "integer"
+        },
+        "launched": {
+          "type": "integer"
+        },
+        "pending": {
+          "type": "integer"
+        }
+      }
+    },
+    "categories": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "title",
+          "subtitle",
+          "count"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          },
+          "subtitle": {
+            "type": "string"
+          },
+          "count": {
+            "type": "integer"
+          }
+        }
+      }
+    },
+    "projects": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/project"
+      }
+    },
+    "publisher": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "name",
+        "url"
+      ],
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "url": {
+          "type": "string"
+        }
+      }
+    },
+    "author": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "name",
+        "website",
+        "profiles",
+        "source"
+      ],
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "website": {
+          "type": "string"
+        },
+        "source": {
+          "type": "string"
+        },
+        "profiles": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "label",
+              "url"
+            ],
+            "properties": {
+              "label": {
+                "type": "string"
+              },
+              "url": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "date": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "nullableUrl": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "uri"
+    },
+    "project": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "accent",
+        "category",
+        "description",
+        "evidence",
+        "headline",
+        "headline_source",
+        "id",
+        "last_commit",
+        "latest_release",
+        "logo",
+        "name",
+        "order",
+        "packages",
+        "replaces",
+        "repo",
+        "site",
+        "site_design",
+        "status",
+        "status_reason",
+        "status_source",
+        "tagline",
+        "topics"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string"
+        },
+        "category": {
+          "type": "string"
+        },
+        "order": {
+          "type": "integer"
+        },
+        "repo": {
+          "$ref": "#/$defs/nullableUrl"
+        },
+        "site": {
+          "$ref": "#/$defs/nullableUrl"
+        },
+        "headline": {
+          "type": "string"
+        },
+        "headline_source": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "The cited source: a GitHub file at a pinned commit, or the repo URL"
+        },
+        "description": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "topics": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "latest_release": {
+          "type": [
+            "object",
+            "null"
+          ],
+          "additionalProperties": false,
+          "required": [
+            "tag",
+            "date"
+          ],
+          "properties": {
+            "tag": {
+              "type": "string"
+            },
+            "date": {
+              "$ref": "#/$defs/date"
+            }
+          }
+        },
+        "last_commit": {
+          "type": [
+            "object",
+            "null"
+          ],
+          "additionalProperties": false,
+          "required": [
+            "sha",
+            "date"
+          ],
+          "properties": {
+            "sha": {
+              "type": "string"
+            },
+            "date": {
+              "$ref": "#/$defs/date"
+            }
+          }
+        },
+        "packages": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "registry",
+              "name",
+              "version",
+              "date",
+              "url"
+            ],
+            "properties": {
+              "registry": {
+                "enum": [
+                  "crates.io",
+                  "npm",
+                  "pypi",
+                  "docker"
+                ]
+              },
+              "name": {
+                "type": "string"
+              },
+              "version": {
+                "type": "string"
+              },
+              "date": {
+                "oneOf": [
+                  {
+                    "$ref": "#/$defs/date"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "url": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "logo": {
+          "description": "Sanitised SVG text, or base64 PNG",
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "media_type",
+                "path",
+                "svg"
+              ],
+              "properties": {
+                "media_type": {
+                  "const": "image/svg+xml"
+                },
+                "path": {
+                  "type": "string"
+                },
+                "svg": {
+                  "type": "string"
+                }
+              }
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "media_type",
+                "path",
+                "base64"
+              ],
+              "properties": {
+                "media_type": {
+                  "const": "image/png"
+                },
+                "path": {
+                  "type": "string"
+                },
+                "base64": {
+                  "type": "string"
+                }
+              }
+            }
+          ]
+        },
+        "accent": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^#[0-9a-f]{6}$"
+        },
+        "evidence": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "published",
+            "deployed",
+            "released"
+          ],
+          "properties": {
+            "published": {
+              "type": "boolean"
+            },
+            "deployed": {
+              "type": "boolean"
+            },
+            "released": {
+              "type": "boolean"
+            }
+          }
+        },
+        "status": {
+          "enum": [
+            "active",
+            "launched",
+            "pending"
+          ]
+        },
+        "status_source": {
+          "enum": [
+            "city",
+            "derived"
+          ]
+        },
+        "status_reason": {
+          "type": "string"
+        },
+        "replaces": {
+          "type": "array",
+          "description": "As in city.yaml (schema/city.schema.json#/$defs/replacement)"
+        },
+        "tagline": {
+          "type": "string"
+        },
+        "site_design": {
+          "type": [
+            "object",
+            "null"
+          ],
+          "description": "As in city.yaml (schema/city.schema.json#/$defs/site_design)"
+        }
+      }
+    }
+  }
+}

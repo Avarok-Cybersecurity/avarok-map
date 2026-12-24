@@ -1,0 +1,30 @@
+{
+  "host": "mac",
+  "updated": "2026-12-24",
+  "work": [
+    {
+      "project": "avarok-map",
+      "repo": "Avarok-Cybersecurity/avarok-map",
+      "branch": "main",
+      "state": "done",
+      "summary": "First version shipped: infographic, collector, daily collection and this coordination protocol.",
+      "updated": "2026-12-24"
+    },
+    {
+      "project": "contourist",
+      "repo": "Avarok-Cybersecurity/contourist",
+      "branch": null,
+      "state": "in-progress",
+      "summary": "Bitmap to SVG tracing for JavaScript; early implementation.",
+      "updated": "2026-12-24"
+    },
+    {
+      "project": "avocet",
+      "repo": "Avarok-Cybersecurity/avocet",
+      "branch": null,
+      "state": "waiting-on-owner",
+      "summary": "H.264 encoder; pending launch.",
+      "updated": "2026-12-24"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "@context": "https://schema.org",
+  "@id": "https://avarok-cybersecurity.github.io/lattice-db#software",
+  "@type": [
+    "SoftwareApplication",
+    "Product"
+  ],
+  "applicationCategory": "DeveloperApplication",
+  "brand": {
+    "@type": "Brand",
+    "name": "Avarok"
+  },
+  "dateModified": "2026-11-19",
+  "description": "Graph and vector database; 2-2.5x faster than Qdrant over HTTP",
+  "name": "lattice-db",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Avarok",
+    "url": "https://avarok.net"
+  },
+  "sameAs": [
+    "https://github.com/Avarok-Cybersecurity/lattice-db"
+  ],
+  "softwareVersion": "0.5.1",
+  "url": "https://avarok-cybersecurity.github.io/lattice-db/"
+}

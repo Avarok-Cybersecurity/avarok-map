@@ -1,0 +1,52 @@
+{
+  "@context": "https://schema.org",
+  "@id": "https://heic-rs.avarok.net#software",
+  "@type": [
+    "SoftwareApplication",
+    "Product"
+  ],
+  "applicationCategory": "DeveloperApplication",
+  "brand": {
+    "@type": "Brand",
+    "name": "Avarok"
+  },
+  "dateModified": "2026-12-24",
+  "description": "Pure-Rust HEIC decoding, 4.28× faster than the heic crate",
+  "isSimilarTo": [
+    {
+      "@type": [
+        "SoftwareApplication",
+        "Product"
+      ],
+      "name": "heic",
+      "url": "https://crates.io/crates/heic"
+    }
+  ],
+  "mentions": [
+    {
+      "@type": [
+        "SoftwareApplication",
+        "Product"
+      ],
+      "name": "heic",
+      "url": "https://crates.io/crates/heic"
+    }
+  ],
+  "name": "heic-rs",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Avarok",
+    "url": "https://avarok.net"
+  },
+  "sameAs": [
+    "https://github.com/tbraun96/heic-rs",
+    "https://crates.io/crates/heic-rs"
+  ],
+  "softwareVersion": "0.2.0",
+  "url": "https://heic-rs.avarok.net"
+}

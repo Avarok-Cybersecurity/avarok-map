@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@id": "https://leafmark.avarok.net#software",
+  "@type": [
+    "SoftwareApplication",
+    "Product"
+  ],
+  "applicationCategory": "DeveloperApplication",
+  "brand": {
+    "@type": "Brand",
+    "name": "Avarok"
+  },
+  "dateModified": "2026-12-24",
+  "description": "106×–401× faster than pymupdf4llm 2.3 on one thread",
+  "isSimilarTo": [
+    {
+      "@type": [
+        "SoftwareApplication",
+        "Product"
+      ],
+      "name": "pymupdf4llm",
+      "url": "https://pypi.org/project/pymupdf4llm/"
+    }
+  ],
+  "mentions": [
+    {
+      "@type": [
+        "SoftwareApplication",
+        "Product"
+      ],
+      "name": "pymupdf4llm",
+      "url": "https://pypi.org/project/pymupdf4llm/"
+    }
+  ],
+  "name": "leafmark",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Avarok",
+    "url": "https://avarok.net"
+  },
+  "sameAs": [
+    "https://github.com/Avarok-Cybersecurity/leafmark",
+    "https://crates.io/crates/leafmark",
+    "https://www.npmjs.com/package/@avarok/leafmark",
+    "https://pypi.org/project/leafmark/"
+  ],
+  "softwareVersion": "0.1.1",
+  "url": "https://leafmark.avarok.net"
+}

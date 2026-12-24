@@ -1,0 +1,7 @@
+{
+ "url": "https://crates.io/api/v1/crates/avocet",
+ "accept": "application/json",
+ "status": 404,
+ "contentType": "application/json",
+ "bodyBase64": "eyJlcnJvcnMiOlt7ImRldGFpbCI6ImNyYXRlIGBhdm9jZXRgIGRvZXMgbm90IGV4aXN0In1dfQ=="
+}

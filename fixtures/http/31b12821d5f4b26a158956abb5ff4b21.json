@@ -1,0 +1,7 @@
+{
+ "url": "https://crates.io/api/v1/crates/geoharness",
+ "accept": "application/json",
+ "status": 404,
+ "contentType": "application/json",
+ "bodyBase64": "eyJlcnJvcnMiOlt7ImRldGFpbCI6ImNyYXRlIGBnZW9oYXJuZXNzYCBkb2VzIG5vdCBleGlzdCJ9XX0="
+}

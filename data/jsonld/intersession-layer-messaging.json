@@ -1,0 +1,27 @@
+{
+  "@context": "https://schema.org",
+  "@id": "https://github.com/Avarok-Cybersecurity/intersession-layer-messaging#software",
+  "@type": [
+    "SoftwareApplication",
+    "Product"
+  ],
+  "applicationCategory": "DeveloperApplication",
+  "brand": {
+    "@type": "Brand",
+    "name": "Avarok"
+  },
+  "dateModified": "2026-12-10",
+  "description": "A metastable messenger that allows reliability between peers when peers go offline, are unreliable, and facing intermittent network conditions",
+  "name": "intersession-layer-messaging",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Avarok",
+    "url": "https://avarok.net"
+  },
+  "url": "https://github.com/Avarok-Cybersecurity/intersession-layer-messaging"
+}

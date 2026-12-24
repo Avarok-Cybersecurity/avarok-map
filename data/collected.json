@@ -1,0 +1,1491 @@
+{
+  "author": {
+    "name": "Thomas Braun",
+    "profiles": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/tbraun96"
+      },
+      {
+        "label": "LinkedIn",
+        "url": "https://linkedin.com/in/tpbraun"
+      },
+      {
+        "label": "Medium Blog",
+        "url": "https://blog.thomaspbraun.com/"
+      }
+    ],
+    "source": "https://github.com/tbraun96/tbraun96/blob/c4467adb7f2acf2335977c9da57f2b69e7cbf82e/content/career.json",
+    "website": "https://thomaspbraun.com"
+  },
+  "projects": {
+    "atlas": {
+      "accent": null,
+      "description": "Pure Rust Inference Engine",
+      "evidence": {
+        "deployed": true,
+        "published": false,
+        "released": false
+      },
+      "last_commit": {
+        "date": "2026-11-16",
+        "sha": "eae65c07a0daa8073a9edff77199a45254bfa34a"
+      },
+      "latest_release": null,
+      "logo": {
+        "media_type": "image/svg+xml",
+        "path": "assets/brand/mark.svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 956 636\" width=\"956\" height=\"636\" role=\"img\" aria-label=\"Atlas mark\">\n  <title>Atlas mark</title>\n  <defs><linearGradient id=\"ga\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0.5\" stop-color=\"#12B981\"/><stop offset=\"0.5\" stop-color=\"#EFB338\"/></linearGradient></defs>\n  <g fill=\"none\" stroke-width=\"76\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n    <path d=\"M38 38L358 318L38 598\" stroke=\"#BE9DF8\"/>\n    <path d=\"M318 38L638 318L318 598\" stroke=\"#49C3DB\"/>\n    <path d=\"M598 38L918 318L598 598\" stroke=\"url(#ga)\"/>\n  </g>\n</svg>"
+      },
+      "packages": [],
+      "repo": "https://github.com/Avarok-Cybersecurity/atlas",
+      "site": "https://atlasinference.io",
+      "topics": [
+        "cuda",
+        "dgx",
+        "dgx-spark",
+        "gb10",
+        "llm-inference",
+        "mamba",
+        "nvfp4",
+        "openai-api",
+        "rust",
+        "speculative-decoding",
+        "ssm",
+        "transformers"
+      ]
+    },
+    "atsgate": {
+      "accent": null,
+      "description": "Deterministic, evidence-carrying resume scorer in pure Rust, shipped as a GitHub Action. Docs: ats.express",
+      "evidence": {
+        "deployed": true,
+        "published": false,
+        "released": true
+      },
+      "last_commit": {
+        "date": "2026-11-21",
+        "sha": "fe89a9f5874d0fd0756816a4c6569adaa57a5fce"
+      },
+      "latest_release": {
+        "date": "2026-11-21",
+        "tag": "v0.1.0"
+      },
+      "logo": null,
+      "packages": [],
+      "repo": "https://github.com/Avarok-Cybersecurity/atsgate",
+      "site": "https://ats.express",
+      "topics": []
+    },
+    "avocet": {
+      "accent": "#4cc3f5",
+      "description": "Pure-Rust H.264/AVC encoder, compatible with the x264 crate API. MIT OR Apache-2.0.",
+      "evidence": {
+        "deployed": false,
+        "published": false,
+        "released": false
+      },
+      "last_commit": {
+        "date": "2026-12-24",
+        "sha": "bc862bc1cedbeed37435aaf2729a6515498fb7fd"
+      },
+      "latest_release": null,
+      "logo": {
+        "media_type": "image/svg+xml",
+        "path": "assets/mark-ondark.svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" role=\"img\" aria-label=\"avocet\">\n  <title>avocet</title>\n  <rect x=\"6\" y=\"36\" width=\"22\" height=\"22\" rx=\"5\" fill=\"#9B87F5\"/>\n  <rect x=\"30\" y=\"36\" width=\"22\" height=\"22\" rx=\"5\" fill=\"#9B87F5\"/>\n  <rect x=\"6\" y=\"12\" width=\"22\" height=\"22\" rx=\"5\" fill=\"#9B87F5\"/>\n  <rect x=\"31\" y=\"13\" width=\"20\" height=\"20\" rx=\"4\" fill=\"none\" stroke=\"#4cc3f5\" stroke-width=\"2\" stroke-dasharray=\"4 3\"/>\n  <line x1=\"34\" y1=\"30\" x2=\"40\" y2=\"24\" stroke=\"#4cc3f5\" stroke-width=\"3\" stroke-linecap=\"round\"/>\n  <rect x=\"36\" y=\"6\" width=\"22\" height=\"22\" rx=\"5\" fill=\"#4cc3f5\"/>\n</svg>"
+      },
+      "packages": [],
+      "repo": "https://github.com/Avarok-Cybersecurity/avocet",
+      "site": null,
+      "topics": []
+    },
+    "ccox": {
+      "accent": null,
+      "description": "CCOX, the Code Compliance Oracle: a GitHub Action that checks a PR diff against Markdown compliance definitions with an LLM and fails on violations.",
+      "evidence": {
+        "deployed": false,
+        "published": false,
+        "released": true
+      },
+      "last_commit": {
+        "date": "2026-10-12",
+        "sha": "75f9c887a3b733f840b7dc6248c6187913664617"
+      },
+      "latest_release": {
+        "date": "2026-10-12",
+        "tag": "v1.1.0"
+      },
+      "logo": null,
+      "packages": [],
+      "repo": "https://github.com/Avarok-Cybersecurity/ccox",
+      "site": null,
+      "topics": []
+    },
+    "citadel-protocol": {
+      "accent": null,
+      "description": "Post-quantum endpoint-to-endpoint encryption for messaging, file-sharing, and secret remote file storage SDK",
+      "evidence": {
+        "deployed": true,
+        "published": true,
+        "released": true
+      },
+      "last_commit": {
+        "date": "2026-12-16",
+        "sha": "1dcbbb81c0b195200930bce84b4a2d29c044b96a"
+      },
+      "latest_release": {
+        "date": "2026-12-16",
+        "tag": "ts-v0.15.7"
+      },
+      "logo": null,
+      "packages": [
+        {
+          "date": "2026-12-11",
+          "name": "citadel_sdk",
+          "registry": "crates.io",
+          "url": "https://crates.io/crates/citadel_sdk",
+          "version": "0.15.0"
+        }
+      ],
+      "repo": "https://github.com/Avarok-Cybersecurity/Citadel-Protocol",
+      "site": "https://avarok.net",
+      "topics": [
+        "async",
+        "networking",
+        "p2p",
+        "p2p-network",
+        "post-quantum-cryptography",
+        "rust",
+        "tokio"
+      ]
+    },
+    "citadel-workspace": {
+      "accent": null,
+      "description": "A highly encrypted workspace for messaging, file-sharing, and general communication",
+      "evidence": {
+        "deployed": true,
+        "published": false,
+        "released": true
+      },
+      "last_commit": {
+        "date": "2026-12-24",
+        "sha": "1821ed2182e28fb995f9ed7edc738702c85ea7c2"
+      },
+      "latest_release": {
+        "date": "2026-12-24",
+        "tag": "agent-v0.15.36"
+      },
+      "logo": {
+        "media_type": "image/svg+xml",
+        "path": "assets/brand/favicon-ondark.svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"31 14.76 138 154.24\" width=\"138\" height=\"154\" role=\"img\" aria-label=\"Citadel Workspaces\" xmlns:c2pa=\"http://c2pa.org/manifest\"><metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTowMmQ2OThiZS1hNjJlLTRlZDktYjNiZS0zZTU2MjI0NjNjMzUAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaGCB9mbZXqcO38UYte2q6ioAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDplNzgzNzhhMi0wYjUzLTQ5NzctOTg1MS1iNTQzY2YzNDEzZWVscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoSj28wP/VpeGOBA99A/C6jwAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggdjFHLJazSFVmKeGgzpToY5yItUvviURk1wl4sfJp5zmkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaAAlGLEN/YQBv1oZRjgBenwAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRNAAAAAAAAAAAAAAAAAGRoYXNoWCCmegrlSjD7iUCDhl9OVbdvaxngXnRoPjfmOMGuGrDFbGRuYW1lbmp1bWJmIG1hbmlmZXN0amV4Y2x1c2lvbnOBomVzdGFydBjJZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjAyZDY5OGJlLWE2MmUtNGVkOS1iM2JlLTNlNTYyMjQ2M2MzNS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjgxZTQzY2IwLWFhZmMtNGZlNS04Njc2LTNlOGVkMDUzNGZkY3JjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCB2MUcslrNIVWYp4aDOlOhjnIi1S++JRGTXCXix8mnnOaJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggoUW1UGS1D+vN+reznAgN97dyUc3zRJK5mKc9Zs125BiiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgg6T90uIy8MfoXPE+UevjvLHxOmkpbHiV74hu1mDODuwl0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQNzYU1egVw0VTuA2fAibIbWu1OEY0wHLJqDh/tJGI/MqfmsLiDo+GlZ4bsCEnCmnLrzxP9xUNqkhgxafxc+4qfQ=</c2pa:manifest></metadata>\n  <title>Citadel Workspaces</title>\n  <path d=\"M141.01 141.01A58 58 0 1 1 100 42\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"22\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path>\n  <path d=\"M100 42H158M141.76 25.76L158 42L141.76 58.24\" fill=\"none\" stroke=\"#9B87F5\" stroke-width=\"22\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path>\n</svg>"
+      },
+      "packages": [],
+      "repo": "https://github.com/Avarok-Cybersecurity/citadel-workspace",
+      "site": "https://work.avarok.net",
+      "topics": []
+    },
+    "contourist": {
+      "accent": "#fb923c",
+      "description": "Bitmap to SVG tracing for Node.js: a drop-in replacement for potrace 2.1 with byte-identical SVG, 2.2x faster, a Rust core in WebAssembly. MIT OR Apache-2.0.",
+      "evidence": {
+        "deployed": true,
+        "published": false,
+        "released": false
+      },
+      "last_commit": {
+        "date": "2026-12-24",
+        "sha": "bc2f8d3497df02b734c70ab160b55a5a875a6bb4"
+      },
+      "latest_release": null,
+      "logo": {
+        "media_type": "image/svg+xml",
+        "path": "assets/mark-ondark.svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" role=\"img\" aria-label=\"contourist\">\n  <title>contourist</title>\n  <rect x=\"8\" y=\"44\" width=\"8\" height=\"8\" rx=\"1.5\" fill=\"#9B87F5\" opacity=\"0.85\"/>\n  <rect x=\"18\" y=\"44\" width=\"8\" height=\"8\" rx=\"1.5\" fill=\"#9B87F5\" opacity=\"0.85\"/>\n  <rect x=\"18\" y=\"34\" width=\"8\" height=\"8\" rx=\"1.5\" fill=\"#9B87F5\" opacity=\"0.85\"/>\n  <rect x=\"28\" y=\"34\" width=\"8\" height=\"8\" rx=\"1.5\" fill=\"#9B87F5\" opacity=\"0.85\"/>\n  <rect x=\"28\" y=\"24\" width=\"8\" height=\"8\" rx=\"1.5\" fill=\"#9B87F5\" opacity=\"0.85\"/>\n  <rect x=\"38\" y=\"24\" width=\"8\" height=\"8\" rx=\"1.5\" fill=\"#9B87F5\" opacity=\"0.85\"/>\n  <rect x=\"38\" y=\"14\" width=\"8\" height=\"8\" rx=\"1.5\" fill=\"#9B87F5\" opacity=\"0.85\"/>\n  <path d=\"M8 56 C 26 56, 34 8, 56 8\" fill=\"none\" stroke=\"#fb923c\" stroke-width=\"6\" stroke-linecap=\"round\"/>\n</svg>"
+      },
+      "packages": [],
+      "repo": "https://github.com/Avarok-Cybersecurity/contourist",
+      "site": "https://contourist.avarok.net",
+      "topics": [
+        "bezier-curves",
+        "bitmap-tracing",
+        "drop-in-replacement",
+        "image-processing",
+        "image-tracing",
+        "javascript",
+        "nodejs",
+        "npm-package",
+        "posterize",
+        "potrace",
+        "raster-to-vector",
+        "rust",
+        "svg",
+        "vectorization",
+        "vectorize",
+        "wasm",
+        "webassembly"
+      ]
+    },
+    "dgx-vllm": {
+      "accent": null,
+      "description": "A dedicated effort to make an optimized, bleeding edge vLLM image using Docker to support DGX comprehensively",
+      "evidence": {
+        "deployed": false,
+        "published": true,
+        "released": false
+      },
+      "last_commit": {
+        "date": "2026-02-21",
+        "sha": "ead7ae7d321f9adafe4add2b72fd69c3445b1466"
+      },
+      "latest_release": null,
+      "logo": null,
+      "packages": [
+        {
+          "date": "2026-02-21",
+          "name": "avarok/dgx-vllm-nvfp4-kernel",
+          "registry": "docker",
+          "url": "https://hub.docker.com/r/avarok/dgx-vllm-nvfp4-kernel",
+          "version": "latest"
+        }
+      ],
+      "repo": "https://github.com/Avarok-Cybersecurity/dgx-vllm",
+      "site": null,
+      "topics": []
+    },
+    "geoharness": {
+      "accent": null,
+      "description": "Build, make agent-ready (markdown twins, robots/llms/sitemap), gate on Lighthouse 100 + GEO score, and deploy any site to Cloudflare on the free plan.",
+      "evidence": {
+        "deployed": true,
+        "published": false,
+        "released": false
+      },
+      "last_commit": {
+        "date": "2026-12-24",
+        "sha": "66125996e1c163f295a107e35252fdcd47a2513c"
+      },
+      "latest_release": null,
+      "logo": null,
+      "packages": [],
+      "repo": "https://github.com/Avarok-Cybersecurity/geoharness",
+      "site": "https://geo.avarok.net",
+      "topics": []
+    },
+    "glance": {
+      "accent": "#fbbf24",
+      "description": "An accessibility testing engine with axe-core 4.14.1's window.axe API and results object, its rules in Rust compiled to WebAssembly over a one-pass page snapshot. Clean-room, MIT OR Apache-2.0.",
+      "evidence": {
+        "deployed": true,
+        "published": true,
+        "released": true
+      },
+      "last_commit": {
+        "date": "2026-12-24",
+        "sha": "7bd468b8733f083fa6ac10bff3d1aada51a6a1b9"
+      },
+      "latest_release": {
+        "date": "2026-12-22",
+        "tag": "v0.1.2"
+      },
+      "logo": {
+        "media_type": "image/svg+xml",
+        "path": "assets/mark-ondark.svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" role=\"img\" aria-label=\"glance\">\n  <title>glance</title>\n  <path d=\"M4 32A29.6 29.6 0 0 1 60 32A29.6 29.6 0 0 1 4 32Z\" fill=\"none\" stroke=\"#c4b5fd\" stroke-width=\"5.5\" stroke-linejoin=\"round\"/>\n  <path d=\"M44.5 32A12.5 12.5 0 1 1 32 19.5\" fill=\"none\" stroke=\"#fbbf24\" stroke-width=\"5\" stroke-linecap=\"round\"/>\n  <circle cx=\"32\" cy=\"32\" r=\"6\" fill=\"#c4b5fd\"/>\n</svg>"
+      },
+      "packages": [
+        {
+          "date": "2026-12-23",
+          "name": "@avarok/glance",
+          "registry": "npm",
+          "url": "https://www.npmjs.com/package/@avarok/glance",
+          "version": "0.1.2"
+        }
+      ],
+      "repo": "https://github.com/Avarok-Cybersecurity/glance",
+      "site": "https://glance.avarok.net/",
+      "topics": [
+        "a11y",
+        "a11y-testing",
+        "accessibility",
+        "accessibility-checker",
+        "accessibility-testing",
+        "apache-2-0",
+        "automated-testing",
+        "axe-core",
+        "browser",
+        "drop-in-replacement",
+        "high-performance",
+        "javascript",
+        "mit-license",
+        "playwright",
+        "rust",
+        "typescript",
+        "wai-aria",
+        "wasm",
+        "wcag",
+        "webassembly"
+      ]
+    },
+    "gpu-async-reactor": {
+      "accent": null,
+      "description": "Await GPU work as a memory descriptor: no_std completion port, wait plans, deadline estimator and a FILL executor; CUDA, HIP and Metal backends.",
+      "evidence": {
+        "deployed": false,
+        "published": true,
+        "released": true
+      },
+      "last_commit": {
+        "date": "2026-11-18",
+        "sha": "4ea55b1c04b3ef526f539f9d524a925c4f5d83cd"
+      },
+      "latest_release": {
+        "date": "2026-11-18",
+        "tag": "v0.1.2"
+      },
+      "logo": null,
+      "packages": [
+        {
+          "date": "2026-11-18",
+          "name": "gpu-async-reactor",
+          "registry": "crates.io",
+          "url": "https://crates.io/crates/gpu-async-reactor",
+          "version": "0.1.2"
+        }
+      ],
+      "repo": "https://github.com/Avarok-Cybersecurity/gpu-async-reactor",
+      "site": null,
+      "topics": [
+        "async",
+        "cuda",
+        "gpu",
+        "hip",
+        "metal",
+        "no-std",
+        "rust"
+      ]
+    },
+    "heapdex": {
+      "accent": "#22d3ee",
+      "description": "Indexed priority queues for Rust (change priority, remove by item): a drop-in replacement for the priority-queue crate 2.7 whose own test suite passes unmodified. Pops 3.38x faster at one million items. No unsafe, no_std, MIT OR Apache-2.0.",
+      "evidence": {
+        "deployed": true,
+        "published": true,
+        "released": true
+      },
+      "last_commit": {
+        "date": "2026-12-24",
+        "sha": "9b54df6502275db98aa59bac042fbbff88088ff4"
+      },
+      "latest_release": {
+        "date": "2026-12-23",
+        "tag": "v0.1.0"
+      },
+      "logo": {
+        "media_type": "image/svg+xml",
+        "path": "assets/mark-ondark.svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" role=\"img\" aria-label=\"heapdex\">\n  <title>heapdex</title>\n  <line x1=\"32\" y1=\"11\" x2=\"8\" y2=\"35\" stroke=\"#9B87F5\" stroke-width=\"4\" stroke-linecap=\"round\"/>\n  <line x1=\"32\" y1=\"11\" x2=\"24\" y2=\"35\" stroke=\"#9B87F5\" stroke-width=\"4\" stroke-linecap=\"round\"/>\n  <line x1=\"32\" y1=\"11\" x2=\"40\" y2=\"35\" stroke=\"#9B87F5\" stroke-width=\"4\" stroke-linecap=\"round\"/>\n  <line x1=\"32\" y1=\"11\" x2=\"56\" y2=\"35\" stroke=\"#9B87F5\" stroke-width=\"4\" stroke-linecap=\"round\"/>\n  <circle cx=\"8\" cy=\"35\" r=\"5.5\" fill=\"#9B87F5\"/>\n  <circle cx=\"24\" cy=\"35\" r=\"5.5\" fill=\"#9B87F5\"/>\n  <circle cx=\"40\" cy=\"35\" r=\"5.5\" fill=\"#9B87F5\"/>\n  <circle cx=\"56\" cy=\"35\" r=\"5.5\" fill=\"#9B87F5\"/>\n  <rect x=\"6\" y=\"50\" width=\"10\" height=\"9\" rx=\"2\" fill=\"#9B87F5\"/>\n  <rect x=\"20\" y=\"50\" width=\"10\" height=\"9\" rx=\"2\" fill=\"#22d3ee\"/>\n  <rect x=\"34\" y=\"50\" width=\"10\" height=\"9\" rx=\"2\" fill=\"#9B87F5\"/>\n  <rect x=\"48\" y=\"50\" width=\"10\" height=\"9\" rx=\"2\" fill=\"#9B87F5\"/>\n  <circle cx=\"32\" cy=\"11\" r=\"8\" fill=\"#22d3ee\"/>\n</svg>"
+      },
+      "packages": [
+        {
+          "date": "2026-12-23",
+          "name": "heapdex",
+          "registry": "crates.io",
+          "url": "https://crates.io/crates/heapdex",
+          "version": "0.1.0"
+        }
+      ],
+      "repo": "https://github.com/Avarok-Cybersecurity/heapdex",
+      "site": "https://heapdex.avarok.net",
+      "topics": [
+        "algorithms",
+        "apache-2",
+        "crates-io",
+        "d-ary-heap",
+        "data-structures",
+        "dijkstra",
+        "double-ended-priority-queue",
+        "drop-in-replacement",
+        "heap",
+        "high-performance",
+        "indexed-priority-queue",
+        "min-max-heap",
+        "mit-license",
+        "no-std",
+        "priority-queue",
+        "rust",
+        "rust-crate",
+        "scheduler"
+      ]
+    },
+    "heic-rs": {
+      "accent": null,
+      "description": "Pure-Rust HEIC/HEIF image decoder — no libheif, no C toolchain, no unsafe. Decodes iPhone and macOS HEIC photographs (grid tiles, 8/10-bit, 4:2:0/4:2:2/4:4:4) to RGB. no_std + WebAssembly ready, MIT OR Apache-2.0, and 4.28× faster than the heic crate. A CertifiedCopy crate (certified.sh).",
+      "evidence": {
+        "deployed": true,
+        "published": true,
+        "released": true
+      },
+      "last_commit": {
+        "date": "2026-12-24",
+        "sha": "9db5cfba0976009b3afb905192c48bbebbcc3b08"
+      },
+      "latest_release": {
+        "date": "2026-12-22",
+        "tag": "v0.2.0"
+      },
+      "logo": {
+        "media_type": "image/svg+xml",
+        "path": "assets/mark-ondark.svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" role=\"img\" aria-label=\"heic-rs mark\">\n  <title>heic-rs</title>\n  <defs>\n    <mask id=\"cut\">\n      <rect width=\"64\" height=\"64\" fill=\"#fff\"/>\n      <path d=\"M0 64 L0 56 L21 35 L31 45 L44 30 L64 54 L64 64 Z\" fill=\"#000\"/>\n    </mask>\n  </defs>\n  <g fill=\"#F4F2F9\" mask=\"url(#cut)\"><rect x=\"4\" y=\"4\" width=\"27\" height=\"27\" rx=\"5\"/><rect x=\"33\" y=\"4\" width=\"27\" height=\"27\" rx=\"5\"/><rect x=\"4\" y=\"33\" width=\"27\" height=\"27\" rx=\"5\"/><rect x=\"33\" y=\"33\" width=\"27\" height=\"27\" rx=\"5\"/></g>\n  <circle cx=\"46.5\" cy=\"17.5\" r=\"6.5\" fill=\"#5FDC6B\"/>\n</svg>"
+      },
+      "packages": [
+        {
+          "date": "2026-12-22",
+          "name": "heic-rs",
+          "registry": "crates.io",
+          "url": "https://crates.io/crates/heic-rs",
+          "version": "0.2.0"
+        }
+      ],
+      "repo": "https://github.com/tbraun96/heic-rs",
+      "site": "https://heic-rs.avarok.net",
+      "topics": [
+        "certifiedcopy",
+        "codec",
+        "decoder",
+        "h265",
+        "heic",
+        "heic-decoder",
+        "heif",
+        "hevc",
+        "image",
+        "image-decoder",
+        "image-processing",
+        "iphone",
+        "libheif",
+        "no-std",
+        "no-unsafe",
+        "pure-rust",
+        "rust",
+        "wasm",
+        "webassembly"
+      ]
+    },
+    "intersession-layer-messaging": {
+      "accent": null,
+      "description": "A metastable messenger that allows reliability between peers when peers go offline, are unreliable, and facing intermittent network conditions",
+      "evidence": {
+        "deployed": false,
+        "published": false,
+        "released": false
+      },
+      "last_commit": {
+        "date": "2026-12-10",
+        "sha": "60b7f44ee1fe12e69cc9ecfd2971e92d46489fe5"
+      },
+      "latest_release": null,
+      "logo": null,
+      "packages": [],
+      "repo": "https://github.com/Avarok-Cybersecurity/intersession-layer-messaging",
+      "site": null,
+      "topics": []
+    },
+    "kyber-pke": {
+      "accent": null,
+      "description": "PKE For Kyber - Encrypt and Decrypt Arbitrary Inputs",
+      "evidence": {
+        "deployed": false,
+        "published": false,
+        "released": false
+      },
+      "last_commit": {
+        "date": "2024-06-08",
+        "sha": "76fc305b05f8970278592152bfb06e585eb1288f"
+      },
+      "latest_release": null,
+      "logo": null,
+      "packages": [],
+      "repo": "https://github.com/Avarok-Cybersecurity/kyber-pke",
+      "site": null,
+      "topics": []
+    },
+    "lattice-db": {
+      "accent": null,
+      "description": "🦀 A high-performance WASM-compatible Hybrid Graph/Vector DB that can run in the frontend to power AI apps",
+      "evidence": {
+        "deployed": true,
+        "published": false,
+        "released": true
+      },
+      "last_commit": {
+        "date": "2026-11-19",
+        "sha": "6631a825178ec7cfd396e54b20552ee5b32d91cc"
+      },
+      "latest_release": {
+        "date": "2026-11-19",
+        "tag": "v0.5.1"
+      },
+      "logo": null,
+      "packages": [],
+      "repo": "https://github.com/Avarok-Cybersecurity/lattice-db",
+      "site": "https://avarok-cybersecurity.github.io/lattice-db/",
+      "topics": []
+    },
+    "leafmark": {
+      "accent": "#a3e635",
+      "description": "PDF to Markdown and text extraction in pure Rust: a drop-in for pymupdf4llm's to_markdown and PyMuPDF's get_text, for Python, Rust and WebAssembly. MIT OR Apache-2.0.",
+      "evidence": {
+        "deployed": true,
+        "published": true,
+        "released": true
+      },
+      "last_commit": {
+        "date": "2026-12-24",
+        "sha": "074aca7a47b3870228a6f92a4222ac6e732261a2"
+      },
+      "latest_release": {
+        "date": "2026-12-24",
+        "tag": "v0.1.1"
+      },
+      "logo": {
+        "media_type": "image/svg+xml",
+        "path": "assets/mark-ondark.svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" role=\"img\" aria-label=\"leafmark\">\n  <title>leafmark</title>\n  <path d=\"M13 6 H33 L44 17 V49 Q44 52 41 52 H13 Q10 52 10 49 V9 Q10 6 13 6 Z\" fill=\"#9B87F5\" fill-opacity=\"0.28\" stroke=\"#9B87F5\" stroke-width=\"3\" stroke-linejoin=\"round\"/>\n  <path d=\"M33 6 V17 H44 Z\" fill=\"#9B87F5\" stroke=\"#9B87F5\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n  <line x1=\"17\" y1=\"21\" x2=\"37\" y2=\"21\" stroke=\"#a3e635\" stroke-width=\"4.5\" stroke-linecap=\"round\"/>\n  <line x1=\"17\" y1=\"29\" x2=\"44\" y2=\"29\" stroke=\"#a3e635\" stroke-width=\"4.5\" stroke-linecap=\"round\"/>\n  <line x1=\"17\" y1=\"37\" x2=\"52\" y2=\"37\" stroke=\"#a3e635\" stroke-width=\"4.5\" stroke-linecap=\"round\"/>\n  <line x1=\"52\" y1=\"37\" x2=\"52\" y2=\"50\" stroke=\"#a3e635\" stroke-width=\"4.5\" stroke-linecap=\"round\"/>\n  <path d=\"M45 44 L52 51 L59 44\" fill=\"none\" stroke=\"#a3e635\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n</svg>"
+      },
+      "packages": [
+        {
+          "date": "2026-12-24",
+          "name": "leafmark",
+          "registry": "crates.io",
+          "url": "https://crates.io/crates/leafmark",
+          "version": "0.1.1"
+        },
+        {
+          "date": "2026-12-24",
+          "name": "@avarok/leafmark",
+          "registry": "npm",
+          "url": "https://www.npmjs.com/package/@avarok/leafmark",
+          "version": "0.1.1"
+        },
+        {
+          "date": "2026-12-24",
+          "name": "leafmark",
+          "registry": "pypi",
+          "url": "https://pypi.org/project/leafmark/",
+          "version": "0.1.1"
+        }
+      ],
+      "repo": "https://github.com/Avarok-Cybersecurity/leafmark",
+      "site": "https://leafmark.avarok.net",
+      "topics": [
+        "document-parsing",
+        "llm",
+        "markdown",
+        "mupdf-alternative",
+        "no-std",
+        "parallel",
+        "pdf",
+        "pdf-parser",
+        "pdf-to-markdown",
+        "pymupdf",
+        "pymupdf4llm",
+        "pyo3",
+        "python",
+        "rag",
+        "rust",
+        "text-extraction",
+        "wasm",
+        "webassembly"
+      ]
+    },
+    "llmnet": {
+      "accent": null,
+      "description": "Orchestrated and composable AI topologies",
+      "evidence": {
+        "deployed": false,
+        "published": false,
+        "released": true
+      },
+      "last_commit": {
+        "date": "2025-12-31",
+        "sha": "c3f0ea2f6405e95414175615773a3bd2269aa130"
+      },
+      "latest_release": {
+        "date": "2025-12-31",
+        "tag": "v-0.2.0"
+      },
+      "logo": null,
+      "packages": [],
+      "repo": "https://github.com/Avarok-Cybersecurity/llmnet",
+      "site": null,
+      "topics": []
+    },
+    "perennial": {
+      "accent": "#fb7f91",
+      "description": "Persistent collections for Rust: a drop-in replacement for im and im-rc 15.1. HashMap, HashSet, OrdMap, OrdSet and an RRB Vector with O(1) clone; Vector concat 28.7x faster than imbl. MIT OR Apache-2.0, no unsafe.",
+      "evidence": {
+        "deployed": true,
+        "published": true,
+        "released": true
+      },
+      "last_commit": {
+        "date": "2026-12-24",
+        "sha": "8f6c0fd371a892109b59f089bbcc432fd2b3aea2"
+      },
+      "latest_release": {
+        "date": "2026-12-02",
+        "tag": "v0.1.0"
+      },
+      "logo": {
+        "media_type": "image/svg+xml",
+        "path": "assets/mark-ondark.svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" role=\"img\" aria-label=\"perennial\">\n  <title>perennial</title>\n  <line x1=\"20\" y1=\"11\" x2=\"9\" y2=\"33\" stroke=\"#9B87F5\" stroke-width=\"4\" stroke-linecap=\"round\"/>\n  <line x1=\"20\" y1=\"11\" x2=\"32\" y2=\"33\" stroke=\"#9B87F5\" stroke-width=\"4\" stroke-linecap=\"round\"/>\n  <line x1=\"44\" y1=\"11\" x2=\"32\" y2=\"33\" stroke=\"#fb7f91\" stroke-width=\"4\" stroke-linecap=\"round\"/>\n  <line x1=\"44\" y1=\"11\" x2=\"55\" y2=\"33\" stroke=\"#fb7f91\" stroke-width=\"4\" stroke-linecap=\"round\"/>\n  <line x1=\"32\" y1=\"33\" x2=\"22\" y2=\"54\" stroke=\"#9B87F5\" stroke-width=\"4\" stroke-linecap=\"round\"/>\n  <line x1=\"32\" y1=\"33\" x2=\"42\" y2=\"54\" stroke=\"#9B87F5\" stroke-width=\"4\" stroke-linecap=\"round\"/>\n  <circle cx=\"20\" cy=\"11\" r=\"7\" fill=\"#9B87F5\"/>\n  <circle cx=\"44\" cy=\"11\" r=\"7\" fill=\"#fb7f91\"/>\n  <circle cx=\"9\" cy=\"33\" r=\"5.5\" fill=\"#9B87F5\"/>\n  <circle cx=\"55\" cy=\"33\" r=\"5.5\" fill=\"#fb7f91\"/>\n  <circle cx=\"32\" cy=\"33\" r=\"6\" fill=\"#9B87F5\"/>\n  <circle cx=\"22\" cy=\"54\" r=\"5.5\" fill=\"#9B87F5\"/>\n  <circle cx=\"42\" cy=\"54\" r=\"5.5\" fill=\"#9B87F5\"/>\n</svg>"
+      },
+      "packages": [
+        {
+          "date": "2026-12-02",
+          "name": "perennial",
+          "registry": "crates.io",
+          "url": "https://crates.io/crates/perennial",
+          "version": "0.1.0"
+        }
+      ],
+      "repo": "https://github.com/Avarok-Cybersecurity/perennial",
+      "site": "https://perennial.avarok.net",
+      "topics": [
+        "btree",
+        "cargo",
+        "champ",
+        "copy-on-write",
+        "data-structures",
+        "functional-data-structures",
+        "hamt",
+        "hashmap",
+        "im",
+        "im-rc",
+        "imbl",
+        "immutable-collections",
+        "no-std",
+        "persistent-data-structures",
+        "rrb-tree",
+        "rust",
+        "structural-sharing",
+        "vector"
+      ]
+    },
+    "portolan": {
+      "accent": null,
+      "description": "Declare the ports between an application and its services; check code, profiles and deployments against them.",
+      "evidence": {
+        "deployed": false,
+        "published": false,
+        "released": false
+      },
+      "last_commit": {
+        "date": "2026-12-18",
+        "sha": "ded4e1c3a545adeefc213ec47182d14d6d624ec1"
+      },
+      "latest_release": null,
+      "logo": null,
+      "packages": [],
+      "repo": "https://github.com/Avarok-Cybersecurity/portolan",
+      "site": null,
+      "topics": []
+    },
+    "rillz": {
+      "accent": null,
+      "description": "rillz: a no_std small-frame lossless codec for structured messages (CBOR, JSON, Yjs, markdown) — LZ77 over a trained dictionary + primed range coder; wasm32-unknown-unknown with zero imports",
+      "evidence": {
+        "deployed": false,
+        "published": true,
+        "released": true
+      },
+      "last_commit": {
+        "date": "2026-09-28",
+        "sha": "5c3160d2876a77a09b7fc9650b2236aebd7eed8f"
+      },
+      "latest_release": {
+        "date": "2026-09-28",
+        "tag": "v0.1.0"
+      },
+      "logo": null,
+      "packages": [
+        {
+          "date": "2026-09-28",
+          "name": "rillz",
+          "registry": "crates.io",
+          "url": "https://crates.io/crates/rillz",
+          "version": "0.1.0"
+        }
+      ],
+      "repo": "https://github.com/Avarok-Cybersecurity/rillz",
+      "site": null,
+      "topics": []
+    },
+    "rsadb": {
+      "accent": "#f47cc7",
+      "description": "Pure-Rust Android Debug Bridge (ADB) client library and CLI: USB and TCP, no adb binary, no adb server, no libusb, no C. Async (tokio), MIT OR Apache-2.0.",
+      "evidence": {
+        "deployed": false,
+        "published": true,
+        "released": true
+      },
+      "last_commit": {
+        "date": "2026-12-24",
+        "sha": "f511a0480efb4a400328c03530a8be2758a32eec"
+      },
+      "latest_release": {
+        "date": "2026-09-12",
+        "tag": "v0.1.1"
+      },
+      "logo": {
+        "media_type": "image/svg+xml",
+        "path": "assets/mark-ondark.svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" role=\"img\" aria-label=\"rsadb\">\n  <title>rsadb</title>\n  <rect x=\"33\" y=\"5\" width=\"25\" height=\"54\" rx=\"6\" fill=\"#9B87F5\" fill-opacity=\"0.2\" stroke=\"#9B87F5\" stroke-width=\"4\"/>\n  <line x1=\"42\" y1=\"11\" x2=\"49\" y2=\"11\" stroke=\"#9B87F5\" stroke-width=\"3\" stroke-linecap=\"round\"/>\n  <g fill=\"none\" stroke=\"#f47cc7\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n    <path d=\"M5 24 H25 M19 18 L25 24 L19 30\"/>\n    <path d=\"M25 41 H5 M11 35 L5 41 L11 47\"/>\n  </g>\n</svg>"
+      },
+      "packages": [
+        {
+          "date": "2026-09-12",
+          "name": "rsadb",
+          "registry": "crates.io",
+          "url": "https://crates.io/crates/rsadb",
+          "version": "0.1.1"
+        }
+      ],
+      "repo": "https://github.com/tbraun96/rsadb",
+      "site": null,
+      "topics": [
+        "adb",
+        "adb-client",
+        "android",
+        "android-debug-bridge",
+        "android-development",
+        "android-tools",
+        "apache-2-0",
+        "async",
+        "cli",
+        "device-management",
+        "embedded",
+        "mit-license",
+        "nusb",
+        "pure-rust",
+        "rust",
+        "rust-crate",
+        "tokio",
+        "usb"
+      ]
+    },
+    "scribal": {
+      "accent": "#f0abfc",
+      "description": "HTML to Markdown-structured text for Python: a drop-in replacement for html2text 2025.4 with a Rust core. Same API, same output, 15.8x faster.",
+      "evidence": {
+        "deployed": true,
+        "published": true,
+        "released": true
+      },
+      "last_commit": {
+        "date": "2026-12-24",
+        "sha": "4599bd8dcccb51509966b28a883c6da2a3659d94"
+      },
+      "latest_release": {
+        "date": "2026-12-24",
+        "tag": "v0.1.1"
+      },
+      "logo": {
+        "media_type": "image/svg+xml",
+        "path": "assets/mark-ondark.svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" role=\"img\" aria-label=\"scribal\">\n  <title>scribal</title>\n  <path d=\"M19 18 L7 32 L19 46\" fill=\"none\" stroke=\"#9B87F5\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  <rect x=\"26\" y=\"12\" width=\"32\" height=\"9\" rx=\"4.5\" fill=\"#f0abfc\"/>\n  <rect x=\"26\" y=\"30\" width=\"30\" height=\"9\" rx=\"4.5\" fill=\"#9B87F5\"/>\n  <rect x=\"26\" y=\"46\" width=\"20\" height=\"9\" rx=\"4.5\" fill=\"#9B87F5\"/>\n</svg>"
+      },
+      "packages": [
+        {
+          "date": "2026-12-24",
+          "name": "scribal-md",
+          "registry": "pypi",
+          "url": "https://pypi.org/project/scribal-md/",
+          "version": "0.1.1"
+        }
+      ],
+      "repo": "https://github.com/Avarok-Cybersecurity/scribal",
+      "site": "https://scribal.avarok.net",
+      "topics": [
+        "cli",
+        "drop-in-replacement",
+        "html",
+        "html-parser",
+        "html-to-markdown",
+        "html2text",
+        "llm",
+        "markdown",
+        "markdown-converter",
+        "maturin",
+        "performance",
+        "pyo3",
+        "python",
+        "rag",
+        "rust",
+        "text-extraction",
+        "web-scraping"
+      ]
+    },
+    "swath": {
+      "accent": "#22d3ee",
+      "description": "Pure-Rust drop-in for the libvips crate 2.3: thumbnails, resize, crop, blur, sharpen, colour conversion and JPEG/PNG/WebP, behaving like libvips 8.19 with no C library. Builds for wasm32. Faster than libvips on one thread (1.17-2.21x) and up to 8.9x on all cores (Apple M3 Max). MIT OR Apache-2.0.",
+      "evidence": {
+        "deployed": true,
+        "published": true,
+        "released": true
+      },
+      "last_commit": {
+        "date": "2026-12-24",
+        "sha": "a293fc825005b8705b36c203f41635cf56c4b66d"
+      },
+      "latest_release": {
+        "date": "2026-12-24",
+        "tag": "v0.2.0"
+      },
+      "logo": {
+        "media_type": "image/svg+xml",
+        "path": "assets/mark-ondark.svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" role=\"img\" aria-label=\"swath\">\n  <title>swath</title>\n  <rect x=\"5.5\" y=\"5.5\" width=\"11\" height=\"11\" rx=\"2.5\" fill=\"#9B87F5\" fill-opacity=\"1.00\"/>\n  <rect x=\"19.5\" y=\"5.5\" width=\"11\" height=\"11\" rx=\"2.5\" fill=\"#9B87F5\" fill-opacity=\"0.80\"/>\n  <rect x=\"33.5\" y=\"5.5\" width=\"11\" height=\"11\" rx=\"2.5\" fill=\"#9B87F5\" fill-opacity=\"1.00\"/>\n  <rect x=\"47.5\" y=\"5.5\" width=\"11\" height=\"11\" rx=\"2.5\" fill=\"#9B87F5\" fill-opacity=\"0.80\"/>\n  <rect x=\"10.5\" y=\"19.5\" width=\"11\" height=\"11\" rx=\"2.5\" fill=\"#22d3ee\" fill-opacity=\"1.00\"/>\n  <rect x=\"24.5\" y=\"19.5\" width=\"11\" height=\"11\" rx=\"2.5\" fill=\"#22d3ee\" fill-opacity=\"1.00\"/>\n  <rect x=\"38.5\" y=\"19.5\" width=\"11\" height=\"11\" rx=\"2.5\" fill=\"#22d3ee\" fill-opacity=\"1.00\"/>\n  <rect x=\"52.5\" y=\"19.5\" width=\"6\" height=\"11\" rx=\"2.5\" fill=\"#22d3ee\" fill-opacity=\"1.00\"/>\n  <rect x=\"5.5\" y=\"33.5\" width=\"11\" height=\"11\" rx=\"2.5\" fill=\"#9B87F5\" fill-opacity=\"1.00\"/>\n  <rect x=\"19.5\" y=\"33.5\" width=\"11\" height=\"11\" rx=\"2.5\" fill=\"#9B87F5\" fill-opacity=\"0.80\"/>\n  <rect x=\"33.5\" y=\"33.5\" width=\"11\" height=\"11\" rx=\"2.5\" fill=\"#9B87F5\" fill-opacity=\"1.00\"/>\n  <rect x=\"47.5\" y=\"33.5\" width=\"11\" height=\"11\" rx=\"2.5\" fill=\"#9B87F5\" fill-opacity=\"0.80\"/>\n  <rect x=\"5.5\" y=\"47.5\" width=\"11\" height=\"11\" rx=\"2.5\" fill=\"#9B87F5\" fill-opacity=\"0.80\"/>\n  <rect x=\"19.5\" y=\"47.5\" width=\"11\" height=\"11\" rx=\"2.5\" fill=\"#9B87F5\" fill-opacity=\"1.00\"/>\n  <rect x=\"33.5\" y=\"47.5\" width=\"11\" height=\"11\" rx=\"2.5\" fill=\"#9B87F5\" fill-opacity=\"0.80\"/>\n  <rect x=\"47.5\" y=\"47.5\" width=\"11\" height=\"11\" rx=\"2.5\" fill=\"#9B87F5\" fill-opacity=\"1.00\"/>\n</svg>"
+      },
+      "packages": [
+        {
+          "date": "2026-12-24",
+          "name": "swath",
+          "registry": "crates.io",
+          "url": "https://crates.io/crates/swath",
+          "version": "0.2.0"
+        }
+      ],
+      "repo": "https://github.com/Avarok-Cybersecurity/swath",
+      "site": "https://swath.avarok.net",
+      "topics": [
+        "image",
+        "image-processing",
+        "image-resize",
+        "jpeg",
+        "jpeg-decoder",
+        "jpeg-encoder",
+        "libvips",
+        "no-std",
+        "parallel-computing",
+        "png",
+        "pure-rust",
+        "resize",
+        "rust",
+        "rust-library",
+        "thumbnail",
+        "thumbnails",
+        "vips",
+        "wasm",
+        "webassembly",
+        "webp"
+      ]
+    },
+    "tinto": {
+      "accent": "#7aa2ff",
+      "description": "Terminal colours and styles for Rust: a drop-in replacement for the colored crate 3.1 with the same API and output bytes, formatting without allocation. 5.11× faster than colored 3.1.1 (build + format, one thread). MIT OR Apache-2.0.",
+      "evidence": {
+        "deployed": true,
+        "published": true,
+        "released": true
+      },
+      "last_commit": {
+        "date": "2026-12-24",
+        "sha": "9ab53fe80348679cada5f2e16f068b3f1877dabb"
+      },
+      "latest_release": {
+        "date": "2026-12-24",
+        "tag": "v0.1.0"
+      },
+      "logo": {
+        "media_type": "image/svg+xml",
+        "path": "assets/mark-ondark.svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" role=\"img\" aria-label=\"tinto\">\n  <title>tinto</title>\n  <path d=\"M18 8 H8 V56 H18\" fill=\"none\" stroke=\"#9B87F5\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  <rect x=\"24\" y=\"12\" width=\"34\" height=\"9\" rx=\"4.5\" fill=\"#7aa2ff\"/>\n  <rect x=\"24\" y=\"28\" width=\"24\" height=\"9\" rx=\"4.5\" fill=\"#9B87F5\"/>\n  <rect x=\"24\" y=\"44\" width=\"30\" height=\"9\" rx=\"4.5\" fill=\"#7aa2ff\"/>\n</svg>"
+      },
+      "packages": [
+        {
+          "date": "2026-12-24",
+          "name": "tinto",
+          "registry": "crates.io",
+          "url": "https://crates.io/crates/tinto",
+          "version": "0.1.0"
+        }
+      ],
+      "repo": "https://github.com/Avarok-Cybersecurity/tinto",
+      "site": "https://tinto.avarok.net",
+      "topics": [
+        "ansi-colors",
+        "ansi-escape-codes",
+        "apache-2-0",
+        "cli",
+        "colored",
+        "console",
+        "crates-io",
+        "drop-in-replacement",
+        "high-performance",
+        "mit-license",
+        "nocolor",
+        "rust",
+        "rust-library",
+        "terminal",
+        "terminal-colors",
+        "text-styling",
+        "truecolor",
+        "zero-allocation"
+      ]
+    },
+    "vortex": {
+      "accent": null,
+      "description": "Drop-in replacement for piscina 5.3.2: a Node.js worker thread pool with a lock-free shared-memory core, in plain JS (default) or Rust/WebAssembly, passing piscina's own test suite unmodified.",
+      "evidence": {
+        "deployed": true,
+        "published": true,
+        "released": true
+      },
+      "last_commit": {
+        "date": "2026-12-24",
+        "sha": "aea719450ab0205337017bc6b5478615a75f0d4b"
+      },
+      "latest_release": {
+        "date": "2026-11-29",
+        "tag": "v0.1.1"
+      },
+      "logo": {
+        "media_type": "image/svg+xml",
+        "path": "assets/mark-ondark.svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" role=\"img\" aria-label=\"vortex\">\n  <title>vortex</title>\n  <g fill=\"none\" stroke=\"#7aa7ff\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M39.00 32.00L39.48 32.57L39.92 33.21L40.29 33.91L40.61 34.69L40.85 35.51L41.01 36.39L41.09 37.32L41.08 38.27L40.97 39.26L40.76 40.26L40.45 41.27L40.04 42.28L39.52 43.28L38.89 44.25L38.16 45.19L37.33 46.09L36.39 46.94L35.35 47.72L34.22 48.43L33.01 49.05L31.71 49.59L30.33 50.01L28.89 50.33L27.40 50.54\" stroke-width=\"6\"/><path d=\"M28.50 38.06L27.77 38.20L27.00 38.25L26.20 38.23L25.37 38.11L24.53 37.91L23.69 37.61L22.85 37.21L22.03 36.72L21.23 36.14L20.47 35.46L19.74 34.68L19.08 33.82L18.47 32.87L17.94 31.84L17.49 30.74L17.13 29.57L16.87 28.33L16.71 27.04L16.66 25.71L16.73 24.34L16.92 22.95L17.23 21.55L17.68 20.14L18.25 18.74\" stroke-width=\"6\"/><path d=\"M28.50 25.94L28.75 25.24L29.09 24.54L29.51 23.86L30.02 23.20L30.62 22.58L31.30 22.00L32.06 21.47L32.89 21.00L33.80 20.60L34.77 20.28L35.80 20.04L36.88 19.90L38.01 19.85L39.16 19.90L40.35 20.07L41.54 20.34L42.74 20.73L43.94 21.24L45.12 21.86L46.27 22.60L47.38 23.46L48.43 24.44L49.43 25.52L50.36 26.72\" stroke-width=\"6\"/><path d=\"M18.32 49.18L17.39 48.78L16.46 48.34L15.55 47.84L14.65 47.30L13.76 46.70L12.90 46.06L12.05 45.37L11.24 44.64L10.44 43.85L9.68 43.02L8.95 42.15L8.25 41.23L7.59 40.27L6.97 39.27L6.39 38.23L5.85 37.16L5.36 36.05L4.92 34.90L4.52 33.73L4.18 32.52L3.89 31.29L3.65 30.04L3.48 28.76L3.36 27.46\" stroke-width=\"3.5\" stroke=\"#3fd6a8\"/><path d=\"M23.96 11.57L24.77 10.95L25.62 10.38L26.51 9.83L27.43 9.32L28.38 8.85L29.37 8.43L30.39 8.04L31.44 7.70L32.52 7.41L33.62 7.16L34.74 6.96L35.88 6.82L37.04 6.72L38.22 6.69L39.41 6.70L40.61 6.77L41.81 6.90L43.03 7.09L44.24 7.34L45.46 7.64L46.67 8.01L47.87 8.43L49.07 8.92L50.25 9.46\" stroke-width=\"3.5\" stroke=\"#3fd6a8\"/><path d=\"M53.72 35.25L53.84 36.26L53.92 37.29L53.95 38.33L53.93 39.38L53.85 40.44L53.73 41.51L53.55 42.59L53.32 43.67L53.04 44.74L52.71 45.82L52.31 46.89L51.87 47.95L51.37 49.00L50.81 50.04L50.21 51.06L49.54 52.07L48.83 53.05L48.06 54.00L47.24 54.93L46.37 55.83L45.44 56.70L44.47 57.53L43.46 58.32L42.39 59.07\" stroke-width=\"3.5\" stroke=\"#3fd6a8\"/></g>\n  <circle cx=\"32\" cy=\"32\" r=\"4.5\" fill=\"#7aa7ff\"/>\n</svg>"
+      },
+      "packages": [
+        {
+          "date": "2026-11-29",
+          "name": "@avarok/vortex",
+          "registry": "npm",
+          "url": "https://www.npmjs.com/package/@avarok/vortex",
+          "version": "0.1.1"
+        }
+      ],
+      "repo": "https://github.com/Avarok-Cybersecurity/vortex",
+      "site": "https://vortex.avarok.net",
+      "topics": [
+        "atomics",
+        "concurrency",
+        "drop-in-replacement",
+        "javascript",
+        "lock-free",
+        "multithreading",
+        "node",
+        "nodejs",
+        "parallelism",
+        "piscina",
+        "rust",
+        "shared-memory",
+        "sharedarraybuffer",
+        "thread-pool",
+        "typescript",
+        "wasm",
+        "webassembly",
+        "worker-pool",
+        "worker-threads"
+      ]
+    },
+    "zstd-rs": {
+      "accent": "#fb923c",
+      "description": "Pure-Rust, no_std, wasm32-ready Zstandard (RFC 8878) compressor and decompressor with dictionary support; interoperates with the reference C zstd in both directions",
+      "evidence": {
+        "deployed": true,
+        "published": true,
+        "released": true
+      },
+      "last_commit": {
+        "date": "2026-12-24",
+        "sha": "88709e73237660b588b43a2351ab47377f1a8daf"
+      },
+      "latest_release": {
+        "date": "2026-09-28",
+        "tag": "v0.1.0"
+      },
+      "logo": {
+        "media_type": "image/svg+xml",
+        "path": "assets/mark-ondark.svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" role=\"img\" aria-label=\"zstd-rs\">\n  <title>zstd-rs</title>\n  <path d=\"M8 13 H56\" stroke=\"#9B87F5\" stroke-width=\"7\" stroke-linecap=\"round\"/>\n  <path d=\"M18 51 H46\" stroke=\"#9B87F5\" stroke-width=\"7\" stroke-linecap=\"round\"/>\n  <path d=\"M56 13 L18 51\" stroke=\"#fb923c\" stroke-width=\"7\" stroke-linecap=\"round\"/>\n  <path d=\"M4 26 L10 32 L4 38\" fill=\"none\" stroke=\"#fb923c\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  <path d=\"M60 26 L54 32 L60 38\" fill=\"none\" stroke=\"#fb923c\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n</svg>"
+      },
+      "packages": [
+        {
+          "date": "2026-09-28",
+          "name": "zstd-rs",
+          "registry": "crates.io",
+          "url": "https://crates.io/crates/zstd-rs",
+          "version": "0.1.0"
+        }
+      ],
+      "repo": "https://github.com/Avarok-Cybersecurity/zstd-rs",
+      "site": "https://zstd-rs.avarok.net",
+      "topics": [
+        "apache2",
+        "browser",
+        "compression",
+        "compression-algorithm",
+        "decompression",
+        "dictionary-compression",
+        "high-performance",
+        "mit-license",
+        "no-std",
+        "pure-rust",
+        "rfc8878",
+        "rust",
+        "rust-crate",
+        "wasm",
+        "wasm32",
+        "webassembly",
+        "zstandard",
+        "zstd"
+      ]
+    }
+  },
+  "schema_version": 1,
+  "sources": {
+    "https://github.com/Avarok-Cybersecurity/atlas/blob/eae65c07a0daa8073a9edff77199a45254bfa34a/README.md": {
+      "figures": [
+        "1.01x",
+        "1.03x",
+        "1.04x",
+        "1.07x",
+        "1.11x",
+        "1.20x",
+        "1.22x",
+        "10%",
+        "100%",
+        "22%",
+        "29.1%",
+        "2x",
+        "3.4x",
+        "4x",
+        "5x",
+        "7.1%"
+      ]
+    },
+    "https://github.com/Avarok-Cybersecurity/avocet/blob/bc862bc1cedbeed37435aaf2729a6515498fb7fd/compat/x264-api/reference/Cargo.toml": {
+      "figures": []
+    },
+    "https://github.com/Avarok-Cybersecurity/citadel-workspace/blob/1821ed2182e28fb995f9ed7edc738702c85ea7c2/README.md": {
+      "figures": []
+    },
+    "https://github.com/Avarok-Cybersecurity/contourist/blob/3cb5d287122343b9ed90e9038519702b3c5b2cdd/docs/spec/00-overview.md": {
+      "figures": []
+    },
+    "https://github.com/Avarok-Cybersecurity/glance/blob/7f4e2a1158f075e477e8881da720a30032928f47/README.md": {
+      "figures": [
+        "1.4%",
+        "1.4-3.0x",
+        "1.42x",
+        "1.46x",
+        "2%",
+        "2.29x",
+        "2.51x",
+        "2.57x",
+        "2.64x",
+        "2.72x",
+        "2.91x",
+        "3%",
+        "3.03x",
+        "3.30x",
+        "80%",
+        "933.0%",
+        "97%"
+      ]
+    },
+    "https://github.com/Avarok-Cybersecurity/heapdex/blob/beac6259228788b8b8384b5f46033646dc8185f7/README.md": {
+      "figures": [
+        "0.87-0.94x",
+        "0.87x",
+        "0.88x",
+        "0.91x",
+        "0.94-1.05x",
+        "0.94x",
+        "0.96x",
+        "0.98-1.01x",
+        "0.98x",
+        "1.00x",
+        "1.01x",
+        "1.04x",
+        "1.05x",
+        "1.06x",
+        "1.07x",
+        "1.08x",
+        "1.10x",
+        "1.14x",
+        "1.19x",
+        "1.22x",
+        "1.30x",
+        "1.31x",
+        "1.32x",
+        "1.33-1.36x",
+        "1.33x",
+        "1.35x",
+        "1.36x",
+        "1.4-12x",
+        "1.49x",
+        "1.55x",
+        "1.60-1.63x",
+        "1.60x",
+        "1.63x",
+        "1.74x",
+        "1.90x",
+        "1.95x",
+        "100%",
+        "1x",
+        "2.07x",
+        "2.25x",
+        "2.40x",
+        "3%",
+        "3.02x",
+        "3.38%",
+        "3.38x",
+        "97%"
+      ]
+    },
+    "https://github.com/Avarok-Cybersecurity/lattice-db/blob/6631a825178ec7cfd396e54b20552ee5b32d91cc/README.md": {
+      "figures": [
+        "10-100x",
+        "10-20%",
+        "100%",
+        "100x",
+        "2-10x",
+        "2-2.5x",
+        "2x",
+        "3-13x",
+        "4-400x",
+        "4-8x",
+        "48%",
+        "4x",
+        "5-78x",
+        "50%",
+        "64x"
+      ]
+    },
+    "https://github.com/Avarok-Cybersecurity/leafmark/blob/16787ec95b9d26c466d5e2649df6ec3c3ee5f81c/README.md": {
+      "figures": [
+        "100%",
+        "1032x",
+        "106%",
+        "106x",
+        "106x-401x",
+        "1071x",
+        "10x",
+        "11x",
+        "125x",
+        "125x-1071x",
+        "126x",
+        "14x",
+        "15x",
+        "169x",
+        "16x",
+        "175x",
+        "188x",
+        "1x",
+        "2%",
+        "215x",
+        "217x",
+        "221x",
+        "227x",
+        "22x",
+        "25x",
+        "272x",
+        "27x",
+        "28x",
+        "290x",
+        "297x",
+        "29x",
+        "3%",
+        "3.2x",
+        "305x",
+        "334x",
+        "37x",
+        "384x",
+        "4.3x",
+        "4.4x",
+        "4.7x",
+        "401x",
+        "42x",
+        "43x",
+        "479x",
+        "483x",
+        "48x",
+        "5.9x",
+        "505x",
+        "6.5x",
+        "631x",
+        "7.1x",
+        "7.4x",
+        "748x",
+        "761x",
+        "8.5x",
+        "8.8x",
+        "80%",
+        "873x",
+        "923x",
+        "93401%",
+        "97%",
+        "978x"
+      ]
+    },
+    "https://github.com/Avarok-Cybersecurity/perennial/blob/bd50b85c865d514dcd4ac3b9b07a27315ef5597b/README.md": {
+      "figures": [
+        "0.64x",
+        "0.76x",
+        "0.77x",
+        "0.86x",
+        "0.87x",
+        "0.92x",
+        "0.97x",
+        "1.03x",
+        "1.1-1.3x",
+        "1.13x",
+        "1.15x",
+        "1.16x",
+        "1.19x",
+        "1.1x-3x",
+        "1.21x",
+        "1.26x",
+        "1.27x",
+        "1.28x",
+        "1.29x",
+        "1.31x",
+        "1.33x",
+        "1.34x",
+        "1.3x",
+        "1.46x",
+        "1.47x",
+        "1.57x",
+        "1.59x",
+        "1.5x",
+        "1.6x",
+        "1.75x",
+        "1.76x",
+        "1.77x",
+        "1.88x",
+        "1.89x",
+        "1.90x",
+        "1.92x",
+        "1.9x",
+        "100%",
+        "14.28x",
+        "14.3x",
+        "14x-16x",
+        "16.17x",
+        "16.2x",
+        "16.54x",
+        "1x",
+        "2.02x",
+        "2.10x",
+        "2.44x",
+        "2.47x",
+        "2.57x",
+        "2.62x",
+        "2.63x",
+        "2.66x",
+        "2.67x",
+        "2.6x",
+        "2.7-3.0x",
+        "2.7x",
+        "2.8x",
+        "28.66x",
+        "28.7%",
+        "28.7x",
+        "3%",
+        "3.01x",
+        "34.76x",
+        "41.49x",
+        "41.5x",
+        "5.73x",
+        "5.74x",
+        "5.77x",
+        "8.41x",
+        "8.4x",
+        "8.96x",
+        "97%"
+      ]
+    },
+    "https://github.com/Avarok-Cybersecurity/scribal/blob/901d5e5fb487aa30fa907045512a8cf5b3117eee/README.md": {
+      "figures": [
+        "0.70x",
+        "1.40x",
+        "100%",
+        "102.69x",
+        "117.50x",
+        "117x",
+        "13.41x",
+        "13.65x",
+        "13.7x",
+        "15.8%",
+        "15.81x",
+        "15.8x",
+        "1x",
+        "2.51x",
+        "254.06x",
+        "28.47x",
+        "3%",
+        "3.63x",
+        "31.17x",
+        "4.72x",
+        "5.74x",
+        "51.05x",
+        "6.09x",
+        "682.44x",
+        "9.02x",
+        "97%"
+      ]
+    },
+    "https://github.com/Avarok-Cybersecurity/swath/blob/9d1afdd756b4e22111443c1a8cf86b4877351ed6/README.md": {
+      "figures": [
+        "1.17%",
+        "1.17x",
+        "1.17x-1.28x",
+        "1.17x-2.21x",
+        "1.22x",
+        "1.22x-1.29x",
+        "1.22x-1.37x",
+        "1.23x",
+        "1.24x",
+        "1.24x-2.21x",
+        "1.25x",
+        "1.26x",
+        "1.27x",
+        "1.28x",
+        "1.29x",
+        "1.34x",
+        "1.35x",
+        "1.35x-10.7x",
+        "1.37x",
+        "1.38x",
+        "1.3x",
+        "1.43x",
+        "1.45x",
+        "1.51x",
+        "1.76x",
+        "1.79x",
+        "10%",
+        "10.65x",
+        "100%",
+        "1x",
+        "2%",
+        "2.21x",
+        "3%",
+        "3x",
+        "4.51x",
+        "4.5x-8.9x",
+        "4.82x",
+        "4.96x",
+        "5%",
+        "6.47x",
+        "6.61x",
+        "6.69x",
+        "7.83x",
+        "7.85x",
+        "7.92x",
+        "8.21x",
+        "8.91x",
+        "80%",
+        "932.21%",
+        "97%"
+      ]
+    },
+    "https://github.com/Avarok-Cybersecurity/tinto/blob/ae26ea9e4b2fc0a00d26f13c103c65483b8726e6/README.md": {
+      "figures": [
+        "0.57x",
+        "0.66x",
+        "0.70x",
+        "0.73x",
+        "0.79x",
+        "0.90x",
+        "0.91x",
+        "1.09x",
+        "100%",
+        "1x",
+        "2.27x",
+        "3%",
+        "3.13x",
+        "4.87x",
+        "5.11%",
+        "5.11x",
+        "5.30x",
+        "5.43x",
+        "6.64x",
+        "6.66x",
+        "92%",
+        "97%"
+      ]
+    },
+    "https://github.com/Avarok-Cybersecurity/vortex/blob/895208c845b71ce5ac0f11c45336b618858e92ef/README.md": {
+      "figures": [
+        "1.25-3.3x",
+        "1.3-5.2x",
+        "100%",
+        "205.2%",
+        "2x",
+        "3%",
+        "3.2%",
+        "97%"
+      ]
+    },
+    "https://github.com/Avarok-Cybersecurity/zstd-rs/blob/3d276a737b3e248d9e08c2c8abe08e27bd42e446/README.md": {
+      "figures": [
+        "1%",
+        "1-3%",
+        "1.5-2.3x",
+        "1.6-3x",
+        "1.6x",
+        "2%",
+        "2.8-7x",
+        "45-70%",
+        "60%"
+      ]
+    },
+    "https://github.com/tbraun96/heic-rs/blob/fac0a5b36e41ce4c4cb4ed239e026951482c22b3/README.md": {
+      "figures": [
+        "1.07x",
+        "1.0x",
+        "1.62x",
+        "1.90x",
+        "100%",
+        "11%",
+        "11.3x",
+        "14%",
+        "17.0x",
+        "2%",
+        "2.4x",
+        "21.1x",
+        "22.7x",
+        "23.3x",
+        "23.9x",
+        "24.2x",
+        "24.8x",
+        "24.9x",
+        "3.7x",
+        "30.2x",
+        "36.9x",
+        "38.5x",
+        "39.4x",
+        "4.28x",
+        "4.9x",
+        "41.4x",
+        "44.3x",
+        "5%",
+        "5.0x",
+        "5.2x",
+        "5.7x",
+        "51.0x",
+        "6.5x",
+        "7%",
+        "7.5x",
+        "7.8x",
+        "8%",
+        "9.3x",
+        "9.8x"
+      ]
+    }
+  }
+}

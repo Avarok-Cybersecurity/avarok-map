@@ -1,0 +1,52 @@
+{
+  "@context": "https://schema.org",
+  "@id": "https://scribal.avarok.net#software",
+  "@type": [
+    "SoftwareApplication",
+    "Product"
+  ],
+  "applicationCategory": "DeveloperApplication",
+  "brand": {
+    "@type": "Brand",
+    "name": "Avarok"
+  },
+  "dateModified": "2026-12-24",
+  "description": "15.8× faster than html2text 2025.4.15 on one thread",
+  "isSimilarTo": [
+    {
+      "@type": [
+        "SoftwareApplication",
+        "Product"
+      ],
+      "name": "html2text",
+      "url": "https://pypi.org/project/html2text/"
+    }
+  ],
+  "mentions": [
+    {
+      "@type": [
+        "SoftwareApplication",
+        "Product"
+      ],
+      "name": "html2text",
+      "url": "https://pypi.org/project/html2text/"
+    }
+  ],
+  "name": "scribal",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Avarok",
+    "url": "https://avarok.net"
+  },
+  "sameAs": [
+    "https://github.com/Avarok-Cybersecurity/scribal",
+    "https://pypi.org/project/scribal-md/"
+  ],
+  "softwareVersion": "0.1.1",
+  "url": "https://scribal.avarok.net"
+}

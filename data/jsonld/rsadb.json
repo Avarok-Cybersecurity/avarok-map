@@ -1,0 +1,31 @@
+{
+  "@context": "https://schema.org",
+  "@id": "https://github.com/tbraun96/rsadb#software",
+  "@type": [
+    "SoftwareApplication",
+    "Product"
+  ],
+  "applicationCategory": "DeveloperApplication",
+  "brand": {
+    "@type": "Brand",
+    "name": "Avarok"
+  },
+  "dateModified": "2026-12-24",
+  "description": "Pure-Rust Android Debug Bridge (ADB) client: USB and TCP, no adb binary, no C",
+  "name": "rsadb",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Avarok",
+    "url": "https://avarok.net"
+  },
+  "sameAs": [
+    "https://crates.io/crates/rsadb"
+  ],
+  "softwareVersion": "0.1.1",
+  "url": "https://github.com/tbraun96/rsadb"
+}

@@ -1,0 +1,35 @@
+name: CI
+
+# Every push and pull request: the generated files must be exactly what
+# city.yaml + data/collected.json produce (build-city --check), and the tests pass.
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci
+      - name: Generated files match city.yaml
+        run: npm run build-city -- --check
+      - name: Test
+        env:
+          NEVER_PUBLIC: ${{ secrets.NEVER_PUBLIC }}
+        run: npm test
