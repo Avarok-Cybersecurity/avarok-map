@@ -598,7 +598,10 @@
       "description": "figtrim: a drop-in replacement for the dtoa-short crate (Rust). Formats f32/f64 to short decimal text with byte-identical output. MIT OR Apache-2.0.",
       "headline": "2.13× faster than dtoa-short 0.4.0 on random f32 values, with identical output",
       "id": "figtrim",
-      "latest_release": null,
+      "latest_release": {
+        "date": "2026-12-24",
+        "tag": "v0.1.0"
+      },
       "name": "figtrim",
       "packages": [
         {
@@ -644,9 +647,52 @@
         }
       ],
       "repo": "https://github.com/Avarok-Cybersecurity/figtrim",
-      "site": null,
+      "site": "https://figtrim.avarok.net",
       "status": "active",
       "tagline": "short float formatting"
+    },
+    {
+      "category": "copyleft",
+      "description": "Fast ANSI-to-HTML for Python in Rust: a drop-in replacement for ansi2html 1.9.5 with byte-identical output. MIT OR Apache-2.0.",
+      "headline": "37.0× faster than ansi2html 1.9.5 on a 1 MB coloured log, one thread, with identical output",
+      "id": "hueline",
+      "latest_release": null,
+      "name": "hueline",
+      "packages": [],
+      "replaces": [
+        {
+          "benchmark": {
+            "headline": "37.0× faster on a 1 MB coloured log, one thread",
+            "source": "https://github.com/Avarok-Cybersecurity/hueline/blob/79a0674a41f7a0a16cd733d75866648783180ed4/README.md"
+          },
+          "license": "LGPL-3.0-or-later",
+          "name": "ansi2html",
+          "reasons_obsoleted": [
+            {
+              "kind": "license",
+              "source": "https://github.com/Avarok-Cybersecurity/hueline/blob/79a0674a41f7a0a16cd733d75866648783180ed4/README.md",
+              "text": "MIT OR Apache-2.0; ansi2html is LGPL-3.0-or-later"
+            },
+            {
+              "kind": "speed",
+              "source": "https://github.com/Avarok-Cybersecurity/hueline/blob/79a0674a41f7a0a16cd733d75866648783180ed4/README.md",
+              "text": "37.0× faster than ansi2html 1.9.5 on a 1 MB coloured log (240 vs 6.49 MB/s, one thread)"
+            },
+            {
+              "kind": "api-compat",
+              "source": "https://github.com/Avarok-Cybersecurity/hueline/blob/79a0674a41f7a0a16cd733d75866648783180ed4/docs/COMPAT.md",
+              "text": "A drop-in replacement: from hueline import Ansi2HTMLConverter, with ansi2html's own 41 tests passing unmodified"
+            }
+          ],
+          "reference_version": "1.9.5",
+          "registry": "pypi:ansi2html",
+          "url": "https://pypi.org/project/ansi2html/"
+        }
+      ],
+      "repo": "https://github.com/Avarok-Cybersecurity/hueline",
+      "site": null,
+      "status": "pending",
+      "tagline": "ANSI to HTML"
     },
     {
       "category": "ai",
@@ -877,7 +923,7 @@
       ],
       "replaces": [],
       "repo": "https://github.com/tbraun96/rsadb",
-      "site": null,
+      "site": "https://rsadb.avarok.net",
       "status": "active",
       "tagline": "Android Debug Bridge client"
     },

@@ -1,0 +1,47 @@
+{
+  "@context": "https://schema.org",
+  "@id": "https://github.com/Avarok-Cybersecurity/hueline#software",
+  "@type": [
+    "SoftwareApplication",
+    "Product"
+  ],
+  "applicationCategory": "DeveloperApplication",
+  "brand": {
+    "@type": "Brand",
+    "name": "Avarok"
+  },
+  "dateModified": "2026-12-24",
+  "description": "37.0× faster than ansi2html 1.9.5 on a 1 MB coloured log, one thread, with identical output",
+  "isSimilarTo": [
+    {
+      "@type": [
+        "SoftwareApplication",
+        "Product"
+      ],
+      "name": "ansi2html",
+      "url": "https://pypi.org/project/ansi2html/"
+    }
+  ],
+  "mentions": [
+    {
+      "@type": [
+        "SoftwareApplication",
+        "Product"
+      ],
+      "name": "ansi2html",
+      "url": "https://pypi.org/project/ansi2html/"
+    }
+  ],
+  "name": "hueline",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Avarok",
+    "url": "https://avarok.net"
+  },
+  "url": "https://github.com/Avarok-Cybersecurity/hueline"
+}

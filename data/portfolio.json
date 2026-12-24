@@ -16,12 +16,12 @@
         "url": "https://blog.thomaspbraun.com/"
       }
     ],
-    "source": "https://github.com/tbraun96/tbraun96/blob/6ee9fe0e8249f92f4e9e2b7d7ed6eb369935987a/content/career.json",
+    "source": "https://github.com/tbraun96/tbraun96/blob/57dde4563b4b13587d7375d8e5f3fae8190f8be1/content/career.json",
     "website": "https://thomaspbraun.com"
   },
   "categories": [
     {
-      "count": 11,
+      "count": 12,
       "id": "copyleft",
       "subtitle": "Permissively licensed (MIT OR Apache-2.0) rewrites that outrun the copyleft originals",
       "title": "Making things right: Copyleft is dead"
@@ -60,14 +60,15 @@
     "Avarok-Cybersecurity/atsgate": "fe89a9f5874d0fd0756816a4c6569adaa57a5fce",
     "Avarok-Cybersecurity/avocet": "cc76f8ff05e28a650c4df3de5c7f69a2923ba100",
     "Avarok-Cybersecurity/ccox": "75f9c887a3b733f840b7dc6248c6187913664617",
-    "Avarok-Cybersecurity/citadel-workspace": "73158d73b4c8c0899e43f6e456e19e3dc3796225",
-    "Avarok-Cybersecurity/contourist": "da7c42cd206c2856cda49d6194df7fa8de2ef430",
+    "Avarok-Cybersecurity/citadel-workspace": "0e34aadf9e8dbb93f9d502bd50d28f4ce9ce5418",
+    "Avarok-Cybersecurity/contourist": "256b00ac75a8d74f73f4fc2730b7b42a5d1a77e3",
     "Avarok-Cybersecurity/dgx-vllm": "ead7ae7d321f9adafe4add2b72fd69c3445b1466",
-    "Avarok-Cybersecurity/figtrim": "57a1fdaaa80b94b903cc8e6271fa90e1e432e004",
+    "Avarok-Cybersecurity/figtrim": "2a7fa04d742388afe79635bb2f6e5c32b8588214",
     "Avarok-Cybersecurity/geoharness": "85ccc0f1ab0dc9bb8737c09ab8b7056756bb1ee6",
     "Avarok-Cybersecurity/glance": "c207d575c81f008a9526610e5d876705ddfaa652",
     "Avarok-Cybersecurity/gpu-async-reactor": "4ea55b1c04b3ef526f539f9d524a925c4f5d83cd",
-    "Avarok-Cybersecurity/heapdex": "89eef1395c18422f2a8dcbeb10c6c6c2bb2f2034",
+    "Avarok-Cybersecurity/heapdex": "db1d7d867cd1bcc706dd3a100ea7e03b6dab29b8",
+    "Avarok-Cybersecurity/hueline": "c482288b36e281af98239bf0474819a501c95632",
     "Avarok-Cybersecurity/intersession-layer-messaging": "60b7f44ee1fe12e69cc9ecfd2971e92d46489fe5",
     "Avarok-Cybersecurity/kyber-pke": "76fc305b05f8970278592152bfb06e585eb1288f",
     "Avarok-Cybersecurity/lattice-db": "6631a825178ec7cfd396e54b20552ee5b32d91cc",
@@ -82,7 +83,7 @@
     "Avarok-Cybersecurity/vortex": "0fa53583be35c1c2a4ab715eb26fec547899db35",
     "Avarok-Cybersecurity/zstd-rs": "1fa98f4f59959f57597485fb05de9045c93301c9",
     "tbraun96/heic-rs": "693483de70ce3dd78f7d0e0d409cb761b9722a19",
-    "tbraun96/rsadb": "a95c152976e97ae3d9de1ae8ada944117bd7f508"
+    "tbraun96/rsadb": "667c77e2afbe74b73c6d22590238a75042881639"
   },
   "live_stats": "https://city.avarok.net",
   "projects": [
@@ -794,7 +795,7 @@
       "id": "heapdex",
       "last_commit": {
         "date": "2026-12-24",
-        "sha": "89eef1395c18422f2a8dcbeb10c6c6c2bb2f2034"
+        "sha": "db1d7d867cd1bcc706dd3a100ea7e03b6dab29b8"
       },
       "latest_release": {
         "date": "2026-12-23",
@@ -1283,7 +1284,7 @@
       "id": "contourist",
       "last_commit": {
         "date": "2026-12-24",
-        "sha": "da7c42cd206c2856cda49d6194df7fa8de2ef430"
+        "sha": "256b00ac75a8d74f73f4fc2730b7b42a5d1a77e3"
       },
       "latest_release": {
         "date": "2026-12-24",
@@ -1387,18 +1388,21 @@
       "category": "copyleft",
       "description": "figtrim: a drop-in replacement for the dtoa-short crate (Rust). Formats f32/f64 to short decimal text with byte-identical output. MIT OR Apache-2.0.",
       "evidence": {
-        "deployed": false,
+        "deployed": true,
         "published": true,
-        "released": false
+        "released": true
       },
       "headline": "2.13× faster than dtoa-short 0.4.0 on random f32 values, with identical output",
       "headline_source": "https://github.com/Avarok-Cybersecurity/figtrim/blob/57a1fdaaa80b94b903cc8e6271fa90e1e432e004/README.md",
       "id": "figtrim",
       "last_commit": {
         "date": "2026-12-24",
-        "sha": "57a1fdaaa80b94b903cc8e6271fa90e1e432e004"
+        "sha": "2a7fa04d742388afe79635bb2f6e5c32b8588214"
       },
-      "latest_release": null,
+      "latest_release": {
+        "date": "2026-12-24",
+        "tag": "v0.1.0"
+      },
       "logo": {
         "media_type": "image/svg+xml",
         "path": "assets/mark-ondark.svg",
@@ -1451,7 +1455,7 @@
         }
       ],
       "repo": "https://github.com/Avarok-Cybersecurity/figtrim",
-      "site": null,
+      "site": "https://figtrim.avarok.net",
       "site_design": {
         "density": "regular",
         "hero": "code",
@@ -1482,7 +1486,7 @@
       },
       "site_target": "https://figtrim.avarok.net",
       "status": "active",
-      "status_reason": "published; commit within 14 days",
+      "status_reason": "published, deployed, released; commit within 14 days",
       "status_source": "derived",
       "tagline": "short float formatting",
       "topics": [
@@ -1504,6 +1508,118 @@
         "rust",
         "serialization",
         "wasm"
+      ]
+    },
+    {
+      "accent": "#fdba74",
+      "category": "copyleft",
+      "description": "Fast ANSI-to-HTML for Python in Rust: a drop-in replacement for ansi2html 1.9.5 with byte-identical output. MIT OR Apache-2.0.",
+      "evidence": {
+        "deployed": false,
+        "published": false,
+        "released": false
+      },
+      "headline": "37.0× faster than ansi2html 1.9.5 on a 1 MB coloured log, one thread, with identical output",
+      "headline_source": "https://github.com/Avarok-Cybersecurity/hueline/blob/79a0674a41f7a0a16cd733d75866648783180ed4/README.md",
+      "id": "hueline",
+      "last_commit": {
+        "date": "2026-12-24",
+        "sha": "c482288b36e281af98239bf0474819a501c95632"
+      },
+      "latest_release": null,
+      "logo": {
+        "media_type": "image/svg+xml",
+        "path": "assets/mark-ondark.svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" role=\"img\" aria-label=\"hueline\">\n  <title>hueline</title>\n  <rect x=\"6\" y=\"12\" width=\"30\" height=\"9\" rx=\"4.5\" fill=\"#fdba74\"/>\n  <rect x=\"40\" y=\"12\" width=\"18\" height=\"9\" rx=\"4.5\" fill=\"#d8b4fe\"/>\n  <rect x=\"6\" y=\"28\" width=\"14\" height=\"9\" rx=\"4.5\" fill=\"#d8b4fe\"/>\n  <rect x=\"24\" y=\"28\" width=\"34\" height=\"9\" rx=\"4.5\" fill=\"#fdba74\"/>\n  <rect x=\"6\" y=\"44\" width=\"24\" height=\"9\" rx=\"4.5\" fill=\"#fdba74\"/>\n  <rect x=\"34\" y=\"42\" width=\"10\" height=\"13\" rx=\"1.5\" fill=\"#d8b4fe\"/>\n</svg>"
+      },
+      "name": "hueline",
+      "order": 12,
+      "packages": [],
+      "replaces": [
+        {
+          "benchmark": {
+            "headline": "37.0× faster on a 1 MB coloured log, one thread",
+            "source": "https://github.com/Avarok-Cybersecurity/hueline/blob/79a0674a41f7a0a16cd733d75866648783180ed4/README.md"
+          },
+          "license": "LGPL-3.0-or-later",
+          "name": "ansi2html",
+          "reasons_obsoleted": [
+            {
+              "kind": "license",
+              "source": "https://github.com/Avarok-Cybersecurity/hueline/blob/79a0674a41f7a0a16cd733d75866648783180ed4/README.md",
+              "text": "MIT OR Apache-2.0; ansi2html is LGPL-3.0-or-later"
+            },
+            {
+              "kind": "speed",
+              "source": "https://github.com/Avarok-Cybersecurity/hueline/blob/79a0674a41f7a0a16cd733d75866648783180ed4/README.md",
+              "text": "37.0× faster than ansi2html 1.9.5 on a 1 MB coloured log (240 vs 6.49 MB/s, one thread)"
+            },
+            {
+              "kind": "api-compat",
+              "source": "https://github.com/Avarok-Cybersecurity/hueline/blob/79a0674a41f7a0a16cd733d75866648783180ed4/docs/COMPAT.md",
+              "text": "A drop-in replacement: from hueline import Ansi2HTMLConverter, with ansi2html's own 41 tests passing unmodified"
+            }
+          ],
+          "reference_version": "1.9.5",
+          "registry": "pypi:ansi2html",
+          "url": "https://pypi.org/project/ansi2html/"
+        }
+      ],
+      "repo": "https://github.com/Avarok-Cybersecurity/hueline",
+      "site": null,
+      "site_design": {
+        "density": "regular",
+        "hero": "code",
+        "mode": "dark",
+        "motion": "subtle",
+        "palette": {
+          "accent": {
+            "dark": "#fdba74",
+            "light": "#c2410c"
+          },
+          "brand": {
+            "dark": "#d8b4fe",
+            "light": "#7e22ce"
+          },
+          "neutral": "warm"
+        },
+        "seed": 1410449211,
+        "shape": {
+          "border": "hairline",
+          "radius": "soft"
+        },
+        "template": "blueprint",
+        "texture": {
+          "field": "grid",
+          "grain": "fine"
+        },
+        "type": "bricolage"
+      },
+      "site_target": "https://hueline.avarok.net",
+      "status": "pending",
+      "status_reason": "not yet published, released or deployed",
+      "status_source": "derived",
+      "tagline": "ANSI to HTML",
+      "topics": [
+        "ansi",
+        "ansi-colors",
+        "ansi-escape-codes",
+        "ansi-to-html",
+        "ansi2html",
+        "apache-2-0",
+        "drop-in-replacement",
+        "high-performance",
+        "html",
+        "html-converter",
+        "logging",
+        "maturin",
+        "mit-license",
+        "pyo3",
+        "python",
+        "rust",
+        "sgr",
+        "terminal",
+        "terminal-output"
       ]
     },
     {
@@ -1644,7 +1760,7 @@
       "id": "citadel-workspace",
       "last_commit": {
         "date": "2026-12-24",
-        "sha": "73158d73b4c8c0899e43f6e456e19e3dc3796225"
+        "sha": "0e34aadf9e8dbb93f9d502bd50d28f4ce9ce5418"
       },
       "latest_release": {
         "date": "2026-12-24",
@@ -2026,7 +2142,7 @@
       "category": "performance",
       "description": "Pure-Rust Android Debug Bridge (ADB) client library and CLI: USB and TCP, no adb binary, no adb server, no libusb, no C. Async (tokio), MIT OR Apache-2.0.",
       "evidence": {
-        "deployed": false,
+        "deployed": true,
         "published": true,
         "released": true
       },
@@ -2035,7 +2151,7 @@
       "id": "rsadb",
       "last_commit": {
         "date": "2026-12-24",
-        "sha": "a95c152976e97ae3d9de1ae8ada944117bd7f508"
+        "sha": "667c77e2afbe74b73c6d22590238a75042881639"
       },
       "latest_release": {
         "date": "2026-09-12",
@@ -2059,7 +2175,7 @@
       ],
       "replaces": [],
       "repo": "https://github.com/tbraun96/rsadb",
-      "site": null,
+      "site": "https://rsadb.avarok.net",
       "site_design": {
         "density": "regular",
         "hero": "code",
@@ -2090,7 +2206,7 @@
       },
       "site_target": "https://rsadb.avarok.net",
       "status": "active",
-      "status_reason": "published, released; commit within 14 days",
+      "status_reason": "published, deployed, released; commit within 14 days",
       "status_source": "derived",
       "tagline": "Android Debug Bridge client",
       "topics": [
@@ -2388,7 +2504,7 @@
   "totals": {
     "active": 16,
     "launched": 8,
-    "pending": 4,
-    "projects": 28
+    "pending": 5,
+    "projects": 29
   }
 }
