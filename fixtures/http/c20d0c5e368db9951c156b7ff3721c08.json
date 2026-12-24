@@ -1,0 +1,7 @@
+{
+ "url": "https://api.github.com/repos/Avarok-Cybersecurity/zstd-rs/contents/pyproject.toml?ref=6b023712c285fd3c4f14731e08c1940dd45aec49",
+ "accept": "application/vnd.github.raw+json",
+ "status": 404,
+ "contentType": "application/json; charset=utf-8",
+ "bodyBase64": "eyJtZXNzYWdlIjoiTm90IEZvdW5kIiwiZG9jdW1lbnRhdGlvbl91cmwiOiJodHRwczovL2RvY3MuZ2l0aHViLmNvbS9yZXN0L3JlcG9zL2NvbnRlbnRzI2dldC1yZXBvc2l0b3J5LWNvbnRlbnQiLCJzdGF0dXMiOiI0MDQifQ=="
+}
