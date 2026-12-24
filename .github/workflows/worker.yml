@@ -152,6 +152,12 @@ jobs:
             [ "$i" = 120 ] && { echo "no data on city.avarok.net/api/city after 20 minutes" >&2; exit 1; }
             sleep 10
           done
+          # Warm the edge cache first, so the runs measure the page and not a cold start.
+          for path in / /theme.css /parts.css /app.js /view.js /adapt.js /charts.js /buildings.js /roads.js /api/city /fonts/bricolage-grotesque-latin-wght.woff2; do
+            curl -fsS -o /dev/null "https://city.avarok.net$path"
+          done
+          curl -fsS https://city.avarok.net/ | grep -q 'rel="author"'
+          curl -fsSI https://city.avarok.net/ | grep -qi '^cache-control:.*no-transform'
           for i in 1 2 3; do
             for form in mobile desktop; do
               preset=(); [ "$form" = desktop ] && preset=(--preset=desktop)
