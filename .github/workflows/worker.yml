@@ -79,11 +79,16 @@ jobs:
       - name: Lighthouse, three runs each on mobile and desktop
         run: |
           set -euo pipefail
+          # A run that fails to record the page (a Lighthouse runtime error such as
+          # NO_NAVSTART, not a score) is taken once more; every score still faces the gate.
           for i in 1 2 3; do
             for form in mobile desktop; do
               preset=(); [ "$form" = desktop ] && preset=(--preset=desktop)
-              npx --yes "lighthouse@${LIGHTHOUSE_VERSION}" http://127.0.0.1:8787/ "${preset[@]}" --quiet \
-                --chrome-flags="--headless=new --no-sandbox" --output=json --output-path="$RUNNER_TEMP/lh-$form-$i.json"
+              for attempt in 1 2; do
+                npx --yes "lighthouse@${LIGHTHOUSE_VERSION}" http://127.0.0.1:8787/ "${preset[@]}" --quiet \
+                  --chrome-flags="--headless=new --no-sandbox" --output=json --output-path="$RUNNER_TEMP/lh-$form-$i.json" && break
+                [ "$attempt" = 2 ] && exit 1
+              done
             done
           done
           node scripts/lighthouse-gate.mjs "$LIGHTHOUSE_MIN" "$RUNNER_TEMP"/lh-*.json
@@ -152,11 +157,22 @@ jobs:
             [ "$i" = 120 ] && { echo "no data on city.avarok.net/api/city after 20 minutes" >&2; exit 1; }
             sleep 10
           done
+          # Warm the edge cache first, so the runs measure the page and not a cold start.
+          for path in / /theme.css /parts.css /app.js /view.js /adapt.js /charts.js /buildings.js /roads.js /api/city /fonts/bricolage-grotesque-latin-wght.woff2; do
+            curl -fsS -o /dev/null "https://city.avarok.net$path"
+          done
+          curl -fsS https://city.avarok.net/ | grep -q 'rel="author"'
+          curl -fsSI https://city.avarok.net/ | grep -qi '^cache-control:.*no-transform'
+          # A run that fails to record the page (a Lighthouse runtime error such as
+          # NO_NAVSTART, not a score) is taken once more; every score still faces the gate.
           for i in 1 2 3; do
             for form in mobile desktop; do
               preset=(); [ "$form" = desktop ] && preset=(--preset=desktop)
-              npx --yes "lighthouse@${LIGHTHOUSE_VERSION}" https://city.avarok.net/ "${preset[@]}" --quiet \
-                --chrome-flags="--headless=new --no-sandbox" --output=json --output-path="$RUNNER_TEMP/live-$form-$i.json"
+              for attempt in 1 2; do
+                npx --yes "lighthouse@${LIGHTHOUSE_VERSION}" https://city.avarok.net/ "${preset[@]}" --quiet \
+                  --chrome-flags="--headless=new --no-sandbox" --output=json --output-path="$RUNNER_TEMP/live-$form-$i.json" && break
+                [ "$attempt" = 2 ] && exit 1
+              done
             done
           done
           node scripts/lighthouse-gate.mjs "$LIGHTHOUSE_MIN" "$RUNNER_TEMP"/live-*.json

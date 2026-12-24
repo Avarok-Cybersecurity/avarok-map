@@ -4,6 +4,14 @@
   Referrer-Policy: strict-origin-when-cross-origin
   Cross-Origin-Opener-Policy: same-origin
   Permissions-Policy: camera=(), microphone=(), geolocation=()
-  Cache-Control: public, max-age=300, stale-while-revalidate=3600
+# no-transform: the page is served exactly as built, with nothing injected into it.
+/
+  Cache-Control: public, max-age=300, no-transform
+/index.html
+  Cache-Control: public, max-age=300, no-transform
+/*.js
+  Cache-Control: public, max-age=300
+/*.css
+  Cache-Control: public, max-age=300
 /fonts/*
   Cache-Control: public, max-age=2592000
