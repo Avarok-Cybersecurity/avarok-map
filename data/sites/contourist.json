@@ -166,7 +166,14 @@
       "tagline": "resume scorer"
     }
   ],
-  "packages": [],
+  "packages": [
+    {
+      "name": "@avarok/contourist",
+      "registry": "npm",
+      "url": "https://www.npmjs.com/package/@avarok/contourist",
+      "version": "0.1.1"
+    }
+  ],
   "replaces": [
     {
       "benchmark": null,
@@ -189,5 +196,32 @@
       "url": "https://www.npmjs.com/package/potrace"
     }
   ],
-  "site_design": null
+  "site_design": {
+    "density": "regular",
+    "hero": "logo",
+    "mode": "light",
+    "motion": "subtle",
+    "palette": {
+      "accent": {
+        "dark": "#fb923c",
+        "light": "#b43c0a"
+      },
+      "brand": {
+        "dark": "#5eead4",
+        "light": "#0f766e"
+      },
+      "neutral": "warm"
+    },
+    "seed": 3934348799,
+    "shape": {
+      "border": "hairline",
+      "radius": "soft"
+    },
+    "template": "blueprint",
+    "texture": {
+      "field": "contour",
+      "grain": "fine"
+    },
+    "type": "sora"
+  }
 }

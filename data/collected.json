@@ -97,7 +97,7 @@
       },
       "packages": [],
       "repo": "https://github.com/Avarok-Cybersecurity/avocet",
-      "site": null,
+      "site": "https://avocet.avarok.net",
       "topics": []
     },
     "ccox": {
@@ -191,20 +191,31 @@
       "description": "Bitmap to SVG tracing for Node.js: a drop-in replacement for potrace 2.1 with byte-identical SVG, 2.2x faster, a Rust core in WebAssembly. MIT OR Apache-2.0.",
       "evidence": {
         "deployed": true,
-        "published": false,
-        "released": false
+        "published": true,
+        "released": true
       },
       "last_commit": {
         "date": "2026-12-24",
-        "sha": "bc2f8d3497df02b734c70ab160b55a5a875a6bb4"
+        "sha": "f5b0d3d13a8f61f7939a1c65bed68ad7eeb82030"
       },
-      "latest_release": null,
+      "latest_release": {
+        "date": "2026-12-24",
+        "tag": "v0.1.1"
+      },
       "logo": {
         "media_type": "image/svg+xml",
         "path": "assets/mark-ondark.svg",
         "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" role=\"img\" aria-label=\"contourist\">\n  <title>contourist</title>\n  <rect x=\"8\" y=\"44\" width=\"8\" height=\"8\" rx=\"1.5\" fill=\"#9B87F5\" opacity=\"0.85\"/>\n  <rect x=\"18\" y=\"44\" width=\"8\" height=\"8\" rx=\"1.5\" fill=\"#9B87F5\" opacity=\"0.85\"/>\n  <rect x=\"18\" y=\"34\" width=\"8\" height=\"8\" rx=\"1.5\" fill=\"#9B87F5\" opacity=\"0.85\"/>\n  <rect x=\"28\" y=\"34\" width=\"8\" height=\"8\" rx=\"1.5\" fill=\"#9B87F5\" opacity=\"0.85\"/>\n  <rect x=\"28\" y=\"24\" width=\"8\" height=\"8\" rx=\"1.5\" fill=\"#9B87F5\" opacity=\"0.85\"/>\n  <rect x=\"38\" y=\"24\" width=\"8\" height=\"8\" rx=\"1.5\" fill=\"#9B87F5\" opacity=\"0.85\"/>\n  <rect x=\"38\" y=\"14\" width=\"8\" height=\"8\" rx=\"1.5\" fill=\"#9B87F5\" opacity=\"0.85\"/>\n  <path d=\"M8 56 C 26 56, 34 8, 56 8\" fill=\"none\" stroke=\"#fb923c\" stroke-width=\"6\" stroke-linecap=\"round\"/>\n</svg>"
       },
-      "packages": [],
+      "packages": [
+        {
+          "date": "2026-12-24",
+          "name": "@avarok/contourist",
+          "registry": "npm",
+          "url": "https://www.npmjs.com/package/@avarok/contourist",
+          "version": "0.1.1"
+        }
+      ],
       "repo": "https://github.com/Avarok-Cybersecurity/contourist",
       "site": "https://contourist.avarok.net",
       "topics": [
@@ -264,7 +275,7 @@
       },
       "last_commit": {
         "date": "2026-12-24",
-        "sha": "66125996e1c163f295a107e35252fdcd47a2513c"
+        "sha": "85ccc0f1ab0dc9bb8737c09ab8b7056756bb1ee6"
       },
       "latest_release": null,
       "logo": null,
@@ -283,7 +294,7 @@
       },
       "last_commit": {
         "date": "2026-12-24",
-        "sha": "7bd468b8733f083fa6ac10bff3d1aada51a6a1b9"
+        "sha": "272834f44904f9f860d0058792a9a267f2ef5918"
       },
       "latest_release": {
         "date": "2026-12-22",
@@ -376,7 +387,7 @@
       },
       "last_commit": {
         "date": "2026-12-24",
-        "sha": "9b54df6502275db98aa59bac042fbbff88088ff4"
+        "sha": "d82e6cb7d4ba323029bcf6c2cd1ec4d63c2022a3"
       },
       "latest_release": {
         "date": "2026-12-23",
@@ -429,7 +440,7 @@
       },
       "last_commit": {
         "date": "2026-12-24",
-        "sha": "9db5cfba0976009b3afb905192c48bbebbcc3b08"
+        "sha": "240a3f3fad59cbbdc71aa5cffe3eb3535a32426b"
       },
       "latest_release": {
         "date": "2026-12-22",
@@ -543,7 +554,7 @@
       },
       "last_commit": {
         "date": "2026-12-24",
-        "sha": "074aca7a47b3870228a6f92a4222ac6e732261a2"
+        "sha": "1f32a1891eb44c888c5cd3e4108d4e5c2f6b1d28"
       },
       "latest_release": {
         "date": "2026-12-24",
@@ -632,7 +643,7 @@
       },
       "last_commit": {
         "date": "2026-12-24",
-        "sha": "8f6c0fd371a892109b59f089bbcc432fd2b3aea2"
+        "sha": "29d8fad25927775c7e174f90afce42d9426f6b5f"
       },
       "latest_release": {
         "date": "2026-12-02",
@@ -734,7 +745,7 @@
       },
       "last_commit": {
         "date": "2026-12-24",
-        "sha": "f511a0480efb4a400328c03530a8be2758a32eec"
+        "sha": "2050d50fe80fff7afc48130aa68d1679c29c2e02"
       },
       "latest_release": {
         "date": "2026-09-12",
@@ -755,7 +766,7 @@
         }
       ],
       "repo": "https://github.com/tbraun96/rsadb",
-      "site": null,
+      "site": "https://rsadb.avarok.net",
       "topics": [
         "adb",
         "adb-client",
@@ -787,7 +798,7 @@
       },
       "last_commit": {
         "date": "2026-12-24",
-        "sha": "4599bd8dcccb51509966b28a883c6da2a3659d94"
+        "sha": "6957c6af051fb97ffea2881645d9026595a1f94f"
       },
       "latest_release": {
         "date": "2026-12-24",
@@ -839,7 +850,7 @@
       },
       "last_commit": {
         "date": "2026-12-24",
-        "sha": "a293fc825005b8705b36c203f41635cf56c4b66d"
+        "sha": "a3aa7509d68659f4c2bf9f23b035c62b521e9aac"
       },
       "latest_release": {
         "date": "2026-12-24",
@@ -894,7 +905,7 @@
       },
       "last_commit": {
         "date": "2026-12-24",
-        "sha": "9ab53fe80348679cada5f2e16f068b3f1877dabb"
+        "sha": "073c29725d1ef98f0f00e521faed5d35df97a6c8"
       },
       "latest_release": {
         "date": "2026-12-24",
@@ -947,7 +958,7 @@
       },
       "last_commit": {
         "date": "2026-12-24",
-        "sha": "aea719450ab0205337017bc6b5478615a75f0d4b"
+        "sha": "62d34954fba52d43c55867d2b176f4302d0353c4"
       },
       "latest_release": {
         "date": "2026-11-29",
@@ -1001,7 +1012,7 @@
       },
       "last_commit": {
         "date": "2026-12-24",
-        "sha": "88709e73237660b588b43a2351ab47377f1a8daf"
+        "sha": "9c9a058ac598adab40584980725b0b062e93de28"
       },
       "latest_release": {
         "date": "2026-09-28",

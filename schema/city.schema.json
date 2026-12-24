@@ -19,6 +19,7 @@
         "title",
         "subtitle",
         "publisher",
+        "live_stats",
         "author",
         "active_window_days"
       ],
@@ -78,6 +79,10 @@
               }
             }
           }
+        },
+        "live_stats": {
+          "$ref": "#/$defs/https",
+          "description": "The live statistics site for the whole city"
         }
       }
     },

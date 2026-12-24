@@ -1,5 +1,6 @@
 {
   "as_of": "2026-12-24",
+  "live_stats": "https://city.avarok.net",
   "projects": [
     {
       "category": "copyleft",
@@ -552,9 +553,19 @@
       "description": "Bitmap to SVG tracing for Node.js: a drop-in replacement for potrace 2.1 with byte-identical SVG, 2.2x faster, a Rust core in WebAssembly. MIT OR Apache-2.0.",
       "headline": "Bitmap to SVG tracing for JavaScript, compatible with potrace 2.1 (work in progress).",
       "id": "contourist",
-      "latest_release": null,
+      "latest_release": {
+        "date": "2026-12-24",
+        "tag": "v0.1.1"
+      },
       "name": "contourist",
-      "packages": [],
+      "packages": [
+        {
+          "name": "@avarok/contourist",
+          "registry": "npm",
+          "url": "https://www.npmjs.com/package/@avarok/contourist",
+          "version": "0.1.1"
+        }
+      ],
       "replaces": [
         {
           "benchmark": null,

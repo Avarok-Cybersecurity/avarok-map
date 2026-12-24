@@ -209,5 +209,37 @@
       "url": "https://www.npmjs.com/package/axe-core"
     }
   ],
-  "site_design": null
+  "site_design": {
+    "density": "airy",
+    "glass": {
+      "blur": "high",
+      "pattern": "frosted",
+      "tint": "milk"
+    },
+    "hero": "chart",
+    "mode": "light",
+    "motion": "none",
+    "palette": {
+      "accent": {
+        "dark": "#fbbf24",
+        "light": "#92400e"
+      },
+      "brand": {
+        "dark": "#5eead4",
+        "light": "#0f766e"
+      },
+      "neutral": "warm"
+    },
+    "seed": 3449447761,
+    "shape": {
+      "border": "hairline",
+      "radius": "soft"
+    },
+    "template": "reeded",
+    "texture": {
+      "field": "rays",
+      "grain": "fine"
+    },
+    "type": "fraunces"
+  }
 }

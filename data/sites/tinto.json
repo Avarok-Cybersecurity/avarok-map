@@ -204,5 +204,37 @@
       "url": "https://crates.io/crates/colored"
     }
   ],
-  "site_design": null
+  "site_design": {
+    "density": "airy",
+    "glass": {
+      "blur": "mid",
+      "pattern": "frosted",
+      "tint": "milk"
+    },
+    "hero": "code",
+    "mode": "auto",
+    "motion": "lively",
+    "palette": {
+      "accent": {
+        "dark": "#7aa2ff",
+        "light": "#1d4ed8"
+      },
+      "brand": {
+        "dark": "#f472b6",
+        "light": "#be185d"
+      },
+      "neutral": "cool"
+    },
+    "seed": 198041433,
+    "shape": {
+      "border": "hairline",
+      "radius": "soft"
+    },
+    "template": "aurora",
+    "texture": {
+      "field": "mesh",
+      "grain": "fine"
+    },
+    "type": "sora"
+  }
 }

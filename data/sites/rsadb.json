@@ -8,7 +8,7 @@
     "id": "rsadb",
     "name": "rsadb",
     "repo": "https://github.com/tbraun96/rsadb",
-    "site": null
+    "site": "https://rsadb.avarok.net"
   },
   "network": [
     {
@@ -175,5 +175,32 @@
     }
   ],
   "replaces": [],
-  "site_design": null
+  "site_design": {
+    "density": "regular",
+    "hero": "code",
+    "mode": "auto",
+    "motion": "none",
+    "palette": {
+      "accent": {
+        "dark": "#f47cc7",
+        "light": "#a8186f"
+      },
+      "brand": {
+        "dark": "#9b87f5",
+        "light": "#6e59a5"
+      },
+      "neutral": "warm"
+    },
+    "seed": 2672634927,
+    "shape": {
+      "border": "hairline",
+      "radius": "sharp"
+    },
+    "template": "blueprint",
+    "texture": {
+      "field": "grid",
+      "grain": "none"
+    },
+    "type": "martian"
+  }
 }

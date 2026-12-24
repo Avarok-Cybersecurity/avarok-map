@@ -1,7 +1,0 @@
-{
- "url": "https://api.github.com/repos/tbraun96/rsadb/contents/assets/palette.json?ref=f511a0480efb4a400328c03530a8be2758a32eec",
- "accept": "application/vnd.github.raw+json",
- "status": 200,
- "contentType": "application/vnd.github.raw+json; charset=utf-8",
- "bodyBase64": "ewogICJuYW1lIjogInJzYWRiIiwKICAiYWNjZW50IjogeyAibGlnaHQiOiAiI2E4MTg2ZiIsICJkYXJrIjogIiNmNDdjYzciIH0sCiAgIm1hcmsiOiB7CiAgICAibGlnaHQiOiB7ICJwaG9uZSI6ICIjNkU1OUE1IiwgImZyYW1lcyI6ICIjYTgxODZmIiB9LAogICAgImRhcmsiOiB7ICJwaG9uZSI6ICIjOUI4N0Y1IiwgImZyYW1lcyI6ICIjZjQ3Y2M3IiB9CiAgfQp9Cg=="
-}

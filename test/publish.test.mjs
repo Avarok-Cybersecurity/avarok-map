@@ -44,7 +44,7 @@ test('the replaces text lists every name with its version and each licence once'
 
 test('llms.txt lists every project under its category with its replacement', () => {
   const portfolio = {
-    title: 'T', subtitle: 'S', publisher, as_of: '2026-12-24',
+    title: 'T', subtitle: 'S', publisher, as_of: '2026-12-24', live_stats: 'https://stats.example',
     categories: [{ id: 'c', title: 'Cat', subtitle: 'sub' }],
     projects: [project(), project({ id: 'q', name: 'Q', site: null, repo: null, replaces: [], status: 'pending', headline: 'Soon' })],
   };

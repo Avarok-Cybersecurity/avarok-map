@@ -226,5 +226,32 @@
       "url": "https://pypi.org/project/pymupdf4llm/"
     }
   ],
-  "site_design": null
+  "site_design": {
+    "density": "regular",
+    "hero": "chart",
+    "mode": "auto",
+    "motion": "none",
+    "palette": {
+      "accent": {
+        "dark": "#a3e635",
+        "light": "#3f6212"
+      },
+      "brand": {
+        "dark": "#34d399",
+        "light": "#047857"
+      },
+      "neutral": "warm"
+    },
+    "seed": 4276620304,
+    "shape": {
+      "border": "hairline",
+      "radius": "sharp"
+    },
+    "template": "gazette",
+    "texture": {
+      "field": "none",
+      "grain": "fine"
+    },
+    "type": "fraunces"
+  }
 }

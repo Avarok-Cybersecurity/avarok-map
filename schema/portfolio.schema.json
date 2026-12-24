@@ -8,6 +8,7 @@
   "required": [
     "schema_version",
     "title",
+    "live_stats",
     "subtitle",
     "publisher",
     "author",
@@ -164,6 +165,10 @@
           }
         }
       }
+    },
+    "live_stats": {
+      "type": "string",
+      "description": "The live statistics site for the whole city"
     }
   },
   "$defs": {
@@ -199,6 +204,7 @@
         "repo",
         "site",
         "site_design",
+        "site_target",
         "status",
         "status_reason",
         "status_source",
@@ -431,6 +437,13 @@
             "null"
           ],
           "description": "As in city.yaml (schema/city.schema.json#/$defs/site_design)"
+        },
+        "site_target": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "The configured site, deployed or not; site is set only once it answers"
         }
       }
     }

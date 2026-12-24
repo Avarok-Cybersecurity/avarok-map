@@ -1,7 +1,0 @@
-{
- "url": "https://api.github.com/repos/tbraun96/heic-rs/contents/pyproject.toml?ref=9db5cfba0976009b3afb905192c48bbebbcc3b08",
- "accept": "application/vnd.github.raw+json",
- "status": 404,
- "contentType": "application/json; charset=utf-8",
- "bodyBase64": "eyJtZXNzYWdlIjoiTm90IEZvdW5kIiwiZG9jdW1lbnRhdGlvbl91cmwiOiJodHRwczovL2RvY3MuZ2l0aHViLmNvbS9yZXN0L3JlcG9zL2NvbnRlbnRzI2dldC1yZXBvc2l0b3J5LWNvbnRlbnQiLCJzdGF0dXMiOiI0MDQifQ=="
-}
