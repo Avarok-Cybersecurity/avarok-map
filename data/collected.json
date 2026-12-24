@@ -18,7 +18,7 @@
     "source": "https://github.com/tbraun96/tbraun96/blob/8652661a3de8d7ab7dece58a5cf9aa4310564694/content/career.json",
     "website": "https://thomaspbraun.com"
   },
-  "live_stats_up": false,
+  "live_stats_up": true,
   "projects": {
     "atlas": {
       "accent": null,
@@ -88,7 +88,7 @@
       },
       "last_commit": {
         "date": "2026-12-24",
-        "sha": "bc862bc1cedbeed37435aaf2729a6515498fb7fd"
+        "sha": "cc76f8ff05e28a650c4df3de5c7f69a2923ba100"
       },
       "latest_release": null,
       "logo": {
@@ -171,7 +171,7 @@
       },
       "last_commit": {
         "date": "2026-12-24",
-        "sha": "1821ed2182e28fb995f9ed7edc738702c85ea7c2"
+        "sha": "73158d73b4c8c0899e43f6e456e19e3dc3796225"
       },
       "latest_release": {
         "date": "2026-12-24",
@@ -197,7 +197,7 @@
       },
       "last_commit": {
         "date": "2026-12-24",
-        "sha": "f5b0d3d13a8f61f7939a1c65bed68ad7eeb82030"
+        "sha": "0dae99ff7609016677206584279a00b5292f50be"
       },
       "latest_release": {
         "date": "2026-12-24",
@@ -295,7 +295,7 @@
       },
       "last_commit": {
         "date": "2026-12-24",
-        "sha": "272834f44904f9f860d0058792a9a267f2ef5918"
+        "sha": "c207d575c81f008a9526610e5d876705ddfaa652"
       },
       "latest_release": {
         "date": "2026-12-22",
@@ -388,7 +388,7 @@
       },
       "last_commit": {
         "date": "2026-12-24",
-        "sha": "9e183d4392fc99f57762c6c05d2ed7b688853238"
+        "sha": "a7da0fbb9eaafcbfbf124adf5308a2be824f801e"
       },
       "latest_release": {
         "date": "2026-12-23",
@@ -441,7 +441,7 @@
       },
       "last_commit": {
         "date": "2026-12-24",
-        "sha": "1260d09908d1071392eeb241d1409f890d03b0f7"
+        "sha": "10544c2574c5dadb7054413116a36c406845c08d"
       },
       "latest_release": {
         "date": "2026-12-22",
@@ -555,7 +555,7 @@
       },
       "last_commit": {
         "date": "2026-12-24",
-        "sha": "4e580cdc16cd9e650410d3a78478eb09b2be3f6f"
+        "sha": "25963dbe3d5d78fb3418f5f688d1e2adcd7c62a7"
       },
       "latest_release": {
         "date": "2026-12-24",
@@ -644,7 +644,7 @@
       },
       "last_commit": {
         "date": "2026-12-24",
-        "sha": "c132fc63ab15a3697fed10385f595ff50c4269b2"
+        "sha": "c9243aeac726e825af0d02c7572678d9bea065ac"
       },
       "latest_release": {
         "date": "2026-12-02",
@@ -799,7 +799,7 @@
       },
       "last_commit": {
         "date": "2026-12-24",
-        "sha": "7a2f2f494627acb46b327f2b1367417fffcee286"
+        "sha": "b9f62e4d9ad8610413d7c579e7f7f7a9152451f0"
       },
       "latest_release": {
         "date": "2026-12-24",
@@ -851,7 +851,7 @@
       },
       "last_commit": {
         "date": "2026-12-24",
-        "sha": "a3aa7509d68659f4c2bf9f23b035c62b521e9aac"
+        "sha": "3d8a24cdd5373012e6b4f7330801e302bb26ca06"
       },
       "latest_release": {
         "date": "2026-12-24",
@@ -906,7 +906,7 @@
       },
       "last_commit": {
         "date": "2026-12-24",
-        "sha": "2feea126b313c4c61c9c85a759476bbb0d13304d"
+        "sha": "4c9e15080addf78e86ac13159f81bd1bf3bb5583"
       },
       "latest_release": {
         "date": "2026-12-24",
@@ -959,7 +959,7 @@
       },
       "last_commit": {
         "date": "2026-12-24",
-        "sha": "7e3e83e5605e2cdad4b056227d0c892c2c6d93ad"
+        "sha": "0fa53583be35c1c2a4ab715eb26fec547899db35"
       },
       "latest_release": {
         "date": "2026-11-29",
@@ -1013,7 +1013,7 @@
       },
       "last_commit": {
         "date": "2026-12-24",
-        "sha": "6b023712c285fd3c4f14731e08c1940dd45aec49"
+        "sha": "1fa98f4f59959f57597485fb05de9045c93301c9"
       },
       "latest_release": {
         "date": "2026-09-28",
