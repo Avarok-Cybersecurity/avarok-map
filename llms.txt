@@ -2,7 +2,7 @@
 
 > Open-source software from Avarok, by category. Published by Avarok (https://avarok.net).
 
-Data as of 2026-12-24. Machine-readable: data/projects.json in https://github.com/Avarok-Cybersecurity/avarok-map. Live download and usage statistics: https://city.avarok.net.
+Data as of 2026-12-24. Machine-readable: data/projects.json in https://github.com/Avarok-Cybersecurity/avarok-map.
 
 ## Making things right: Copyleft is dead
 

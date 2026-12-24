@@ -16,7 +16,7 @@
         "url": "https://blog.thomaspbraun.com/"
       }
     ],
-    "source": "https://github.com/tbraun96/tbraun96/blob/c4467adb7f2acf2335977c9da57f2b69e7cbf82e/content/career.json",
+    "source": "https://github.com/tbraun96/tbraun96/blob/33f34af6c4fa08b3ff94bfa45fb3554fe5328f31/content/career.json",
     "website": "https://thomaspbraun.com"
   },
   "categories": [
@@ -83,7 +83,7 @@
     "tbraun96/heic-rs": "240a3f3fad59cbbdc71aa5cffe3eb3535a32426b",
     "tbraun96/rsadb": "2050d50fe80fff7afc48130aa68d1679c29c2e02"
   },
-  "live_stats": "https://city.avarok.net",
+  "live_stats": null,
   "projects": [
     {
       "accent": "#a3e635",

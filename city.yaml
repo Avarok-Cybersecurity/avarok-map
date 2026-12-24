@@ -20,7 +20,7 @@ city:
   # The person the more-software footers invite readers to follow. Their profile
   # links are read from this career file at collection time, not copied here.
   # The live statistics site for the whole city, linked from avarok.net and
-  # thomaspbraun.com.
+  # thomaspbraun.com. Published only once it answers, like a project site.
   live_stats: https://city.avarok.net
   author:
     name: Thomas Braun
