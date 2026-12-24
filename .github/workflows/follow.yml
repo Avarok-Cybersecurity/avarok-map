@@ -1,0 +1,94 @@
+name: Follow main
+
+# city.avarok.net reads data/ at a pinned commit (AVAROK_MAP_REF in
+# worker/wrangler.base.json). Daily after Collect, and whenever data/ changes on
+# main: take the newest commit on main that changed data/projects.json or
+# data/portfolio.json. If the Worker's parsers and tests accept the data at that
+# commit, move the pin, push it to a bot branch, fast-forward main to it and
+# deploy through worker.yml (tests, Lighthouse, live checks). If they do not,
+# the pin stays where it is and this run fails.
+on:
+  schedule:
+    - cron: '47 6 * * *'
+  push:
+    branches: [main]
+    paths: ['data/projects.json', 'data/portfolio.json']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: city-follow
+  cancel-in-progress: false
+
+jobs:
+  bump:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    outputs:
+      sha: ${{ steps.push.outputs.sha }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 20
+          cache: npm
+          cache-dependency-path: worker/package-lock.json
+      - name: Find the candidate commit
+        id: find
+        run: |
+          set -euo pipefail
+          candidate="$(git log -1 --format=%H HEAD -- data/projects.json data/portfolio.json)"
+          current="$(jq -r .vars.AVAROK_MAP_REF worker/wrangler.base.json)"
+          echo "pinned:    $current"
+          echo "candidate: $candidate"
+          echo "candidate=$candidate" >> "$GITHUB_OUTPUT"
+          if [ "$candidate" = "$current" ]; then echo "move=false" >> "$GITHUB_OUTPUT"; else echo "move=true" >> "$GITHUB_OUTPUT"; fi
+      - name: Check the data at the candidate, then move the pin
+        if: steps.find.outputs.move == 'true'
+        working-directory: worker
+        env:
+          CANDIDATE: ${{ steps.find.outputs.candidate }}
+        run: |
+          set -euo pipefail
+          git show "$CANDIDATE:data/projects.json" > "$RUNNER_TEMP/projects.json"
+          git show "$CANDIDATE:data/portfolio.json" > "$RUNNER_TEMP/portfolio.json"
+          # The tests read ../data/ as well: make sure it is the candidate's.
+          cmp "$RUNNER_TEMP/projects.json" ../data/projects.json
+          cmp "$RUNNER_TEMP/portfolio.json" ../data/portfolio.json
+          npm ci
+          node scripts/follow-main.mjs "$CANDIDATE" "$RUNNER_TEMP/projects.json" "$RUNNER_TEMP/portfolio.json"
+          npm test
+      - name: Push to a bot branch and fast-forward main
+        id: push
+        if: steps.find.outputs.move == 'true'
+        env:
+          CANDIDATE: ${{ steps.find.outputs.candidate }}
+        run: |
+          set -euo pipefail
+          test -z "$(git status --porcelain -- . ':!worker/wrangler.base.json')"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add worker/wrangler.base.json
+          git commit -m "chore(city): follow avarok-map main to ${CANDIDATE:0:7}"
+          branch="bot/city-follow-${CANDIDATE:0:12}"
+          git push origin "HEAD:refs/heads/$branch"
+          # Not forced: if main moved meanwhile this is refused and the run fails.
+          git push origin "HEAD:refs/heads/main"
+          git push origin --delete "$branch"
+          echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+
+  deploy:
+    needs: bump
+    if: needs.bump.outputs.sha != ''
+    permissions:
+      contents: read
+    uses: ./.github/workflows/worker.yml
+    with:
+      ref: ${{ needs.bump.outputs.sha }}
+    secrets: inherit
