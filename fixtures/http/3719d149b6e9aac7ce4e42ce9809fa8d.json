@@ -1,7 +1,7 @@
 {
  "url": "https://figtrim.avarok.net",
  "accept": "status",
- "status": 0,
+ "status": 200,
  "contentType": "",
  "bodyBase64": ""
 }

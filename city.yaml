@@ -473,6 +473,39 @@ projects:
             source: https://github.com/Avarok-Cybersecurity/figtrim/blob/57a1fdaaa80b94b903cc8e6271fa90e1e432e004/README.md
     site_design: {"template": "gazette", "seed": 3773601215, "mode": "light", "palette": {"accent": {"light": "#4338ca", "dark": "#a5b4fc"}, "brand": {"light": "#a16207", "dark": "#facc15"}, "neutral": "warm"}, "type": "sora", "hero": "code", "texture": {"grain": "fine", "field": "none"}, "shape": {"radius": "sharp", "border": "hairline"}, "density": "regular", "motion": "subtle"}
 
+  - id: hueline
+    name: hueline
+    tagline: ANSI to HTML
+    repo: Avarok-Cybersecurity/hueline
+    site: null
+    category: copyleft
+    order: 12
+    status: null
+    headline:
+      text: "37.0× faster than ansi2html 1.9.5 on a 1 MB coloured log, one thread, with identical output"
+      source: https://github.com/Avarok-Cybersecurity/hueline/blob/79a0674a41f7a0a16cd733d75866648783180ed4/README.md
+    packages: [{ registry: pypi, name: hueline }]
+    replaces:
+      - name: "ansi2html"
+        url: https://pypi.org/project/ansi2html/
+        registry: "pypi:ansi2html"
+        license: "LGPL-3.0-or-later"
+        reference_version: "1.9.5"
+        benchmark:
+          headline: "37.0× faster on a 1 MB coloured log, one thread"
+          source: https://github.com/Avarok-Cybersecurity/hueline/blob/79a0674a41f7a0a16cd733d75866648783180ed4/README.md
+        reasons_obsoleted:
+          - kind: license
+            text: "MIT OR Apache-2.0; ansi2html is LGPL-3.0-or-later"
+            source: https://github.com/Avarok-Cybersecurity/hueline/blob/79a0674a41f7a0a16cd733d75866648783180ed4/README.md
+          - kind: speed
+            text: "37.0× faster than ansi2html 1.9.5 on a 1 MB coloured log (240 vs 6.49 MB/s, one thread)"
+            source: https://github.com/Avarok-Cybersecurity/hueline/blob/79a0674a41f7a0a16cd733d75866648783180ed4/README.md
+          - kind: api-compat
+            text: "A drop-in replacement: from hueline import Ansi2HTMLConverter, with ansi2html's own 41 tests passing unmodified"
+            source: https://github.com/Avarok-Cybersecurity/hueline/blob/79a0674a41f7a0a16cd733d75866648783180ed4/docs/COMPAT.md
+    site_design: {"template": "blueprint", "seed": 1410449211, "mode": "dark", "palette": {"accent": {"light": "#c2410c", "dark": "#fdba74"}, "brand": {"light": "#7e22ce", "dark": "#d8b4fe"}, "neutral": "warm"}, "type": "bricolage", "hero": "code", "texture": {"grain": "fine", "field": "grid"}, "shape": {"radius": "soft", "border": "hairline"}, "density": "regular", "motion": "subtle"}
+
   # AI / Inference
   - id: atlas
     name: atlas

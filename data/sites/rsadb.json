@@ -78,7 +78,7 @@
       "headline": "2.13× faster than dtoa-short 0.4.0 on random f32 values, with identical output",
       "id": "figtrim",
       "name": "figtrim",
-      "site": "https://github.com/Avarok-Cybersecurity/figtrim",
+      "site": "https://figtrim.avarok.net",
       "tagline": "short float formatting"
     },
     {

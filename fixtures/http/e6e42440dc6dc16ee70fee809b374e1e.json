@@ -1,0 +1,7 @@
+{
+ "url": "https://api.github.com/repos/Avarok-Cybersecurity/hueline/contents/assets/palette.json?ref=c482288b36e281af98239bf0474819a501c95632",
+ "accept": "application/vnd.github.raw+json",
+ "status": 200,
+ "contentType": "application/vnd.github.raw+json; charset=utf-8",
+ "bodyBase64": "ewogICJuYW1lIjogImh1ZWxpbmUiLAogICJhY2NlbnQiOiB7ICJsaWdodCI6ICIjYzI0MTBjIiwgImRhcmsiOiAiI2ZkYmE3NCIgfSwKICAiYnJhbmQiOiB7ICJsaWdodCI6ICIjN2UyMmNlIiwgImRhcmsiOiAiI2Q4YjRmZSIgfSwKICAibWFyayI6IHsKICAgICJsaWdodCI6IHsgImhvdCI6ICIjYzI0MTBjIiwgImNvb2wiOiAiIzdlMjJjZSIgfSwKICAgICJkYXJrIjogeyAiaG90IjogIiNmZGJhNzQiLCAiY29vbCI6ICIjZDhiNGZlIiB9CiAgfQp9Cg=="
+}
