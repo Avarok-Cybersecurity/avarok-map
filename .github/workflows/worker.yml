@@ -6,9 +6,9 @@ name: Worker
 on:
   push:
     branches: [main]
-    paths: ['worker/**', 'data/portfolio.json', '.github/workflows/worker.yml']
+    paths: ['worker/**', 'data/projects.json', 'data/portfolio.json', '.github/workflows/worker.yml']
   pull_request:
-    paths: ['worker/**', 'data/portfolio.json', '.github/workflows/worker.yml']
+    paths: ['worker/**', 'data/projects.json', 'data/portfolio.json', '.github/workflows/worker.yml']
   workflow_dispatch:
 
 permissions:
