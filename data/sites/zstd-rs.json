@@ -175,5 +175,37 @@
     }
   ],
   "replaces": [],
-  "site_design": null
+  "site_design": {
+    "density": "compact",
+    "glass": {
+      "blur": "mid",
+      "pattern": "reeded",
+      "tint": "smoke"
+    },
+    "hero": "number",
+    "mode": "auto",
+    "motion": "lively",
+    "palette": {
+      "accent": {
+        "dark": "#fb923c",
+        "light": "#b03a0b"
+      },
+      "brand": {
+        "dark": "#9b87f5",
+        "light": "#6e59a5"
+      },
+      "neutral": "cool"
+    },
+    "seed": 4293187282,
+    "shape": {
+      "border": "hairline",
+      "radius": "sharp"
+    },
+    "template": "aurora",
+    "texture": {
+      "field": "rays",
+      "grain": "coarse"
+    },
+    "type": "syne"
+  }
 }

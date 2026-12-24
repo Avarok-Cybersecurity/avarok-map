@@ -9,7 +9,7 @@ const GH = 'https://api.github.com/repos/o/alpha';
 const SHA = 'a'.repeat(40);
 const PIN = `https://github.com/o/alpha/blob/${SHA}/README.md`;
 const cityYaml = (status = 'null') => `
-city: { title: T, subtitle: S, publisher: { name: P, url: "https://p.example" }, author: { name: A, career: { repo: o/career, path: c.json } }, active_window_days: 14 }
+city: { title: T, subtitle: S, publisher: { name: P, url: "https://p.example" }, live_stats: "https://stats.example", author: { name: A, career: { repo: o/career, path: c.json } }, active_window_days: 14 }
 collect: { site_check: true, user_agent: test }
 categories:
   - { id: one, title: One, subtitle: first }
@@ -99,4 +99,16 @@ test('a GitHub failure other than 404, or a missing cited file, stops the collec
 
 test('building refuses a repo project that was never collected', () => {
   assert.throws(() => buildPortfolio(loadCity(cityYaml()), { projects: {}, sources: {} }), /run npm run collect/);
+});
+
+test('a site that does not answer is not listed, but stays the deploy target', async () => {
+  const city = loadCity(cityYaml());
+  const f = world();
+  const down = { ...f, status: async (url) => (url === 'https://alpha.example' ? 503 : f.status(url)) };
+  const { collected } = await collect(city, down, { concurrency: 1 });
+  const alpha = buildPortfolio(city, collected).projects.find((p) => p.id === 'alpha');
+  assert.equal(alpha.site, null);
+  assert.equal(alpha.site_target, 'https://alpha.example');
+  const up = buildPortfolio(city, (await collect(city, f, { concurrency: 1 })).collected).projects.find((p) => p.id === 'alpha');
+  assert.equal(up.site, 'https://alpha.example');
 });

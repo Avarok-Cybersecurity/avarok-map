@@ -19,6 +19,9 @@ city:
     url: https://avarok.net
   # The person the more-software footers invite readers to follow. Their profile
   # links are read from this career file at collection time, not copied here.
+  # The live statistics site for the whole city, linked from avarok.net and
+  # thomaspbraun.com.
+  live_stats: https://city.avarok.net
   author:
     name: Thomas Braun
     career: { repo: tbraun96/tbraun96, path: content/career.json }
@@ -51,7 +54,9 @@ categories:
 # Per project:
 #   id, name, category, order   identity and placement (order: lower first, then name)
 #   tagline     a short noun phrase ("HTML to Markdown") for the more-software footers
-#   site        the project's site when its GitHub homepage does not name it, else null
+#   site        the project's site when its GitHub homepage does not name it, else null.
+#               Public listings show a site only once it answers; until then the
+#               site inputs still carry it as the deploy target
 #   repo        owner/name on GitHub. Required: work that is not public is never
 #               written in this repository, not even by name
 #   status      null to derive it from the collected data, or an override:
@@ -103,7 +108,7 @@ projects:
           - kind: api-compat
             text: "A drop-in for pymupdf4llm's to_markdown with the classic engine"
             source: https://github.com/Avarok-Cybersecurity/leafmark/blob/16787ec95b9d26c466d5e2649df6ec3c3ee5f81c/README.md
-    site_design: null
+    site_design: {"template": "gazette", "seed": 4276620304, "mode": "auto", "palette": {"accent": {"light": "#3f6212", "dark": "#a3e635"}, "brand": {"light": "#047857", "dark": "#34d399"}, "neutral": "warm"}, "type": "fraunces", "hero": "chart", "texture": {"grain": "fine", "field": "none"}, "shape": {"radius": "sharp", "border": "hairline"}, "density": "regular", "motion": "none"}
 
   - id: scribal
     name: scribal
@@ -136,7 +141,7 @@ projects:
           - kind: api-compat
             text: "A drop-in replacement: import scribal as html2text gives the same function"
             source: https://github.com/Avarok-Cybersecurity/scribal/blob/901d5e5fb487aa30fa907045512a8cf5b3117eee/README.md
-    site_design: null
+    site_design: {"template": "gazette", "seed": 16011177, "mode": "light", "palette": {"accent": {"light": "#a21caf", "dark": "#f0abfc"}, "brand": {"light": "#1d4ed8", "dark": "#93c5fd"}, "neutral": "cool"}, "type": "newsreader", "hero": "number", "texture": {"grain": "none", "field": "none"}, "shape": {"radius": "sharp", "border": "strong"}, "density": "compact", "motion": "none"}
 
   - id: perennial
     name: perennial
@@ -194,7 +199,7 @@ projects:
           - kind: no_std
             text: "no_std + alloc; builds for wasm32-unknown-unknown and thumbv7em-none-eabi in CI"
             source: https://github.com/Avarok-Cybersecurity/perennial/blob/bd50b85c865d514dcd4ac3b9b07a27315ef5597b/README.md
-    site_design: null
+    site_design: {"template": "reeded", "seed": 1709503723, "mode": "dark", "palette": {"accent": {"light": "#be123c", "dark": "#fb7f91"}, "brand": {"light": "#6d28d9", "dark": "#a78bfa"}, "neutral": "cool"}, "type": "syne", "hero": "number", "texture": {"grain": "fine", "field": "aurora"}, "glass": {"blur": "high", "tint": "smoke", "pattern": "reeded"}, "shape": {"radius": "sharp", "border": "hairline"}, "density": "regular", "motion": "subtle"}
 
   - id: tinto
     name: tinto
@@ -227,7 +232,7 @@ projects:
           - kind: api-compat
             text: "A drop-in replacement: colored's integration test and examples pass unmodified"
             source: https://github.com/Avarok-Cybersecurity/tinto/blob/ae26ea9e4b2fc0a00d26f13c103c65483b8726e6/README.md
-    site_design: null
+    site_design: {"template": "aurora", "seed": 198041433, "mode": "auto", "palette": {"accent": {"light": "#1d4ed8", "dark": "#7aa2ff"}, "brand": {"light": "#be185d", "dark": "#f472b6"}, "neutral": "cool"}, "type": "sora", "hero": "code", "texture": {"grain": "fine", "field": "mesh"}, "glass": {"blur": "mid", "tint": "milk", "pattern": "frosted"}, "shape": {"radius": "soft", "border": "hairline"}, "density": "airy", "motion": "lively"}
 
   - id: heic-rs
     name: heic-rs
@@ -263,7 +268,7 @@ projects:
           - kind: wasm
             text: "no_std-friendly and wasm-ready"
             source: https://github.com/tbraun96/heic-rs/blob/fac0a5b36e41ce4c4cb4ed239e026951482c22b3/README.md
-    site_design: null
+    site_design: {"template": "aurora", "seed": 3151693522, "mode": "auto", "palette": {"accent": {"light": "#047857", "dark": "#34d399"}, "brand": {"light": "#0369a1", "dark": "#38bdf8"}, "neutral": "cool"}, "type": "bricolage", "hero": "chart", "texture": {"grain": "fine", "field": "aurora"}, "glass": {"blur": "high", "tint": "clear", "pattern": "plain"}, "shape": {"radius": "round", "border": "none"}, "density": "regular", "motion": "subtle"}
 
   - id: heapdex
     name: heapdex
@@ -299,7 +304,7 @@ projects:
           - kind: no_std
             text: "no_std + alloc, and no unsafe"
             source: https://github.com/Avarok-Cybersecurity/heapdex/blob/beac6259228788b8b8384b5f46033646dc8185f7/README.md
-    site_design: null
+    site_design: {"template": "blueprint", "seed": 781828572, "mode": "dark", "palette": {"accent": {"light": "#0e7490", "dark": "#22d3ee"}, "brand": {"light": "#b45309", "dark": "#fbbf24"}, "neutral": "cool"}, "type": "martian", "hero": "number", "texture": {"grain": "none", "field": "grid"}, "shape": {"radius": "sharp", "border": "strong"}, "density": "compact", "motion": "subtle"}
 
   - id: glance
     name: glance
@@ -335,7 +340,7 @@ projects:
           - kind: wasm
             text: "Rules run in a no_std Rust core compiled to wasm32-unknown-unknown"
             source: https://github.com/Avarok-Cybersecurity/glance/blob/7f4e2a1158f075e477e8881da720a30032928f47/README.md
-    site_design: null
+    site_design: {"template": "reeded", "seed": 3449447761, "mode": "light", "palette": {"accent": {"light": "#92400e", "dark": "#fbbf24"}, "brand": {"light": "#0f766e", "dark": "#5eead4"}, "neutral": "warm"}, "type": "fraunces", "hero": "chart", "texture": {"grain": "fine", "field": "rays"}, "glass": {"blur": "high", "tint": "milk", "pattern": "frosted"}, "shape": {"radius": "soft", "border": "hairline"}, "density": "airy", "motion": "none"}
 
   - id: swath
     name: swath
@@ -374,13 +379,13 @@ projects:
           - kind: api-compat
             text: "A drop-in for the libvips crate 2.3's operations for thumbnails, resizing and JPEG/PNG/WebP"
             source: https://github.com/Avarok-Cybersecurity/swath/blob/9d1afdd756b4e22111443c1a8cf86b4877351ed6/README.md
-    site_design: null
+    site_design: {"template": "aurora", "seed": 536245238, "mode": "dark", "palette": {"accent": {"light": "#0e7490", "dark": "#22d3ee"}, "brand": {"light": "#c2410c", "dark": "#fb923c"}, "neutral": "cool"}, "type": "unbounded", "hero": "number", "texture": {"grain": "fine", "field": "mesh"}, "glass": {"blur": "high", "tint": "smoke", "pattern": "plain"}, "shape": {"radius": "round", "border": "none"}, "density": "regular", "motion": "subtle"}
 
   - id: avocet
     name: avocet
     tagline: H.264 encoder
     repo: Avarok-Cybersecurity/avocet
-    site: null
+    site: https://avocet.avarok.net
     category: copyleft
     order: 9
     status: null
@@ -402,7 +407,7 @@ projects:
           - kind: api-compat
             text: "The x264 crate's own API tests are run against it"
             source: https://github.com/Avarok-Cybersecurity/avocet/blob/bc862bc1cedbeed37435aaf2729a6515498fb7fd/compat/x264-api/reference/Cargo.toml
-    site_design: null
+    site_design: {"template": "aurora", "seed": 791294273, "mode": "auto", "palette": {"accent": {"light": "#0b6aa2", "dark": "#4cc3f5"}, "brand": {"light": "#6e59a5", "dark": "#9b87f5"}, "neutral": "cool"}, "type": "unbounded", "hero": "logo", "texture": {"grain": "fine", "field": "contour"}, "glass": {"blur": "high", "tint": "milk", "pattern": "plain"}, "shape": {"radius": "round", "border": "hairline"}, "density": "airy", "motion": "subtle"}
 
   - id: contourist
     name: contourist
@@ -430,7 +435,7 @@ projects:
           - kind: api-compat
             text: "Written from a black-box specification of potrace 2.1.8"
             source: https://github.com/Avarok-Cybersecurity/contourist/blob/3cb5d287122343b9ed90e9038519702b3c5b2cdd/docs/spec/00-overview.md
-    site_design: null
+    site_design: {"template": "blueprint", "seed": 3934348799, "mode": "light", "palette": {"accent": {"light": "#b43c0a", "dark": "#fb923c"}, "brand": {"light": "#0f766e", "dark": "#5eead4"}, "neutral": "warm"}, "type": "sora", "hero": "logo", "texture": {"grain": "fine", "field": "contour"}, "shape": {"radius": "soft", "border": "hairline"}, "density": "regular", "motion": "subtle"}
 
   # AI / Inference
   - id: atlas
@@ -553,7 +558,7 @@ projects:
       source: https://github.com/Avarok-Cybersecurity/vortex/blob/895208c845b71ce5ac0f11c45336b618858e92ef/README.md
     packages: []
     replaces: []
-    site_design: null
+    site_design: {"template": "reeded", "seed": 3631615513, "mode": "auto", "palette": {"accent": {"light": "#08745a", "dark": "#3fd6a8"}, "brand": {"light": "#5b47a0", "dark": "#a998f7"}, "neutral": "cool"}, "type": "bricolage", "hero": "chart", "texture": {"grain": "coarse", "field": "rays"}, "glass": {"blur": "high", "tint": "clear", "pattern": "reeded"}, "shape": {"radius": "sharp", "border": "strong"}, "density": "airy", "motion": "subtle"}
 
   - id: zstd-rs
     name: zstd-rs
@@ -568,13 +573,13 @@ projects:
       source: https://github.com/Avarok-Cybersecurity/zstd-rs/blob/3d276a737b3e248d9e08c2c8abe08e27bd42e446/README.md
     packages: []
     replaces: []
-    site_design: null
+    site_design: {"template": "aurora", "seed": 4293187282, "mode": "auto", "palette": {"accent": {"light": "#b03a0b", "dark": "#fb923c"}, "brand": {"light": "#6e59a5", "dark": "#9b87f5"}, "neutral": "cool"}, "type": "syne", "hero": "number", "texture": {"grain": "coarse", "field": "rays"}, "glass": {"blur": "mid", "tint": "smoke", "pattern": "reeded"}, "shape": {"radius": "sharp", "border": "hairline"}, "density": "compact", "motion": "lively"}
 
   - id: rsadb
     name: rsadb
     tagline: Android Debug Bridge client
     repo: tbraun96/rsadb
-    site: null
+    site: https://rsadb.avarok.net
     category: performance
     order: 3
     status: null
@@ -583,7 +588,7 @@ projects:
       source: https://github.com/tbraun96/rsadb
     packages: []
     replaces: []
-    site_design: null
+    site_design: {"template": "blueprint", "seed": 2672634927, "mode": "auto", "palette": {"accent": {"light": "#a8186f", "dark": "#f47cc7"}, "brand": {"light": "#6e59a5", "dark": "#9b87f5"}, "neutral": "warm"}, "type": "martian", "hero": "code", "texture": {"grain": "none", "field": "grid"}, "shape": {"radius": "sharp", "border": "hairline"}, "density": "regular", "motion": "none"}
 
   - id: lattice-db
     name: lattice-db

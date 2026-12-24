@@ -209,5 +209,37 @@
       "url": "https://crates.io/crates/heic"
     }
   ],
-  "site_design": null
+  "site_design": {
+    "density": "regular",
+    "glass": {
+      "blur": "high",
+      "pattern": "plain",
+      "tint": "clear"
+    },
+    "hero": "chart",
+    "mode": "auto",
+    "motion": "subtle",
+    "palette": {
+      "accent": {
+        "dark": "#34d399",
+        "light": "#047857"
+      },
+      "brand": {
+        "dark": "#38bdf8",
+        "light": "#0369a1"
+      },
+      "neutral": "cool"
+    },
+    "seed": 3151693522,
+    "shape": {
+      "border": "none",
+      "radius": "round"
+    },
+    "template": "aurora",
+    "texture": {
+      "field": "aurora",
+      "grain": "fine"
+    },
+    "type": "bricolage"
+  }
 }

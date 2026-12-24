@@ -9,6 +9,7 @@
     "schema_version",
     "as_of",
     "title",
+    "live_stats",
     "source",
     "projects"
   ],
@@ -147,6 +148,10 @@
           }
         }
       }
+    },
+    "live_stats": {
+      "type": "string",
+      "description": "The live statistics site for the whole city"
     }
   }
 }

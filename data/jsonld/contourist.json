@@ -44,7 +44,9 @@
     "url": "https://avarok.net"
   },
   "sameAs": [
-    "https://github.com/Avarok-Cybersecurity/contourist"
+    "https://github.com/Avarok-Cybersecurity/contourist",
+    "https://www.npmjs.com/package/@avarok/contourist"
   ],
+  "softwareVersion": "0.1.1",
   "url": "https://contourist.avarok.net"
 }

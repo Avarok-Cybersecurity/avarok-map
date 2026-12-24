@@ -1,7 +1,0 @@
-{
- "url": "https://api.github.com/repos/Avarok-Cybersecurity/leafmark/contents/assets/palette.json?ref=074aca7a47b3870228a6f92a4222ac6e732261a2",
- "accept": "application/vnd.github.raw+json",
- "status": 200,
- "contentType": "application/vnd.github.raw+json; charset=utf-8",
- "bodyBase64": "ewogICJuYW1lIjogImxlYWZtYXJrIiwKICAiYWNjZW50IjogeyAibGlnaHQiOiAiIzNmNjIxMiIsICJkYXJrIjogIiNhM2U2MzUiIH0sCiAgIm1hcmsiOiB7CiAgICAibGlnaHQiOiB7ICJwYWdlIjogIiM2RTU5QTUiLCAibGluZSI6ICIjNGQ3YzBmIiB9LAogICAgImRhcmsiOiB7ICJwYWdlIjogIiM5Qjg3RjUiLCAibGluZSI6ICIjYTNlNjM1IiB9CiAgfQp9Cg=="
-}

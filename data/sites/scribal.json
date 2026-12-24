@@ -204,5 +204,32 @@
       "url": "https://pypi.org/project/html2text/"
     }
   ],
-  "site_design": null
+  "site_design": {
+    "density": "compact",
+    "hero": "number",
+    "mode": "light",
+    "motion": "none",
+    "palette": {
+      "accent": {
+        "dark": "#f0abfc",
+        "light": "#a21caf"
+      },
+      "brand": {
+        "dark": "#93c5fd",
+        "light": "#1d4ed8"
+      },
+      "neutral": "cool"
+    },
+    "seed": 16011177,
+    "shape": {
+      "border": "strong",
+      "radius": "sharp"
+    },
+    "template": "gazette",
+    "texture": {
+      "field": "none",
+      "grain": "none"
+    },
+    "type": "newsreader"
+  }
 }

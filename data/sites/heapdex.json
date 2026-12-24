@@ -209,5 +209,32 @@
       "url": "https://crates.io/crates/priority-queue"
     }
   ],
-  "site_design": null
+  "site_design": {
+    "density": "compact",
+    "hero": "number",
+    "mode": "dark",
+    "motion": "subtle",
+    "palette": {
+      "accent": {
+        "dark": "#22d3ee",
+        "light": "#0e7490"
+      },
+      "brand": {
+        "dark": "#fbbf24",
+        "light": "#b45309"
+      },
+      "neutral": "cool"
+    },
+    "seed": 781828572,
+    "shape": {
+      "border": "strong",
+      "radius": "sharp"
+    },
+    "template": "blueprint",
+    "texture": {
+      "field": "grid",
+      "grain": "none"
+    },
+    "type": "martian"
+  }
 }

@@ -61,28 +61,29 @@
     "Avarok-Cybersecurity/avocet": "bc862bc1cedbeed37435aaf2729a6515498fb7fd",
     "Avarok-Cybersecurity/ccox": "75f9c887a3b733f840b7dc6248c6187913664617",
     "Avarok-Cybersecurity/citadel-workspace": "1821ed2182e28fb995f9ed7edc738702c85ea7c2",
-    "Avarok-Cybersecurity/contourist": "bc2f8d3497df02b734c70ab160b55a5a875a6bb4",
+    "Avarok-Cybersecurity/contourist": "f5b0d3d13a8f61f7939a1c65bed68ad7eeb82030",
     "Avarok-Cybersecurity/dgx-vllm": "ead7ae7d321f9adafe4add2b72fd69c3445b1466",
-    "Avarok-Cybersecurity/geoharness": "66125996e1c163f295a107e35252fdcd47a2513c",
-    "Avarok-Cybersecurity/glance": "7bd468b8733f083fa6ac10bff3d1aada51a6a1b9",
+    "Avarok-Cybersecurity/geoharness": "85ccc0f1ab0dc9bb8737c09ab8b7056756bb1ee6",
+    "Avarok-Cybersecurity/glance": "272834f44904f9f860d0058792a9a267f2ef5918",
     "Avarok-Cybersecurity/gpu-async-reactor": "4ea55b1c04b3ef526f539f9d524a925c4f5d83cd",
-    "Avarok-Cybersecurity/heapdex": "9b54df6502275db98aa59bac042fbbff88088ff4",
+    "Avarok-Cybersecurity/heapdex": "d82e6cb7d4ba323029bcf6c2cd1ec4d63c2022a3",
     "Avarok-Cybersecurity/intersession-layer-messaging": "60b7f44ee1fe12e69cc9ecfd2971e92d46489fe5",
     "Avarok-Cybersecurity/kyber-pke": "76fc305b05f8970278592152bfb06e585eb1288f",
     "Avarok-Cybersecurity/lattice-db": "6631a825178ec7cfd396e54b20552ee5b32d91cc",
-    "Avarok-Cybersecurity/leafmark": "074aca7a47b3870228a6f92a4222ac6e732261a2",
+    "Avarok-Cybersecurity/leafmark": "1f32a1891eb44c888c5cd3e4108d4e5c2f6b1d28",
     "Avarok-Cybersecurity/llmnet": "c3f0ea2f6405e95414175615773a3bd2269aa130",
-    "Avarok-Cybersecurity/perennial": "8f6c0fd371a892109b59f089bbcc432fd2b3aea2",
+    "Avarok-Cybersecurity/perennial": "29d8fad25927775c7e174f90afce42d9426f6b5f",
     "Avarok-Cybersecurity/portolan": "ded4e1c3a545adeefc213ec47182d14d6d624ec1",
     "Avarok-Cybersecurity/rillz": "5c3160d2876a77a09b7fc9650b2236aebd7eed8f",
-    "Avarok-Cybersecurity/scribal": "4599bd8dcccb51509966b28a883c6da2a3659d94",
-    "Avarok-Cybersecurity/swath": "a293fc825005b8705b36c203f41635cf56c4b66d",
-    "Avarok-Cybersecurity/tinto": "9ab53fe80348679cada5f2e16f068b3f1877dabb",
-    "Avarok-Cybersecurity/vortex": "aea719450ab0205337017bc6b5478615a75f0d4b",
-    "Avarok-Cybersecurity/zstd-rs": "88709e73237660b588b43a2351ab47377f1a8daf",
-    "tbraun96/heic-rs": "9db5cfba0976009b3afb905192c48bbebbcc3b08",
-    "tbraun96/rsadb": "f511a0480efb4a400328c03530a8be2758a32eec"
+    "Avarok-Cybersecurity/scribal": "6957c6af051fb97ffea2881645d9026595a1f94f",
+    "Avarok-Cybersecurity/swath": "a3aa7509d68659f4c2bf9f23b035c62b521e9aac",
+    "Avarok-Cybersecurity/tinto": "073c29725d1ef98f0f00e521faed5d35df97a6c8",
+    "Avarok-Cybersecurity/vortex": "62d34954fba52d43c55867d2b176f4302d0353c4",
+    "Avarok-Cybersecurity/zstd-rs": "9c9a058ac598adab40584980725b0b062e93de28",
+    "tbraun96/heic-rs": "240a3f3fad59cbbdc71aa5cffe3eb3535a32426b",
+    "tbraun96/rsadb": "2050d50fe80fff7afc48130aa68d1679c29c2e02"
   },
+  "live_stats": "https://city.avarok.net",
   "projects": [
     {
       "accent": "#a3e635",
@@ -98,7 +99,7 @@
       "id": "leafmark",
       "last_commit": {
         "date": "2026-12-24",
-        "sha": "074aca7a47b3870228a6f92a4222ac6e732261a2"
+        "sha": "1f32a1891eb44c888c5cd3e4108d4e5c2f6b1d28"
       },
       "latest_release": {
         "date": "2026-12-24",
@@ -176,7 +177,35 @@
       ],
       "repo": "https://github.com/Avarok-Cybersecurity/leafmark",
       "site": "https://leafmark.avarok.net",
-      "site_design": null,
+      "site_design": {
+        "density": "regular",
+        "hero": "chart",
+        "mode": "auto",
+        "motion": "none",
+        "palette": {
+          "accent": {
+            "dark": "#a3e635",
+            "light": "#3f6212"
+          },
+          "brand": {
+            "dark": "#34d399",
+            "light": "#047857"
+          },
+          "neutral": "warm"
+        },
+        "seed": 4276620304,
+        "shape": {
+          "border": "hairline",
+          "radius": "sharp"
+        },
+        "template": "gazette",
+        "texture": {
+          "field": "none",
+          "grain": "fine"
+        },
+        "type": "fraunces"
+      },
+      "site_target": "https://leafmark.avarok.net",
       "status": "active",
       "status_reason": "published, deployed, released; commit within 14 days",
       "status_source": "derived",
@@ -216,7 +245,7 @@
       "id": "scribal",
       "last_commit": {
         "date": "2026-12-24",
-        "sha": "4599bd8dcccb51509966b28a883c6da2a3659d94"
+        "sha": "6957c6af051fb97ffea2881645d9026595a1f94f"
       },
       "latest_release": {
         "date": "2026-12-24",
@@ -270,7 +299,35 @@
       ],
       "repo": "https://github.com/Avarok-Cybersecurity/scribal",
       "site": "https://scribal.avarok.net",
-      "site_design": null,
+      "site_design": {
+        "density": "compact",
+        "hero": "number",
+        "mode": "light",
+        "motion": "none",
+        "palette": {
+          "accent": {
+            "dark": "#f0abfc",
+            "light": "#a21caf"
+          },
+          "brand": {
+            "dark": "#93c5fd",
+            "light": "#1d4ed8"
+          },
+          "neutral": "cool"
+        },
+        "seed": 16011177,
+        "shape": {
+          "border": "strong",
+          "radius": "sharp"
+        },
+        "template": "gazette",
+        "texture": {
+          "field": "none",
+          "grain": "none"
+        },
+        "type": "newsreader"
+      },
+      "site_target": "https://scribal.avarok.net",
       "status": "active",
       "status_reason": "published, deployed, released; commit within 14 days",
       "status_source": "derived",
@@ -309,7 +366,7 @@
       "id": "perennial",
       "last_commit": {
         "date": "2026-12-24",
-        "sha": "8f6c0fd371a892109b59f089bbcc432fd2b3aea2"
+        "sha": "29d8fad25927775c7e174f90afce42d9426f6b5f"
       },
       "latest_release": {
         "date": "2026-12-02",
@@ -403,7 +460,40 @@
       ],
       "repo": "https://github.com/Avarok-Cybersecurity/perennial",
       "site": "https://perennial.avarok.net",
-      "site_design": null,
+      "site_design": {
+        "density": "regular",
+        "glass": {
+          "blur": "high",
+          "pattern": "reeded",
+          "tint": "smoke"
+        },
+        "hero": "number",
+        "mode": "dark",
+        "motion": "subtle",
+        "palette": {
+          "accent": {
+            "dark": "#fb7f91",
+            "light": "#be123c"
+          },
+          "brand": {
+            "dark": "#a78bfa",
+            "light": "#6d28d9"
+          },
+          "neutral": "cool"
+        },
+        "seed": 1709503723,
+        "shape": {
+          "border": "hairline",
+          "radius": "sharp"
+        },
+        "template": "reeded",
+        "texture": {
+          "field": "aurora",
+          "grain": "fine"
+        },
+        "type": "syne"
+      },
+      "site_target": "https://perennial.avarok.net",
       "status": "active",
       "status_reason": "published, deployed, released; commit within 14 days",
       "status_source": "derived",
@@ -443,7 +533,7 @@
       "id": "tinto",
       "last_commit": {
         "date": "2026-12-24",
-        "sha": "9ab53fe80348679cada5f2e16f068b3f1877dabb"
+        "sha": "073c29725d1ef98f0f00e521faed5d35df97a6c8"
       },
       "latest_release": {
         "date": "2026-12-24",
@@ -497,7 +587,40 @@
       ],
       "repo": "https://github.com/Avarok-Cybersecurity/tinto",
       "site": "https://tinto.avarok.net",
-      "site_design": null,
+      "site_design": {
+        "density": "airy",
+        "glass": {
+          "blur": "mid",
+          "pattern": "frosted",
+          "tint": "milk"
+        },
+        "hero": "code",
+        "mode": "auto",
+        "motion": "lively",
+        "palette": {
+          "accent": {
+            "dark": "#7aa2ff",
+            "light": "#1d4ed8"
+          },
+          "brand": {
+            "dark": "#f472b6",
+            "light": "#be185d"
+          },
+          "neutral": "cool"
+        },
+        "seed": 198041433,
+        "shape": {
+          "border": "hairline",
+          "radius": "soft"
+        },
+        "template": "aurora",
+        "texture": {
+          "field": "mesh",
+          "grain": "fine"
+        },
+        "type": "sora"
+      },
+      "site_target": "https://tinto.avarok.net",
       "status": "active",
       "status_reason": "published, deployed, released; commit within 14 days",
       "status_source": "derived",
@@ -537,7 +660,7 @@
       "id": "heic-rs",
       "last_commit": {
         "date": "2026-12-24",
-        "sha": "9db5cfba0976009b3afb905192c48bbebbcc3b08"
+        "sha": "240a3f3fad59cbbdc71aa5cffe3eb3535a32426b"
       },
       "latest_release": {
         "date": "2026-12-22",
@@ -596,7 +719,40 @@
       ],
       "repo": "https://github.com/tbraun96/heic-rs",
       "site": "https://heic-rs.avarok.net",
-      "site_design": null,
+      "site_design": {
+        "density": "regular",
+        "glass": {
+          "blur": "high",
+          "pattern": "plain",
+          "tint": "clear"
+        },
+        "hero": "chart",
+        "mode": "auto",
+        "motion": "subtle",
+        "palette": {
+          "accent": {
+            "dark": "#34d399",
+            "light": "#047857"
+          },
+          "brand": {
+            "dark": "#38bdf8",
+            "light": "#0369a1"
+          },
+          "neutral": "cool"
+        },
+        "seed": 3151693522,
+        "shape": {
+          "border": "none",
+          "radius": "round"
+        },
+        "template": "aurora",
+        "texture": {
+          "field": "aurora",
+          "grain": "fine"
+        },
+        "type": "bricolage"
+      },
+      "site_target": "https://heic-rs.avarok.net",
       "status": "active",
       "status_reason": "published, deployed, released; commit within 14 days",
       "status_source": "derived",
@@ -637,7 +793,7 @@
       "id": "heapdex",
       "last_commit": {
         "date": "2026-12-24",
-        "sha": "9b54df6502275db98aa59bac042fbbff88088ff4"
+        "sha": "d82e6cb7d4ba323029bcf6c2cd1ec4d63c2022a3"
       },
       "latest_release": {
         "date": "2026-12-23",
@@ -696,7 +852,35 @@
       ],
       "repo": "https://github.com/Avarok-Cybersecurity/heapdex",
       "site": "https://heapdex.avarok.net",
-      "site_design": null,
+      "site_design": {
+        "density": "compact",
+        "hero": "number",
+        "mode": "dark",
+        "motion": "subtle",
+        "palette": {
+          "accent": {
+            "dark": "#22d3ee",
+            "light": "#0e7490"
+          },
+          "brand": {
+            "dark": "#fbbf24",
+            "light": "#b45309"
+          },
+          "neutral": "cool"
+        },
+        "seed": 781828572,
+        "shape": {
+          "border": "strong",
+          "radius": "sharp"
+        },
+        "template": "blueprint",
+        "texture": {
+          "field": "grid",
+          "grain": "none"
+        },
+        "type": "martian"
+      },
+      "site_target": "https://heapdex.avarok.net",
       "status": "active",
       "status_reason": "published, deployed, released; commit within 14 days",
       "status_source": "derived",
@@ -736,7 +920,7 @@
       "id": "glance",
       "last_commit": {
         "date": "2026-12-24",
-        "sha": "7bd468b8733f083fa6ac10bff3d1aada51a6a1b9"
+        "sha": "272834f44904f9f860d0058792a9a267f2ef5918"
       },
       "latest_release": {
         "date": "2026-12-22",
@@ -795,7 +979,40 @@
       ],
       "repo": "https://github.com/Avarok-Cybersecurity/glance",
       "site": "https://glance.avarok.net/",
-      "site_design": null,
+      "site_design": {
+        "density": "airy",
+        "glass": {
+          "blur": "high",
+          "pattern": "frosted",
+          "tint": "milk"
+        },
+        "hero": "chart",
+        "mode": "light",
+        "motion": "none",
+        "palette": {
+          "accent": {
+            "dark": "#fbbf24",
+            "light": "#92400e"
+          },
+          "brand": {
+            "dark": "#5eead4",
+            "light": "#0f766e"
+          },
+          "neutral": "warm"
+        },
+        "seed": 3449447761,
+        "shape": {
+          "border": "hairline",
+          "radius": "soft"
+        },
+        "template": "reeded",
+        "texture": {
+          "field": "rays",
+          "grain": "fine"
+        },
+        "type": "fraunces"
+      },
+      "site_target": "https://glance.avarok.net/",
       "status": "active",
       "status_reason": "published, deployed, released; commit within 14 days",
       "status_source": "derived",
@@ -837,7 +1054,7 @@
       "id": "swath",
       "last_commit": {
         "date": "2026-12-24",
-        "sha": "a293fc825005b8705b36c203f41635cf56c4b66d"
+        "sha": "a3aa7509d68659f4c2bf9f23b035c62b521e9aac"
       },
       "latest_release": {
         "date": "2026-12-24",
@@ -901,7 +1118,40 @@
       ],
       "repo": "https://github.com/Avarok-Cybersecurity/swath",
       "site": "https://swath.avarok.net",
-      "site_design": null,
+      "site_design": {
+        "density": "regular",
+        "glass": {
+          "blur": "high",
+          "pattern": "plain",
+          "tint": "smoke"
+        },
+        "hero": "number",
+        "mode": "dark",
+        "motion": "subtle",
+        "palette": {
+          "accent": {
+            "dark": "#22d3ee",
+            "light": "#0e7490"
+          },
+          "brand": {
+            "dark": "#fb923c",
+            "light": "#c2410c"
+          },
+          "neutral": "cool"
+        },
+        "seed": 536245238,
+        "shape": {
+          "border": "none",
+          "radius": "round"
+        },
+        "template": "aurora",
+        "texture": {
+          "field": "mesh",
+          "grain": "fine"
+        },
+        "type": "unbounded"
+      },
+      "site_target": "https://swath.avarok.net",
       "status": "active",
       "status_reason": "published, deployed, released; commit within 14 days",
       "status_source": "derived",
@@ -978,7 +1228,40 @@
       ],
       "repo": "https://github.com/Avarok-Cybersecurity/avocet",
       "site": null,
-      "site_design": null,
+      "site_design": {
+        "density": "airy",
+        "glass": {
+          "blur": "high",
+          "pattern": "plain",
+          "tint": "milk"
+        },
+        "hero": "logo",
+        "mode": "auto",
+        "motion": "subtle",
+        "palette": {
+          "accent": {
+            "dark": "#4cc3f5",
+            "light": "#0b6aa2"
+          },
+          "brand": {
+            "dark": "#9b87f5",
+            "light": "#6e59a5"
+          },
+          "neutral": "cool"
+        },
+        "seed": 791294273,
+        "shape": {
+          "border": "hairline",
+          "radius": "round"
+        },
+        "template": "aurora",
+        "texture": {
+          "field": "contour",
+          "grain": "fine"
+        },
+        "type": "unbounded"
+      },
+      "site_target": "https://avocet.avarok.net",
       "status": "pending",
       "status_reason": "not yet published, released or deployed",
       "status_source": "derived",
@@ -991,17 +1274,20 @@
       "description": "Bitmap to SVG tracing for Node.js: a drop-in replacement for potrace 2.1 with byte-identical SVG, 2.2x faster, a Rust core in WebAssembly. MIT OR Apache-2.0.",
       "evidence": {
         "deployed": true,
-        "published": false,
-        "released": false
+        "published": true,
+        "released": true
       },
       "headline": "Bitmap to SVG tracing for JavaScript, compatible with potrace 2.1 (work in progress).",
       "headline_source": "https://github.com/Avarok-Cybersecurity/contourist",
       "id": "contourist",
       "last_commit": {
         "date": "2026-12-24",
-        "sha": "bc2f8d3497df02b734c70ab160b55a5a875a6bb4"
+        "sha": "f5b0d3d13a8f61f7939a1c65bed68ad7eeb82030"
       },
-      "latest_release": null,
+      "latest_release": {
+        "date": "2026-12-24",
+        "tag": "v0.1.1"
+      },
       "logo": {
         "media_type": "image/svg+xml",
         "path": "assets/mark-ondark.svg",
@@ -1009,7 +1295,15 @@
       },
       "name": "contourist",
       "order": 10,
-      "packages": [],
+      "packages": [
+        {
+          "date": "2026-12-24",
+          "name": "@avarok/contourist",
+          "registry": "npm",
+          "url": "https://www.npmjs.com/package/@avarok/contourist",
+          "version": "0.1.1"
+        }
+      ],
       "replaces": [
         {
           "benchmark": null,
@@ -1034,9 +1328,37 @@
       ],
       "repo": "https://github.com/Avarok-Cybersecurity/contourist",
       "site": "https://contourist.avarok.net",
-      "site_design": null,
+      "site_design": {
+        "density": "regular",
+        "hero": "logo",
+        "mode": "light",
+        "motion": "subtle",
+        "palette": {
+          "accent": {
+            "dark": "#fb923c",
+            "light": "#b43c0a"
+          },
+          "brand": {
+            "dark": "#5eead4",
+            "light": "#0f766e"
+          },
+          "neutral": "warm"
+        },
+        "seed": 3934348799,
+        "shape": {
+          "border": "hairline",
+          "radius": "soft"
+        },
+        "template": "blueprint",
+        "texture": {
+          "field": "contour",
+          "grain": "fine"
+        },
+        "type": "sora"
+      },
+      "site_target": "https://contourist.avarok.net",
       "status": "active",
-      "status_reason": "deployed; commit within 14 days",
+      "status_reason": "published, deployed, released; commit within 14 days",
       "status_source": "derived",
       "tagline": "bitmap to SVG tracing",
       "topics": [
@@ -1088,6 +1410,7 @@
       "repo": "https://github.com/Avarok-Cybersecurity/atlas",
       "site": "https://atlasinference.io",
       "site_design": null,
+      "site_target": "https://atlasinference.io",
       "status": "launched",
       "status_reason": "deployed",
       "status_source": "derived",
@@ -1140,6 +1463,7 @@
       "repo": "https://github.com/Avarok-Cybersecurity/dgx-vllm",
       "site": null,
       "site_design": null,
+      "site_target": null,
       "status": "launched",
       "status_reason": "published",
       "status_source": "derived",
@@ -1174,6 +1498,7 @@
       "repo": "https://github.com/Avarok-Cybersecurity/llmnet",
       "site": null,
       "site_design": null,
+      "site_target": null,
       "status": "launched",
       "status_reason": "released",
       "status_source": "derived",
@@ -1212,6 +1537,7 @@
       "repo": "https://github.com/Avarok-Cybersecurity/citadel-workspace",
       "site": "https://work.avarok.net",
       "site_design": null,
+      "site_target": "https://work.avarok.net",
       "status": "active",
       "status_reason": "deployed, released; commit within 14 days",
       "status_source": "derived",
@@ -1254,6 +1580,7 @@
       "repo": "https://github.com/Avarok-Cybersecurity/Citadel-Protocol",
       "site": "https://avarok.net",
       "site_design": null,
+      "site_target": "https://avarok.net",
       "status": "active",
       "status_reason": "published, deployed, released; commit within 14 days",
       "status_source": "derived",
@@ -1293,6 +1620,7 @@
       "repo": "https://github.com/Avarok-Cybersecurity/intersession-layer-messaging",
       "site": null,
       "site_design": null,
+      "site_target": null,
       "status": "pending",
       "status_reason": "not yet published, released or deployed",
       "status_source": "derived",
@@ -1324,6 +1652,7 @@
       "repo": "https://github.com/Avarok-Cybersecurity/kyber-pke",
       "site": null,
       "site_design": null,
+      "site_target": null,
       "status": "pending",
       "status_reason": "not yet published, released or deployed",
       "status_source": "derived",
@@ -1344,7 +1673,7 @@
       "id": "vortex",
       "last_commit": {
         "date": "2026-12-24",
-        "sha": "aea719450ab0205337017bc6b5478615a75f0d4b"
+        "sha": "62d34954fba52d43c55867d2b176f4302d0353c4"
       },
       "latest_release": {
         "date": "2026-11-29",
@@ -1369,7 +1698,40 @@
       "replaces": [],
       "repo": "https://github.com/Avarok-Cybersecurity/vortex",
       "site": "https://vortex.avarok.net",
-      "site_design": null,
+      "site_design": {
+        "density": "airy",
+        "glass": {
+          "blur": "high",
+          "pattern": "reeded",
+          "tint": "clear"
+        },
+        "hero": "chart",
+        "mode": "auto",
+        "motion": "subtle",
+        "palette": {
+          "accent": {
+            "dark": "#3fd6a8",
+            "light": "#08745a"
+          },
+          "brand": {
+            "dark": "#a998f7",
+            "light": "#5b47a0"
+          },
+          "neutral": "cool"
+        },
+        "seed": 3631615513,
+        "shape": {
+          "border": "strong",
+          "radius": "sharp"
+        },
+        "template": "reeded",
+        "texture": {
+          "field": "rays",
+          "grain": "coarse"
+        },
+        "type": "bricolage"
+      },
+      "site_target": "https://vortex.avarok.net",
       "status": "active",
       "status_reason": "published, deployed, released; commit within 14 days",
       "status_source": "derived",
@@ -1410,7 +1772,7 @@
       "id": "zstd-rs",
       "last_commit": {
         "date": "2026-12-24",
-        "sha": "88709e73237660b588b43a2351ab47377f1a8daf"
+        "sha": "9c9a058ac598adab40584980725b0b062e93de28"
       },
       "latest_release": {
         "date": "2026-09-28",
@@ -1435,7 +1797,40 @@
       "replaces": [],
       "repo": "https://github.com/Avarok-Cybersecurity/zstd-rs",
       "site": "https://zstd-rs.avarok.net",
-      "site_design": null,
+      "site_design": {
+        "density": "compact",
+        "glass": {
+          "blur": "mid",
+          "pattern": "reeded",
+          "tint": "smoke"
+        },
+        "hero": "number",
+        "mode": "auto",
+        "motion": "lively",
+        "palette": {
+          "accent": {
+            "dark": "#fb923c",
+            "light": "#b03a0b"
+          },
+          "brand": {
+            "dark": "#9b87f5",
+            "light": "#6e59a5"
+          },
+          "neutral": "cool"
+        },
+        "seed": 4293187282,
+        "shape": {
+          "border": "hairline",
+          "radius": "sharp"
+        },
+        "template": "aurora",
+        "texture": {
+          "field": "rays",
+          "grain": "coarse"
+        },
+        "type": "syne"
+      },
+      "site_target": "https://zstd-rs.avarok.net",
       "status": "active",
       "status_reason": "published, deployed, released; commit within 14 days",
       "status_source": "derived",
@@ -1475,7 +1870,7 @@
       "id": "rsadb",
       "last_commit": {
         "date": "2026-12-24",
-        "sha": "f511a0480efb4a400328c03530a8be2758a32eec"
+        "sha": "2050d50fe80fff7afc48130aa68d1679c29c2e02"
       },
       "latest_release": {
         "date": "2026-09-12",
@@ -1500,7 +1895,35 @@
       "replaces": [],
       "repo": "https://github.com/tbraun96/rsadb",
       "site": null,
-      "site_design": null,
+      "site_design": {
+        "density": "regular",
+        "hero": "code",
+        "mode": "auto",
+        "motion": "none",
+        "palette": {
+          "accent": {
+            "dark": "#f47cc7",
+            "light": "#a8186f"
+          },
+          "brand": {
+            "dark": "#9b87f5",
+            "light": "#6e59a5"
+          },
+          "neutral": "warm"
+        },
+        "seed": 2672634927,
+        "shape": {
+          "border": "hairline",
+          "radius": "sharp"
+        },
+        "template": "blueprint",
+        "texture": {
+          "field": "grid",
+          "grain": "none"
+        },
+        "type": "martian"
+      },
+      "site_target": "https://rsadb.avarok.net",
       "status": "active",
       "status_reason": "published, released; commit within 14 days",
       "status_source": "derived",
@@ -1554,6 +1977,7 @@
       "repo": "https://github.com/Avarok-Cybersecurity/lattice-db",
       "site": "https://avarok-cybersecurity.github.io/lattice-db/",
       "site_design": null,
+      "site_target": "https://avarok-cybersecurity.github.io/lattice-db/",
       "status": "launched",
       "status_reason": "deployed, released",
       "status_source": "derived",
@@ -1596,6 +2020,7 @@
       "repo": "https://github.com/Avarok-Cybersecurity/rillz",
       "site": null,
       "site_design": null,
+      "site_target": null,
       "status": "launched",
       "status_reason": "published, released",
       "status_source": "derived",
@@ -1638,6 +2063,7 @@
       "repo": "https://github.com/Avarok-Cybersecurity/gpu-async-reactor",
       "site": null,
       "site_design": null,
+      "site_target": null,
       "status": "launched",
       "status_reason": "published, released",
       "status_source": "derived",
@@ -1666,7 +2092,7 @@
       "id": "geoharness",
       "last_commit": {
         "date": "2026-12-24",
-        "sha": "66125996e1c163f295a107e35252fdcd47a2513c"
+        "sha": "85ccc0f1ab0dc9bb8737c09ab8b7056756bb1ee6"
       },
       "latest_release": null,
       "logo": null,
@@ -1677,6 +2103,7 @@
       "repo": "https://github.com/Avarok-Cybersecurity/geoharness",
       "site": "https://geo.avarok.net",
       "site_design": null,
+      "site_target": "https://geo.avarok.net",
       "status": "active",
       "status_reason": "deployed; commit within 14 days",
       "status_source": "derived",
@@ -1711,6 +2138,7 @@
       "repo": "https://github.com/Avarok-Cybersecurity/ccox",
       "site": null,
       "site_design": null,
+      "site_target": null,
       "status": "launched",
       "status_reason": "released",
       "status_source": "derived",
@@ -1745,6 +2173,7 @@
       "repo": "https://github.com/Avarok-Cybersecurity/atsgate",
       "site": "https://ats.express",
       "site_design": null,
+      "site_target": "https://ats.express",
       "status": "launched",
       "status_reason": "deployed, released",
       "status_source": "derived",
@@ -1776,6 +2205,7 @@
       "repo": "https://github.com/Avarok-Cybersecurity/portolan",
       "site": null,
       "site_design": null,
+      "site_target": null,
       "status": "pending",
       "status_reason": "not yet published, released or deployed",
       "status_source": "derived",

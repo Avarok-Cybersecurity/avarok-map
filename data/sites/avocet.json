@@ -8,7 +8,7 @@
     "id": "avocet",
     "name": "avocet",
     "repo": "https://github.com/Avarok-Cybersecurity/avocet",
-    "site": null
+    "site": "https://avocet.avarok.net"
   },
   "network": [
     {
@@ -196,5 +196,37 @@
       "url": "https://crates.io/crates/x264"
     }
   ],
-  "site_design": null
+  "site_design": {
+    "density": "airy",
+    "glass": {
+      "blur": "high",
+      "pattern": "plain",
+      "tint": "milk"
+    },
+    "hero": "logo",
+    "mode": "auto",
+    "motion": "subtle",
+    "palette": {
+      "accent": {
+        "dark": "#4cc3f5",
+        "light": "#0b6aa2"
+      },
+      "brand": {
+        "dark": "#9b87f5",
+        "light": "#6e59a5"
+      },
+      "neutral": "cool"
+    },
+    "seed": 791294273,
+    "shape": {
+      "border": "hairline",
+      "radius": "round"
+    },
+    "template": "aurora",
+    "texture": {
+      "field": "contour",
+      "grain": "fine"
+    },
+    "type": "unbounded"
+  }
 }

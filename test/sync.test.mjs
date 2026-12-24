@@ -6,8 +6,11 @@ import { network, siteInput } from '../lib/build/sites.mjs';
 
 const author = { name: 'Thomas Braun', website: 'https://thomaspbraun.com', source: 'x',
   profiles: [{ label: 'GitHub', url: 'https://github.com/tbraun96' }, { label: 'LinkedIn', url: 'https://linkedin.com/in/tpbraun' }] };
-const proj = (id, status, over = {}) => ({ id, name: id, tagline: `${id} thing`, headline: `${id} headline`, category: 'c', status,
-  site: `https://${id}.avarok.net`, repo: `https://github.com/o/${id}`, packages: [], replaces: [], site_design: null, ...over });
+const proj = (id, status, over = {}) => {
+  const p = { id, name: id, tagline: `${id} thing`, headline: `${id} headline`, category: 'c', status,
+    site: `https://${id}.avarok.net`, repo: `https://github.com/o/${id}`, packages: [], replaces: [], site_design: null, ...over };
+  return { site_target: p.site, ...p };
+};
 const portfolio = { author, categories: [{ id: 'c', title: 'Cat' }],
   projects: [proj('a', 'active'), proj('b', 'launched', { site: null }), proj('c', 'pending'), proj('d', 'active')] };
 const SHA = 'f'.repeat(40);

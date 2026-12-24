@@ -51,7 +51,7 @@ function repo(owner, name, svgBody) {
 
 test('same owner, different logo files: each project keeps its own', async () => {
   const entry = (id, repo, order) => `  - { id: ${id}, name: ${id}, tagline: t, repo: ${repo}, site: null, category: c, order: ${order}, status: null, headline: { text: H, source: "https://github.com/${repo}" }, packages: [], replaces: [], site_design: null }`;
-  const yaml = `city: { title: T, subtitle: S, publisher: { name: P, url: "https://p.example" }, author: { name: A, career: { repo: o/career, path: c.json } }, active_window_days: 14 }
+  const yaml = `city: { title: T, subtitle: S, publisher: { name: P, url: "https://p.example" }, live_stats: "https://stats.example", author: { name: A, career: { repo: o/career, path: c.json } }, active_window_days: 14 }
 collect: { site_check: false, user_agent: t }
 categories: [{ id: c, title: C, subtitle: s }]
 projects:

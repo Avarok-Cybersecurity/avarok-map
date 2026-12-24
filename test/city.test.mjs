@@ -6,7 +6,7 @@ import { cityText } from './helpers.mjs';
 const SHA = 'a'.repeat(40);
 const PIN = `https://github.com/o/a/blob/${SHA}/README.md`;
 const base = (projects) => `
-city: { title: T, subtitle: S, publisher: { name: P, url: "https://p.example" }, author: { name: A, career: { repo: o/career, path: c.json } }, active_window_days: 14 }
+city: { title: T, subtitle: S, publisher: { name: P, url: "https://p.example" }, live_stats: "https://stats.example", author: { name: A, career: { repo: o/career, path: c.json } }, active_window_days: 14 }
 collect: { site_check: true, user_agent: u }
 categories: [{ id: c, title: C, subtitle: s }]
 projects:

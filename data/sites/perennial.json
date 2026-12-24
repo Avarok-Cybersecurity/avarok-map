@@ -244,5 +244,37 @@
       "url": "https://crates.io/crates/im-rc"
     }
   ],
-  "site_design": null
+  "site_design": {
+    "density": "regular",
+    "glass": {
+      "blur": "high",
+      "pattern": "reeded",
+      "tint": "smoke"
+    },
+    "hero": "number",
+    "mode": "dark",
+    "motion": "subtle",
+    "palette": {
+      "accent": {
+        "dark": "#fb7f91",
+        "light": "#be123c"
+      },
+      "brand": {
+        "dark": "#a78bfa",
+        "light": "#6d28d9"
+      },
+      "neutral": "cool"
+    },
+    "seed": 1709503723,
+    "shape": {
+      "border": "hairline",
+      "radius": "sharp"
+    },
+    "template": "reeded",
+    "texture": {
+      "field": "aurora",
+      "grain": "fine"
+    },
+    "type": "syne"
+  }
 }
