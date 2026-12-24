@@ -41,10 +41,10 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          changed=$(git diff --name-only -- data/ out/)
-          if [ -z "$changed" ]; then
+          mapfile -t changed < <(git diff --name-only -- data/ out/)
+          if [ ${#changed[@]} -eq 0 ]; then
             echo "no change"
           else
-            echo "$changed"
-            node scripts/commit-via-api.mjs "collect: update the city" $changed
+            printf '%s\n' "${changed[@]}"
+            node scripts/commit-via-api.mjs "collect: update the city" "${changed[@]}"
           fi
