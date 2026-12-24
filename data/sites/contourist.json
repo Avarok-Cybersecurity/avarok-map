@@ -68,6 +68,13 @@
       "tagline": "image processing"
     },
     {
+      "headline": "2.13× faster than dtoa-short 0.4.0 on random f32 values, with identical output",
+      "id": "figtrim",
+      "name": "figtrim",
+      "site": "https://github.com/Avarok-Cybersecurity/figtrim",
+      "tagline": "short float formatting"
+    },
+    {
       "headline": "LLM inference engine in pure Rust and CUDA, with an OpenAI-compatible server",
       "id": "atlas",
       "name": "atlas",

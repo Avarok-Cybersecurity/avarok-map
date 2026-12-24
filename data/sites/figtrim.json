@@ -173,7 +173,14 @@
       "tagline": "resume scorer"
     }
   ],
-  "packages": [],
+  "packages": [
+    {
+      "name": "figtrim",
+      "registry": "crates.io",
+      "url": "https://crates.io/crates/figtrim",
+      "version": "0.1.0"
+    }
+  ],
   "replaces": [
     {
       "benchmark": {

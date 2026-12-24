@@ -600,7 +600,14 @@
       "id": "figtrim",
       "latest_release": null,
       "name": "figtrim",
-      "packages": [],
+      "packages": [
+        {
+          "name": "figtrim",
+          "registry": "crates.io",
+          "url": "https://crates.io/crates/figtrim",
+          "version": "0.1.0"
+        }
+      ],
       "replaces": [
         {
           "benchmark": {
@@ -638,7 +645,7 @@
       ],
       "repo": "https://github.com/Avarok-Cybersecurity/figtrim",
       "site": null,
-      "status": "pending",
+      "status": "active",
       "tagline": "short float formatting"
     },
     {
