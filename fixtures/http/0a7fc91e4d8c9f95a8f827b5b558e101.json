@@ -1,0 +1,7 @@
+{
+ "url": "https://api.github.com/repos/Avarok-Cybersecurity/avocet/contents/assets/palette.json?ref=cc76f8ff05e28a650c4df3de5c7f69a2923ba100",
+ "accept": "application/vnd.github.raw+json",
+ "status": 200,
+ "contentType": "application/vnd.github.raw+json; charset=utf-8",
+ "bodyBase64": "ewogICJuYW1lIjogImF2b2NldCIsCiAgImFjY2VudCI6IHsgImxpZ2h0IjogIiMwYjZhYTIiLCAiZGFyayI6ICIjNGNjM2Y1IiB9LAogICJtYXJrIjogewogICAgImxpZ2h0IjogeyAiYmxvY2siOiAiIzZFNTlBNSIsICJtb3ZlZCI6ICIjMGI2YWEyIiB9LAogICAgImRhcmsiOiB7ICJibG9jayI6ICIjOUI4N0Y1IiwgIm1vdmVkIjogIiM0Y2MzZjUiIH0KICB9Cn0K"
+}

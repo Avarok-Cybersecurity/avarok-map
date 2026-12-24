@@ -594,6 +594,54 @@
       "tagline": "bitmap to SVG tracing"
     },
     {
+      "category": "copyleft",
+      "description": "figtrim: a drop-in replacement for the dtoa-short crate (Rust). Formats f32/f64 to short decimal text with byte-identical output. MIT OR Apache-2.0.",
+      "headline": "2.13× faster than dtoa-short 0.4.0 on random f32 values, with identical output",
+      "id": "figtrim",
+      "latest_release": null,
+      "name": "figtrim",
+      "packages": [],
+      "replaces": [
+        {
+          "benchmark": {
+            "headline": "2.13× faster on random f32 values",
+            "source": "https://github.com/Avarok-Cybersecurity/figtrim/blob/57a1fdaaa80b94b903cc8e6271fa90e1e432e004/README.md"
+          },
+          "license": "MPL-2.0",
+          "name": "dtoa-short",
+          "reasons_obsoleted": [
+            {
+              "kind": "license",
+              "source": "https://github.com/Avarok-Cybersecurity/figtrim/blob/57a1fdaaa80b94b903cc8e6271fa90e1e432e004/README.md",
+              "text": "MIT OR Apache-2.0; dtoa-short is MPL-2.0"
+            },
+            {
+              "kind": "speed",
+              "source": "https://github.com/Avarok-Cybersecurity/figtrim/blob/57a1fdaaa80b94b903cc8e6271fa90e1e432e004/README.md",
+              "text": "2.13× faster than dtoa-short 0.4.0 on random f32 values (2.12× on f64)"
+            },
+            {
+              "kind": "api-compat",
+              "source": "https://github.com/Avarok-Cybersecurity/figtrim/blob/57a1fdaaa80b94b903cc8e6271fa90e1e432e004/README.md",
+              "text": "The 0.4.0 API at the crate root and the 0.3.5 API in figtrim::v0_3, with identical text on every f32"
+            },
+            {
+              "kind": "no_std",
+              "source": "https://github.com/Avarok-Cybersecurity/figtrim/blob/57a1fdaaa80b94b903cc8e6271fa90e1e432e004/README.md",
+              "text": "no_std, no dependencies and no unsafe"
+            }
+          ],
+          "reference_version": "0.4.0",
+          "registry": "crates.io:dtoa-short",
+          "url": "https://crates.io/crates/dtoa-short"
+        }
+      ],
+      "repo": "https://github.com/Avarok-Cybersecurity/figtrim",
+      "site": null,
+      "status": "pending",
+      "tagline": "short float formatting"
+    },
+    {
       "category": "ai",
       "description": "Pure Rust Inference Engine",
       "headline": "LLM inference engine in pure Rust and CUDA, with an OpenAI-compatible server",
