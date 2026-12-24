@@ -435,7 +435,7 @@ projects:
           - kind: api-compat
             text: "Written from a black-box specification of potrace 2.1.8"
             source: https://github.com/Avarok-Cybersecurity/contourist/blob/3cb5d287122343b9ed90e9038519702b3c5b2cdd/docs/spec/00-overview.md
-    site_design: {"template": "blueprint", "seed": 3934348799, "mode": "light", "palette": {"accent": {"light": "#b43c0a", "dark": "#fb923c"}, "brand": {"light": "#0f766e", "dark": "#5eead4"}, "neutral": "warm"}, "type": "sora", "hero": "logo", "texture": {"grain": "fine", "field": "contour"}, "shape": {"radius": "soft", "border": "hairline"}, "density": "regular", "motion": "subtle"}
+    site_design: {"template": "blueprint", "seed": 3934348799, "mode": "light", "palette": {"accent": {"light": "#806000", "dark": "#f0e68c"}, "brand": {"light": "#0f766e", "dark": "#5eead4"}, "neutral": "warm"}, "type": "sora", "hero": "logo", "texture": {"grain": "fine", "field": "contour"}, "shape": {"radius": "soft", "border": "hairline"}, "density": "regular", "motion": "subtle"}
 
   # AI / Inference
   - id: atlas
