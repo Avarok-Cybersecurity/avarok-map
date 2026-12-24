@@ -1,0 +1,17 @@
+{
+  "name": "avarok-city",
+  "private": true,
+  "description": "city.avarok.net backend: a Cloudflare Worker that collects registry statistics into D1 and serves them read-only",
+  "license": "MIT OR Apache-2.0",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test --test-timeout=60000 test/*.test.mjs",
+    "build": "node scripts/build-site.mjs ../data/portfolio.json dist"
+  },
+  "devDependencies": {
+    "sql.js": "1.17.0"
+  }
+}

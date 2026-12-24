@@ -1,0 +1,23 @@
+{
+ "count": 4,
+ "next": null,
+ "previous": null,
+ "results": [
+  {
+   "name": "latest",
+   "last_updated": "2026-02-21T17:56:22.95083Z"
+  },
+  {
+   "name": "v23",
+   "last_updated": "2026-02-21T17:56:18.699525Z"
+  },
+  {
+   "name": "v22",
+   "last_updated": "2026-02-20T02:06:04.887978Z"
+  },
+  {
+   "name": "v21",
+   "last_updated": "2026-02-18T02:04:37.457284Z"
+  }
+ ]
+}

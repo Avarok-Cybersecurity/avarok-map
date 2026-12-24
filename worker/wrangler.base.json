@@ -1,0 +1,52 @@
+{
+  "$comment": "Deployed by .github/workflows/worker.yml, which builds dist/ (scripts/build-site.mjs), finds or creates the D1 database and writes wrangler.json from this file with its id (scripts/deploy-config.mjs). Limits assume the Workers free plan: 50 subrequests and 50 D1 queries per invocation. AVAROK_MAP_REF is the avarok-map commit whose data/ says what to track.",
+  "name": "avarok-city",
+  "main": "src/index.mjs",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": false,
+  "routes": [
+    {
+      "pattern": "city.avarok.net",
+      "custom_domain": true
+    }
+  ],
+  "triggers": {
+    "crons": [
+      "*/15 * * * *"
+    ]
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "avarok-city",
+      "database_id": "",
+      "migrations_dir": "migrations"
+    }
+  ],
+  "ratelimits": [
+    {
+      "name": "LIMITER",
+      "namespace_id": "7311",
+      "simple": {
+        "limit": 120,
+        "period": 60
+      }
+    }
+  ],
+  "observability": {
+    "enabled": true
+  },
+  "vars": {
+    "AVAROK_MAP_REF": "2e52d96a96497d164cb1cea27bd3793d7f6e83d8",
+    "USER_AGENT": "avarok-city (+https://city.avarok.net)",
+    "SUBREQUEST_LIMIT": "50",
+    "D1_QUERY_LIMIT": "50"
+  },
+  "assets": {
+    "directory": "dist",
+    "not_found_handling": "none",
+    "run_worker_first": [
+      "/api/*"
+    ]
+  }
+}
