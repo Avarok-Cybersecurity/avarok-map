@@ -51,5 +51,14 @@ creates the D1 database if needed, applies migrations, deploys and measures the
 live page. Deploys happen only there.
 
 An optional Worker secret, `GITHUB_TOKEN`, raises GitHub's limit for
-unauthenticated requests; without it a refused GitHub request is recorded as
-that task's error and the other sources are unaffected.
+unauthenticated requests and adds the stargazer lists (the date of each star),
+which GitHub serves only to a signed-in request. Without it no Authorization
+header is sent, and star counts come from each repository's own record.
+
+Each run gives one source at most four tasks, so a source's requests spread
+across the day. A source that answers with a rate limit (429, or a 403 that
+says so) gets no more requests that run, and none until the time it named in
+`Retry-After` or `X-RateLimit-Reset`, when the refused tasks are due again. A
+refusal keeps the last value collected. The page says in one sentence how many
+values are waiting and how old the ones shown are; the tasks and their errors
+are in `/api/city` under `sources`.

@@ -12,7 +12,9 @@ export const NOT_AVAILABLE = {
 export const REPOSITORY_GAP = 'a GitHub repository, not a registry package, so there are no download counts';
 export const DOCKER_GAP = 'Docker Hub reports a running pull total only; daily pulls are the difference between two collections and appear after the second';
 
-const REGISTRY_OF_KIND = { crates: 'crates.io', npm: 'npm', pypi: 'pypi', docker: 'docker' };
+// A task as the API reports it. not_before is set while its source waits out a rate limit.
+const taskView = (t) => ({ task: t.task, source: t.source, last_ok: t.last_ok, last_error: t.last_error === null ? null : t.last_error.slice(0, 200), not_before: t.not_before });
+const REGISTRY_OF_KIND ={ crates: 'crates.io', npm: 'npm', pypi: 'pypi', docker: 'docker' };
 const subjectOfTask = (task) => {
   const [kind, ...rest] = task.split(':');
   const key = rest.join(':');
@@ -45,7 +47,7 @@ export function buildModel({ catalog, packages, daily, releases, tasks, lists },
   for (const t of tasks) {
     const s = subjectOfTask(t.task);
     if (!taskFor.has(s)) taskFor.set(s, []);
-    taskFor.get(s).push({ task: t.task, source: t.source, last_ok: t.last_ok, last_error: t.last_error === null ? null : t.last_error.slice(0, 200) });
+    taskFor.get(s).push(taskView(t));
   }
   const failure = (subject) => (taskFor.get(subject) ?? []).find((t) => t.last_error !== null && t.last_ok === null)?.last_error ?? null;
 
@@ -150,6 +152,6 @@ export function buildModel({ catalog, packages, daily, releases, tasks, lists },
       releases: projects.flatMap((p) => p.releases.map((r) => ({ project: p.id, ...r }))).sort((a, b) => (a.published < b.published ? 1 : a.published > b.published ? -1 : a.project < b.project ? -1 : 1)),
     },
     projects,
-    tasks: tasks.map((t) => ({ task: t.task, source: t.source, last_ok: t.last_ok, last_error: t.last_error === null ? null : t.last_error.slice(0, 200) })),
+    tasks: tasks.map(taskView),
   };
 }

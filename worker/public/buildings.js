@@ -1,6 +1,6 @@
 // The skyline, the table of every building, and one building in detail.
 import { compact, lineChart, sparkline, table } from './charts.js';
-import { S, $, DAYS, LAST, END, REG, STATUS, statusIcon, window7, window30, live, delta, logo, esc, full, dayLabel, dateLabel } from './view.js';
+import { S, $, DAYS, LAST, END, REG, STATUS, statusIcon, window7, window30, live, delta, logo, starsOf, esc, full, dayLabel, dateLabel } from './view.js';
 
 const byDownloads = live.filter((p) => p.daily).sort((a, b) => window30(b.daily) - window30(a.daily));
 let selected = (byDownloads[0] || live[0])?.id ?? null;
@@ -63,8 +63,8 @@ function drawProjects() {
         <td class="c-pk"><div class="chips">${chips}</div></td>
         <td class="c-spark">${p.daily ? sparkline(p.daily, color, 110, 30, `${p.name} daily downloads, 90 days`) : '<span class="badge">no daily series</span>'}</td>
         <td class="r c-d30">${m30 == null ? NA : full(m30)}</td><td class="r c-d7">${change}</td><td class="r c-all">${p.total == null ? NA : full(p.total)}</td>
-        <td class="r c-stars">${full(p.stars || 0)}</td><td class="r c-deps">${depCell}</td><td class="c-rel">${rel ? `${esc(rel.tag)} <span style="color:var(--ink-3)">${relDate(rel.date)}</span>` : 'none'}</td>
-        <td class="c-stats"><span>${p.total == null ? 'No download counts' : `${compact(p.total)} all time`}</span><span>${full(p.stars || 0)} ${p.stars === 1 ? 'star' : 'stars'}</span>${deps ? `<span>${deps} ${deps === 1 ? 'dependent' : 'dependents'}</span>` : ''}${rel ? `<span>${esc(rel.tag)}, ${relDate(rel.date)}</span>` : ''}</td></tr>`;
+        <td class="r c-stars">${starsOf(p)}</td><td class="r c-deps">${depCell}</td><td class="c-rel">${rel ? `${esc(rel.tag)} <span style="color:var(--ink-3)">${relDate(rel.date)}</span>` : 'none'}</td>
+        <td class="c-stats"><span>${p.total == null ? 'No download counts' : `${compact(p.total)} all time`}</span><span>${starsOf(p)} ${p.stars === 1 ? 'star' : 'stars'}</span>${deps ? `<span>${deps} ${deps === 1 ? 'dependent' : 'dependents'}</span>` : ''}${rel ? `<span>${esc(rel.tag)}, ${relDate(rel.date)}</span>` : ''}</td></tr>`;
     }
   }
   $('ptable').innerHTML = h + '</tbody>';
@@ -90,7 +90,7 @@ function drawProject() {
       <div><b>${p.total == null ? 'n/a' : compact(p.total)}</b><span>downloads, all time</span></div>
       <div><b>${m30 == null ? 'n/a' : compact(m30)}</b><span>last 30 days</span></div>
       <div><b>${peak == null ? 'n/a' : compact(peak)}</b><span>busiest day, 90 days</span></div>
-      <div><b>${full(p.stars || 0)}</b><span>GitHub stars</span></div>
+      <div><b>${starsOf(p)}</b><span>GitHub stars</span></div>
       <div><b>${p.dependents ? p.dependents.length : 'n/a'}</b><span>dependents on crates.io</span></div>
       <div><b>${p.marks.length}${p.marks.length >= 100 ? '+' : ''}</b><span>release days${first ? `, first package ${dayLabel(first)} ${first.slice(0, 4)}` : ''}</span></div>
     </div>

@@ -46,6 +46,22 @@ export function adapt(doc) {
   };
 }
 
+// One short sentence on a kind of task that is not all answered, from the
+// per-kind summary in /api/city's sources; '' when every task answered. The
+// tasks and their errors stay in the API. `what` names the value ("Stars"),
+// `noun` the things counted ("repositories"), `limiter` the source.
+export function sourceStatus(k, { what, noun, limiter }, nowMs) {
+  if (!k || k.failing === 0) return '';
+  const parts = [];
+  if (k.rate_limited) parts.push(`${what} for ${k.rate_limited} of ${k.tasks} ${noun} ${k.rate_limited === 1 ? 'is' : 'are'} being refreshed (${limiter} rate limit)`);
+  const other = k.failing - k.rate_limited;
+  if (other) parts.push(`${other} of ${k.tasks} ${noun} ${other === 1 ? 'has' : 'have'} no answer yet`);
+  const shown = k.oldest_ok === null ? 'shown as — until the first answer'
+    : k.never_answered ? `showing values from ${ageOf(k.oldest_ok, nowMs)}, or — where none has arrived`
+    : `showing values from ${ageOf(k.oldest_ok, nowMs)}`;
+  return `${parts.join(', and ')}; ${shown}.`;
+}
+
 // How long ago an ISO time was, for "collected 5 min ago".
 export function ageOf(iso, nowMs) {
   const min = Math.round((nowMs - Date.parse(iso)) / 60000);

@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { KINDS, plan, tasksFor, trackedPackages } from '../src/tasks.mjs';
+import { KINDS, plan, retryAt, tasksFor, trackedPackages } from '../src/tasks.mjs';
 
 const projects = [
   { id: 'a', status: 'active', repo: 'o/a', packages: [{ registry: 'crates.io', name: 'a' }, { registry: 'npm', name: '@o/a' }], replaces: [{ registry: 'crates.io', package: 'old-a' }, { registry: 'npm', package: '@o/a' }] },
@@ -9,7 +9,7 @@ const projects = [
 ];
 const NOW = Date.parse('2026-12-24T12:00:00Z');
 const hoursAgo = (h) => new Date(NOW - h * 3600_000).toISOString();
-const all = () => tasksFor(projects, trackedPackages(projects));
+const all = () => tasksFor(projects, trackedPackages(projects), { authenticated: true });
 
 test('own packages first; a replaced package that is also our own stays ours', () => {
   assert.deepEqual(trackedPackages(projects), [
@@ -53,13 +53,14 @@ test('plan runs never-run tasks first, then the longest-waiting, within both bud
     ['github-releases:o/a', { last_attempt: hoursAgo(30) }], // due (24 h), waiting longest
     ['crates-daily:a', { last_attempt: hoursAgo(23) }], // not due
   ]);
-  const run = plan(tasks, states, NOW, { subrequests: 100, tasks: 100 }).map((t) => t.id);
+  const run = plan(tasks, states, NOW, { subrequests: 100, tasks: 100, perSource: 100 }).map((t) => t.id);
   assert.deepEqual(run, ['crates-dependents:a', 'github-stargazers:o/a', 'github-releases:o/a', 'github-repo:o/a']);
-  assert.deepEqual(plan(tasks, states, NOW, { subrequests: 100, tasks: 2 }).map((t) => t.id), run.slice(0, 2));
+  assert.deepEqual(plan(tasks, states, NOW, { subrequests: 100, tasks: 2, perSource: 100 }).map((t) => t.id), run.slice(0, 2));
   // The stargazers task may follow 10 pages, so 5 subrequests skip it for cheaper tasks.
-  assert.deepEqual(plan(tasks, states, NOW, { subrequests: 5, tasks: 100 }).map((t) => t.id), ['crates-dependents:a', 'github-releases:o/a', 'github-repo:o/a']);
-  assert.deepEqual(plan(tasks, states, NOW, { subrequests: 0, tasks: 100 }), []);
-  assert.throws(() => plan(tasks, states, NOW, { subrequests: 10 }), /tasks must be/);
+  assert.deepEqual(plan(tasks, states, NOW, { subrequests: 5, tasks: 100, perSource: 100 }).map((t) => t.id), ['crates-dependents:a', 'github-releases:o/a', 'github-repo:o/a']);
+  assert.deepEqual(plan(tasks, states, NOW, { subrequests: 0, tasks: 100, perSource: 100 }), []);
+  assert.throws(() => plan(tasks, states, NOW, { subrequests: 10, perSource: 1 }), /tasks must be/);
+  assert.throws(() => plan(tasks, states, NOW, { subrequests: 10, tasks: 1 }), /perSource must be/);
 });
 
 test('over successive runs every task is reached (rotation)', () => {
@@ -68,10 +69,46 @@ test('over successive runs every task is reached (rotation)', () => {
   const seen = new Set();
   for (let run = 0; run < 6; run++) {
     const now = NOW + run * 15 * 60_000;
-    for (const t of plan(tasks, states, now, { subrequests: 12, tasks: 3 })) {
+    for (const t of plan(tasks, states, now, { subrequests: 12, tasks: 3, perSource: 2 })) {
       seen.add(t.id);
       states.set(t.id, { last_attempt: new Date(now).toISOString() });
     }
   }
   assert.equal(seen.size, tasks.length);
+});
+
+test('without a credential, the kind GitHub answers only when signed in is not planned', () => {
+  const ids = tasksFor(projects, trackedPackages(projects), { authenticated: false }).map((t) => t.id);
+  assert.deepEqual(ids.filter((id) => id.startsWith('github-')), ['github-repo:o/a', 'github-releases:o/a']);
+  assert.throws(() => tasksFor(projects, trackedPackages(projects), {}), /authenticated must be a boolean/);
+});
+
+test('plan gives one source at most perSource tasks a run, and none while it waits out a rate limit', () => {
+  const tasks = all();
+  const gh = (run) => run.filter((t) => KINDS[t.kind].source === 'GitHub API').length;
+  assert.equal(gh(plan(tasks, new Map(), NOW, { subrequests: 100, tasks: 100, perSource: 1 })), 1);
+  const waiting = new Map([['github-repo:o/a', { source: 'GitHub API', last_attempt: hoursAgo(1), not_before: new Date(NOW + 60_000).toISOString() }]]);
+  const run = plan(tasks, waiting, NOW, { subrequests: 100, tasks: 100, perSource: 100 });
+  assert.equal(gh(run), 0);
+  assert.ok(run.length > 0);
+  // Once the time it named has passed, the source is planned again.
+  assert.ok(gh(plan(tasks, waiting, NOW + 120_000, { subrequests: 100, tasks: 100, perSource: 100 })) > 0);
+});
+
+test('retryAt: which refusals are rate limits, and when to try again', () => {
+  const h = (o) => (name) => o[name] ?? null;
+  const MIN = 60_000;
+  assert.equal(retryAt(429, h({ 'retry-after': '120' }), NOW), NOW + 120_000);
+  assert.equal(retryAt(429, h({ 'retry-after': new Date(NOW + 300_000).toUTCString() }), NOW), NOW + 300_000);
+  assert.equal(retryAt(403, h({ 'x-ratelimit-remaining': '0', 'x-ratelimit-reset': String((NOW + 900_000) / 1000) }), NOW), NOW + 900_000);
+  // Retry-After wins over the reset time.
+  assert.equal(retryAt(403, h({ 'retry-after': '60', 'x-ratelimit-remaining': '0', 'x-ratelimit-reset': String((NOW + 900_000) / 1000) }), NOW), NOW + MIN);
+  // No hint: an hour. A reset in the past still waits a minute; one days away waits a day at most.
+  assert.equal(retryAt(429, h({}), NOW), NOW + 60 * MIN);
+  assert.equal(retryAt(429, h({ 'x-ratelimit-reset': String((NOW - 5000) / 1000) }), NOW), NOW + MIN);
+  assert.equal(retryAt(429, h({ 'retry-after': String(7 * 86400) }), NOW), NOW + 24 * 60 * MIN);
+  // Not rate limits: a plain 403, a 401, a 404.
+  assert.equal(retryAt(403, h({ 'x-ratelimit-remaining': '57' }), NOW), null);
+  assert.equal(retryAt(401, h({ 'retry-after': '60' }), NOW), null);
+  assert.equal(retryAt(404, h({}), NOW), null);
 });

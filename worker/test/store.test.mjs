@@ -25,7 +25,7 @@ test('the catalog is one row, replaced whole, and absent until written', async (
 
 test('a list write replaces the list; a task may not make more writes than budgeted', async () => {
   const db = d1();
-  const w = (body) => ({ id: 'l', source: 's', nowIso: '2026-12-24T00:00:00.000Z', error: null, writes: [{ type: 'list', subject: 'crates.io:a', kind: 'versions', body }] });
+  const w = (body) => ({ id: 'l', source: 's', nowIso: '2026-12-24T00:00:00.000Z', error: null, notBefore: null, writes: [{ type: 'list', subject: 'crates.io:a', kind: 'versions', body }] });
   await store.recordTask(db, w({ versions: [{ tag: '0.1.0', date: '2026-12-01' }] }));
   await store.recordTask(db, w({ versions: [{ tag: '0.2.0', date: '2026-12-02' }] }));
   const data = await store.readForModel(db, Date.parse('2026-12-24T00:00:00Z'));
@@ -39,19 +39,19 @@ test('a task writes many rows in one statement, upserts, and records its outcome
   const before = db.counter.queries;
   const rows = Array.from({ length: 90 }, (_, i) => ({ day: `2026-09-${String((i % 30) + 1).padStart(2, '0')}`, value: i }));
   const unique = [...new Map(rows.map((r) => [r.day, r])).values()];
-  await store.recordTask(db, { id: 'crates-daily:a', source: 'crates.io', nowIso: '2026-12-24T00:00:00.000Z', error: null, writes: [{ type: 'daily', subject: 'crates.io:a', metric: 'downloads', rows: unique }] });
+  await store.recordTask(db, { id: 'crates-daily:a', source: 'crates.io', nowIso: '2026-12-24T00:00:00.000Z', error: null, notBefore: null, writes: [{ type: 'daily', subject: 'crates.io:a', metric: 'downloads', rows: unique }] });
   assert.equal(db.counter.queries - before, 2); // one write and the outcome, in one batch
-  await store.recordTask(db, { id: 'crates-daily:a', source: 'crates.io', nowIso: '2026-12-24T01:00:00.000Z', error: null, writes: [{ type: 'daily', subject: 'crates.io:a', metric: 'downloads', rows: [{ day: '2026-09-01', value: 999 }] }] });
+  await store.recordTask(db, { id: 'crates-daily:a', source: 'crates.io', nowIso: '2026-12-24T01:00:00.000Z', error: null, notBefore: null, writes: [{ type: 'daily', subject: 'crates.io:a', metric: 'downloads', rows: [{ day: '2026-09-01', value: 999 }] }] });
   const data = await store.readForModel(db, Date.parse('2026-12-24T02:00:00Z'));
   assert.equal(data.daily.length, 30);
   assert.equal(data.daily.find((r) => r.day === '2026-09-01').value, 999);
-  assert.deepEqual(data.tasks, [{ task: 'crates-daily:a', source: 'crates.io', last_attempt: '2026-12-24T01:00:00.000Z', last_ok: '2026-12-24T01:00:00.000Z', last_error: null }]);
+  assert.deepEqual(data.tasks, [{ task: 'crates-daily:a', source: 'crates.io', last_attempt: '2026-12-24T01:00:00.000Z', last_ok: '2026-12-24T01:00:00.000Z', last_error: null, not_before: null }]);
 });
 
 test('a failed task keeps its last success and records the error', async () => {
   const db = d1();
-  await store.recordTask(db, { id: 't', source: 's', nowIso: '2026-12-24T00:00:00.000Z', error: null, writes: [] });
-  await store.recordTask(db, { id: 't', source: 's', nowIso: '2026-12-24T01:00:00.000Z', error: 'HTTP 503 from x', writes: [] });
+  await store.recordTask(db, { id: 't', source: 's', nowIso: '2026-12-24T00:00:00.000Z', error: null, notBefore: null, writes: [] });
+  await store.recordTask(db, { id: 't', source: 's', nowIso: '2026-12-24T01:00:00.000Z', error: 'HTTP 503 from x', notBefore: null, writes: [] });
   const [row] = (await store.readForModel(db, Date.parse('2026-12-24T02:00:00Z'))).tasks;
   assert.equal(row.last_ok, '2026-12-24T00:00:00.000Z');
   assert.equal(row.last_error, 'HTTP 503 from x');
@@ -61,14 +61,14 @@ test('a failed task keeps its last success and records the error', async () => {
 
 test('history older than the window is not read', async () => {
   const db = d1();
-  await store.recordTask(db, { id: 't', source: 's', nowIso: '2026-12-24T00:00:00.000Z', error: null, writes: [{ type: 'daily', subject: 'x', metric: 'downloads', rows: [{ day: '2025-01-01', value: 1 }, { day: '2026-12-01', value: 2 }] }] });
+  await store.recordTask(db, { id: 't', source: 's', nowIso: '2026-12-24T00:00:00.000Z', error: null, notBefore: null, writes: [{ type: 'daily', subject: 'x', metric: 'downloads', rows: [{ day: '2025-01-01', value: 1 }, { day: '2026-12-01', value: 2 }] }] });
   const data = await store.readForModel(db, Date.parse('2026-12-24T00:00:00Z'));
   assert.deepEqual(data.daily.map((r) => r.day), ['2026-12-01']);
 });
 
 test('releases upsert; documents replace the whole set', async () => {
   const db = d1();
-  const w = (rows) => ({ id: 'r', source: 'GitHub API', nowIso: '2026-12-24T00:00:00.000Z', error: null, writes: [{ type: 'releases', repo: 'o/a', rows }] });
+  const w = (rows) => ({ id: 'r', source: 'GitHub API', nowIso: '2026-12-24T00:00:00.000Z', error: null, notBefore: null, writes: [{ type: 'releases', repo: 'o/a', rows }] });
   await store.recordTask(db, w([{ tag: 'v1', published: '2026-12-01', url: 'https://github.com/o/a/releases/tag/v1' }]));
   await store.recordTask(db, w([{ tag: 'v1', published: '2026-12-02', url: 'https://github.com/o/a/releases/tag/v1' }]));
   assert.deepEqual((await store.readForModel(db, Date.parse('2026-12-24T00:00:00Z'))).releases.map((r) => r.published), ['2026-12-02']);

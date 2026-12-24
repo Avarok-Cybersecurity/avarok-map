@@ -62,7 +62,7 @@ export function d1({ migrate = true } = {}) {
 }
 
 const HTTP = Symbol('http');
-export const httpError = (status, body) => ({ [HTTP]: true, status, body });
+export const httpError = (status, body, headers = {}) => ({ [HTTP]: true, status, body, headers });
 
 export function fakeFetch(routes) {
   const calls = [];
@@ -72,8 +72,8 @@ export function fakeFetch(routes) {
     if (r === undefined) return new Response('not found', { status: 404 });
     if (r instanceof Error) throw r;
     // httpError(status, body) marks a non-2xx answer; anything else is a 200 body.
-    const [status, body] = r?.[HTTP] ? [r.status, r.body] : [200, r];
-    return new Response(JSON.stringify(body), { status, headers: { 'content-type': 'application/json' } });
+    const [status, body, headers] = r?.[HTTP] ? [r.status, r.body, r.headers] : [200, r, {}];
+    return new Response(JSON.stringify(body), { status, headers: { 'content-type': 'application/json', ...headers } });
   };
   return { fetcher, calls };
 }
