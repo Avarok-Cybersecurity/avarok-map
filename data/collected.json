@@ -15,9 +15,10 @@
         "url": "https://blog.thomaspbraun.com/"
       }
     ],
-    "source": "https://github.com/tbraun96/tbraun96/blob/c4467adb7f2acf2335977c9da57f2b69e7cbf82e/content/career.json",
+    "source": "https://github.com/tbraun96/tbraun96/blob/33f34af6c4fa08b3ff94bfa45fb3554fe5328f31/content/career.json",
     "website": "https://thomaspbraun.com"
   },
+  "live_stats_up": false,
   "projects": {
     "atlas": {
       "accent": null,

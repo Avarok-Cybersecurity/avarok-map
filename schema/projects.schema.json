@@ -150,8 +150,11 @@
       }
     },
     "live_stats": {
-      "type": "string",
-      "description": "The live statistics site for the whole city"
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "The live statistics site for the whole city; null until it answers"
     }
   }
 }

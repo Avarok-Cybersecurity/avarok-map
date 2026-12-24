@@ -112,3 +112,11 @@ test('a site that does not answer is not listed, but stays the deploy target', a
   const up = buildPortfolio(city, (await collect(city, f, { concurrency: 1 })).collected).projects.find((p) => p.id === 'alpha');
   assert.equal(up.site, 'https://alpha.example');
 });
+
+test('the live-stats link is published only once it answers', async () => {
+  const city = loadCity(cityYaml());
+  const f = world();
+  const up = { ...f, status: async (url) => (url === 'https://stats.example' ? 200 : f.status(url)) };
+  assert.equal(buildPortfolio(city, (await collect(city, f, { concurrency: 1 })).collected).live_stats, null);
+  assert.equal(buildPortfolio(city, (await collect(city, up, { concurrency: 1 })).collected).live_stats, 'https://stats.example');
+});
