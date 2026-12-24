@@ -268,7 +268,7 @@ projects:
           - kind: wasm
             text: "no_std-friendly and wasm-ready"
             source: https://github.com/tbraun96/heic-rs/blob/fac0a5b36e41ce4c4cb4ed239e026951482c22b3/README.md
-    site_design: {"template": "aurora", "seed": 3151693522, "mode": "auto", "palette": {"accent": {"light": "#047857", "dark": "#34d399"}, "brand": {"light": "#0369a1", "dark": "#38bdf8"}, "neutral": "cool"}, "type": "bricolage", "hero": "chart", "texture": {"grain": "fine", "field": "aurora"}, "glass": {"blur": "high", "tint": "clear", "pattern": "plain"}, "shape": {"radius": "round", "border": "none"}, "density": "regular", "motion": "subtle"}
+    site_design: {"template": "aurora", "seed": 3151693522, "mode": "auto", "palette": {"accent": {"light": "#1f7a2c", "dark": "#5fdc6b"}, "brand": {"light": "#0369a1", "dark": "#38bdf8"}, "neutral": "cool"}, "type": "bricolage", "hero": "chart", "texture": {"grain": "fine", "field": "aurora"}, "glass": {"blur": "high", "tint": "clear", "pattern": "plain"}, "shape": {"radius": "round", "border": "none"}, "density": "regular", "motion": "subtle"}
 
   - id: heapdex
     name: heapdex
