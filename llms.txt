@@ -18,6 +18,7 @@ Permissively licensed (MIT OR Apache-2.0) rewrites that outrun the copyleft orig
 - [swath](https://swath.avarok.net): 1.17×–2.21× faster than libvips 8.19 on one thread. Launched, in active development; replaces libvips 2.3.0 · LGPL-2.1-or-later (library), MIT (bindings); source: https://github.com/Avarok-Cybersecurity/swath.
 - [avocet](https://github.com/Avarok-Cybersecurity/avocet): Pure-Rust H.264/AVC encoder, compatible with the x264 crate API. MIT OR Apache-2.0. In development; replaces x264 0.5.0 · GPL (libx264), MIT (bindings).
 - [contourist](https://contourist.avarok.net): Bitmap to SVG tracing for JavaScript, compatible with potrace 2.1 (work in progress). Launched, in active development; replaces potrace 2.1.8 · GPL-2.0; source: https://github.com/Avarok-Cybersecurity/contourist.
+- [figtrim](https://github.com/Avarok-Cybersecurity/figtrim): 2.13× faster than dtoa-short 0.4.0 on random f32 values, with identical output. In development; replaces dtoa-short 0.4.0 · MPL-2.0.
 
 ## AI / Inference
 

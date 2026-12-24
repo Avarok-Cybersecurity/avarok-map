@@ -1,0 +1,7 @@
+{
+ "url": "https://crates.io/api/v1/crates/figtrim",
+ "accept": "application/json",
+ "status": 404,
+ "contentType": "application/json",
+ "bodyBase64": "eyJlcnJvcnMiOlt7ImRldGFpbCI6ImNyYXRlIGBmaWd0cmltYCBkb2VzIG5vdCBleGlzdCJ9XX0="
+}

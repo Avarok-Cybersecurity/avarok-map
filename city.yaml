@@ -437,6 +437,42 @@ projects:
             source: https://github.com/Avarok-Cybersecurity/contourist/blob/3cb5d287122343b9ed90e9038519702b3c5b2cdd/docs/spec/00-overview.md
     site_design: {"template": "blueprint", "seed": 3934348799, "mode": "light", "palette": {"accent": {"light": "#806000", "dark": "#f0e68c"}, "brand": {"light": "#0f766e", "dark": "#5eead4"}, "neutral": "warm"}, "type": "sora", "hero": "logo", "texture": {"grain": "fine", "field": "contour"}, "shape": {"radius": "soft", "border": "hairline"}, "density": "regular", "motion": "subtle"}
 
+  - id: figtrim
+    name: figtrim
+    tagline: short float formatting
+    repo: Avarok-Cybersecurity/figtrim
+    site: null
+    category: copyleft
+    order: 11
+    status: null
+    headline:
+      text: "2.13× faster than dtoa-short 0.4.0 on random f32 values, with identical output"
+      source: https://github.com/Avarok-Cybersecurity/figtrim/blob/57a1fdaaa80b94b903cc8e6271fa90e1e432e004/README.md
+    packages: []
+    replaces:
+      - name: "dtoa-short"
+        url: https://crates.io/crates/dtoa-short
+        registry: "crates.io:dtoa-short"
+        license: "MPL-2.0"
+        reference_version: "0.4.0"
+        benchmark:
+          headline: "2.13× faster on random f32 values"
+          source: https://github.com/Avarok-Cybersecurity/figtrim/blob/57a1fdaaa80b94b903cc8e6271fa90e1e432e004/README.md
+        reasons_obsoleted:
+          - kind: license
+            text: "MIT OR Apache-2.0; dtoa-short is MPL-2.0"
+            source: https://github.com/Avarok-Cybersecurity/figtrim/blob/57a1fdaaa80b94b903cc8e6271fa90e1e432e004/README.md
+          - kind: speed
+            text: "2.13× faster than dtoa-short 0.4.0 on random f32 values (2.12× on f64)"
+            source: https://github.com/Avarok-Cybersecurity/figtrim/blob/57a1fdaaa80b94b903cc8e6271fa90e1e432e004/README.md
+          - kind: api-compat
+            text: "The 0.4.0 API at the crate root and the 0.3.5 API in figtrim::v0_3, with identical text on every f32"
+            source: https://github.com/Avarok-Cybersecurity/figtrim/blob/57a1fdaaa80b94b903cc8e6271fa90e1e432e004/README.md
+          - kind: no_std
+            text: "no_std, no dependencies and no unsafe"
+            source: https://github.com/Avarok-Cybersecurity/figtrim/blob/57a1fdaaa80b94b903cc8e6271fa90e1e432e004/README.md
+    site_design: {"template": "gazette", "seed": 3773601215, "mode": "light", "palette": {"accent": {"light": "#4338ca", "dark": "#a5b4fc"}, "brand": {"light": "#a16207", "dark": "#facc15"}, "neutral": "warm"}, "type": "sora", "hero": "code", "texture": {"grain": "fine", "field": "none"}, "shape": {"radius": "sharp", "border": "hairline"}, "density": "regular", "motion": "subtle"}
+
   # AI / Inference
   - id: atlas
     name: atlas

@@ -1,0 +1,7 @@
+{
+ "url": "https://api.github.com/repos/Avarok-Cybersecurity/zstd-rs/contents/assets/palette.json?ref=1fa98f4f59959f57597485fb05de9045c93301c9",
+ "accept": "application/vnd.github.raw+json",
+ "status": 200,
+ "contentType": "application/vnd.github.raw+json; charset=utf-8",
+ "bodyBase64": "ewogICJuYW1lIjogInpzdGQtcnMiLAogICJhY2NlbnQiOiB7ICJsaWdodCI6ICIjYjAzYTBiIiwgImRhcmsiOiAiI2ZiOTIzYyIgfSwKICAibWFyayI6IHsKICAgICJsaWdodCI6IHsgImJhcnMiOiAiIzZFNTlBNSIsICJkaWFnb25hbCI6ICIjYjAzYTBiIiwgImNoZXZyb25zIjogIiNiMDNhMGIiIH0sCiAgICAiZGFyayI6IHsgImJhcnMiOiAiIzlCODdGNSIsICJkaWFnb25hbCI6ICIjZmI5MjNjIiwgImNoZXZyb25zIjogIiNmYjkyM2MiIH0KICB9Cn0K"
+}

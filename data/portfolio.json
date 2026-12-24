@@ -16,12 +16,12 @@
         "url": "https://blog.thomaspbraun.com/"
       }
     ],
-    "source": "https://github.com/tbraun96/tbraun96/blob/8652661a3de8d7ab7dece58a5cf9aa4310564694/content/career.json",
+    "source": "https://github.com/tbraun96/tbraun96/blob/6ee9fe0e8249f92f4e9e2b7d7ed6eb369935987a/content/career.json",
     "website": "https://thomaspbraun.com"
   },
   "categories": [
     {
-      "count": 10,
+      "count": 11,
       "id": "copyleft",
       "subtitle": "Permissively licensed (MIT OR Apache-2.0) rewrites that outrun the copyleft originals",
       "title": "Making things right: Copyleft is dead"
@@ -63,10 +63,11 @@
     "Avarok-Cybersecurity/citadel-workspace": "73158d73b4c8c0899e43f6e456e19e3dc3796225",
     "Avarok-Cybersecurity/contourist": "0dae99ff7609016677206584279a00b5292f50be",
     "Avarok-Cybersecurity/dgx-vllm": "ead7ae7d321f9adafe4add2b72fd69c3445b1466",
+    "Avarok-Cybersecurity/figtrim": "57a1fdaaa80b94b903cc8e6271fa90e1e432e004",
     "Avarok-Cybersecurity/geoharness": "85ccc0f1ab0dc9bb8737c09ab8b7056756bb1ee6",
     "Avarok-Cybersecurity/glance": "c207d575c81f008a9526610e5d876705ddfaa652",
     "Avarok-Cybersecurity/gpu-async-reactor": "4ea55b1c04b3ef526f539f9d524a925c4f5d83cd",
-    "Avarok-Cybersecurity/heapdex": "a7da0fbb9eaafcbfbf124adf5308a2be824f801e",
+    "Avarok-Cybersecurity/heapdex": "89eef1395c18422f2a8dcbeb10c6c6c2bb2f2034",
     "Avarok-Cybersecurity/intersession-layer-messaging": "60b7f44ee1fe12e69cc9ecfd2971e92d46489fe5",
     "Avarok-Cybersecurity/kyber-pke": "76fc305b05f8970278592152bfb06e585eb1288f",
     "Avarok-Cybersecurity/lattice-db": "6631a825178ec7cfd396e54b20552ee5b32d91cc",
@@ -80,8 +81,8 @@
     "Avarok-Cybersecurity/tinto": "4c9e15080addf78e86ac13159f81bd1bf3bb5583",
     "Avarok-Cybersecurity/vortex": "0fa53583be35c1c2a4ab715eb26fec547899db35",
     "Avarok-Cybersecurity/zstd-rs": "1fa98f4f59959f57597485fb05de9045c93301c9",
-    "tbraun96/heic-rs": "10544c2574c5dadb7054413116a36c406845c08d",
-    "tbraun96/rsadb": "2050d50fe80fff7afc48130aa68d1679c29c2e02"
+    "tbraun96/heic-rs": "693483de70ce3dd78f7d0e0d409cb761b9722a19",
+    "tbraun96/rsadb": "a95c152976e97ae3d9de1ae8ada944117bd7f508"
   },
   "live_stats": "https://city.avarok.net",
   "projects": [
@@ -660,7 +661,7 @@
       "id": "heic-rs",
       "last_commit": {
         "date": "2026-12-24",
-        "sha": "10544c2574c5dadb7054413116a36c406845c08d"
+        "sha": "693483de70ce3dd78f7d0e0d409cb761b9722a19"
       },
       "latest_release": {
         "date": "2026-12-22",
@@ -780,7 +781,7 @@
       ]
     },
     {
-      "accent": "#22d3ee",
+      "accent": "#fcaab6",
       "category": "copyleft",
       "description": "Indexed priority queues for Rust (change priority, remove by item): a drop-in replacement for the priority-queue crate 2.7 whose own test suite passes unmodified. Pops 3.38x faster at one million items. No unsafe, no_std, MIT OR Apache-2.0.",
       "evidence": {
@@ -793,7 +794,7 @@
       "id": "heapdex",
       "last_commit": {
         "date": "2026-12-24",
-        "sha": "a7da0fbb9eaafcbfbf124adf5308a2be824f801e"
+        "sha": "89eef1395c18422f2a8dcbeb10c6c6c2bb2f2034"
       },
       "latest_release": {
         "date": "2026-12-23",
@@ -802,7 +803,7 @@
       "logo": {
         "media_type": "image/svg+xml",
         "path": "assets/mark-ondark.svg",
-        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" role=\"img\" aria-label=\"heapdex\">\n  <title>heapdex</title>\n  <line x1=\"32\" y1=\"11\" x2=\"8\" y2=\"35\" stroke=\"#9B87F5\" stroke-width=\"4\" stroke-linecap=\"round\"/>\n  <line x1=\"32\" y1=\"11\" x2=\"24\" y2=\"35\" stroke=\"#9B87F5\" stroke-width=\"4\" stroke-linecap=\"round\"/>\n  <line x1=\"32\" y1=\"11\" x2=\"40\" y2=\"35\" stroke=\"#9B87F5\" stroke-width=\"4\" stroke-linecap=\"round\"/>\n  <line x1=\"32\" y1=\"11\" x2=\"56\" y2=\"35\" stroke=\"#9B87F5\" stroke-width=\"4\" stroke-linecap=\"round\"/>\n  <circle cx=\"8\" cy=\"35\" r=\"5.5\" fill=\"#9B87F5\"/>\n  <circle cx=\"24\" cy=\"35\" r=\"5.5\" fill=\"#9B87F5\"/>\n  <circle cx=\"40\" cy=\"35\" r=\"5.5\" fill=\"#9B87F5\"/>\n  <circle cx=\"56\" cy=\"35\" r=\"5.5\" fill=\"#9B87F5\"/>\n  <rect x=\"6\" y=\"50\" width=\"10\" height=\"9\" rx=\"2\" fill=\"#9B87F5\"/>\n  <rect x=\"20\" y=\"50\" width=\"10\" height=\"9\" rx=\"2\" fill=\"#22d3ee\"/>\n  <rect x=\"34\" y=\"50\" width=\"10\" height=\"9\" rx=\"2\" fill=\"#9B87F5\"/>\n  <rect x=\"48\" y=\"50\" width=\"10\" height=\"9\" rx=\"2\" fill=\"#9B87F5\"/>\n  <circle cx=\"32\" cy=\"11\" r=\"8\" fill=\"#22d3ee\"/>\n</svg>"
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" role=\"img\" aria-label=\"heapdex\">\n  <title>heapdex</title>\n  <line x1=\"32\" y1=\"11\" x2=\"8\" y2=\"35\" stroke=\"#9B87F5\" stroke-width=\"4\" stroke-linecap=\"round\"/>\n  <line x1=\"32\" y1=\"11\" x2=\"24\" y2=\"35\" stroke=\"#9B87F5\" stroke-width=\"4\" stroke-linecap=\"round\"/>\n  <line x1=\"32\" y1=\"11\" x2=\"40\" y2=\"35\" stroke=\"#9B87F5\" stroke-width=\"4\" stroke-linecap=\"round\"/>\n  <line x1=\"32\" y1=\"11\" x2=\"56\" y2=\"35\" stroke=\"#9B87F5\" stroke-width=\"4\" stroke-linecap=\"round\"/>\n  <circle cx=\"8\" cy=\"35\" r=\"5.5\" fill=\"#9B87F5\"/>\n  <circle cx=\"24\" cy=\"35\" r=\"5.5\" fill=\"#9B87F5\"/>\n  <circle cx=\"40\" cy=\"35\" r=\"5.5\" fill=\"#9B87F5\"/>\n  <circle cx=\"56\" cy=\"35\" r=\"5.5\" fill=\"#9B87F5\"/>\n  <rect x=\"6\" y=\"50\" width=\"10\" height=\"9\" rx=\"2\" fill=\"#9B87F5\"/>\n  <rect x=\"20\" y=\"50\" width=\"10\" height=\"9\" rx=\"2\" fill=\"#fcaab6\"/>\n  <rect x=\"34\" y=\"50\" width=\"10\" height=\"9\" rx=\"2\" fill=\"#9B87F5\"/>\n  <rect x=\"48\" y=\"50\" width=\"10\" height=\"9\" rx=\"2\" fill=\"#9B87F5\"/>\n  <circle cx=\"32\" cy=\"11\" r=\"8\" fill=\"#fcaab6\"/>\n</svg>"
       },
       "name": "heapdex",
       "order": 6,
@@ -1382,6 +1383,122 @@
       ]
     },
     {
+      "accent": "#a5b4fc",
+      "category": "copyleft",
+      "description": "figtrim: a drop-in replacement for the dtoa-short crate (Rust). Formats f32/f64 to short decimal text with byte-identical output. MIT OR Apache-2.0.",
+      "evidence": {
+        "deployed": false,
+        "published": false,
+        "released": false
+      },
+      "headline": "2.13× faster than dtoa-short 0.4.0 on random f32 values, with identical output",
+      "headline_source": "https://github.com/Avarok-Cybersecurity/figtrim/blob/57a1fdaaa80b94b903cc8e6271fa90e1e432e004/README.md",
+      "id": "figtrim",
+      "last_commit": {
+        "date": "2026-12-24",
+        "sha": "57a1fdaaa80b94b903cc8e6271fa90e1e432e004"
+      },
+      "latest_release": null,
+      "logo": {
+        "media_type": "image/svg+xml",
+        "path": "assets/mark-ondark.svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" role=\"img\" aria-label=\"figtrim\">\n  <title>figtrim</title>\n  <circle cx=\"7\" cy=\"52\" r=\"4.5\" fill=\"#facc15\"/>\n  <rect x=\"13.5\" y=\"12\" width=\"5.5\" height=\"44\" rx=\"1.5\" fill=\"#a5b4fc\"/>\n  <rect x=\"21.7\" y=\"12\" width=\"5.5\" height=\"44\" rx=\"1.5\" fill=\"#a5b4fc\"/>\n  <rect x=\"29.9\" y=\"12\" width=\"5.5\" height=\"44\" rx=\"1.5\" fill=\"#a5b4fc\"/>\n  <rect x=\"38.1\" y=\"12\" width=\"5.5\" height=\"44\" rx=\"1.5\" fill=\"#a5b4fc\"/>\n  <rect x=\"53.5\" y=\"40\" width=\"3.5\" height=\"16\" rx=\"1.5\" fill=\"#a5b4fc\" opacity=\"0.45\"/>\n  <rect x=\"59.5\" y=\"46\" width=\"3.5\" height=\"10\" rx=\"1.5\" fill=\"#a5b4fc\" opacity=\"0.45\"/>\n  <line x1=\"46.5\" y1=\"7\" x2=\"50.5\" y2=\"59\" stroke=\"#facc15\" stroke-width=\"3.5\" stroke-linecap=\"round\"/>\n</svg>"
+      },
+      "name": "figtrim",
+      "order": 11,
+      "packages": [],
+      "replaces": [
+        {
+          "benchmark": {
+            "headline": "2.13× faster on random f32 values",
+            "source": "https://github.com/Avarok-Cybersecurity/figtrim/blob/57a1fdaaa80b94b903cc8e6271fa90e1e432e004/README.md"
+          },
+          "license": "MPL-2.0",
+          "name": "dtoa-short",
+          "reasons_obsoleted": [
+            {
+              "kind": "license",
+              "source": "https://github.com/Avarok-Cybersecurity/figtrim/blob/57a1fdaaa80b94b903cc8e6271fa90e1e432e004/README.md",
+              "text": "MIT OR Apache-2.0; dtoa-short is MPL-2.0"
+            },
+            {
+              "kind": "speed",
+              "source": "https://github.com/Avarok-Cybersecurity/figtrim/blob/57a1fdaaa80b94b903cc8e6271fa90e1e432e004/README.md",
+              "text": "2.13× faster than dtoa-short 0.4.0 on random f32 values (2.12× on f64)"
+            },
+            {
+              "kind": "api-compat",
+              "source": "https://github.com/Avarok-Cybersecurity/figtrim/blob/57a1fdaaa80b94b903cc8e6271fa90e1e432e004/README.md",
+              "text": "The 0.4.0 API at the crate root and the 0.3.5 API in figtrim::v0_3, with identical text on every f32"
+            },
+            {
+              "kind": "no_std",
+              "source": "https://github.com/Avarok-Cybersecurity/figtrim/blob/57a1fdaaa80b94b903cc8e6271fa90e1e432e004/README.md",
+              "text": "no_std, no dependencies and no unsafe"
+            }
+          ],
+          "reference_version": "0.4.0",
+          "registry": "crates.io:dtoa-short",
+          "url": "https://crates.io/crates/dtoa-short"
+        }
+      ],
+      "repo": "https://github.com/Avarok-Cybersecurity/figtrim",
+      "site": null,
+      "site_design": {
+        "density": "regular",
+        "hero": "code",
+        "mode": "light",
+        "motion": "subtle",
+        "palette": {
+          "accent": {
+            "dark": "#a5b4fc",
+            "light": "#4338ca"
+          },
+          "brand": {
+            "dark": "#facc15",
+            "light": "#a16207"
+          },
+          "neutral": "warm"
+        },
+        "seed": 3773601215,
+        "shape": {
+          "border": "hairline",
+          "radius": "sharp"
+        },
+        "template": "gazette",
+        "texture": {
+          "field": "none",
+          "grain": "fine"
+        },
+        "type": "sora"
+      },
+      "site_target": "https://figtrim.avarok.net",
+      "status": "pending",
+      "status_reason": "not yet published, released or deployed",
+      "status_source": "derived",
+      "tagline": "short float formatting",
+      "topics": [
+        "css",
+        "cssparser",
+        "drop-in-replacement",
+        "dtoa",
+        "dtoa-short",
+        "embedded",
+        "float",
+        "floating-point",
+        "formatting",
+        "grisu",
+        "grisu2",
+        "mit-license",
+        "no-std",
+        "number-formatting",
+        "performance",
+        "rust",
+        "serialization",
+        "wasm"
+      ]
+    },
+    {
       "accent": null,
       "category": "ai",
       "description": "Pure Rust Inference Engine",
@@ -1910,7 +2027,7 @@
       "id": "rsadb",
       "last_commit": {
         "date": "2026-12-24",
-        "sha": "2050d50fe80fff7afc48130aa68d1679c29c2e02"
+        "sha": "a95c152976e97ae3d9de1ae8ada944117bd7f508"
       },
       "latest_release": {
         "date": "2026-09-12",
@@ -2263,7 +2380,7 @@
   "totals": {
     "active": 15,
     "launched": 8,
-    "pending": 4,
-    "projects": 27
+    "pending": 5,
+    "projects": 28
   }
 }
