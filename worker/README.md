@@ -50,6 +50,13 @@ Lighthouse (each category must reach 99 on mobile and desktop), and on `main`
 creates the D1 database if needed, applies migrations, deploys and measures the
 live page. Deploys happen only there.
 
+`.github/workflows/follow.yml` keeps `AVAROK_MAP_REF` on main's data: daily
+after Collect, and whenever `data/projects.json` or `data/portfolio.json`
+changes on main, it takes the newest commit that changed them. If the files at
+that commit pass `scripts/follow-main.mjs` (the Worker's own parsers) and
+`npm test`, it moves the pin to that full SHA, fast-forwards main and runs
+worker.yml for that commit. If they do not, the pin stays and the run fails.
+
 An optional Worker secret, `GITHUB_TOKEN`, raises GitHub's limit for
 unauthenticated requests and adds the stargazer lists (the date of each star),
 which GitHub serves only to a signed-in request. Without it no Authorization

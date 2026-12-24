@@ -10,6 +10,14 @@ on:
   pull_request:
     paths: ['worker/**', 'data/projects.json', 'data/portfolio.json', '.github/workflows/worker.yml']
   workflow_dispatch:
+  # From follow.yml, with the commit that moved the pin: its push was made with
+  # GITHUB_TOKEN, which starts no workflow, so the follow run calls this one.
+  workflow_call:
+    inputs:
+      ref:
+        description: The commit to test, measure and deploy
+        required: true
+        type: string
 
 permissions:
   contents: read
@@ -34,6 +42,7 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
+          ref: ${{ inputs.ref }}
           persist-credentials: false
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
@@ -53,6 +62,7 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
+          ref: ${{ inputs.ref }}
           persist-credentials: false
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
@@ -109,6 +119,7 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
+          ref: ${{ inputs.ref }}
           persist-credentials: false
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
