@@ -107,6 +107,7 @@ export function trackedPackages(projects) {
   }
   for (const p of projects) {
     for (const r of p.replaces) {
+      if (r.registry === 'github') continue; // a repository, not a package: no counts to collect
       const key = `${r.registry}:${r.package}`;
       if (!seen.has(key)) seen.set(key, { registry: r.registry, name: r.package, project_id: p.id, role: 'replaces' });
     }

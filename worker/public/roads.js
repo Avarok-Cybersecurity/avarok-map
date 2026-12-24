@@ -7,6 +7,7 @@ import { select } from './buildings.js';
 // ---------- roads ----------
 const KIND = { license: 'Licence', speed: 'Speed', 'api-compat': 'Drop-in API', wasm: 'WebAssembly', no_std: 'no_std', 'pure-rust': 'Pure Rust', 'no-c-toolchain': 'No C toolchain', maintenance: 'Maintained' };
 const byId = Object.fromEntries(S.projects.map((p) => [p.id, p]));
+const regOf = (r) => REG[r] ?? { label: 'GitHub', color: '--c-neutral' };
 const counted = S.replaces.filter((l) => l.d30 > 0);
 const maxLog = counted.length ? Math.log10(Math.max(...counted.map((l) => l.d30))) : 1;
 const seen = new Set();
@@ -21,11 +22,11 @@ const depNode = (p, firstRow) => {
 };
 const demand = (l) => (l.d30 > 0
   ? `<div class="demand"><div class="track"><i style="width:${((Math.log10(l.d30) / maxLog) * 100).toFixed(1)}%"></i></div><b>${compact(l.d30)}</b></div>`
-  : '<div class="demand"><span class="na-tag">No counts yet</span></div>');
+  : `<div class="demand"><span class="na-tag">${l.registry === 'github' ? 'No registry counts' : 'No counts yet'}</span></div>`);
 $('roadmap').innerHTML = `<div class="road head"><span>Replaced package · downloads in the last 30 days (bar on a log scale)</span><span style="text-align:center">Why switch</span><span>Building</span><span></span><span>Depended on by</span></div>` + rows.map(({ l, p }) => {
   const pending = p.status === 'pending', firstRow = !seen.has(p.id); seen.add(p.id);
   const [laneCls, dep] = depNode(p, firstRow);
-  const old = l ? `<div class="node old"><div class="t"><a href="${esc(l.url)}">${esc(l.name)}</a> <span class="chip"><i style="background:var(${REG[l.registry].color})"></i>${REG[l.registry].label}</span></div>
+  const old = l ? `<div class="node old"><div class="t"><a href="${esc(l.url)}">${esc(l.name)}</a> <span class="chip"><i style="background:var(${regOf(l.registry).color})"></i>${regOf(l.registry).label}</span></div>
       <small>${esc(l.license)} · compared at ${esc(l.ref)}</small>${demand(l)}</div>` : '<div class="node none">Replaces nothing listed</div>';
   const lane = l ? `<div class="lane ${pending ? 'planned' : ''}">${pending ? '<span class="lic">Road under construction</span>' : `<span class="lic">to MIT OR Apache-2.0</span><div class="why">${l.reasons.filter((r) => r.kind !== 'license').map((r) => `<span class="chip" title="${esc(r.text)}">${KIND[r.kind] || esc(r.kind)}</span>`).join('')}</div>`}</div>` : '<div class="lane empty"></div>';
   const node = `<div class="node"><div class="t">${logo(p)}${pending ? esc(p.name) : `<a href="#project" data-go="${p.id}">${esc(p.name)}</a>`} ${statusIcon(p.status)}</div>${pending ? '<small>In development</small>' : `<small>${esc(l?.bench || p.headline || '')}</small>`}</div>`;

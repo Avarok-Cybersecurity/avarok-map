@@ -164,8 +164,9 @@ export function projectsFile(json) {
       return { registry: k.registry, name: k.name, version: k.version ?? null, url: k.url ?? null };
     });
     const replaces = (p.replaces ?? []).map((r) => {
-      const m = /^(crates\.io|npm|pypi|docker):(\S+)$/.exec(r.registry ?? '');
-      if (!m || !PACKAGE.test(m[2])) fail('projects.json', `${p.id}: bad replaces registry`);
+      const m = /^(crates\.io|npm|pypi|docker|github):(\S+)$/.exec(r.registry ?? '');
+      const ok = m && (m[1] === 'github' ? /^[A-Za-z0-9][\w-]*\/[A-Za-z0-9_][\w.-]*$/.test(m[2]) : PACKAGE.test(m[2]));
+      if (!ok) fail('projects.json', `${p.id}: bad replaces registry`);
       return {
         name: String(r.name), registry: m[1], package: m[2], license: String(r.license), reference_version: String(r.reference_version), url: String(r.url),
         benchmark: r.benchmark?.headline ?? null,

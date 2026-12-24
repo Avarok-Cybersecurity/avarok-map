@@ -1,7 +1,9 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import * as parse from '../src/parse.mjs';
-import { fixture } from './helpers.mjs';
+import { readFileSync } from 'node:fs';
+import { resolve } from 'node:path';
+import { fixture, root } from './helpers.mjs';
 
 test('crates.io daily downloads sum versions per day, sorted', () => {
   const rows = parse.cratesDaily(fixture('crates-downloads-perennial.json'));
@@ -67,6 +69,9 @@ test('projects.json: what to track and how to describe it, validated', () => {
   assert.throws(() => parse.projectsFile(only({ ...one, packages: [{ registry: 'cpan', name: 'x' }] })), /registry/);
   assert.throws(() => parse.projectsFile(only({ ...one, status: 'secret' })), /status/);
   assert.throws(() => parse.projectsFile(only({ ...one, replaces: [{ ...one.replaces[0], registry: 'im' }] })), /replaces/);
+  const repo = parse.projectsFile(only({ ...one, replaces: [{ ...one.replaces[0], registry: 'github:facebook/zstd' }] })).projects[0].replaces[0];
+  assert.deepEqual([repo.registry, repo.package], ['github', 'facebook/zstd']);
+  assert.throws(() => parse.projectsFile(only({ ...one, replaces: [{ ...one.replaces[0], registry: 'github:../x' }] })), /replaces/);
 });
 
 test('portfolio.json: category titles, accents and logos only', () => {
@@ -93,4 +98,10 @@ test('versions, dependents and star days', () => {
   assert.deepEqual(parse.githubRepoFacts(fixture('gh-repo-perennial.json')), { stars: 1, created: '2026-12-01' });
   assert.throws(() => parse.githubStarDays({ message: 'Not Found' }), /not a list/);
   assert.throws(() => parse.npmVersions({}), /time/);
+});
+
+test("avarok-map's own data/ parses: the Worker reads these files", () => {
+  const read = (f) => JSON.parse(readFileSync(resolve(root, '..', 'data', f), 'utf8'));
+  assert.ok(parse.projectsFile(read('projects.json')).projects.length > 0);
+  assert.ok(parse.portfolioPresentation(read('portfolio.json')).categories.length > 0);
 });

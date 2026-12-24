@@ -9,6 +9,7 @@ export const NOT_AVAILABLE = {
   npm_dependents: 'npm has no free official API for dependents; not collected',
   pypi_dependents: 'PyPI has no free official API for dependents; not collected',
 };
+export const REPOSITORY_GAP = 'a GitHub repository, not a registry package, so there are no download counts';
 export const DOCKER_GAP = 'Docker Hub reports a running pull total only; daily pulls are the difference between two collections and appear after the second';
 
 const REGISTRY_OF_KIND = { crates: 'crates.io', npm: 'npm', pypi: 'pypi', docker: 'docker' };
@@ -85,7 +86,7 @@ export function buildModel({ catalog, packages, daily, releases, tasks, lists },
     const replaces = p.replaces.map((r) => {
       const info = packageInfo.get(`${r.registry}:${r.package}`);
       const d = info?.downloads ?? null;
-      return { ...r, downloads_30d: d === null ? null : sumWindow(d, endDay, 30), total: info?.reported_total?.value ?? null, gap: info === undefined ? 'not collected yet' : info.gap };
+      return { ...r, downloads_30d: d === null ? null : sumWindow(d, endDay, 30), total: info?.reported_total?.value ?? null, gap: r.registry === 'github' ? REPOSITORY_GAP : info === undefined ? 'not collected yet' : info.gap };
     });
     return {
       id: p.id, name: p.name, category: p.category, status: p.status, headline: p.headline, repo: p.repo, site: p.site, accent: p.accent, logo: p.logo,

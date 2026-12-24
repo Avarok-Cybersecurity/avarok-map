@@ -5,7 +5,7 @@ import { KINDS, plan, tasksFor, trackedPackages } from '../src/tasks.mjs';
 const projects = [
   { id: 'a', status: 'active', repo: 'o/a', packages: [{ registry: 'crates.io', name: 'a' }, { registry: 'npm', name: '@o/a' }], replaces: [{ registry: 'crates.io', package: 'old-a' }, { registry: 'npm', package: '@o/a' }] },
   { id: 'b', status: 'launched', repo: null, packages: [{ registry: 'docker', name: 'o/b' }, { registry: 'pypi', name: 'B-Pkg' }], replaces: [] },
-  { id: 'c', status: 'pending', repo: 'o/c', packages: [], replaces: [{ registry: 'pypi', package: 'old-c' }] },
+  { id: 'c', status: 'pending', repo: 'o/c', packages: [], replaces: [{ registry: 'pypi', package: 'old-c' }, { registry: 'github', package: 'x/old-repo' }] },
 ];
 const NOW = Date.parse('2026-12-24T12:00:00Z');
 const hoursAgo = (h) => new Date(NOW - h * 3600_000).toISOString();
