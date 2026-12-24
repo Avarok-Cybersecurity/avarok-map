@@ -8,11 +8,12 @@ import { collectUntilIdle, d1, env, fakeFetch, fixture, httpError, PROJECTS_URL,
 
 const NOW = START;
 const config = readConfig(env);
+const signedIn = readConfig({ ...env, GITHUB_TOKEN: 'tok' });
 
 const collectAll = (db, fetcher, from = NOW) => collectUntilIdle({ db, fetcher, config, from });
 
 test('configuration is explicit and the budgets come from the plan limits', () => {
-  assert.deepEqual(config.budget, { subrequests: 48, tasks: 14 });
+  assert.deepEqual(config.budget, { subrequests: 48, tasks: 14, perSource: 4 });
   assert.throws(() => readConfig({ ...env, USER_AGENT: undefined }), /missing configuration: USER_AGENT/);
   assert.throws(() => readConfig({ ...env, D1_QUERY_LIMIT: '10' }), /no room for tasks/);
   assert.throws(() => readConfig({ ...env, SUBREQUEST_LIMIT: '2' }), /no room for tasks/);
@@ -46,14 +47,14 @@ test('every run stays within the free-plan budgets, and the runs together reach 
   assert.ok(queries <= 50, `${queries} D1 queries in one run`);
   const ran = runs.flatMap((r) => r.ran);
   assert.equal(new Set(ran.map((r) => r.task)).size, ran.length, 'no task runs twice within its cadence');
-  assert.equal(ran.length, 32);
+  assert.equal(ran.length, 27); // no stargazer lists: they need a token, and this config has none
   // Answers the fixtures do not hold are 404s, recorded per task.
   assert.ok(ran.filter((r) => !r.ok).every((r) => r.error === `HTTP 404 from ${r.error.split(' from ')[1]}`));
 });
 
 test('the documents carry what each source said', async () => {
   const db = d1();
-  await collectAll(db, fakeFetch(routes).fetcher);
+  await collectUntilIdle({ db, fetcher: fakeFetch(routes).fetcher, config: signedIn, from: NOW });
   const city = JSON.parse((await store.readDocument(db, '/api/city')).body);
   assert.equal(city.end_day, '2026-12-23');
   assert.equal(city.days.length, 90);

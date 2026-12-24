@@ -3,7 +3,7 @@
 import { compact, lineChart, columnChart, sparkline, table } from './charts.js';
 import {
   S, $, sum, DAYS, N, LAST, REG, STATUS, statusIcon, window7, window30, live, packages, regDaily, regTotal, regCount,
-  cityDaily, cityTotal, allStars, starsTotal, dependents, pct, delta, takenLabel, age, counted, src, esc, full, dayLabel, dateLabel,
+  cityDaily, cityTotal, allStars, starsTotal, starHistory, dependents, pct, delta, takenLabel, age, counted, src, esc, full, dayLabel, dateLabel,
 } from './view.js';
 import './buildings.js';
 import './roads.js';
@@ -35,8 +35,8 @@ $('kpis').innerHTML = `
   <div class="glass kpi"><span class="label">Last 7 days</span><span class="value">${compact(c7)}</span>
     <span class="sub">${delta(c7, p7)} on the 7 days before</span>${sparkline(cityDaily.slice(LAST - 6, LAST + 1), '--c-crates', 150, 34, 'Daily downloads, last 7 days')}
     <span class="src">${src(daily.map((r) => REG[r].label).join(', ') || 'none yet')}</span></div>
-  <div class="glass kpi"><span class="label">GitHub stars</span><span class="value">${full(starsTotal)}</span>
-    <span class="sub"><span class="delta up"><svg aria-hidden="true"><use href="#i-up"/></svg>+${stars30}</span> in 30 days, ${live.filter((p) => p.stars).length} repositories</span>
+  <div class="glass kpi"><span class="label">GitHub stars</span><span class="value">${starsTotal == null ? '—' : full(starsTotal)}</span>
+    <span class="sub">${starHistory ? `<span class="delta up"><svg aria-hidden="true"><use href="#i-up"/></svg>+${stars30}</span> in 30 days, ` : ''}${live.filter((p) => p.stars != null).length} repositories</span>
     <span class="src">${src('GitHub')}</span></div>
   <div class="glass kpi"><span class="label">Crates that depend on the city</span><span class="value">${dependents.length}</span>
     <span class="sub">on ${new Set(dependents.map((d) => d.project.id)).size} buildings</span>

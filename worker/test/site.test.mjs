@@ -7,7 +7,7 @@ import { existsSync, mkdtempSync, readFileSync, readdirSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join, resolve } from 'node:path';
 import { renderIndex, siteUrlOf } from '../scripts/site.mjs';
-import { adapt, ageOf } from '../public/adapt.js';
+import { adapt, ageOf, sourceStatus } from '../public/adapt.js';
 import { readConfig } from '../src/collect.mjs';
 import * as store from '../src/store.mjs';
 import { collectUntilIdle, d1, env, fakeFetch, fixture, routes } from './collect-fixtures.mjs';
@@ -90,4 +90,19 @@ test('ages read as a person would say them', () => {
   assert.equal(ageOf('2026-12-24T11:45:00Z', now), '15 min ago');
   assert.equal(ageOf('2026-12-24T06:00:00Z', now), '6 h ago');
   assert.equal(ageOf('2026-12-20T12:00:00Z', now), '4 days ago');
+});
+
+test('a source that is not all answered gets one short sentence, with no task names or HTTP codes', () => {
+  const now = Date.parse('2026-12-24T12:00:00Z');
+  const names = { what: 'Stars', noun: 'repositories', limiter: 'GitHub' };
+  const k = (o) => ({ tasks: 29, failing: 0, rate_limited: 0, never_answered: 0, oldest_ok: null, ...o });
+  assert.equal(sourceStatus(k({}), names, now), '');
+  assert.equal(sourceStatus(undefined, names, now), '');
+  assert.equal(sourceStatus(k({ failing: 23, rate_limited: 23, oldest_ok: '2026-12-24T11:00:00Z' }), names, now),
+    'Stars for 23 of 29 repositories are being refreshed (GitHub rate limit); showing values from 1 h ago.');
+  assert.equal(sourceStatus(k({ failing: 1, rate_limited: 1, never_answered: 1 }), names, now),
+    'Stars for 1 of 29 repositories is being refreshed (GitHub rate limit); shown as — until the first answer.');
+  assert.equal(sourceStatus(k({ failing: 3, rate_limited: 1, never_answered: 2, oldest_ok: '2026-12-24T06:00:00Z' }), names, now),
+    'Stars for 1 of 29 repositories is being refreshed (GitHub rate limit), and 2 of 29 repositories have no answer yet; showing values from 6 h ago, or — where none has arrived.');
+  for (const s of [sourceStatus(k({ failing: 2, never_answered: 2 }), names, now)]) assert.doesNotMatch(s, /HTTP|\d{3} from|\//);
 });

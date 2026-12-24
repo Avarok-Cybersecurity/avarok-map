@@ -37,6 +37,7 @@ for (const p of S.projects) {
   p.daily = withSeries.length ? DAYS.map((_, i) => sum(withSeries.map((k) => k.daily[i]))) : null;
   const counted = p.packages.filter((k) => k.total != null);
   p.total = counted.length ? sum(counted.map((k) => k.total)) : null;
+  p.starHistory = Array.isArray(p.starred);
   p.starred = p.starred || [];
   p.marks = [...new Map([...(p.releases || []), ...p.packages.flatMap((k) => k.versions || [])].map((r) => [r.date, r])).values()].sort((a, b) => a.date.localeCompare(b.date));
 }
@@ -53,7 +54,10 @@ for (const r of Object.keys(REG)) {
 export const cityDaily = DAYS.map((_, i) => sum(Object.values(regDaily).filter(Boolean).map((d) => d[i])));
 export const cityTotal = sum(Object.values(regTotal).filter((v) => v != null));
 export const allStars = live.flatMap((p) => p.starred).sort();
-export const starsTotal = sum(live.map((p) => p.stars || 0));
+// Stars are shown only as collected: '—' for a repository with no count yet, never 0.
+export const starsOf = (p) => (p.stars == null ? '—' : full(p.stars));
+export const starsTotal = live.some((p) => p.stars != null) ? sum(live.map((p) => p.stars ?? 0)) : null;
+export const starHistory = live.some((p) => p.starHistory);
 export const dependents = live.flatMap((p) => (p.dependents || []).map((d) => ({ ...d, project: p })));
 export const pct = (a, b) => (b > 0 ? ((a - b) / b) * 100 : null);
 export const delta = (a, b) => {

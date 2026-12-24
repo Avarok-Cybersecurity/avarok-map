@@ -28,7 +28,7 @@ export async function readCatalog(db) {
 }
 
 export async function taskStates(db) {
-  const rows = (await db.prepare('SELECT task, last_attempt, last_ok FROM tasks').all()).results;
+  const rows = (await db.prepare('SELECT task, source, last_attempt, last_ok, not_before FROM tasks').all()).results;
   return new Map(rows.map((r) => [r.task, r]));
 }
 
@@ -52,16 +52,19 @@ function writeStatement(db, w) {
   throw new Error(`unknown write type ${w.type}`);
 }
 
-// Applies one task's writes and records its outcome, in one batch.
-export async function recordTask(db, { id, source, nowIso, writes, error }) {
+// Applies one task's writes and records its outcome, in one batch. A failure
+// keeps last_ok, so what the task last collected stays the value shown;
+// `notBefore` is the rate-limit wait the source named, or null.
+export async function recordTask(db, { id, source, nowIso, writes, error, notBefore }) {
   if (writes.length > MAX_WRITES) throw new Error(`${id}: a task makes at most ${MAX_WRITES} writes`);
+  if (notBefore !== null && (error === null || typeof notBefore !== 'string')) throw new Error(`${id}: notBefore needs an error and an ISO time`);
   const outcome = error === null
-    ? db.prepare(`INSERT INTO tasks (task, source, last_attempt, last_ok, last_error) VALUES (?, ?, ?, ?, NULL)
-        ON CONFLICT (task) DO UPDATE SET source = excluded.source, last_attempt = excluded.last_attempt, last_ok = excluded.last_ok, last_error = NULL`)
+    ? db.prepare(`INSERT INTO tasks (task, source, last_attempt, last_ok, last_error, not_before) VALUES (?, ?, ?, ?, NULL, NULL)
+        ON CONFLICT (task) DO UPDATE SET source = excluded.source, last_attempt = excluded.last_attempt, last_ok = excluded.last_ok, last_error = NULL, not_before = NULL`)
       .bind(id, source, nowIso, nowIso)
-    : db.prepare(`INSERT INTO tasks (task, source, last_attempt, last_ok, last_error) VALUES (?, ?, ?, NULL, ?)
-        ON CONFLICT (task) DO UPDATE SET source = excluded.source, last_attempt = excluded.last_attempt, last_error = excluded.last_error`)
-      .bind(id, source, nowIso, error);
+    : db.prepare(`INSERT INTO tasks (task, source, last_attempt, last_ok, last_error, not_before) VALUES (?, ?, ?, NULL, ?, ?)
+        ON CONFLICT (task) DO UPDATE SET source = excluded.source, last_attempt = excluded.last_attempt, last_error = excluded.last_error, not_before = excluded.not_before`)
+      .bind(id, source, nowIso, error, notBefore);
   await db.batch([...writes.map((w) => writeStatement(db, w)), outcome]);
 }
 
@@ -73,7 +76,7 @@ export async function readForModel(db, nowMs) {
   return {
     daily: await all('SELECT subject, metric, day, value FROM daily WHERE day >= ? ORDER BY subject, metric, day', since),
     releases: await all('SELECT repo, tag, published, url FROM releases'),
-    tasks: await all('SELECT task, source, last_attempt, last_ok, last_error FROM tasks ORDER BY task'),
+    tasks: await all('SELECT task, source, last_attempt, last_ok, last_error, not_before FROM tasks ORDER BY task'),
     lists: new Map(lists.map((r) => [`${r.subject}\u0000${r.kind}`, JSON.parse(r.body)])),
   };
 }

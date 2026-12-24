@@ -35,7 +35,8 @@ export const KINDS = {
     writes: (repo, json) => [{ type: 'releases', repo, rows: parse.githubReleases(json) }],
   },
   'github-stargazers': {
-    cadence: 24 * HOUR, source: 'GitHub API', pages: 10, // the first 1,000 stars
+    // The first 1,000 stars. GitHub answers this list only to an authenticated request.
+    cadence: 24 * HOUR, source: 'GitHub API', pages: 10, authenticated: true,
     url: (repo, nowMs, seeded, page) => `https://api.github.com/repos/${repo}/stargazers?per_page=${PAGE_SIZE}&page=${page}`,
     accept: 'application/vnd.github.star+json',
     writes: (repo, json, today, complete) => [list(`github:${repo}`, 'starred', { days: parse.githubStarDays(json), complete })],
@@ -117,26 +118,64 @@ export function trackedPackages(projects) {
 
 // Every task the tracked projects call for, in a stable order. A project in
 // development has no public repository statistics yet; what it replaces is
-// still tracked.
-export function tasksFor(projects, packages) {
+// still tracked. A kind that needs an authenticated request is left out when
+// the collector has no credential, rather than failing on every run.
+export function tasksFor(projects, packages, { authenticated }) {
+  if (typeof authenticated !== 'boolean') throw new Error('tasksFor: authenticated must be a boolean');
+  const repoKinds = ['github-repo', 'github-releases', 'github-stargazers'].filter((k) => authenticated || !KINDS[k].authenticated);
   const out = [];
   for (const p of projects) {
-    if (p.repo && p.status !== 'pending') out.push(...['github-repo', 'github-releases', 'github-stargazers'].map((kind) => ({ id: `${kind}:${p.repo}`, kind, key: p.repo })));
+    if (p.repo && p.status !== 'pending') out.push(...repoKinds.map((kind) => ({ id: `${kind}:${p.repo}`, kind, key: p.repo })));
   }
   for (const k of packages) out.push(...PACKAGE_KINDS[k.role][k.registry].map((kind) => ({ id: `${kind}:${k.name}`, kind, key: k.name })));
   return out;
 }
 
+// How long to wait when a rate-limited source names no time, and the bounds
+// on any wait it does name.
+const WAIT_WITHOUT_HINT_MS = HOUR;
+const MIN_WAIT_MS = 60_000;
+const MAX_WAIT_MS = 24 * HOUR;
+
+// When a refused request may be tried again, or null when the refusal is not
+// a rate limit. 429 always is; a 403 is when it says so (no requests left, or
+// a Retry-After). Retry-After wins over X-RateLimit-Reset. `header` reads a
+// response header by name, null when absent.
+export function retryAt(status, header, nowMs) {
+  const retryAfter = header('retry-after')?.trim() ?? null;
+  const reset = header('x-ratelimit-reset')?.trim() ?? null;
+  const limited = status === 429 || (status === 403 && (retryAfter !== null || header('x-ratelimit-remaining') === '0'));
+  if (!limited) return null;
+  let at = nowMs + WAIT_WITHOUT_HINT_MS;
+  if (retryAfter !== null && /^\d+$/.test(retryAfter)) at = nowMs + Number(retryAfter) * 1000;
+  else if (retryAfter !== null && !Number.isNaN(Date.parse(retryAfter))) at = Date.parse(retryAfter);
+  else if (reset !== null && /^\d+$/.test(reset)) at = Number(reset) * 1000;
+  return Math.min(Math.max(at, nowMs + MIN_WAIT_MS), nowMs + MAX_WAIT_MS);
+}
+
+// Sources waiting out a rate limit at `nowMs`.
+export function waitingSources(states, nowMs) {
+  const out = new Set();
+  for (const s of states.values()) if (s.not_before != null && Date.parse(s.not_before) > nowMs) out.add(s.source);
+  return out;
+}
+
 // The tasks to run now: those whose cadence has passed since their last
-// attempt (never-run first, then the longest-waiting), within both budgets:
-// `subrequests` (a task costs one per page it may fetch) and `tasks`.
-export function plan(tasks, states, nowMs, { subrequests, tasks: maxTasks }) {
-  for (const [k, v] of [['subrequests', subrequests], ['tasks', maxTasks]]) {
+// attempt (never-run first, then the longest-waiting), within the budgets:
+// `subrequests` (a task costs one per page it may fetch), `tasks`, and
+// `perSource`, which spreads one source's tasks across runs. A source waiting
+// out a rate limit gets none.
+export function plan(tasks, states, nowMs, { subrequests, tasks: maxTasks, perSource }) {
+  for (const [k, v] of [['subrequests', subrequests], ['tasks', maxTasks], ['perSource', perSource]]) {
     if (!Number.isInteger(v) || v < 0) throw new Error(`plan: ${k} must be a non-negative integer`);
   }
+  const waiting = waitingSources(states, nowMs);
   const lastAttempt = (t) => states.get(t.id)?.last_attempt ?? null;
   const due = tasks
+    .filter((t) => !waiting.has(KINDS[t.kind].source))
     .filter((t) => {
+      // A rate-limited task is due again as soon as its wait is over.
+      if (states.get(t.id)?.not_before != null) return true;
       const last = lastAttempt(t);
       return last === null || nowMs - Date.parse(last) >= KINDS[t.kind].cadence;
     })
@@ -147,12 +186,14 @@ export function plan(tasks, states, nowMs, { subrequests, tasks: maxTasks }) {
       return a.id < b.id ? -1 : a.id > b.id ? 1 : 0;
     });
   const out = [];
+  const bySource = new Map();
   let spent = 0;
   for (const t of due) {
     if (out.length === maxTasks) break;
-    const cost = KINDS[t.kind].pages;
-    if (spent + cost > subrequests) continue;
+    const { pages: cost, source } = KINDS[t.kind];
+    if (spent + cost > subrequests || (bySource.get(source) ?? 0) === perSource) continue;
     out.push(t);
+    bySource.set(source, (bySource.get(source) ?? 0) + 1);
     spent += cost;
   }
   return out;

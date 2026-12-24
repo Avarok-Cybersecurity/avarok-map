@@ -8,13 +8,26 @@ export const PAGE_DAYS = 90;
 // A series as plain values over the page's days, or null when there is none.
 const onPageDays = (series, from, to) => (series === null ? null : zeroFill(series.filter((p) => p.day >= from && p.day <= to), from, to).map((p) => p.value));
 
-// Which sources answered, and when each last did.
-function sourcesOf(tasks) {
+// Which sources answered, and when each last did. Per kind of task: how many
+// there are, how many last failed, how many of those are waiting out a rate
+// limit, and the oldest answer still shown for a failing one (null when a
+// failing task never answered). Per task details stay in `failing`.
+export function sourcesOf(tasks) {
   const by = new Map();
   for (const t of tasks) {
-    const s = by.get(t.source) ?? { source: t.source, last_ok: null, failing: [] };
+    const s = by.get(t.source) ?? { source: t.source, last_ok: null, failing: [], kinds: {} };
+    const kind = t.task.split(':')[0];
+    const k = s.kinds[kind] ?? { tasks: 0, failing: 0, rate_limited: 0, never_answered: 0, oldest_ok: null };
+    k.tasks++;
     if (t.last_ok !== null && (s.last_ok === null || t.last_ok > s.last_ok)) s.last_ok = t.last_ok;
-    if (t.last_error !== null) s.failing.push({ task: t.task, error: t.last_error });
+    if (t.last_error !== null) {
+      s.failing.push({ task: t.task, error: t.last_error, last_ok: t.last_ok, not_before: t.not_before });
+      k.failing++;
+      if (t.not_before !== null) k.rate_limited++;
+      if (t.last_ok === null) k.never_answered++;
+      else if (k.oldest_ok === null || t.last_ok < k.oldest_ok) k.oldest_ok = t.last_ok;
+    }
+    s.kinds[kind] = k;
     by.set(t.source, s);
   }
   return [...by.values()].sort((a, b) => (a.source < b.source ? -1 : 1));
