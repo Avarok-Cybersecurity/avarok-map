@@ -304,7 +304,7 @@ projects:
           - kind: no_std
             text: "no_std + alloc, and no unsafe"
             source: https://github.com/Avarok-Cybersecurity/heapdex/blob/beac6259228788b8b8384b5f46033646dc8185f7/README.md
-    site_design: {"template": "blueprint", "seed": 781828572, "mode": "dark", "palette": {"accent": {"light": "#0e7490", "dark": "#22d3ee"}, "brand": {"light": "#b45309", "dark": "#fbbf24"}, "neutral": "cool"}, "type": "martian", "hero": "number", "texture": {"grain": "none", "field": "grid"}, "shape": {"radius": "sharp", "border": "strong"}, "density": "compact", "motion": "subtle"}
+    site_design: {"template": "blueprint", "seed": 781828572, "mode": "dark", "palette": {"accent": {"light": "#b15570", "dark": "#fcaab6"}, "brand": {"light": "#b45309", "dark": "#fbbf24"}, "neutral": "cool"}, "type": "martian", "hero": "number", "texture": {"grain": "none", "field": "grid"}, "shape": {"radius": "sharp", "border": "strong"}, "density": "compact", "motion": "subtle"}
 
   - id: glance
     name: glance

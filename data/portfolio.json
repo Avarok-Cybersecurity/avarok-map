@@ -859,8 +859,8 @@
         "motion": "subtle",
         "palette": {
           "accent": {
-            "dark": "#22d3ee",
-            "light": "#0e7490"
+            "dark": "#fcaab6",
+            "light": "#b15570"
           },
           "brand": {
             "dark": "#fbbf24",
