@@ -1,0 +1,7 @@
+{
+ "url": "https://api.github.com/repos/Avarok-Cybersecurity/geocrumb/contents/Cargo.toml?ref=933b07a4e6ca3a02815ab461146a58a211b3822f",
+ "accept": "application/vnd.github.raw+json",
+ "status": 200,
+ "contentType": "application/vnd.github.raw+json; charset=utf-8",
+ "bodyBase64": "W3dvcmtzcGFjZV0KbWVtYmVycyA9IFsiY3JhdGVzL2dlb2NydW1iLWNvcmUiLCAiY3JhdGVzL2dlb2NydW1iLXB5Il0KZXhjbHVkZSA9IFsiZnV6eiJdCnJlc29sdmVyID0gIjIiCgpbd29ya3NwYWNlLnBhY2thZ2VdCnZlcnNpb24gPSAiMC4xLjAiCmVkaXRpb24gPSAiMjAyMSIKcnVzdC12ZXJzaW9uID0gIjEuODYiCmxpY2Vuc2UgPSAiTUlUIE9SIEFwYWNoZS0yLjAiCmF1dGhvcnMgPSBbIlRob21hcyBCcmF1biJdCnJlcG9zaXRvcnkgPSAiaHR0cHM6Ly9naXRodWIuY29tL0F2YXJvay1DeWJlcnNlY3VyaXR5L2dlb2NydW1iIgpob21lcGFnZSA9ICJodHRwczovL2dlb2NydW1iLmF2YXJvay5uZXQiCgpbcHJvZmlsZS5yZWxlYXNlXQpsdG8gPSAiZmF0Igpjb2RlZ2VuLXVuaXRzID0gMQo="
+}

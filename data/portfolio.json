@@ -16,7 +16,7 @@
         "url": "https://blog.thomaspbraun.com/"
       }
     ],
-    "source": "https://github.com/tbraun96/tbraun96/blob/4f855f8c416581f307aa293ad587867950127d75/content/career.json",
+    "source": "https://github.com/tbraun96/tbraun96/blob/3bdcf75a60f411d6b2088e84094126accbd5a17f/content/career.json",
     "website": "https://thomaspbraun.com"
   },
   "categories": [
@@ -64,9 +64,9 @@
     "Avarok-Cybersecurity/contourist": "f0c7bfd08b9044147f8a66420d0f5eb59b4452ea",
     "Avarok-Cybersecurity/dgx-vllm": "ead7ae7d321f9adafe4add2b72fd69c3445b1466",
     "Avarok-Cybersecurity/figtrim": "e45065df3b782d23119968b50affe729b9f3ae71",
-    "Avarok-Cybersecurity/geocrumb": "f34725d3deebd53d6d127850e88af3a34d154c6f",
+    "Avarok-Cybersecurity/geocrumb": "933b07a4e6ca3a02815ab461146a58a211b3822f",
     "Avarok-Cybersecurity/geoharness": "85ccc0f1ab0dc9bb8737c09ab8b7056756bb1ee6",
-    "Avarok-Cybersecurity/glance": "adb561ca808ebd90716fd2201f0d280afe13e4f0",
+    "Avarok-Cybersecurity/glance": "2a77a54ec788187239dbde5d460bd269763004ea",
     "Avarok-Cybersecurity/gpu-async-reactor": "4ea55b1c04b3ef526f539f9d524a925c4f5d83cd",
     "Avarok-Cybersecurity/heapdex": "ef051ea711cd4b60ff0c1cce9f76573779ea438b",
     "Avarok-Cybersecurity/hueline": "7f1de487747525f657a8572fba638728e3ba0db5",
@@ -82,7 +82,7 @@
     "Avarok-Cybersecurity/spanwise": "3dcdc7078a21f87169a94c4f27eaa352a9418da9",
     "Avarok-Cybersecurity/swath": "b621935386dc45a5f6e7d3db52871ac29bd2ff69",
     "Avarok-Cybersecurity/tinto": "2d4feb945be1bc14446a61a6e9721a940435ed56",
-    "Avarok-Cybersecurity/vortex": "9672cd9ddd96e7e3cae97a9d20463999b17f3339",
+    "Avarok-Cybersecurity/vortex": "c571e1d70f0efeb43d03c53e05220195fa03d502",
     "Avarok-Cybersecurity/vtgrid": "deed76847cfdac324b7355c751716463b1edcaea",
     "Avarok-Cybersecurity/zstd-rs": "afdad87f6d73c5ffa5d7abef5999fcd03418a523",
     "tbraun96/heic-rs": "45e1a105ba9cbbd3db9187d2809870e325d7c342",
@@ -925,7 +925,7 @@
       "id": "glance",
       "last_commit": {
         "date": "2026-12-25",
-        "sha": "adb561ca808ebd90716fd2201f0d280afe13e4f0"
+        "sha": "2a77a54ec788187239dbde5d460bd269763004ea"
       },
       "latest_release": {
         "date": "2026-12-22",
@@ -1852,22 +1852,22 @@
       "category": "copyleft",
       "description": "Geohash encode and decode for Python with a Rust core: a drop-in replacement for geohash2 1.1. Same strings and exceptions, 122 ns per encode (84.6x faster). MIT OR Apache-2.0.",
       "evidence": {
-        "deployed": false,
+        "deployed": true,
         "published": false,
         "released": false
       },
       "headline": "84.6× faster than geohash2 1.1 at encoding a point, with identical strings",
-      "headline_source": "https://github.com/Avarok-Cybersecurity/geocrumb/blob/7a6ca05895722100274b90dbfd90aebfc65755d6/README.md",
+      "headline_source": "https://github.com/Avarok-Cybersecurity/geocrumb/blob/933b07a4e6ca3a02815ab461146a58a211b3822f/README.md",
       "id": "geocrumb",
       "last_commit": {
         "date": "2026-12-25",
-        "sha": "f34725d3deebd53d6d127850e88af3a34d154c6f"
+        "sha": "933b07a4e6ca3a02815ab461146a58a211b3822f"
       },
       "latest_release": null,
       "logo": {
         "media_type": "image/svg+xml",
         "path": "assets/mark-ondark.svg",
-        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" role=\"img\" aria-label=\"geocrumb\">\n  <title>geocrumb</title>\n  <rect x=\"2.00\" y=\"2.00\" width=\"28.50\" height=\"28.50\" rx=\"1.5\" fill=\"#a5b4fc\" fill-opacity=\"0.55\"/>\n  <rect x=\"2.00\" y=\"33.50\" width=\"28.50\" height=\"28.50\" rx=\"1.5\" fill=\"#a5b4fc\" fill-opacity=\"0.55\"/>\n  <rect x=\"33.50\" y=\"33.50\" width=\"28.50\" height=\"28.50\" rx=\"1.5\" fill=\"#a5b4fc\" fill-opacity=\"0.55\"/>\n  <rect x=\"33.50\" y=\"2.00\" width=\"12.75\" height=\"12.75\" rx=\"1.5\" fill=\"#a5b4fc\"/>\n  <rect x=\"33.50\" y=\"17.75\" width=\"12.75\" height=\"12.75\" rx=\"1.5\" fill=\"#a5b4fc\"/>\n  <rect x=\"49.25\" y=\"17.75\" width=\"12.75\" height=\"12.75\" rx=\"1.5\" fill=\"#a5b4fc\"/>\n  <rect x=\"49.25\" y=\"2.00\" width=\"4.88\" height=\"4.88\" rx=\"1.5\" fill=\"#a5b4fc\"/>\n  <rect x=\"49.25\" y=\"9.88\" width=\"4.88\" height=\"4.88\" rx=\"1.5\" fill=\"#a5b4fc\"/>\n  <rect x=\"57.13\" y=\"9.88\" width=\"4.88\" height=\"4.88\" rx=\"1.5\" fill=\"#a5b4fc\"/>\n  <rect x=\"57.13\" y=\"2.00\" width=\"4.88\" height=\"4.88\" rx=\"1.5\" fill=\"#fda4af\"/>\n</svg>"
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" role=\"img\" aria-label=\"geocrumb\">\n  <title>geocrumb</title>\n  <rect x=\"2.00\" y=\"2.00\" width=\"28.50\" height=\"28.50\" rx=\"1.5\" fill=\"#a5b4fc\" fill-opacity=\"0.55\"/>\n  <rect x=\"2.00\" y=\"33.50\" width=\"28.50\" height=\"28.50\" rx=\"1.5\" fill=\"#a5b4fc\" fill-opacity=\"0.55\"/>\n  <rect x=\"33.50\" y=\"33.50\" width=\"28.50\" height=\"28.50\" rx=\"1.5\" fill=\"#a5b4fc\" fill-opacity=\"0.55\"/>\n  <rect x=\"33.50\" y=\"2.00\" width=\"12.75\" height=\"12.75\" rx=\"1.5\" fill=\"#a5b4fc\"/>\n  <rect x=\"33.50\" y=\"17.75\" width=\"12.75\" height=\"12.75\" rx=\"1.5\" fill=\"#a5b4fc\"/>\n  <rect x=\"49.25\" y=\"17.75\" width=\"12.75\" height=\"12.75\" rx=\"1.5\" fill=\"#a5b4fc\"/>\n  <rect x=\"49.25\" y=\"2.00\" width=\"4.88\" height=\"4.88\" rx=\"1.5\" fill=\"#a5b4fc\"/>\n  <rect x=\"49.25\" y=\"9.88\" width=\"4.88\" height=\"4.88\" rx=\"1.5\" fill=\"#a5b4fc\"/>\n  <rect x=\"57.13\" y=\"9.88\" width=\"4.88\" height=\"4.88\" rx=\"1.5\" fill=\"#a5b4fc\"/>\n  <rect x=\"57.13\" y=\"2.00\" width=\"4.88\" height=\"4.88\" rx=\"1.5\" fill=\"#86efac\"/>\n</svg>"
       },
       "name": "geocrumb",
       "order": 15,
@@ -1876,24 +1876,24 @@
         {
           "benchmark": {
             "headline": "84.6× faster at encoding a point to 12 characters",
-            "source": "https://github.com/Avarok-Cybersecurity/geocrumb/blob/7a6ca05895722100274b90dbfd90aebfc65755d6/README.md"
+            "source": "https://github.com/Avarok-Cybersecurity/geocrumb/blob/933b07a4e6ca3a02815ab461146a58a211b3822f/README.md"
           },
           "license": "AGPL-3.0-or-later",
           "name": "geohash2",
           "reasons_obsoleted": [
             {
               "kind": "license",
-              "source": "https://github.com/Avarok-Cybersecurity/geocrumb/blob/7a6ca05895722100274b90dbfd90aebfc65755d6/README.md",
+              "source": "https://github.com/Avarok-Cybersecurity/geocrumb/blob/933b07a4e6ca3a02815ab461146a58a211b3822f/README.md",
               "text": "MIT OR Apache-2.0; geohash2 is AGPL-3.0-or-later"
             },
             {
               "kind": "speed",
-              "source": "https://github.com/Avarok-Cybersecurity/geocrumb/blob/7a6ca05895722100274b90dbfd90aebfc65755d6/README.md",
+              "source": "https://github.com/Avarok-Cybersecurity/geocrumb/blob/933b07a4e6ca3a02815ab461146a58a211b3822f/README.md",
               "text": "84.6× faster than geohash2 1.1 at encoding (122 ns vs 10.3 µs per call) and 31.7× at decoding to text"
             },
             {
               "kind": "api-compat",
-              "source": "https://github.com/Avarok-Cybersecurity/geocrumb/blob/7a6ca05895722100274b90dbfd90aebfc65755d6/docs/COMPAT.md",
+              "source": "https://github.com/Avarok-Cybersecurity/geocrumb/blob/933b07a4e6ca3a02815ab461146a58a211b3822f/docs/COMPAT.md",
               "text": "A drop-in replacement: import geocrumb as geohash2, with 30,301 recorded geohash2 calls replayed in CI"
             }
           ],
@@ -1903,7 +1903,7 @@
         }
       ],
       "repo": "https://github.com/Avarok-Cybersecurity/geocrumb",
-      "site": null,
+      "site": "https://geocrumb.avarok.net",
       "site_design": {
         "density": "regular",
         "hero": "number",
@@ -1933,8 +1933,8 @@
         "type": "bricolage"
       },
       "site_target": "https://geocrumb.avarok.net",
-      "status": "pending",
-      "status_reason": "not yet published, released or deployed",
+      "status": "active",
+      "status_reason": "deployed; commit within 14 days",
       "status_source": "derived",
       "tagline": "geohashes for Python",
       "topics": [
@@ -2250,7 +2250,7 @@
       "id": "vortex",
       "last_commit": {
         "date": "2026-12-25",
-        "sha": "9672cd9ddd96e7e3cae97a9d20463999b17f3339"
+        "sha": "c571e1d70f0efeb43d03c53e05220195fa03d502"
       },
       "latest_release": {
         "date": "2026-11-29",
@@ -2838,9 +2838,9 @@
   "subtitle": "Open-source software from Avarok, by category",
   "title": "The Avarok portfolio",
   "totals": {
-    "active": 19,
+    "active": 20,
     "launched": 8,
-    "pending": 5,
+    "pending": 4,
     "projects": 32
   }
 }

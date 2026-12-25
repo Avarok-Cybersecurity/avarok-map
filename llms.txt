@@ -22,7 +22,7 @@ Permissively licensed (MIT OR Apache-2.0) rewrites that outrun the copyleft orig
 - [hueline](https://hueline.avarok.net): 37.0× faster than ansi2html 1.9.5 on a 1 MB coloured log, one thread, with identical output. Launched, in active development; replaces ansi2html 1.9.5 · LGPL-3.0-or-later; source: https://github.com/Avarok-Cybersecurity/hueline.
 - [spanwise](https://spanwise.avarok.net): 13.7× faster than portion 2.6.4 on 2,000 incremental unions, with identical results. Launched, in active development; replaces portion 2.6.4 · LGPL-3.0-or-later; source: https://github.com/Avarok-Cybersecurity/spanwise.
 - [vtgrid](https://vtgrid.avarok.net): 70.0× faster than pyte 0.8.2 on a 1 MB terminal recording, ending in the same screen. Launched, in active development; replaces pyte 0.8.2 · LGPL-3.0; source: https://github.com/Avarok-Cybersecurity/vtgrid.
-- [geocrumb](https://github.com/Avarok-Cybersecurity/geocrumb): 84.6× faster than geohash2 1.1 at encoding a point, with identical strings. In development; replaces geohash2 1.1 · AGPL-3.0-or-later.
+- [geocrumb](https://geocrumb.avarok.net): 84.6× faster than geohash2 1.1 at encoding a point, with identical strings. Launched, in active development; replaces geohash2 1.1 · AGPL-3.0-or-later; source: https://github.com/Avarok-Cybersecurity/geocrumb.
 
 ## AI / Inference
 

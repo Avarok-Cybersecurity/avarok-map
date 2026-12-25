@@ -792,24 +792,24 @@
         {
           "benchmark": {
             "headline": "84.6× faster at encoding a point to 12 characters",
-            "source": "https://github.com/Avarok-Cybersecurity/geocrumb/blob/7a6ca05895722100274b90dbfd90aebfc65755d6/README.md"
+            "source": "https://github.com/Avarok-Cybersecurity/geocrumb/blob/933b07a4e6ca3a02815ab461146a58a211b3822f/README.md"
           },
           "license": "AGPL-3.0-or-later",
           "name": "geohash2",
           "reasons_obsoleted": [
             {
               "kind": "license",
-              "source": "https://github.com/Avarok-Cybersecurity/geocrumb/blob/7a6ca05895722100274b90dbfd90aebfc65755d6/README.md",
+              "source": "https://github.com/Avarok-Cybersecurity/geocrumb/blob/933b07a4e6ca3a02815ab461146a58a211b3822f/README.md",
               "text": "MIT OR Apache-2.0; geohash2 is AGPL-3.0-or-later"
             },
             {
               "kind": "speed",
-              "source": "https://github.com/Avarok-Cybersecurity/geocrumb/blob/7a6ca05895722100274b90dbfd90aebfc65755d6/README.md",
+              "source": "https://github.com/Avarok-Cybersecurity/geocrumb/blob/933b07a4e6ca3a02815ab461146a58a211b3822f/README.md",
               "text": "84.6× faster than geohash2 1.1 at encoding (122 ns vs 10.3 µs per call) and 31.7× at decoding to text"
             },
             {
               "kind": "api-compat",
-              "source": "https://github.com/Avarok-Cybersecurity/geocrumb/blob/7a6ca05895722100274b90dbfd90aebfc65755d6/docs/COMPAT.md",
+              "source": "https://github.com/Avarok-Cybersecurity/geocrumb/blob/933b07a4e6ca3a02815ab461146a58a211b3822f/docs/COMPAT.md",
               "text": "A drop-in replacement: import geocrumb as geohash2, with 30,301 recorded geohash2 calls replayed in CI"
             }
           ],
@@ -819,8 +819,8 @@
         }
       ],
       "repo": "https://github.com/Avarok-Cybersecurity/geocrumb",
-      "site": null,
-      "status": "pending",
+      "site": "https://geocrumb.avarok.net",
+      "status": "active",
       "tagline": "geohashes for Python"
     },
     {

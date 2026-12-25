@@ -15,7 +15,7 @@
         "url": "https://blog.thomaspbraun.com/"
       }
     ],
-    "source": "https://github.com/tbraun96/tbraun96/blob/4f855f8c416581f307aa293ad587867950127d75/content/career.json",
+    "source": "https://github.com/tbraun96/tbraun96/blob/3bdcf75a60f411d6b2088e84094126accbd5a17f/content/career.json",
     "website": "https://thomaspbraun.com"
   },
   "live_stats_up": true,
@@ -323,19 +323,19 @@
       "accent": "#a5b4fc",
       "description": "Geohash encode and decode for Python with a Rust core: a drop-in replacement for geohash2 1.1. Same strings and exceptions, 122 ns per encode (84.6x faster). MIT OR Apache-2.0.",
       "evidence": {
-        "deployed": false,
+        "deployed": true,
         "published": false,
         "released": false
       },
       "last_commit": {
         "date": "2026-12-25",
-        "sha": "f34725d3deebd53d6d127850e88af3a34d154c6f"
+        "sha": "933b07a4e6ca3a02815ab461146a58a211b3822f"
       },
       "latest_release": null,
       "logo": {
         "media_type": "image/svg+xml",
         "path": "assets/mark-ondark.svg",
-        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" role=\"img\" aria-label=\"geocrumb\">\n  <title>geocrumb</title>\n  <rect x=\"2.00\" y=\"2.00\" width=\"28.50\" height=\"28.50\" rx=\"1.5\" fill=\"#a5b4fc\" fill-opacity=\"0.55\"/>\n  <rect x=\"2.00\" y=\"33.50\" width=\"28.50\" height=\"28.50\" rx=\"1.5\" fill=\"#a5b4fc\" fill-opacity=\"0.55\"/>\n  <rect x=\"33.50\" y=\"33.50\" width=\"28.50\" height=\"28.50\" rx=\"1.5\" fill=\"#a5b4fc\" fill-opacity=\"0.55\"/>\n  <rect x=\"33.50\" y=\"2.00\" width=\"12.75\" height=\"12.75\" rx=\"1.5\" fill=\"#a5b4fc\"/>\n  <rect x=\"33.50\" y=\"17.75\" width=\"12.75\" height=\"12.75\" rx=\"1.5\" fill=\"#a5b4fc\"/>\n  <rect x=\"49.25\" y=\"17.75\" width=\"12.75\" height=\"12.75\" rx=\"1.5\" fill=\"#a5b4fc\"/>\n  <rect x=\"49.25\" y=\"2.00\" width=\"4.88\" height=\"4.88\" rx=\"1.5\" fill=\"#a5b4fc\"/>\n  <rect x=\"49.25\" y=\"9.88\" width=\"4.88\" height=\"4.88\" rx=\"1.5\" fill=\"#a5b4fc\"/>\n  <rect x=\"57.13\" y=\"9.88\" width=\"4.88\" height=\"4.88\" rx=\"1.5\" fill=\"#a5b4fc\"/>\n  <rect x=\"57.13\" y=\"2.00\" width=\"4.88\" height=\"4.88\" rx=\"1.5\" fill=\"#fda4af\"/>\n</svg>"
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" role=\"img\" aria-label=\"geocrumb\">\n  <title>geocrumb</title>\n  <rect x=\"2.00\" y=\"2.00\" width=\"28.50\" height=\"28.50\" rx=\"1.5\" fill=\"#a5b4fc\" fill-opacity=\"0.55\"/>\n  <rect x=\"2.00\" y=\"33.50\" width=\"28.50\" height=\"28.50\" rx=\"1.5\" fill=\"#a5b4fc\" fill-opacity=\"0.55\"/>\n  <rect x=\"33.50\" y=\"33.50\" width=\"28.50\" height=\"28.50\" rx=\"1.5\" fill=\"#a5b4fc\" fill-opacity=\"0.55\"/>\n  <rect x=\"33.50\" y=\"2.00\" width=\"12.75\" height=\"12.75\" rx=\"1.5\" fill=\"#a5b4fc\"/>\n  <rect x=\"33.50\" y=\"17.75\" width=\"12.75\" height=\"12.75\" rx=\"1.5\" fill=\"#a5b4fc\"/>\n  <rect x=\"49.25\" y=\"17.75\" width=\"12.75\" height=\"12.75\" rx=\"1.5\" fill=\"#a5b4fc\"/>\n  <rect x=\"49.25\" y=\"2.00\" width=\"4.88\" height=\"4.88\" rx=\"1.5\" fill=\"#a5b4fc\"/>\n  <rect x=\"49.25\" y=\"9.88\" width=\"4.88\" height=\"4.88\" rx=\"1.5\" fill=\"#a5b4fc\"/>\n  <rect x=\"57.13\" y=\"9.88\" width=\"4.88\" height=\"4.88\" rx=\"1.5\" fill=\"#a5b4fc\"/>\n  <rect x=\"57.13\" y=\"2.00\" width=\"4.88\" height=\"4.88\" rx=\"1.5\" fill=\"#86efac\"/>\n</svg>"
       },
       "packages": [],
       "repo": "https://github.com/Avarok-Cybersecurity/geocrumb",
@@ -390,7 +390,7 @@
       },
       "last_commit": {
         "date": "2026-12-25",
-        "sha": "adb561ca808ebd90716fd2201f0d280afe13e4f0"
+        "sha": "2a77a54ec788187239dbde5d460bd269763004ea"
       },
       "latest_release": {
         "date": "2026-12-22",
@@ -1139,7 +1139,7 @@
       },
       "last_commit": {
         "date": "2026-12-25",
-        "sha": "9672cd9ddd96e7e3cae97a9d20463999b17f3339"
+        "sha": "c571e1d70f0efeb43d03c53e05220195fa03d502"
       },
       "latest_release": {
         "date": "2026-11-29",
@@ -1343,7 +1343,7 @@
         "97%"
       ]
     },
-    "https://github.com/Avarok-Cybersecurity/geocrumb/blob/7a6ca05895722100274b90dbfd90aebfc65755d6/README.md": {
+    "https://github.com/Avarok-Cybersecurity/geocrumb/blob/933b07a4e6ca3a02815ab461146a58a211b3822f/README.md": {
       "figures": [
         "100%",
         "11.6x",
@@ -1365,7 +1365,7 @@
         "97%"
       ]
     },
-    "https://github.com/Avarok-Cybersecurity/geocrumb/blob/7a6ca05895722100274b90dbfd90aebfc65755d6/docs/COMPAT.md": {
+    "https://github.com/Avarok-Cybersecurity/geocrumb/blob/933b07a4e6ca3a02815ab461146a58a211b3822f/docs/COMPAT.md": {
       "figures": []
     },
     "https://github.com/Avarok-Cybersecurity/glance/blob/7f4e2a1158f075e477e8881da720a30032928f47/README.md": {

@@ -582,7 +582,7 @@ projects:
     status: null
     headline:
       text: "84.6× faster than geohash2 1.1 at encoding a point, with identical strings"
-      source: https://github.com/Avarok-Cybersecurity/geocrumb/blob/7a6ca05895722100274b90dbfd90aebfc65755d6/README.md
+      source: https://github.com/Avarok-Cybersecurity/geocrumb/blob/933b07a4e6ca3a02815ab461146a58a211b3822f/README.md
     packages: [{ registry: pypi, name: geocrumb }]
     replaces:
       - name: "geohash2"
@@ -592,17 +592,17 @@ projects:
         reference_version: "1.1"
         benchmark:
           headline: "84.6× faster at encoding a point to 12 characters"
-          source: https://github.com/Avarok-Cybersecurity/geocrumb/blob/7a6ca05895722100274b90dbfd90aebfc65755d6/README.md
+          source: https://github.com/Avarok-Cybersecurity/geocrumb/blob/933b07a4e6ca3a02815ab461146a58a211b3822f/README.md
         reasons_obsoleted:
           - kind: license
             text: "MIT OR Apache-2.0; geohash2 is AGPL-3.0-or-later"
-            source: https://github.com/Avarok-Cybersecurity/geocrumb/blob/7a6ca05895722100274b90dbfd90aebfc65755d6/README.md
+            source: https://github.com/Avarok-Cybersecurity/geocrumb/blob/933b07a4e6ca3a02815ab461146a58a211b3822f/README.md
           - kind: speed
             text: "84.6× faster than geohash2 1.1 at encoding (122 ns vs 10.3 µs per call) and 31.7× at decoding to text"
-            source: https://github.com/Avarok-Cybersecurity/geocrumb/blob/7a6ca05895722100274b90dbfd90aebfc65755d6/README.md
+            source: https://github.com/Avarok-Cybersecurity/geocrumb/blob/933b07a4e6ca3a02815ab461146a58a211b3822f/README.md
           - kind: api-compat
             text: "A drop-in replacement: import geocrumb as geohash2, with 30,301 recorded geohash2 calls replayed in CI"
-            source: https://github.com/Avarok-Cybersecurity/geocrumb/blob/7a6ca05895722100274b90dbfd90aebfc65755d6/docs/COMPAT.md
+            source: https://github.com/Avarok-Cybersecurity/geocrumb/blob/933b07a4e6ca3a02815ab461146a58a211b3822f/docs/COMPAT.md
     site_design: {"template": "blueprint", "seed": 1370255814, "mode": "auto", "palette": {"accent": {"light": "#4338ca", "dark": "#a5b4fc"}, "brand": {"light": "#15803d", "dark": "#86efac"}, "neutral": "cool"}, "type": "bricolage", "hero": "number", "texture": {"grain": "none", "field": "grid"}, "shape": {"radius": "soft", "border": "hairline"}, "density": "regular", "motion": "subtle"}
 
   # AI / Inference
