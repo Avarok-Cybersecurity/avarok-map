@@ -234,13 +234,8 @@
   ],
   "site_design": {
     "density": "regular",
-    "glass": {
-      "blur": "mid",
-      "pattern": "reeded",
-      "tint": "milk"
-    },
     "hero": "number",
-    "mode": "light",
+    "mode": "auto",
     "motion": "subtle",
     "palette": {
       "accent": {
@@ -258,10 +253,10 @@
       "border": "hairline",
       "radius": "soft"
     },
-    "template": "reeded",
+    "template": "blueprint",
     "texture": {
-      "field": "contour",
-      "grain": "fine"
+      "field": "grid",
+      "grain": "none"
     },
     "type": "bricolage"
   }
