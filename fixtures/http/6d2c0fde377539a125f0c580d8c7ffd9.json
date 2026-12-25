@@ -1,0 +1,7 @@
+{
+ "url": "https://api.github.com/repos/Avarok-Cybersecurity/scribal/contents/Cargo.toml?ref=ec38cde2ab385b23f38c5ddd10faf32e46493652",
+ "accept": "application/vnd.github.raw+json",
+ "status": 200,
+ "contentType": "application/vnd.github.raw+json; charset=utf-8",
+ "bodyBase64": "W3dvcmtzcGFjZV0KbWVtYmVycyA9IFsiY3JhdGVzL3NjcmliYWwtY29yZSIsICJjcmF0ZXMvc2NyaWJhbC1weSJdCnJlc29sdmVyID0gIjIiCgpbd29ya3NwYWNlLnBhY2thZ2VdCnZlcnNpb24gPSAiMC4xLjEiCmVkaXRpb24gPSAiMjAyMSIKcnVzdC12ZXJzaW9uID0gIjEuODIiCmxpY2Vuc2UgPSAiTUlUIE9SIEFwYWNoZS0yLjAiCmF1dGhvcnMgPSBbIlRob21hcyBCcmF1biJdCnJlcG9zaXRvcnkgPSAiaHR0cHM6Ly9naXRodWIuY29tL0F2YXJvay1DeWJlcnNlY3VyaXR5L3NjcmliYWwiCmhvbWVwYWdlID0gImh0dHBzOi8vc2NyaWJhbC5hdmFyb2submV0IgoKW3Byb2ZpbGUucmVsZWFzZV0KbHRvID0gImZhdCIKY29kZWdlbi11bml0cyA9IDEKcGFuaWMgPSAidW53aW5kIgo="
+}

@@ -88,7 +88,7 @@
       },
       "last_commit": {
         "date": "2026-12-25",
-        "sha": "4fd365f33d67b6f5b73271d6b7cd1db7204a7ab3"
+        "sha": "2dc1f54bb51b32af5de5b32ab77ec83cb20733ba"
       },
       "latest_release": null,
       "logo": {
@@ -348,7 +348,7 @@
       },
       "last_commit": {
         "date": "2026-12-25",
-        "sha": "1183b80283e93502c9f13faa52bbbfd199986f5a"
+        "sha": "74be4f4dbf372f2d17e5854ff52bd5936a85f516"
       },
       "latest_release": {
         "date": "2026-12-22",
@@ -841,8 +841,8 @@
         "released": true
       },
       "last_commit": {
-        "date": "2026-12-24",
-        "sha": "9047d8897ad49b515a7abf9713b6fa3eadb40084"
+        "date": "2026-12-25",
+        "sha": "6d5a77367da5660401c57afc1ffc4106e4ad7d59"
       },
       "latest_release": {
         "date": "2026-09-12",
@@ -935,6 +935,48 @@
         "rust",
         "text-extraction",
         "web-scraping"
+      ]
+    },
+    "spanwise": {
+      "accent": "#4fd1c5",
+      "description": "Intervals for Python with a Rust core: a drop-in replacement for portion 2.6",
+      "evidence": {
+        "deployed": false,
+        "published": false,
+        "released": false
+      },
+      "last_commit": {
+        "date": "2026-12-25",
+        "sha": "aa1a20f954a08db8f56961c8455bbac543649b41"
+      },
+      "latest_release": null,
+      "logo": {
+        "media_type": "image/svg+xml",
+        "path": "assets/mark-ondark.svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" role=\"img\" aria-label=\"spanwise\">\n  <title>spanwise</title>\n  <rect x=\"6\" y=\"12\" width=\"34\" height=\"6\" rx=\"1\" fill=\"#4fd1c5\"/>\n  <rect x=\"6\" y=\"8\" width=\"4\" height=\"14\" rx=\"1\" fill=\"#4fd1c5\"/>\n  <rect x=\"36\" y=\"8\" width=\"4\" height=\"14\" rx=\"1\" fill=\"#4fd1c5\"/>\n  <rect x=\"24\" y=\"29\" width=\"34\" height=\"6\" rx=\"1\" fill=\"#fca5a5\"/>\n  <rect x=\"24\" y=\"25\" width=\"4\" height=\"14\" rx=\"1\" fill=\"#fca5a5\"/>\n  <rect x=\"54\" y=\"25\" width=\"4\" height=\"14\" rx=\"1\" fill=\"#fca5a5\"/>\n  <rect x=\"6\" y=\"46\" width=\"52\" height=\"6\" rx=\"1\" fill=\"#4fd1c5\"/>\n  <rect x=\"6\" y=\"42\" width=\"4\" height=\"14\" rx=\"1\" fill=\"#4fd1c5\"/>\n  <rect x=\"54\" y=\"42\" width=\"4\" height=\"14\" rx=\"1\" fill=\"#4fd1c5\"/>\n</svg>"
+      },
+      "packages": [],
+      "repo": "https://github.com/Avarok-Cybersecurity/spanwise",
+      "site": "https://spanwise.avarok.net",
+      "topics": [
+        "apache-2-0",
+        "clean-room",
+        "data-structures",
+        "drop-in-replacement",
+        "high-performance",
+        "interval-arithmetic",
+        "interval-dict",
+        "interval-sets",
+        "intervals",
+        "maturin",
+        "mit-license",
+        "portion",
+        "pyo3",
+        "python",
+        "python-library",
+        "range",
+        "rust",
+        "set-operations"
       ]
     },
     "swath": {
@@ -1508,6 +1550,32 @@
         "9.02x",
         "97%"
       ]
+    },
+    "https://github.com/Avarok-Cybersecurity/spanwise/blob/d7bcfae5c0a7c07f016ac8145fa6f8e1b760307b/README.md": {
+      "figures": [
+        "1.6x",
+        "100%",
+        "10000x",
+        "12.9x",
+        "13.7%",
+        "13.7x",
+        "15.9x",
+        "1713x",
+        "1x",
+        "2.4x",
+        "3%",
+        "3000x",
+        "3548x",
+        "36.3x",
+        "50.7x",
+        "51.6x",
+        "6.6x",
+        "7.8x",
+        "97%"
+      ]
+    },
+    "https://github.com/Avarok-Cybersecurity/spanwise/blob/d7bcfae5c0a7c07f016ac8145fa6f8e1b760307b/docs/COMPAT.md": {
+      "figures": []
     },
     "https://github.com/Avarok-Cybersecurity/swath/blob/9d1afdd756b4e22111443c1a8cf86b4877351ed6/README.md": {
       "figures": [

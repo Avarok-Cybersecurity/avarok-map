@@ -20,6 +20,7 @@ Permissively licensed (MIT OR Apache-2.0) rewrites that outrun the copyleft orig
 - [contourist](https://contourist.avarok.net): Bitmap to SVG tracing for JavaScript, compatible with potrace 2.1 (work in progress). Launched, in active development; replaces potrace 2.1.8 · GPL-2.0; source: https://github.com/Avarok-Cybersecurity/contourist.
 - [figtrim](https://figtrim.avarok.net): 2.13× faster than dtoa-short 0.4.0 on random f32 values, with identical output. Launched, in active development; replaces dtoa-short 0.4.0 · MPL-2.0; source: https://github.com/Avarok-Cybersecurity/figtrim.
 - [hueline](https://hueline.avarok.net): 37.0× faster than ansi2html 1.9.5 on a 1 MB coloured log, one thread, with identical output. Launched, in active development; replaces ansi2html 1.9.5 · LGPL-3.0-or-later; source: https://github.com/Avarok-Cybersecurity/hueline.
+- [spanwise](https://github.com/Avarok-Cybersecurity/spanwise): 13.7× faster than portion 2.6.4 on 2,000 incremental unions, with identical results. In development; replaces portion 2.6.4 · LGPL-3.0-or-later.
 
 ## AI / Inference
 

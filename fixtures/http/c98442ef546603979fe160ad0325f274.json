@@ -1,0 +1,7 @@
+{
+ "url": "https://api.github.com/repos/Avarok-Cybersecurity/zstd-rs/contents/Cargo.toml?ref=a0af46eb3ae853c355680890a7c76960fdfe0b01",
+ "accept": "application/vnd.github.raw+json",
+ "status": 200,
+ "contentType": "application/vnd.github.raw+json; charset=utf-8",
+ "bodyBase64": "W3dvcmtzcGFjZV0KcmVzb2x2ZXIgPSAiMiIKbWVtYmVycyA9IFsienN0ZC1ycyIsICJ6c3RkLXJzLWV4ZWMiLCAienN0ZC1ycy13YXNtIl0KCltwcm9maWxlLnJlbGVhc2VdCm9wdC1sZXZlbCA9IDMKZGVidWcgPSBmYWxzZQpjb2RlZ2VuLXVuaXRzID0gMQpsdG8gPSAiZmF0IgpwYW5pYyA9ICJhYm9ydCIKCgpbcHJvZmlsZS5wcm9maWxpbmddCmluaGVyaXRzID0gInJlbGVhc2UiCmRlYnVnID0gImxpbmUtdGFibGVzLW9ubHkiCg=="
+}
