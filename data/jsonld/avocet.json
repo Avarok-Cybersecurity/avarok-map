@@ -10,7 +10,7 @@
     "@type": "Brand",
     "name": "Avarok"
   },
-  "dateModified": "2026-12-24",
+  "dateModified": "2026-12-25",
   "description": "Pure-Rust H.264/AVC encoder, compatible with the x264 crate API. MIT OR Apache-2.0.",
   "isSimilarTo": [
     {

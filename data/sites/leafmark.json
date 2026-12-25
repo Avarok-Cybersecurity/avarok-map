@@ -75,6 +75,13 @@
       "tagline": "short float formatting"
     },
     {
+      "headline": "37.0× faster than ansi2html 1.9.5 on a 1 MB coloured log, one thread, with identical output",
+      "id": "hueline",
+      "name": "hueline",
+      "site": "https://hueline.avarok.net",
+      "tagline": "ANSI to HTML"
+    },
+    {
       "headline": "LLM inference engine in pure Rust and CUDA, with an OpenAI-compatible server",
       "id": "atlas",
       "name": "atlas",

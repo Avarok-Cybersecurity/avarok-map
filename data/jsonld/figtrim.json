@@ -10,7 +10,7 @@
     "@type": "Brand",
     "name": "Avarok"
   },
-  "dateModified": "2026-12-24",
+  "dateModified": "2026-12-25",
   "description": "2.13× faster than dtoa-short 0.4.0 on random f32 values, with identical output",
   "isSimilarTo": [
     {

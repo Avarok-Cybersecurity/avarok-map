@@ -10,7 +10,7 @@
     "@type": "Brand",
     "name": "Avarok"
   },
-  "dateModified": "2026-12-24",
+  "dateModified": "2026-12-25",
   "description": "A post-quantum, peer-to-peer collaborative workspace",
   "name": "Citadel Workspace",
   "offers": {
@@ -26,6 +26,6 @@
   "sameAs": [
     "https://github.com/Avarok-Cybersecurity/citadel-workspace"
   ],
-  "softwareVersion": "agent-v0.15.36",
+  "softwareVersion": "agent-v0.15.38",
   "url": "https://work.avarok.net"
 }

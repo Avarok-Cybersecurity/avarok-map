@@ -1,6 +1,6 @@
 {
   "@context": "https://schema.org",
-  "@id": "https://github.com/Avarok-Cybersecurity/hueline#software",
+  "@id": "https://hueline.avarok.net#software",
   "@type": [
     "SoftwareApplication",
     "Product"
@@ -43,5 +43,8 @@
     "name": "Avarok",
     "url": "https://avarok.net"
   },
-  "url": "https://github.com/Avarok-Cybersecurity/hueline"
+  "sameAs": [
+    "https://github.com/Avarok-Cybersecurity/hueline"
+  ],
+  "url": "https://hueline.avarok.net"
 }

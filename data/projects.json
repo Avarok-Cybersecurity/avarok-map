@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-24",
+  "as_of": "2026-12-25",
   "live_stats": "https://city.avarok.net",
   "projects": [
     {
@@ -690,8 +690,8 @@
         }
       ],
       "repo": "https://github.com/Avarok-Cybersecurity/hueline",
-      "site": null,
-      "status": "pending",
+      "site": "https://hueline.avarok.net",
+      "status": "active",
       "tagline": "ANSI to HTML"
     },
     {
@@ -752,8 +752,8 @@
       "headline": "A post-quantum, peer-to-peer collaborative workspace",
       "id": "citadel-workspace",
       "latest_release": {
-        "date": "2026-12-24",
-        "tag": "agent-v0.15.36"
+        "date": "2026-12-25",
+        "tag": "agent-v0.15.38"
       },
       "name": "Citadel Workspace",
       "packages": [],

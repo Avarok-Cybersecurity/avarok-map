@@ -10,7 +10,7 @@
     "@type": "Brand",
     "name": "Avarok"
   },
-  "dateModified": "2026-12-24",
+  "dateModified": "2026-12-25",
   "description": "Pure-Rust, no_std Zstandard; level 1 compresses 2.8-7x faster than ruzstd",
   "isSimilarTo": [
     {

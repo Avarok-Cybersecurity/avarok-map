@@ -82,6 +82,13 @@
       "tagline": "short float formatting"
     },
     {
+      "headline": "37.0× faster than ansi2html 1.9.5 on a 1 MB coloured log, one thread, with identical output",
+      "id": "hueline",
+      "name": "hueline",
+      "site": "https://hueline.avarok.net",
+      "tagline": "ANSI to HTML"
+    },
+    {
       "headline": "A dedicated effort to make an optimized, bleeding edge vLLM image using Docker to support DGX comprehensively",
       "id": "dgx-vllm",
       "name": "dgx-vllm",

@@ -2,7 +2,7 @@
 
 > Open-source software from Avarok, by category. Published by Avarok (https://avarok.net).
 
-Data as of 2026-12-24. Machine-readable: data/projects.json in https://github.com/Avarok-Cybersecurity/avarok-map. Live download and usage statistics: https://city.avarok.net.
+Data as of 2026-12-25. Machine-readable: data/projects.json in https://github.com/Avarok-Cybersecurity/avarok-map. Live download and usage statistics: https://city.avarok.net.
 
 ## Making things right: Copyleft is dead
 
@@ -19,7 +19,7 @@ Permissively licensed (MIT OR Apache-2.0) rewrites that outrun the copyleft orig
 - [avocet](https://github.com/Avarok-Cybersecurity/avocet): Pure-Rust H.264/AVC encoder, compatible with the x264 crate API. MIT OR Apache-2.0. In development; replaces x264 0.5.0 · GPL (libx264), MIT (bindings).
 - [contourist](https://contourist.avarok.net): Bitmap to SVG tracing for JavaScript, compatible with potrace 2.1 (work in progress). Launched, in active development; replaces potrace 2.1.8 · GPL-2.0; source: https://github.com/Avarok-Cybersecurity/contourist.
 - [figtrim](https://figtrim.avarok.net): 2.13× faster than dtoa-short 0.4.0 on random f32 values, with identical output. Launched, in active development; replaces dtoa-short 0.4.0 · MPL-2.0; source: https://github.com/Avarok-Cybersecurity/figtrim.
-- [hueline](https://github.com/Avarok-Cybersecurity/hueline): 37.0× faster than ansi2html 1.9.5 on a 1 MB coloured log, one thread, with identical output. In development; replaces ansi2html 1.9.5 · LGPL-3.0-or-later.
+- [hueline](https://hueline.avarok.net): 37.0× faster than ansi2html 1.9.5 on a 1 MB coloured log, one thread, with identical output. Launched, in active development; replaces ansi2html 1.9.5 · LGPL-3.0-or-later; source: https://github.com/Avarok-Cybersecurity/hueline.
 
 ## AI / Inference
 

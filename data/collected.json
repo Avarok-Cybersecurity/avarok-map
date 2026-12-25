@@ -15,7 +15,7 @@
         "url": "https://blog.thomaspbraun.com/"
       }
     ],
-    "source": "https://github.com/tbraun96/tbraun96/blob/57dde4563b4b13587d7375d8e5f3fae8190f8be1/content/career.json",
+    "source": "https://github.com/tbraun96/tbraun96/blob/2d960d7a2ffd4a4a8a7c5600bb7f551b800a7d31/content/career.json",
     "website": "https://thomaspbraun.com"
   },
   "live_stats_up": true,
@@ -87,8 +87,8 @@
         "released": false
       },
       "last_commit": {
-        "date": "2026-12-24",
-        "sha": "cc76f8ff05e28a650c4df3de5c7f69a2923ba100"
+        "date": "2026-12-25",
+        "sha": "4fd365f33d67b6f5b73271d6b7cd1db7204a7ab3"
       },
       "latest_release": null,
       "logo": {
@@ -170,12 +170,12 @@
         "released": true
       },
       "last_commit": {
-        "date": "2026-12-24",
-        "sha": "0e34aadf9e8dbb93f9d502bd50d28f4ce9ce5418"
+        "date": "2026-12-25",
+        "sha": "bf2ee1c23e4423166422a4d5f20574b9db5e365b"
       },
       "latest_release": {
-        "date": "2026-12-24",
-        "tag": "agent-v0.15.36"
+        "date": "2026-12-25",
+        "tag": "agent-v0.15.38"
       },
       "logo": {
         "media_type": "image/svg+xml",
@@ -196,8 +196,8 @@
         "released": true
       },
       "last_commit": {
-        "date": "2026-12-24",
-        "sha": "256b00ac75a8d74f73f4fc2730b7b42a5d1a77e3"
+        "date": "2026-12-25",
+        "sha": "01f8e3a90a9032d3e8acb741d7f4af33e8fa4023"
       },
       "latest_release": {
         "date": "2026-12-24",
@@ -275,8 +275,8 @@
         "released": true
       },
       "last_commit": {
-        "date": "2026-12-24",
-        "sha": "2a7fa04d742388afe79635bb2f6e5c32b8588214"
+        "date": "2026-12-25",
+        "sha": "63d61679c8d55c00d711cafcf47cb3a897e00725"
       },
       "latest_release": {
         "date": "2026-12-24",
@@ -347,8 +347,8 @@
         "released": true
       },
       "last_commit": {
-        "date": "2026-12-24",
-        "sha": "c207d575c81f008a9526610e5d876705ddfaa652"
+        "date": "2026-12-25",
+        "sha": "1183b80283e93502c9f13faa52bbbfd199986f5a"
       },
       "latest_release": {
         "date": "2026-12-22",
@@ -441,7 +441,7 @@
       },
       "last_commit": {
         "date": "2026-12-24",
-        "sha": "db1d7d867cd1bcc706dd3a100ea7e03b6dab29b8"
+        "sha": "3df4c448ccbfcb4b12b9590cf52577a57a3bc4e7"
       },
       "latest_release": {
         "date": "2026-12-23",
@@ -494,7 +494,7 @@
       },
       "last_commit": {
         "date": "2026-12-24",
-        "sha": "693483de70ce3dd78f7d0e0d409cb761b9722a19"
+        "sha": "4ed33ebe04342ce4109b835eacf133a748f12356"
       },
       "latest_release": {
         "date": "2026-12-22",
@@ -542,13 +542,13 @@
       "accent": "#fdba74",
       "description": "Fast ANSI-to-HTML for Python in Rust: a drop-in replacement for ansi2html 1.9.5 with byte-identical output. MIT OR Apache-2.0.",
       "evidence": {
-        "deployed": false,
+        "deployed": true,
         "published": false,
         "released": false
       },
       "last_commit": {
         "date": "2026-12-24",
-        "sha": "c482288b36e281af98239bf0474819a501c95632"
+        "sha": "7c867eeed6b3d5352a73862ccfd2388efede4ecf"
       },
       "latest_release": null,
       "logo": {
@@ -651,7 +651,7 @@
       },
       "last_commit": {
         "date": "2026-12-24",
-        "sha": "25963dbe3d5d78fb3418f5f688d1e2adcd7c62a7"
+        "sha": "b3f6c483916117a4eec101b268ac04bc44a73bd2"
       },
       "latest_release": {
         "date": "2026-12-24",
@@ -740,7 +740,7 @@
       },
       "last_commit": {
         "date": "2026-12-24",
-        "sha": "c9243aeac726e825af0d02c7572678d9bea065ac"
+        "sha": "cf48a6180370204090375c8b29fd6f4cb48a34f9"
       },
       "latest_release": {
         "date": "2026-12-02",
@@ -842,7 +842,7 @@
       },
       "last_commit": {
         "date": "2026-12-24",
-        "sha": "667c77e2afbe74b73c6d22590238a75042881639"
+        "sha": "9047d8897ad49b515a7abf9713b6fa3eadb40084"
       },
       "latest_release": {
         "date": "2026-09-12",
@@ -895,7 +895,7 @@
       },
       "last_commit": {
         "date": "2026-12-24",
-        "sha": "b9f62e4d9ad8610413d7c579e7f7f7a9152451f0"
+        "sha": "ec38cde2ab385b23f38c5ddd10faf32e46493652"
       },
       "latest_release": {
         "date": "2026-12-24",
@@ -946,8 +946,8 @@
         "released": true
       },
       "last_commit": {
-        "date": "2026-12-24",
-        "sha": "92b3df86c8c30acf9a4d7bf1e61998b297a84d74"
+        "date": "2026-12-25",
+        "sha": "365ed18b6bc455d98c9ee2df48021af746f71bbd"
       },
       "latest_release": {
         "date": "2026-12-24",
@@ -1002,7 +1002,7 @@
       },
       "last_commit": {
         "date": "2026-12-24",
-        "sha": "4c9e15080addf78e86ac13159f81bd1bf3bb5583"
+        "sha": "7035d61f61e5af8a00bc35d328810783fd844463"
       },
       "latest_release": {
         "date": "2026-12-24",
@@ -1054,8 +1054,8 @@
         "released": true
       },
       "last_commit": {
-        "date": "2026-12-24",
-        "sha": "0fa53583be35c1c2a4ab715eb26fec547899db35"
+        "date": "2026-12-25",
+        "sha": "54c1c6e4c34be2753ba075130f1fdb3afbd66c51"
       },
       "latest_release": {
         "date": "2026-11-29",
@@ -1108,8 +1108,8 @@
         "released": true
       },
       "last_commit": {
-        "date": "2026-12-24",
-        "sha": "1fa98f4f59959f57597485fb05de9045c93301c9"
+        "date": "2026-12-25",
+        "sha": "a0af46eb3ae853c355680890a7c76960fdfe0b01"
       },
       "latest_release": {
         "date": "2026-09-28",
