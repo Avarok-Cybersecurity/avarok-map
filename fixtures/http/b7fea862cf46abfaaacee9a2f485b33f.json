@@ -1,0 +1,7 @@
+{
+ "url": "https://api.github.com/repos/Avarok-Cybersecurity/hueline/contents/Cargo.toml?ref=7f1de487747525f657a8572fba638728e3ba0db5",
+ "accept": "application/vnd.github.raw+json",
+ "status": 200,
+ "contentType": "application/vnd.github.raw+json; charset=utf-8",
+ "bodyBase64": "W3dvcmtzcGFjZV0KbWVtYmVycyA9IFsiY3JhdGVzL2h1ZWxpbmUtY29yZSIsICJjcmF0ZXMvaHVlbGluZS1weSJdCmV4Y2x1ZGUgPSBbImZ1enoiXQpyZXNvbHZlciA9ICIyIgoKW3dvcmtzcGFjZS5wYWNrYWdlXQp2ZXJzaW9uID0gIjAuMS4wIgplZGl0aW9uID0gIjIwMjEiCnJ1c3QtdmVyc2lvbiA9ICIxLjgyIgpsaWNlbnNlID0gIk1JVCBPUiBBcGFjaGUtMi4wIgphdXRob3JzID0gWyJUaG9tYXMgQnJhdW4iXQpyZXBvc2l0b3J5ID0gImh0dHBzOi8vZ2l0aHViLmNvbS9BdmFyb2stQ3liZXJzZWN1cml0eS9odWVsaW5lIgpob21lcGFnZSA9ICJodHRwczovL2h1ZWxpbmUuYXZhcm9rLm5ldCIKCltwcm9maWxlLnJlbGVhc2VdCmx0byA9ICJmYXQiCmNvZGVnZW4tdW5pdHMgPSAxCnBhbmljID0gInVud2luZCIK"
+}

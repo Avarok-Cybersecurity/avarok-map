@@ -1,0 +1,47 @@
+{
+  "@context": "https://schema.org",
+  "@id": "https://github.com/Avarok-Cybersecurity/geocrumb#software",
+  "@type": [
+    "SoftwareApplication",
+    "Product"
+  ],
+  "applicationCategory": "DeveloperApplication",
+  "brand": {
+    "@type": "Brand",
+    "name": "Avarok"
+  },
+  "dateModified": "2026-12-25",
+  "description": "84.6× faster than geohash2 1.1 at encoding a point, with identical strings",
+  "isSimilarTo": [
+    {
+      "@type": [
+        "SoftwareApplication",
+        "Product"
+      ],
+      "name": "geohash2",
+      "url": "https://pypi.org/project/geohash2/"
+    }
+  ],
+  "mentions": [
+    {
+      "@type": [
+        "SoftwareApplication",
+        "Product"
+      ],
+      "name": "geohash2",
+      "url": "https://pypi.org/project/geohash2/"
+    }
+  ],
+  "name": "geocrumb",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Avarok",
+    "url": "https://avarok.net"
+  },
+  "url": "https://github.com/Avarok-Cybersecurity/geocrumb"
+}

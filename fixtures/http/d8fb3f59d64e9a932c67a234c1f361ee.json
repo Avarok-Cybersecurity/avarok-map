@@ -1,0 +1,7 @@
+{
+ "url": "https://api.github.com/repos/Avarok-Cybersecurity/geocrumb/releases/latest",
+ "accept": "application/vnd.github+json",
+ "status": 404,
+ "contentType": "application/json; charset=utf-8",
+ "bodyBase64": "eyJtZXNzYWdlIjoiTm90IEZvdW5kIiwiZG9jdW1lbnRhdGlvbl91cmwiOiJodHRwczovL2RvY3MuZ2l0aHViLmNvbS9yZXN0L3JlbGVhc2VzL3JlbGVhc2VzI2dldC10aGUtbGF0ZXN0LXJlbGVhc2UiLCJzdGF0dXMiOiI0MDQifQ=="
+}

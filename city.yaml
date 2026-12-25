@@ -572,6 +572,39 @@ projects:
             source: https://github.com/Avarok-Cybersecurity/vtgrid/blob/c6e4d3a54c0b0faa1cf789219c8cc83d0b617fb9/docs/COMPAT.md
     site_design: {"template": "gazette", "seed": 2981060037, "mode": "dark", "palette": {"accent": {"light": "#b42318", "dark": "#ff9a8a"}, "brand": {"light": "#3730a3", "dark": "#a5b4fc"}, "neutral": "cool"}, "type": "martian", "hero": "code", "texture": {"grain": "fine", "field": "contour"}, "shape": {"radius": "sharp", "border": "hairline"}, "density": "regular", "motion": "subtle"}
 
+  - id: geocrumb
+    name: geocrumb
+    tagline: geohashes for Python
+    repo: Avarok-Cybersecurity/geocrumb
+    site: null
+    category: copyleft
+    order: 15
+    status: null
+    headline:
+      text: "84.6× faster than geohash2 1.1 at encoding a point, with identical strings"
+      source: https://github.com/Avarok-Cybersecurity/geocrumb/blob/7a6ca05895722100274b90dbfd90aebfc65755d6/README.md
+    packages: [{ registry: pypi, name: geocrumb }]
+    replaces:
+      - name: "geohash2"
+        url: https://pypi.org/project/geohash2/
+        registry: "pypi:geohash2"
+        license: "AGPL-3.0-or-later"
+        reference_version: "1.1"
+        benchmark:
+          headline: "84.6× faster at encoding a point to 12 characters"
+          source: https://github.com/Avarok-Cybersecurity/geocrumb/blob/7a6ca05895722100274b90dbfd90aebfc65755d6/README.md
+        reasons_obsoleted:
+          - kind: license
+            text: "MIT OR Apache-2.0; geohash2 is AGPL-3.0-or-later"
+            source: https://github.com/Avarok-Cybersecurity/geocrumb/blob/7a6ca05895722100274b90dbfd90aebfc65755d6/README.md
+          - kind: speed
+            text: "84.6× faster than geohash2 1.1 at encoding (122 ns vs 10.3 µs per call) and 31.7× at decoding to text"
+            source: https://github.com/Avarok-Cybersecurity/geocrumb/blob/7a6ca05895722100274b90dbfd90aebfc65755d6/README.md
+          - kind: api-compat
+            text: "A drop-in replacement: import geocrumb as geohash2, with 30,301 recorded geohash2 calls replayed in CI"
+            source: https://github.com/Avarok-Cybersecurity/geocrumb/blob/7a6ca05895722100274b90dbfd90aebfc65755d6/docs/COMPAT.md
+    site_design: {"template": "blueprint", "seed": 1370255814, "mode": "auto", "palette": {"accent": {"light": "#4338ca", "dark": "#a5b4fc"}, "brand": {"light": "#15803d", "dark": "#86efac"}, "neutral": "cool"}, "type": "bricolage", "hero": "number", "texture": {"grain": "none", "field": "grid"}, "shape": {"radius": "soft", "border": "hairline"}, "density": "regular", "motion": "subtle"}
+
   # AI / Inference
   - id: atlas
     name: atlas

@@ -1,0 +1,7 @@
+{
+ "url": "https://api.github.com/repos/Avarok-Cybersecurity/geocrumb/contents/assets/palette.json?ref=f34725d3deebd53d6d127850e88af3a34d154c6f",
+ "accept": "application/vnd.github.raw+json",
+ "status": 200,
+ "contentType": "application/vnd.github.raw+json; charset=utf-8",
+ "bodyBase64": "ewogICJuYW1lIjogImdlb2NydW1iIiwKICAiYWNjZW50IjogeyAibGlnaHQiOiAiIzQzMzhjYSIsICJkYXJrIjogIiNhNWI0ZmMiIH0sCiAgImJyYW5kIjogeyAibGlnaHQiOiAiIzlmMTIzOSIsICJkYXJrIjogIiNmZGE0YWYiIH0sCiAgIm1hcmsiOiB7CiAgICAibGlnaHQiOiB7ICJhIjogIiM0MzM4Y2EiLCAiYiI6ICIjOWYxMjM5IiB9LAogICAgImRhcmsiOiB7ICJhIjogIiNhNWI0ZmMiLCAiYiI6ICIjZmRhNGFmIiB9CiAgfQp9Cg=="
+}
