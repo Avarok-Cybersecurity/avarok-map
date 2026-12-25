@@ -96,6 +96,13 @@
       "tagline": "intervals for Python"
     },
     {
+      "headline": "84.6× faster than geohash2 1.1 at encoding a point, with identical strings",
+      "id": "geocrumb",
+      "name": "geocrumb",
+      "site": "https://geocrumb.avarok.net",
+      "tagline": "geohashes for Python"
+    },
+    {
       "headline": "LLM inference engine in pure Rust and CUDA, with an OpenAI-compatible server",
       "id": "atlas",
       "name": "atlas",

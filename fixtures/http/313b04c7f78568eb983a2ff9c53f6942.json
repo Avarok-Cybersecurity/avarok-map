@@ -1,0 +1,7 @@
+{
+ "url": "https://api.github.com/repos/Avarok-Cybersecurity/spanwise/contents/Cargo.toml?ref=3dcdc7078a21f87169a94c4f27eaa352a9418da9",
+ "accept": "application/vnd.github.raw+json",
+ "status": 200,
+ "contentType": "application/vnd.github.raw+json; charset=utf-8",
+ "bodyBase64": "W3dvcmtzcGFjZV0KbWVtYmVycyA9IFsiY3JhdGVzL3NwYW53aXNlLWNvcmUiLCAiY3JhdGVzL3NwYW53aXNlLXB5Il0KZXhjbHVkZSA9IFsiZnV6eiJdCnJlc29sdmVyID0gIjIiCgpbd29ya3NwYWNlLnBhY2thZ2VdCnZlcnNpb24gPSAiMC4xLjAiCmVkaXRpb24gPSAiMjAyMSIKcnVzdC12ZXJzaW9uID0gIjEuODIiCmxpY2Vuc2UgPSAiTUlUIE9SIEFwYWNoZS0yLjAiCmF1dGhvcnMgPSBbIlRob21hcyBCcmF1biJdCnJlcG9zaXRvcnkgPSAiaHR0cHM6Ly9naXRodWIuY29tL0F2YXJvay1DeWJlcnNlY3VyaXR5L3NwYW53aXNlIgpob21lcGFnZSA9ICJodHRwczovL3NwYW53aXNlLmF2YXJvay5uZXQiCgpbcHJvZmlsZS5yZWxlYXNlXQpsdG8gPSAiZmF0Igpjb2RlZ2VuLXVuaXRzID0gMQo="
+}

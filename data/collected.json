@@ -15,7 +15,7 @@
         "url": "https://blog.thomaspbraun.com/"
       }
     ],
-    "source": "https://github.com/tbraun96/tbraun96/blob/4f855f8c416581f307aa293ad587867950127d75/content/career.json",
+    "source": "https://github.com/tbraun96/tbraun96/blob/3bdcf75a60f411d6b2088e84094126accbd5a17f/content/career.json",
     "website": "https://thomaspbraun.com"
   },
   "live_stats_up": true,
@@ -88,7 +88,7 @@
       },
       "last_commit": {
         "date": "2026-12-25",
-        "sha": "d5b416387c0bc3a2ad13419f14e813f7c2ead56a"
+        "sha": "4fcee77a3d2f60488012e45a4dbb2fc71662aeaa"
       },
       "latest_release": null,
       "logo": {
@@ -197,7 +197,7 @@
       },
       "last_commit": {
         "date": "2026-12-25",
-        "sha": "b429939d19177b8e91258d45feb3a57d6e40ff3e"
+        "sha": "f0c7bfd08b9044147f8a66420d0f5eb59b4452ea"
       },
       "latest_release": {
         "date": "2026-12-24",
@@ -276,7 +276,7 @@
       },
       "last_commit": {
         "date": "2026-12-25",
-        "sha": "4f406e3667001487b7f58b5919a6169d79c20212"
+        "sha": "e45065df3b782d23119968b50affe729b9f3ae71"
       },
       "latest_release": {
         "date": "2026-12-24",
@@ -319,6 +319,48 @@
         "wasm"
       ]
     },
+    "geocrumb": {
+      "accent": "#a5b4fc",
+      "description": "Geohash encode and decode for Python with a Rust core: a drop-in replacement for geohash2 1.1. Same strings and exceptions, 122 ns per encode (84.6x faster). MIT OR Apache-2.0.",
+      "evidence": {
+        "deployed": true,
+        "published": false,
+        "released": false
+      },
+      "last_commit": {
+        "date": "2026-12-25",
+        "sha": "933b07a4e6ca3a02815ab461146a58a211b3822f"
+      },
+      "latest_release": null,
+      "logo": {
+        "media_type": "image/svg+xml",
+        "path": "assets/mark-ondark.svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" role=\"img\" aria-label=\"geocrumb\">\n  <title>geocrumb</title>\n  <rect x=\"2.00\" y=\"2.00\" width=\"28.50\" height=\"28.50\" rx=\"1.5\" fill=\"#a5b4fc\" fill-opacity=\"0.55\"/>\n  <rect x=\"2.00\" y=\"33.50\" width=\"28.50\" height=\"28.50\" rx=\"1.5\" fill=\"#a5b4fc\" fill-opacity=\"0.55\"/>\n  <rect x=\"33.50\" y=\"33.50\" width=\"28.50\" height=\"28.50\" rx=\"1.5\" fill=\"#a5b4fc\" fill-opacity=\"0.55\"/>\n  <rect x=\"33.50\" y=\"2.00\" width=\"12.75\" height=\"12.75\" rx=\"1.5\" fill=\"#a5b4fc\"/>\n  <rect x=\"33.50\" y=\"17.75\" width=\"12.75\" height=\"12.75\" rx=\"1.5\" fill=\"#a5b4fc\"/>\n  <rect x=\"49.25\" y=\"17.75\" width=\"12.75\" height=\"12.75\" rx=\"1.5\" fill=\"#a5b4fc\"/>\n  <rect x=\"49.25\" y=\"2.00\" width=\"4.88\" height=\"4.88\" rx=\"1.5\" fill=\"#a5b4fc\"/>\n  <rect x=\"49.25\" y=\"9.88\" width=\"4.88\" height=\"4.88\" rx=\"1.5\" fill=\"#a5b4fc\"/>\n  <rect x=\"57.13\" y=\"9.88\" width=\"4.88\" height=\"4.88\" rx=\"1.5\" fill=\"#a5b4fc\"/>\n  <rect x=\"57.13\" y=\"2.00\" width=\"4.88\" height=\"4.88\" rx=\"1.5\" fill=\"#86efac\"/>\n</svg>"
+      },
+      "packages": [],
+      "repo": "https://github.com/Avarok-Cybersecurity/geocrumb",
+      "site": "https://geocrumb.avarok.net",
+      "topics": [
+        "coordinates",
+        "drop-in-replacement",
+        "encoding",
+        "geo",
+        "geohash",
+        "geohash2",
+        "geospatial",
+        "gis",
+        "high-performance",
+        "latitude-longitude",
+        "location",
+        "maturin",
+        "morton-code",
+        "no-std",
+        "pyo3",
+        "python",
+        "python-library",
+        "rust"
+      ]
+    },
     "geoharness": {
       "accent": null,
       "description": "Build, make agent-ready (markdown twins, robots/llms/sitemap), gate on Lighthouse 100 + GEO score, and deploy any site to Cloudflare on the free plan.",
@@ -348,7 +390,7 @@
       },
       "last_commit": {
         "date": "2026-12-25",
-        "sha": "74be4f4dbf372f2d17e5854ff52bd5936a85f516"
+        "sha": "2a77a54ec788187239dbde5d460bd269763004ea"
       },
       "latest_release": {
         "date": "2026-12-22",
@@ -441,7 +483,7 @@
       },
       "last_commit": {
         "date": "2026-12-25",
-        "sha": "b137a25a754a309cebcb44b5a012ef8f643be86e"
+        "sha": "ef051ea711cd4b60ff0c1cce9f76573779ea438b"
       },
       "latest_release": {
         "date": "2026-12-23",
@@ -494,7 +536,7 @@
       },
       "last_commit": {
         "date": "2026-12-25",
-        "sha": "3b0dd7e86b9177cbd802cc9fc012fe317460eeb8"
+        "sha": "45e1a105ba9cbbd3db9187d2809870e325d7c342"
       },
       "latest_release": {
         "date": "2026-12-22",
@@ -547,8 +589,8 @@
         "released": false
       },
       "last_commit": {
-        "date": "2026-12-24",
-        "sha": "7c867eeed6b3d5352a73862ccfd2388efede4ecf"
+        "date": "2026-12-25",
+        "sha": "7f1de487747525f657a8572fba638728e3ba0db5"
       },
       "latest_release": null,
       "logo": {
@@ -651,7 +693,7 @@
       },
       "last_commit": {
         "date": "2026-12-25",
-        "sha": "55b8a0f63a89336baaf7ffe71308d855e5e2fb2a"
+        "sha": "09da90f71cb82f1463e375f3ad18d0d9d618f70a"
       },
       "latest_release": {
         "date": "2026-12-24",
@@ -740,7 +782,7 @@
       },
       "last_commit": {
         "date": "2026-12-25",
-        "sha": "681cde94ccd3d1f6b40d63afd3c85c0abb4f139f"
+        "sha": "51689d65fc591bf01aad4b6649d2d564f02df9f4"
       },
       "latest_release": {
         "date": "2026-12-02",
@@ -895,7 +937,7 @@
       },
       "last_commit": {
         "date": "2026-12-25",
-        "sha": "d5c227f064bb9ac4ece7724f50fb08e5322aca4c"
+        "sha": "e477190d46aa34590d230c04fd29ccc04834e80f"
       },
       "latest_release": {
         "date": "2026-12-24",
@@ -947,7 +989,7 @@
       },
       "last_commit": {
         "date": "2026-12-25",
-        "sha": "ea343d3a11991666d97f0a0c84ba00a5c9347ce8"
+        "sha": "3dcdc7078a21f87169a94c4f27eaa352a9418da9"
       },
       "latest_release": null,
       "logo": {
@@ -989,7 +1031,7 @@
       },
       "last_commit": {
         "date": "2026-12-25",
-        "sha": "ccf3c796bfdfc7628dbe75fb6c282eb71ab093be"
+        "sha": "b621935386dc45a5f6e7d3db52871ac29bd2ff69"
       },
       "latest_release": {
         "date": "2026-12-24",
@@ -1044,7 +1086,7 @@
       },
       "last_commit": {
         "date": "2026-12-25",
-        "sha": "d720867ec1777e2e389d9e1abb1f5c808088a423"
+        "sha": "2d4feb945be1bc14446a61a6e9721a940435ed56"
       },
       "latest_release": {
         "date": "2026-12-24",
@@ -1097,7 +1139,7 @@
       },
       "last_commit": {
         "date": "2026-12-25",
-        "sha": "9672cd9ddd96e7e3cae97a9d20463999b17f3339"
+        "sha": "c571e1d70f0efeb43d03c53e05220195fa03d502"
       },
       "latest_release": {
         "date": "2026-11-29",
@@ -1193,7 +1235,7 @@
       },
       "last_commit": {
         "date": "2026-12-25",
-        "sha": "996cc105fd5dad50b11486503f7ebdda7a4f5597"
+        "sha": "afdad87f6d73c5ffa5d7abef5999fcd03418a523"
       },
       "latest_release": {
         "date": "2026-09-28",
@@ -1300,6 +1342,31 @@
         "33.3333%",
         "97%"
       ]
+    },
+    "https://github.com/Avarok-Cybersecurity/geocrumb/blob/933b07a4e6ca3a02815ab461146a58a211b3822f/README.md": {
+      "figures": [
+        "100%",
+        "11.6x",
+        "12.4x",
+        "18.1x",
+        "1x",
+        "2%",
+        "201.1-30%",
+        "23.5x",
+        "3%",
+        "30.2x",
+        "301%",
+        "31.7x",
+        "36.9x",
+        "84.6%",
+        "84.6x",
+        "9.1x",
+        "96.1x",
+        "97%"
+      ]
+    },
+    "https://github.com/Avarok-Cybersecurity/geocrumb/blob/933b07a4e6ca3a02815ab461146a58a211b3822f/docs/COMPAT.md": {
+      "figures": []
     },
     "https://github.com/Avarok-Cybersecurity/glance/blob/7f4e2a1158f075e477e8881da720a30032928f47/README.md": {
       "figures": [
