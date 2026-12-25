@@ -696,7 +696,7 @@
     },
     {
       "category": "copyleft",
-      "description": "Intervals for Python with a Rust core: a drop-in replacement for portion 2.6",
+      "description": "Intervals and IntervalDict for Python with a Rust core: a drop-in replacement for portion 2.6.4, 13.7× faster on incremental unions (72 ms vs 987 ms)",
       "headline": "13.7× faster than portion 2.6.4 on 2,000 incremental unions, with identical results",
       "id": "spanwise",
       "latest_release": null,
@@ -733,9 +733,52 @@
         }
       ],
       "repo": "https://github.com/Avarok-Cybersecurity/spanwise",
+      "site": "https://spanwise.avarok.net",
+      "status": "active",
+      "tagline": "intervals for Python"
+    },
+    {
+      "category": "copyleft",
+      "description": "In-memory VT100/xterm terminal screen for Python with a Rust core: a drop-in replacement for pyte 0.8.2 (same classes, buffer and override calls; pyte's own suite passes), 70x faster on a 1 MB recording. MIT OR Apache-2.0.",
+      "headline": "70.0× faster than pyte 0.8.2 on a 1 MB terminal recording, ending in the same screen",
+      "id": "vtgrid",
+      "latest_release": null,
+      "name": "vtgrid",
+      "packages": [],
+      "replaces": [
+        {
+          "benchmark": {
+            "headline": "70.0× faster on a 1 MB terminal recording into an 80×24 screen",
+            "source": "https://github.com/Avarok-Cybersecurity/vtgrid/blob/c6e4d3a54c0b0faa1cf789219c8cc83d0b617fb9/README.md"
+          },
+          "license": "LGPL-3.0",
+          "name": "pyte",
+          "reasons_obsoleted": [
+            {
+              "kind": "license",
+              "source": "https://github.com/Avarok-Cybersecurity/vtgrid/blob/c6e4d3a54c0b0faa1cf789219c8cc83d0b617fb9/README.md",
+              "text": "MIT OR Apache-2.0; pyte is LGPL-3.0"
+            },
+            {
+              "kind": "speed",
+              "source": "https://github.com/Avarok-Cybersecurity/vtgrid/blob/c6e4d3a54c0b0faa1cf789219c8cc83d0b617fb9/README.md",
+              "text": "70.0× faster than pyte 0.8.2 on a 1 MB terminal recording (17.3 vs 1,207 ms) and 163× with HistoryScreen"
+            },
+            {
+              "kind": "api-compat",
+              "source": "https://github.com/Avarok-Cybersecurity/vtgrid/blob/c6e4d3a54c0b0faa1cf789219c8cc83d0b617fb9/docs/COMPAT.md",
+              "text": "A drop-in replacement: import vtgrid as pyte, with pyte's own suite (114 passed, 1 expected failure) passing unmodified"
+            }
+          ],
+          "reference_version": "0.8.2",
+          "registry": "pypi:pyte",
+          "url": "https://pypi.org/project/pyte/"
+        }
+      ],
+      "repo": "https://github.com/Avarok-Cybersecurity/vtgrid",
       "site": null,
       "status": "pending",
-      "tagline": "intervals for Python"
+      "tagline": "terminal screen for Python"
     },
     {
       "category": "ai",

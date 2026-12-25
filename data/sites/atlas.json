@@ -89,6 +89,13 @@
       "tagline": "ANSI to HTML"
     },
     {
+      "headline": "13.7× faster than portion 2.6.4 on 2,000 incremental unions, with identical results",
+      "id": "spanwise",
+      "name": "spanwise",
+      "site": "https://spanwise.avarok.net",
+      "tagline": "intervals for Python"
+    },
+    {
       "headline": "A dedicated effort to make an optimized, bleeding edge vLLM image using Docker to support DGX comprehensively",
       "id": "dgx-vllm",
       "name": "dgx-vllm",
