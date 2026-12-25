@@ -506,6 +506,39 @@ projects:
             source: https://github.com/Avarok-Cybersecurity/hueline/blob/79a0674a41f7a0a16cd733d75866648783180ed4/docs/COMPAT.md
     site_design: {"template": "blueprint", "seed": 1410449211, "mode": "dark", "palette": {"accent": {"light": "#c2410c", "dark": "#fdba74"}, "brand": {"light": "#7e22ce", "dark": "#d8b4fe"}, "neutral": "warm"}, "type": "bricolage", "hero": "code", "texture": {"grain": "fine", "field": "grid"}, "shape": {"radius": "soft", "border": "hairline"}, "density": "regular", "motion": "subtle"}
 
+  - id: spanwise
+    name: spanwise
+    tagline: intervals for Python
+    repo: Avarok-Cybersecurity/spanwise
+    site: null
+    category: copyleft
+    order: 13
+    status: null
+    headline:
+      text: "13.7× faster than portion 2.6.4 on 2,000 incremental unions, with identical results"
+      source: https://github.com/Avarok-Cybersecurity/spanwise/blob/d7bcfae5c0a7c07f016ac8145fa6f8e1b760307b/README.md
+    packages: [{ registry: pypi, name: spanwise }]
+    replaces:
+      - name: "portion"
+        url: https://pypi.org/project/portion/
+        registry: "pypi:portion"
+        license: "LGPL-3.0-or-later"
+        reference_version: "2.6.4"
+        benchmark:
+          headline: "13.7× faster on 2,000 incremental unions"
+          source: https://github.com/Avarok-Cybersecurity/spanwise/blob/d7bcfae5c0a7c07f016ac8145fa6f8e1b760307b/README.md
+        reasons_obsoleted:
+          - kind: license
+            text: "MIT OR Apache-2.0; portion is LGPL-3.0-or-later"
+            source: https://github.com/Avarok-Cybersecurity/spanwise/blob/d7bcfae5c0a7c07f016ac8145fa6f8e1b760307b/README.md
+          - kind: speed
+            text: "13.7× faster than portion 2.6.4 on 2,000 incremental unions (72.0 vs 987 ms) and 50.7× on intersecting two 10,000-atomic intervals"
+            source: https://github.com/Avarok-Cybersecurity/spanwise/blob/d7bcfae5c0a7c07f016ac8145fa6f8e1b760307b/README.md
+          - kind: api-compat
+            text: "A drop-in replacement: import spanwise as P, with portion's own 246 tests passing unmodified"
+            source: https://github.com/Avarok-Cybersecurity/spanwise/blob/d7bcfae5c0a7c07f016ac8145fa6f8e1b760307b/docs/COMPAT.md
+    site_design: {"template": "gazette", "seed": 847817408, "mode": "light", "palette": {"accent": {"light": "#0d7377", "dark": "#4fd1c5"}, "brand": {"light": "#b91c1c", "dark": "#fca5a5"}, "neutral": "cool"}, "type": "newsreader", "hero": "chart", "texture": {"grain": "fine", "field": "none"}, "shape": {"radius": "soft", "border": "hairline"}, "density": "regular", "motion": "subtle"}
+
   # AI / Inference
   - id: atlas
     name: atlas

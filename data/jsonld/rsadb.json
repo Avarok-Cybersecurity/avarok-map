@@ -10,7 +10,7 @@
     "@type": "Brand",
     "name": "Avarok"
   },
-  "dateModified": "2026-12-24",
+  "dateModified": "2026-12-25",
   "description": "Pure-Rust Android Debug Bridge (ADB) client: USB and TCP, no adb binary, no C",
   "name": "rsadb",
   "offers": {

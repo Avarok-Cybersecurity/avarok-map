@@ -21,7 +21,7 @@
   },
   "categories": [
     {
-      "count": 12,
+      "count": 13,
       "id": "copyleft",
       "subtitle": "Permissively licensed (MIT OR Apache-2.0) rewrites that outrun the copyleft originals",
       "title": "Making things right: Copyleft is dead"
@@ -58,14 +58,14 @@
     "Avarok-Cybersecurity/Citadel-Protocol": "1dcbbb81c0b195200930bce84b4a2d29c044b96a",
     "Avarok-Cybersecurity/atlas": "eae65c07a0daa8073a9edff77199a45254bfa34a",
     "Avarok-Cybersecurity/atsgate": "fe89a9f5874d0fd0756816a4c6569adaa57a5fce",
-    "Avarok-Cybersecurity/avocet": "4fd365f33d67b6f5b73271d6b7cd1db7204a7ab3",
+    "Avarok-Cybersecurity/avocet": "2dc1f54bb51b32af5de5b32ab77ec83cb20733ba",
     "Avarok-Cybersecurity/ccox": "75f9c887a3b733f840b7dc6248c6187913664617",
     "Avarok-Cybersecurity/citadel-workspace": "bf2ee1c23e4423166422a4d5f20574b9db5e365b",
     "Avarok-Cybersecurity/contourist": "01f8e3a90a9032d3e8acb741d7f4af33e8fa4023",
     "Avarok-Cybersecurity/dgx-vllm": "ead7ae7d321f9adafe4add2b72fd69c3445b1466",
     "Avarok-Cybersecurity/figtrim": "63d61679c8d55c00d711cafcf47cb3a897e00725",
     "Avarok-Cybersecurity/geoharness": "85ccc0f1ab0dc9bb8737c09ab8b7056756bb1ee6",
-    "Avarok-Cybersecurity/glance": "1183b80283e93502c9f13faa52bbbfd199986f5a",
+    "Avarok-Cybersecurity/glance": "74be4f4dbf372f2d17e5854ff52bd5936a85f516",
     "Avarok-Cybersecurity/gpu-async-reactor": "4ea55b1c04b3ef526f539f9d524a925c4f5d83cd",
     "Avarok-Cybersecurity/heapdex": "3df4c448ccbfcb4b12b9590cf52577a57a3bc4e7",
     "Avarok-Cybersecurity/hueline": "7c867eeed6b3d5352a73862ccfd2388efede4ecf",
@@ -78,12 +78,13 @@
     "Avarok-Cybersecurity/portolan": "ded4e1c3a545adeefc213ec47182d14d6d624ec1",
     "Avarok-Cybersecurity/rillz": "5c3160d2876a77a09b7fc9650b2236aebd7eed8f",
     "Avarok-Cybersecurity/scribal": "ec38cde2ab385b23f38c5ddd10faf32e46493652",
+    "Avarok-Cybersecurity/spanwise": "aa1a20f954a08db8f56961c8455bbac543649b41",
     "Avarok-Cybersecurity/swath": "365ed18b6bc455d98c9ee2df48021af746f71bbd",
     "Avarok-Cybersecurity/tinto": "7035d61f61e5af8a00bc35d328810783fd844463",
     "Avarok-Cybersecurity/vortex": "54c1c6e4c34be2753ba075130f1fdb3afbd66c51",
     "Avarok-Cybersecurity/zstd-rs": "a0af46eb3ae853c355680890a7c76960fdfe0b01",
     "tbraun96/heic-rs": "4ed33ebe04342ce4109b835eacf133a748f12356",
-    "tbraun96/rsadb": "9047d8897ad49b515a7abf9713b6fa3eadb40084"
+    "tbraun96/rsadb": "6d5a77367da5660401c57afc1ffc4106e4ad7d59"
   },
   "live_stats": "https://city.avarok.net",
   "projects": [
@@ -922,7 +923,7 @@
       "id": "glance",
       "last_commit": {
         "date": "2026-12-25",
-        "sha": "1183b80283e93502c9f13faa52bbbfd199986f5a"
+        "sha": "74be4f4dbf372f2d17e5854ff52bd5936a85f516"
       },
       "latest_release": {
         "date": "2026-12-22",
@@ -1195,7 +1196,7 @@
       "id": "avocet",
       "last_commit": {
         "date": "2026-12-25",
-        "sha": "4fd365f33d67b6f5b73271d6b7cd1db7204a7ab3"
+        "sha": "2dc1f54bb51b32af5de5b32ab77ec83cb20733ba"
       },
       "latest_release": null,
       "logo": {
@@ -1620,6 +1621,117 @@
         "sgr",
         "terminal",
         "terminal-output"
+      ]
+    },
+    {
+      "accent": "#4fd1c5",
+      "category": "copyleft",
+      "description": "Intervals for Python with a Rust core: a drop-in replacement for portion 2.6",
+      "evidence": {
+        "deployed": false,
+        "published": false,
+        "released": false
+      },
+      "headline": "13.7× faster than portion 2.6.4 on 2,000 incremental unions, with identical results",
+      "headline_source": "https://github.com/Avarok-Cybersecurity/spanwise/blob/d7bcfae5c0a7c07f016ac8145fa6f8e1b760307b/README.md",
+      "id": "spanwise",
+      "last_commit": {
+        "date": "2026-12-25",
+        "sha": "aa1a20f954a08db8f56961c8455bbac543649b41"
+      },
+      "latest_release": null,
+      "logo": {
+        "media_type": "image/svg+xml",
+        "path": "assets/mark-ondark.svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" role=\"img\" aria-label=\"spanwise\">\n  <title>spanwise</title>\n  <rect x=\"6\" y=\"12\" width=\"34\" height=\"6\" rx=\"1\" fill=\"#4fd1c5\"/>\n  <rect x=\"6\" y=\"8\" width=\"4\" height=\"14\" rx=\"1\" fill=\"#4fd1c5\"/>\n  <rect x=\"36\" y=\"8\" width=\"4\" height=\"14\" rx=\"1\" fill=\"#4fd1c5\"/>\n  <rect x=\"24\" y=\"29\" width=\"34\" height=\"6\" rx=\"1\" fill=\"#fca5a5\"/>\n  <rect x=\"24\" y=\"25\" width=\"4\" height=\"14\" rx=\"1\" fill=\"#fca5a5\"/>\n  <rect x=\"54\" y=\"25\" width=\"4\" height=\"14\" rx=\"1\" fill=\"#fca5a5\"/>\n  <rect x=\"6\" y=\"46\" width=\"52\" height=\"6\" rx=\"1\" fill=\"#4fd1c5\"/>\n  <rect x=\"6\" y=\"42\" width=\"4\" height=\"14\" rx=\"1\" fill=\"#4fd1c5\"/>\n  <rect x=\"54\" y=\"42\" width=\"4\" height=\"14\" rx=\"1\" fill=\"#4fd1c5\"/>\n</svg>"
+      },
+      "name": "spanwise",
+      "order": 13,
+      "packages": [],
+      "replaces": [
+        {
+          "benchmark": {
+            "headline": "13.7× faster on 2,000 incremental unions",
+            "source": "https://github.com/Avarok-Cybersecurity/spanwise/blob/d7bcfae5c0a7c07f016ac8145fa6f8e1b760307b/README.md"
+          },
+          "license": "LGPL-3.0-or-later",
+          "name": "portion",
+          "reasons_obsoleted": [
+            {
+              "kind": "license",
+              "source": "https://github.com/Avarok-Cybersecurity/spanwise/blob/d7bcfae5c0a7c07f016ac8145fa6f8e1b760307b/README.md",
+              "text": "MIT OR Apache-2.0; portion is LGPL-3.0-or-later"
+            },
+            {
+              "kind": "speed",
+              "source": "https://github.com/Avarok-Cybersecurity/spanwise/blob/d7bcfae5c0a7c07f016ac8145fa6f8e1b760307b/README.md",
+              "text": "13.7× faster than portion 2.6.4 on 2,000 incremental unions (72.0 vs 987 ms) and 50.7× on intersecting two 10,000-atomic intervals"
+            },
+            {
+              "kind": "api-compat",
+              "source": "https://github.com/Avarok-Cybersecurity/spanwise/blob/d7bcfae5c0a7c07f016ac8145fa6f8e1b760307b/docs/COMPAT.md",
+              "text": "A drop-in replacement: import spanwise as P, with portion's own 246 tests passing unmodified"
+            }
+          ],
+          "reference_version": "2.6.4",
+          "registry": "pypi:portion",
+          "url": "https://pypi.org/project/portion/"
+        }
+      ],
+      "repo": "https://github.com/Avarok-Cybersecurity/spanwise",
+      "site": null,
+      "site_design": {
+        "density": "regular",
+        "hero": "chart",
+        "mode": "light",
+        "motion": "subtle",
+        "palette": {
+          "accent": {
+            "dark": "#4fd1c5",
+            "light": "#0d7377"
+          },
+          "brand": {
+            "dark": "#fca5a5",
+            "light": "#b91c1c"
+          },
+          "neutral": "cool"
+        },
+        "seed": 847817408,
+        "shape": {
+          "border": "hairline",
+          "radius": "soft"
+        },
+        "template": "gazette",
+        "texture": {
+          "field": "none",
+          "grain": "fine"
+        },
+        "type": "newsreader"
+      },
+      "site_target": "https://spanwise.avarok.net",
+      "status": "pending",
+      "status_reason": "not yet published, released or deployed",
+      "status_source": "derived",
+      "tagline": "intervals for Python",
+      "topics": [
+        "apache-2-0",
+        "clean-room",
+        "data-structures",
+        "drop-in-replacement",
+        "high-performance",
+        "interval-arithmetic",
+        "interval-dict",
+        "interval-sets",
+        "intervals",
+        "maturin",
+        "mit-license",
+        "portion",
+        "pyo3",
+        "python",
+        "python-library",
+        "range",
+        "rust",
+        "set-operations"
       ]
     },
     {
@@ -2150,8 +2262,8 @@
       "headline_source": "https://github.com/tbraun96/rsadb",
       "id": "rsadb",
       "last_commit": {
-        "date": "2026-12-24",
-        "sha": "9047d8897ad49b515a7abf9713b6fa3eadb40084"
+        "date": "2026-12-25",
+        "sha": "6d5a77367da5660401c57afc1ffc4106e4ad7d59"
       },
       "latest_release": {
         "date": "2026-09-12",
@@ -2504,7 +2616,7 @@
   "totals": {
     "active": 17,
     "launched": 8,
-    "pending": 4,
-    "projects": 29
+    "pending": 5,
+    "projects": 30
   }
 }

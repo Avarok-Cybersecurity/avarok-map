@@ -695,6 +695,49 @@
       "tagline": "ANSI to HTML"
     },
     {
+      "category": "copyleft",
+      "description": "Intervals for Python with a Rust core: a drop-in replacement for portion 2.6",
+      "headline": "13.7× faster than portion 2.6.4 on 2,000 incremental unions, with identical results",
+      "id": "spanwise",
+      "latest_release": null,
+      "name": "spanwise",
+      "packages": [],
+      "replaces": [
+        {
+          "benchmark": {
+            "headline": "13.7× faster on 2,000 incremental unions",
+            "source": "https://github.com/Avarok-Cybersecurity/spanwise/blob/d7bcfae5c0a7c07f016ac8145fa6f8e1b760307b/README.md"
+          },
+          "license": "LGPL-3.0-or-later",
+          "name": "portion",
+          "reasons_obsoleted": [
+            {
+              "kind": "license",
+              "source": "https://github.com/Avarok-Cybersecurity/spanwise/blob/d7bcfae5c0a7c07f016ac8145fa6f8e1b760307b/README.md",
+              "text": "MIT OR Apache-2.0; portion is LGPL-3.0-or-later"
+            },
+            {
+              "kind": "speed",
+              "source": "https://github.com/Avarok-Cybersecurity/spanwise/blob/d7bcfae5c0a7c07f016ac8145fa6f8e1b760307b/README.md",
+              "text": "13.7× faster than portion 2.6.4 on 2,000 incremental unions (72.0 vs 987 ms) and 50.7× on intersecting two 10,000-atomic intervals"
+            },
+            {
+              "kind": "api-compat",
+              "source": "https://github.com/Avarok-Cybersecurity/spanwise/blob/d7bcfae5c0a7c07f016ac8145fa6f8e1b760307b/docs/COMPAT.md",
+              "text": "A drop-in replacement: import spanwise as P, with portion's own 246 tests passing unmodified"
+            }
+          ],
+          "reference_version": "2.6.4",
+          "registry": "pypi:portion",
+          "url": "https://pypi.org/project/portion/"
+        }
+      ],
+      "repo": "https://github.com/Avarok-Cybersecurity/spanwise",
+      "site": null,
+      "status": "pending",
+      "tagline": "intervals for Python"
+    },
+    {
       "category": "ai",
       "description": "Pure Rust Inference Engine",
       "headline": "LLM inference engine in pure Rust and CUDA, with an OpenAI-compatible server",
