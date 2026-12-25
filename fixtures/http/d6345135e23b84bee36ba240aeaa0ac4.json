@@ -1,0 +1,7 @@
+{
+ "url": "https://api.github.com/repos/Avarok-Cybersecurity/vtgrid/contents/Cargo.toml?ref=deed76847cfdac324b7355c751716463b1edcaea",
+ "accept": "application/vnd.github.raw+json",
+ "status": 200,
+ "contentType": "application/vnd.github.raw+json; charset=utf-8",
+ "bodyBase64": "W3dvcmtzcGFjZV0KbWVtYmVycyA9IFsiY3JhdGVzL3Z0Z3JpZC1jb3JlIiwgImNyYXRlcy92dGdyaWQtcHkiXQpleGNsdWRlID0gWyJmdXp6Il0KcmVzb2x2ZXIgPSAiMiIKClt3b3Jrc3BhY2UucGFja2FnZV0KdmVyc2lvbiA9ICIwLjEuMCIKZWRpdGlvbiA9ICIyMDIxIgpydXN0LXZlcnNpb24gPSAiMS44MiIKbGljZW5zZSA9ICJNSVQgT1IgQXBhY2hlLTIuMCIKYXV0aG9ycyA9IFsiVGhvbWFzIEJyYXVuIl0KcmVwb3NpdG9yeSA9ICJodHRwczovL2dpdGh1Yi5jb20vQXZhcm9rLUN5YmVyc2VjdXJpdHkvdnRncmlkIgpob21lcGFnZSA9ICJodHRwczovL3Z0Z3JpZC5hdmFyb2submV0IgoKW3Byb2ZpbGUucmVsZWFzZV0KbHRvID0gImZhdCIKY29kZWdlbi11bml0cyA9IDEKcGFuaWMgPSAidW53aW5kIgo="
+}

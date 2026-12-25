@@ -15,7 +15,7 @@
         "url": "https://blog.thomaspbraun.com/"
       }
     ],
-    "source": "https://github.com/tbraun96/tbraun96/blob/b6a5986e33fe767a3db823315b34ed38f399a081/content/career.json",
+    "source": "https://github.com/tbraun96/tbraun96/blob/4f855f8c416581f307aa293ad587867950127d75/content/career.json",
     "website": "https://thomaspbraun.com"
   },
   "live_stats_up": true,
@@ -88,7 +88,7 @@
       },
       "last_commit": {
         "date": "2026-12-25",
-        "sha": "2dc1f54bb51b32af5de5b32ab77ec83cb20733ba"
+        "sha": "d5b416387c0bc3a2ad13419f14e813f7c2ead56a"
       },
       "latest_release": null,
       "logo": {
@@ -171,7 +171,7 @@
       },
       "last_commit": {
         "date": "2026-12-25",
-        "sha": "bf2ee1c23e4423166422a4d5f20574b9db5e365b"
+        "sha": "32a0c27810121a30b666b1fe629d5c1049bd4158"
       },
       "latest_release": {
         "date": "2026-12-25",
@@ -197,7 +197,7 @@
       },
       "last_commit": {
         "date": "2026-12-25",
-        "sha": "01f8e3a90a9032d3e8acb741d7f4af33e8fa4023"
+        "sha": "b429939d19177b8e91258d45feb3a57d6e40ff3e"
       },
       "latest_release": {
         "date": "2026-12-24",
@@ -276,7 +276,7 @@
       },
       "last_commit": {
         "date": "2026-12-25",
-        "sha": "63d61679c8d55c00d711cafcf47cb3a897e00725"
+        "sha": "4f406e3667001487b7f58b5919a6169d79c20212"
       },
       "latest_release": {
         "date": "2026-12-24",
@@ -440,8 +440,8 @@
         "released": true
       },
       "last_commit": {
-        "date": "2026-12-24",
-        "sha": "3df4c448ccbfcb4b12b9590cf52577a57a3bc4e7"
+        "date": "2026-12-25",
+        "sha": "b137a25a754a309cebcb44b5a012ef8f643be86e"
       },
       "latest_release": {
         "date": "2026-12-23",
@@ -493,8 +493,8 @@
         "released": true
       },
       "last_commit": {
-        "date": "2026-12-24",
-        "sha": "4ed33ebe04342ce4109b835eacf133a748f12356"
+        "date": "2026-12-25",
+        "sha": "3b0dd7e86b9177cbd802cc9fc012fe317460eeb8"
       },
       "latest_release": {
         "date": "2026-12-22",
@@ -650,8 +650,8 @@
         "released": true
       },
       "last_commit": {
-        "date": "2026-12-24",
-        "sha": "b3f6c483916117a4eec101b268ac04bc44a73bd2"
+        "date": "2026-12-25",
+        "sha": "55b8a0f63a89336baaf7ffe71308d855e5e2fb2a"
       },
       "latest_release": {
         "date": "2026-12-24",
@@ -739,8 +739,8 @@
         "released": true
       },
       "last_commit": {
-        "date": "2026-12-24",
-        "sha": "cf48a6180370204090375c8b29fd6f4cb48a34f9"
+        "date": "2026-12-25",
+        "sha": "681cde94ccd3d1f6b40d63afd3c85c0abb4f139f"
       },
       "latest_release": {
         "date": "2026-12-02",
@@ -894,8 +894,8 @@
         "released": true
       },
       "last_commit": {
-        "date": "2026-12-24",
-        "sha": "ec38cde2ab385b23f38c5ddd10faf32e46493652"
+        "date": "2026-12-25",
+        "sha": "d5c227f064bb9ac4ece7724f50fb08e5322aca4c"
       },
       "latest_release": {
         "date": "2026-12-24",
@@ -989,7 +989,7 @@
       },
       "last_commit": {
         "date": "2026-12-25",
-        "sha": "365ed18b6bc455d98c9ee2df48021af746f71bbd"
+        "sha": "ccf3c796bfdfc7628dbe75fb6c282eb71ab093be"
       },
       "latest_release": {
         "date": "2026-12-24",
@@ -1043,8 +1043,8 @@
         "released": true
       },
       "last_commit": {
-        "date": "2026-12-24",
-        "sha": "7035d61f61e5af8a00bc35d328810783fd844463"
+        "date": "2026-12-25",
+        "sha": "d720867ec1777e2e389d9e1abb1f5c808088a423"
       },
       "latest_release": {
         "date": "2026-12-24",
@@ -1097,7 +1097,7 @@
       },
       "last_commit": {
         "date": "2026-12-25",
-        "sha": "54c1c6e4c34be2753ba075130f1fdb3afbd66c51"
+        "sha": "9672cd9ddd96e7e3cae97a9d20463999b17f3339"
       },
       "latest_release": {
         "date": "2026-11-29",
@@ -1145,13 +1145,13 @@
       "accent": "#ff9a8a",
       "description": "In-memory VT100/xterm terminal screen for Python with a Rust core: a drop-in replacement for pyte 0.8.2 (same classes, buffer and override calls; pyte's own suite passes), 70x faster on a 1 MB recording. MIT OR Apache-2.0.",
       "evidence": {
-        "deployed": false,
+        "deployed": true,
         "published": false,
         "released": false
       },
       "last_commit": {
         "date": "2026-12-25",
-        "sha": "3877ca2bb82d672aa699e9d34d80e258359cd2ad"
+        "sha": "deed76847cfdac324b7355c751716463b1edcaea"
       },
       "latest_release": null,
       "logo": {
@@ -1193,7 +1193,7 @@
       },
       "last_commit": {
         "date": "2026-12-25",
-        "sha": "a0af46eb3ae853c355680890a7c76960fdfe0b01"
+        "sha": "996cc105fd5dad50b11486503f7ebdda7a4f5597"
       },
       "latest_release": {
         "date": "2026-09-28",

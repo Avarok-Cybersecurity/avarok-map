@@ -776,8 +776,8 @@
         }
       ],
       "repo": "https://github.com/Avarok-Cybersecurity/vtgrid",
-      "site": null,
-      "status": "pending",
+      "site": "https://vtgrid.avarok.net",
+      "status": "active",
       "tagline": "terminal screen for Python"
     },
     {

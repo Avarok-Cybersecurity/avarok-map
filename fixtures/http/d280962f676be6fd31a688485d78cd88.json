@@ -1,0 +1,7 @@
+{
+ "url": "https://api.github.com/repos/Avarok-Cybersecurity/swath/contents/assets/palette.json?ref=ccf3c796bfdfc7628dbe75fb6c282eb71ab093be",
+ "accept": "application/vnd.github.raw+json",
+ "status": 200,
+ "contentType": "application/vnd.github.raw+json; charset=utf-8",
+ "bodyBase64": "ewogICJuYW1lIjogInN3YXRoIiwKICAiYWNjZW50IjogeyAibGlnaHQiOiAiIzBlNzQ5MCIsICJkYXJrIjogIiMyMmQzZWUiIH0sCiAgIm1hcmsiOiB7CiAgICAibGlnaHQiOiB7ICJ0aWxlIjogIiM2RTU5QTUiLCAiYmFuZCI6ICIjMGU3NDkwIiB9LAogICAgImRhcmsiOiB7ICJ0aWxlIjogIiM5Qjg3RjUiLCAiYmFuZCI6ICIjMjJkM2VlIiB9CiAgfQp9Cg=="
+}

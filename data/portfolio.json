@@ -16,7 +16,7 @@
         "url": "https://blog.thomaspbraun.com/"
       }
     ],
-    "source": "https://github.com/tbraun96/tbraun96/blob/b6a5986e33fe767a3db823315b34ed38f399a081/content/career.json",
+    "source": "https://github.com/tbraun96/tbraun96/blob/4f855f8c416581f307aa293ad587867950127d75/content/career.json",
     "website": "https://thomaspbraun.com"
   },
   "categories": [
@@ -58,33 +58,33 @@
     "Avarok-Cybersecurity/Citadel-Protocol": "1dcbbb81c0b195200930bce84b4a2d29c044b96a",
     "Avarok-Cybersecurity/atlas": "eae65c07a0daa8073a9edff77199a45254bfa34a",
     "Avarok-Cybersecurity/atsgate": "fe89a9f5874d0fd0756816a4c6569adaa57a5fce",
-    "Avarok-Cybersecurity/avocet": "2dc1f54bb51b32af5de5b32ab77ec83cb20733ba",
+    "Avarok-Cybersecurity/avocet": "d5b416387c0bc3a2ad13419f14e813f7c2ead56a",
     "Avarok-Cybersecurity/ccox": "75f9c887a3b733f840b7dc6248c6187913664617",
-    "Avarok-Cybersecurity/citadel-workspace": "bf2ee1c23e4423166422a4d5f20574b9db5e365b",
-    "Avarok-Cybersecurity/contourist": "01f8e3a90a9032d3e8acb741d7f4af33e8fa4023",
+    "Avarok-Cybersecurity/citadel-workspace": "32a0c27810121a30b666b1fe629d5c1049bd4158",
+    "Avarok-Cybersecurity/contourist": "b429939d19177b8e91258d45feb3a57d6e40ff3e",
     "Avarok-Cybersecurity/dgx-vllm": "ead7ae7d321f9adafe4add2b72fd69c3445b1466",
-    "Avarok-Cybersecurity/figtrim": "63d61679c8d55c00d711cafcf47cb3a897e00725",
+    "Avarok-Cybersecurity/figtrim": "4f406e3667001487b7f58b5919a6169d79c20212",
     "Avarok-Cybersecurity/geoharness": "85ccc0f1ab0dc9bb8737c09ab8b7056756bb1ee6",
     "Avarok-Cybersecurity/glance": "74be4f4dbf372f2d17e5854ff52bd5936a85f516",
     "Avarok-Cybersecurity/gpu-async-reactor": "4ea55b1c04b3ef526f539f9d524a925c4f5d83cd",
-    "Avarok-Cybersecurity/heapdex": "3df4c448ccbfcb4b12b9590cf52577a57a3bc4e7",
+    "Avarok-Cybersecurity/heapdex": "b137a25a754a309cebcb44b5a012ef8f643be86e",
     "Avarok-Cybersecurity/hueline": "7c867eeed6b3d5352a73862ccfd2388efede4ecf",
     "Avarok-Cybersecurity/intersession-layer-messaging": "60b7f44ee1fe12e69cc9ecfd2971e92d46489fe5",
     "Avarok-Cybersecurity/kyber-pke": "76fc305b05f8970278592152bfb06e585eb1288f",
     "Avarok-Cybersecurity/lattice-db": "6631a825178ec7cfd396e54b20552ee5b32d91cc",
-    "Avarok-Cybersecurity/leafmark": "b3f6c483916117a4eec101b268ac04bc44a73bd2",
+    "Avarok-Cybersecurity/leafmark": "55b8a0f63a89336baaf7ffe71308d855e5e2fb2a",
     "Avarok-Cybersecurity/llmnet": "c3f0ea2f6405e95414175615773a3bd2269aa130",
-    "Avarok-Cybersecurity/perennial": "cf48a6180370204090375c8b29fd6f4cb48a34f9",
+    "Avarok-Cybersecurity/perennial": "681cde94ccd3d1f6b40d63afd3c85c0abb4f139f",
     "Avarok-Cybersecurity/portolan": "ded4e1c3a545adeefc213ec47182d14d6d624ec1",
     "Avarok-Cybersecurity/rillz": "5c3160d2876a77a09b7fc9650b2236aebd7eed8f",
-    "Avarok-Cybersecurity/scribal": "ec38cde2ab385b23f38c5ddd10faf32e46493652",
+    "Avarok-Cybersecurity/scribal": "d5c227f064bb9ac4ece7724f50fb08e5322aca4c",
     "Avarok-Cybersecurity/spanwise": "ea343d3a11991666d97f0a0c84ba00a5c9347ce8",
-    "Avarok-Cybersecurity/swath": "365ed18b6bc455d98c9ee2df48021af746f71bbd",
-    "Avarok-Cybersecurity/tinto": "7035d61f61e5af8a00bc35d328810783fd844463",
-    "Avarok-Cybersecurity/vortex": "54c1c6e4c34be2753ba075130f1fdb3afbd66c51",
-    "Avarok-Cybersecurity/vtgrid": "3877ca2bb82d672aa699e9d34d80e258359cd2ad",
-    "Avarok-Cybersecurity/zstd-rs": "a0af46eb3ae853c355680890a7c76960fdfe0b01",
-    "tbraun96/heic-rs": "4ed33ebe04342ce4109b835eacf133a748f12356",
+    "Avarok-Cybersecurity/swath": "ccf3c796bfdfc7628dbe75fb6c282eb71ab093be",
+    "Avarok-Cybersecurity/tinto": "d720867ec1777e2e389d9e1abb1f5c808088a423",
+    "Avarok-Cybersecurity/vortex": "9672cd9ddd96e7e3cae97a9d20463999b17f3339",
+    "Avarok-Cybersecurity/vtgrid": "deed76847cfdac324b7355c751716463b1edcaea",
+    "Avarok-Cybersecurity/zstd-rs": "996cc105fd5dad50b11486503f7ebdda7a4f5597",
+    "tbraun96/heic-rs": "3b0dd7e86b9177cbd802cc9fc012fe317460eeb8",
     "tbraun96/rsadb": "6d5a77367da5660401c57afc1ffc4106e4ad7d59"
   },
   "live_stats": "https://city.avarok.net",
@@ -102,8 +102,8 @@
       "headline_source": "https://github.com/Avarok-Cybersecurity/leafmark/blob/16787ec95b9d26c466d5e2649df6ec3c3ee5f81c/README.md",
       "id": "leafmark",
       "last_commit": {
-        "date": "2026-12-24",
-        "sha": "b3f6c483916117a4eec101b268ac04bc44a73bd2"
+        "date": "2026-12-25",
+        "sha": "55b8a0f63a89336baaf7ffe71308d855e5e2fb2a"
       },
       "latest_release": {
         "date": "2026-12-24",
@@ -248,8 +248,8 @@
       "headline_source": "https://github.com/Avarok-Cybersecurity/scribal/blob/901d5e5fb487aa30fa907045512a8cf5b3117eee/README.md",
       "id": "scribal",
       "last_commit": {
-        "date": "2026-12-24",
-        "sha": "ec38cde2ab385b23f38c5ddd10faf32e46493652"
+        "date": "2026-12-25",
+        "sha": "d5c227f064bb9ac4ece7724f50fb08e5322aca4c"
       },
       "latest_release": {
         "date": "2026-12-24",
@@ -369,8 +369,8 @@
       "headline_source": "https://github.com/Avarok-Cybersecurity/perennial/blob/bd50b85c865d514dcd4ac3b9b07a27315ef5597b/README.md",
       "id": "perennial",
       "last_commit": {
-        "date": "2026-12-24",
-        "sha": "cf48a6180370204090375c8b29fd6f4cb48a34f9"
+        "date": "2026-12-25",
+        "sha": "681cde94ccd3d1f6b40d63afd3c85c0abb4f139f"
       },
       "latest_release": {
         "date": "2026-12-02",
@@ -536,8 +536,8 @@
       "headline_source": "https://github.com/Avarok-Cybersecurity/tinto/blob/ae26ea9e4b2fc0a00d26f13c103c65483b8726e6/README.md",
       "id": "tinto",
       "last_commit": {
-        "date": "2026-12-24",
-        "sha": "7035d61f61e5af8a00bc35d328810783fd844463"
+        "date": "2026-12-25",
+        "sha": "d720867ec1777e2e389d9e1abb1f5c808088a423"
       },
       "latest_release": {
         "date": "2026-12-24",
@@ -663,8 +663,8 @@
       "headline_source": "https://github.com/tbraun96/heic-rs/blob/fac0a5b36e41ce4c4cb4ed239e026951482c22b3/README.md",
       "id": "heic-rs",
       "last_commit": {
-        "date": "2026-12-24",
-        "sha": "4ed33ebe04342ce4109b835eacf133a748f12356"
+        "date": "2026-12-25",
+        "sha": "3b0dd7e86b9177cbd802cc9fc012fe317460eeb8"
       },
       "latest_release": {
         "date": "2026-12-22",
@@ -796,8 +796,8 @@
       "headline_source": "https://github.com/Avarok-Cybersecurity/heapdex/blob/beac6259228788b8b8384b5f46033646dc8185f7/README.md",
       "id": "heapdex",
       "last_commit": {
-        "date": "2026-12-24",
-        "sha": "3df4c448ccbfcb4b12b9590cf52577a57a3bc4e7"
+        "date": "2026-12-25",
+        "sha": "b137a25a754a309cebcb44b5a012ef8f643be86e"
       },
       "latest_release": {
         "date": "2026-12-23",
@@ -1058,7 +1058,7 @@
       "id": "swath",
       "last_commit": {
         "date": "2026-12-25",
-        "sha": "365ed18b6bc455d98c9ee2df48021af746f71bbd"
+        "sha": "ccf3c796bfdfc7628dbe75fb6c282eb71ab093be"
       },
       "latest_release": {
         "date": "2026-12-24",
@@ -1197,7 +1197,7 @@
       "id": "avocet",
       "last_commit": {
         "date": "2026-12-25",
-        "sha": "2dc1f54bb51b32af5de5b32ab77ec83cb20733ba"
+        "sha": "d5b416387c0bc3a2ad13419f14e813f7c2ead56a"
       },
       "latest_release": null,
       "logo": {
@@ -1286,7 +1286,7 @@
       "id": "contourist",
       "last_commit": {
         "date": "2026-12-25",
-        "sha": "01f8e3a90a9032d3e8acb741d7f4af33e8fa4023"
+        "sha": "b429939d19177b8e91258d45feb3a57d6e40ff3e"
       },
       "latest_release": {
         "date": "2026-12-24",
@@ -1399,7 +1399,7 @@
       "id": "figtrim",
       "last_commit": {
         "date": "2026-12-25",
-        "sha": "63d61679c8d55c00d711cafcf47cb3a897e00725"
+        "sha": "4f406e3667001487b7f58b5919a6169d79c20212"
       },
       "latest_release": {
         "date": "2026-12-24",
@@ -1740,7 +1740,7 @@
       "category": "copyleft",
       "description": "In-memory VT100/xterm terminal screen for Python with a Rust core: a drop-in replacement for pyte 0.8.2 (same classes, buffer and override calls; pyte's own suite passes), 70x faster on a 1 MB recording. MIT OR Apache-2.0.",
       "evidence": {
-        "deployed": false,
+        "deployed": true,
         "published": false,
         "released": false
       },
@@ -1749,7 +1749,7 @@
       "id": "vtgrid",
       "last_commit": {
         "date": "2026-12-25",
-        "sha": "3877ca2bb82d672aa699e9d34d80e258359cd2ad"
+        "sha": "deed76847cfdac324b7355c751716463b1edcaea"
       },
       "latest_release": null,
       "logo": {
@@ -1791,7 +1791,7 @@
         }
       ],
       "repo": "https://github.com/Avarok-Cybersecurity/vtgrid",
-      "site": null,
+      "site": "https://vtgrid.avarok.net",
       "site_design": {
         "density": "regular",
         "hero": "code",
@@ -1821,8 +1821,8 @@
         "type": "martian"
       },
       "site_target": "https://vtgrid.avarok.net",
-      "status": "pending",
-      "status_reason": "not yet published, released or deployed",
+      "status": "active",
+      "status_reason": "deployed; commit within 14 days",
       "status_source": "derived",
       "tagline": "terminal screen for Python",
       "topics": [
@@ -1984,7 +1984,7 @@
       "id": "citadel-workspace",
       "last_commit": {
         "date": "2026-12-25",
-        "sha": "bf2ee1c23e4423166422a4d5f20574b9db5e365b"
+        "sha": "32a0c27810121a30b666b1fe629d5c1049bd4158"
       },
       "latest_release": {
         "date": "2026-12-25",
@@ -2138,7 +2138,7 @@
       "id": "vortex",
       "last_commit": {
         "date": "2026-12-25",
-        "sha": "54c1c6e4c34be2753ba075130f1fdb3afbd66c51"
+        "sha": "9672cd9ddd96e7e3cae97a9d20463999b17f3339"
       },
       "latest_release": {
         "date": "2026-11-29",
@@ -2261,7 +2261,7 @@
       "id": "zstd-rs",
       "last_commit": {
         "date": "2026-12-25",
-        "sha": "a0af46eb3ae853c355680890a7c76960fdfe0b01"
+        "sha": "996cc105fd5dad50b11486503f7ebdda7a4f5597"
       },
       "latest_release": {
         "date": "2026-09-28",
@@ -2726,9 +2726,9 @@
   "subtitle": "Open-source software from Avarok, by category",
   "title": "The Avarok portfolio",
   "totals": {
-    "active": 18,
+    "active": 19,
     "launched": 8,
-    "pending": 5,
+    "pending": 4,
     "projects": 31
   }
 }
