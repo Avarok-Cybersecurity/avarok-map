@@ -603,7 +603,7 @@ projects:
           - kind: api-compat
             text: "A drop-in replacement: import geocrumb as geohash2, with 30,301 recorded geohash2 calls replayed in CI"
             source: https://github.com/Avarok-Cybersecurity/geocrumb/blob/7a6ca05895722100274b90dbfd90aebfc65755d6/docs/COMPAT.md
-    site_design: {"template": "blueprint", "seed": 1370255814, "mode": "auto", "palette": {"accent": {"light": "#4338ca", "dark": "#a5b4fc"}, "brand": {"light": "#15803d", "dark": "#86efac"}, "neutral": "cool"}, "type": "bricolage", "hero": "number", "texture": {"grain": "none", "field": "grid"}, "shape": {"radius": "soft", "border": "hairline"}, "density": "regular", "motion": "subtle"}
+    site_design: {"template": "reeded", "seed": 1370255814, "mode": "light", "palette": {"accent": {"light": "#4338ca", "dark": "#a5b4fc"}, "brand": {"light": "#15803d", "dark": "#86efac"}, "neutral": "cool"}, "type": "bricolage", "hero": "number", "texture": {"grain": "fine", "field": "contour"}, "glass": {"blur": "mid", "tint": "milk", "pattern": "reeded"}, "shape": {"radius": "soft", "border": "hairline"}, "density": "regular", "motion": "subtle"}
 
   # AI / Inference
   - id: atlas
