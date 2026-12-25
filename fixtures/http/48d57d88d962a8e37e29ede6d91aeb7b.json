@@ -1,0 +1,7 @@
+{
+ "url": "https://crates.io/api/v1/crates/vtgrid",
+ "accept": "application/json",
+ "status": 404,
+ "contentType": "application/json",
+ "bodyBase64": "eyJlcnJvcnMiOlt7ImRldGFpbCI6ImNyYXRlIGB2dGdyaWRgIGRvZXMgbm90IGV4aXN0In1dfQ=="
+}

@@ -1,0 +1,7 @@
+{
+ "url": "https://api.github.com/repos/Avarok-Cybersecurity/spanwise/contents/assets/palette.json?ref=ea343d3a11991666d97f0a0c84ba00a5c9347ce8",
+ "accept": "application/vnd.github.raw+json",
+ "status": 200,
+ "contentType": "application/vnd.github.raw+json; charset=utf-8",
+ "bodyBase64": "ewogICJuYW1lIjogInNwYW53aXNlIiwKICAiYWNjZW50IjogeyAibGlnaHQiOiAiIzBkNzM3NyIsICJkYXJrIjogIiM0ZmQxYzUiIH0sCiAgImJyYW5kIjogeyAibGlnaHQiOiAiI2I5MWMxYyIsICJkYXJrIjogIiNmY2E1YTUiIH0sCiAgIm1hcmsiOiB7CiAgICAibGlnaHQiOiB7ICJhIjogIiMwZDczNzciLCAiYiI6ICIjYjkxYzFjIiB9LAogICAgImRhcmsiOiB7ICJhIjogIiM0ZmQxYzUiLCAiYiI6ICIjZmNhNWE1IiB9CiAgfQp9Cg=="
+}

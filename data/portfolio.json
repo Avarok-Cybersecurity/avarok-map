@@ -16,12 +16,12 @@
         "url": "https://blog.thomaspbraun.com/"
       }
     ],
-    "source": "https://github.com/tbraun96/tbraun96/blob/2d960d7a2ffd4a4a8a7c5600bb7f551b800a7d31/content/career.json",
+    "source": "https://github.com/tbraun96/tbraun96/blob/b6a5986e33fe767a3db823315b34ed38f399a081/content/career.json",
     "website": "https://thomaspbraun.com"
   },
   "categories": [
     {
-      "count": 13,
+      "count": 14,
       "id": "copyleft",
       "subtitle": "Permissively licensed (MIT OR Apache-2.0) rewrites that outrun the copyleft originals",
       "title": "Making things right: Copyleft is dead"
@@ -78,10 +78,11 @@
     "Avarok-Cybersecurity/portolan": "ded4e1c3a545adeefc213ec47182d14d6d624ec1",
     "Avarok-Cybersecurity/rillz": "5c3160d2876a77a09b7fc9650b2236aebd7eed8f",
     "Avarok-Cybersecurity/scribal": "ec38cde2ab385b23f38c5ddd10faf32e46493652",
-    "Avarok-Cybersecurity/spanwise": "aa1a20f954a08db8f56961c8455bbac543649b41",
+    "Avarok-Cybersecurity/spanwise": "ea343d3a11991666d97f0a0c84ba00a5c9347ce8",
     "Avarok-Cybersecurity/swath": "365ed18b6bc455d98c9ee2df48021af746f71bbd",
     "Avarok-Cybersecurity/tinto": "7035d61f61e5af8a00bc35d328810783fd844463",
     "Avarok-Cybersecurity/vortex": "54c1c6e4c34be2753ba075130f1fdb3afbd66c51",
+    "Avarok-Cybersecurity/vtgrid": "3877ca2bb82d672aa699e9d34d80e258359cd2ad",
     "Avarok-Cybersecurity/zstd-rs": "a0af46eb3ae853c355680890a7c76960fdfe0b01",
     "tbraun96/heic-rs": "4ed33ebe04342ce4109b835eacf133a748f12356",
     "tbraun96/rsadb": "6d5a77367da5660401c57afc1ffc4106e4ad7d59"
@@ -1626,9 +1627,9 @@
     {
       "accent": "#4fd1c5",
       "category": "copyleft",
-      "description": "Intervals for Python with a Rust core: a drop-in replacement for portion 2.6",
+      "description": "Intervals and IntervalDict for Python with a Rust core: a drop-in replacement for portion 2.6.4, 13.7× faster on incremental unions (72 ms vs 987 ms)",
       "evidence": {
-        "deployed": false,
+        "deployed": true,
         "published": false,
         "released": false
       },
@@ -1637,7 +1638,7 @@
       "id": "spanwise",
       "last_commit": {
         "date": "2026-12-25",
-        "sha": "aa1a20f954a08db8f56961c8455bbac543649b41"
+        "sha": "ea343d3a11991666d97f0a0c84ba00a5c9347ce8"
       },
       "latest_release": null,
       "logo": {
@@ -1679,7 +1680,7 @@
         }
       ],
       "repo": "https://github.com/Avarok-Cybersecurity/spanwise",
-      "site": null,
+      "site": "https://spanwise.avarok.net",
       "site_design": {
         "density": "regular",
         "hero": "chart",
@@ -1709,8 +1710,8 @@
         "type": "newsreader"
       },
       "site_target": "https://spanwise.avarok.net",
-      "status": "pending",
-      "status_reason": "not yet published, released or deployed",
+      "status": "active",
+      "status_reason": "deployed; commit within 14 days",
       "status_source": "derived",
       "tagline": "intervals for Python",
       "topics": [
@@ -1732,6 +1733,117 @@
         "range",
         "rust",
         "set-operations"
+      ]
+    },
+    {
+      "accent": "#ff9a8a",
+      "category": "copyleft",
+      "description": "In-memory VT100/xterm terminal screen for Python with a Rust core: a drop-in replacement for pyte 0.8.2 (same classes, buffer and override calls; pyte's own suite passes), 70x faster on a 1 MB recording. MIT OR Apache-2.0.",
+      "evidence": {
+        "deployed": false,
+        "published": false,
+        "released": false
+      },
+      "headline": "70.0× faster than pyte 0.8.2 on a 1 MB terminal recording, ending in the same screen",
+      "headline_source": "https://github.com/Avarok-Cybersecurity/vtgrid/blob/c6e4d3a54c0b0faa1cf789219c8cc83d0b617fb9/README.md",
+      "id": "vtgrid",
+      "last_commit": {
+        "date": "2026-12-25",
+        "sha": "3877ca2bb82d672aa699e9d34d80e258359cd2ad"
+      },
+      "latest_release": null,
+      "logo": {
+        "media_type": "image/svg+xml",
+        "path": "assets/mark-ondark.svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" role=\"img\" aria-label=\"vtgrid\">\n  <title>vtgrid</title>\n  <rect x=\"6\" y=\"6\" width=\"16\" height=\"16\" rx=\"3.5\" fill=\"#a5b4fc\"/>\n  <rect x=\"26\" y=\"6\" width=\"16\" height=\"16\" rx=\"3.5\" fill=\"#a5b4fc\"/>\n  <rect x=\"46\" y=\"6\" width=\"16\" height=\"16\" rx=\"3.5\" fill=\"#a5b4fc\"/>\n  <rect x=\"6\" y=\"26\" width=\"16\" height=\"16\" rx=\"3.5\" fill=\"#a5b4fc\"/>\n  <rect x=\"26\" y=\"26\" width=\"16\" height=\"16\" rx=\"3.5\" fill=\"#a5b4fc\"/>\n  <rect x=\"47.5\" y=\"27.5\" width=\"13\" height=\"13\" rx=\"3\" fill=\"none\" stroke=\"#a5b4fc\" stroke-width=\"3\" opacity=\"0.45\"/>\n  <rect x=\"6\" y=\"46\" width=\"16\" height=\"16\" rx=\"3.5\" fill=\"#a5b4fc\"/>\n  <rect x=\"26\" y=\"46\" width=\"16\" height=\"16\" rx=\"3.5\" fill=\"#ff9a8a\"/>\n  <rect x=\"47.5\" y=\"47.5\" width=\"13\" height=\"13\" rx=\"3\" fill=\"none\" stroke=\"#a5b4fc\" stroke-width=\"3\" opacity=\"0.45\"/>\n</svg>"
+      },
+      "name": "vtgrid",
+      "order": 14,
+      "packages": [],
+      "replaces": [
+        {
+          "benchmark": {
+            "headline": "70.0× faster on a 1 MB terminal recording into an 80×24 screen",
+            "source": "https://github.com/Avarok-Cybersecurity/vtgrid/blob/c6e4d3a54c0b0faa1cf789219c8cc83d0b617fb9/README.md"
+          },
+          "license": "LGPL-3.0",
+          "name": "pyte",
+          "reasons_obsoleted": [
+            {
+              "kind": "license",
+              "source": "https://github.com/Avarok-Cybersecurity/vtgrid/blob/c6e4d3a54c0b0faa1cf789219c8cc83d0b617fb9/README.md",
+              "text": "MIT OR Apache-2.0; pyte is LGPL-3.0"
+            },
+            {
+              "kind": "speed",
+              "source": "https://github.com/Avarok-Cybersecurity/vtgrid/blob/c6e4d3a54c0b0faa1cf789219c8cc83d0b617fb9/README.md",
+              "text": "70.0× faster than pyte 0.8.2 on a 1 MB terminal recording (17.3 vs 1,207 ms) and 163× with HistoryScreen"
+            },
+            {
+              "kind": "api-compat",
+              "source": "https://github.com/Avarok-Cybersecurity/vtgrid/blob/c6e4d3a54c0b0faa1cf789219c8cc83d0b617fb9/docs/COMPAT.md",
+              "text": "A drop-in replacement: import vtgrid as pyte, with pyte's own suite (114 passed, 1 expected failure) passing unmodified"
+            }
+          ],
+          "reference_version": "0.8.2",
+          "registry": "pypi:pyte",
+          "url": "https://pypi.org/project/pyte/"
+        }
+      ],
+      "repo": "https://github.com/Avarok-Cybersecurity/vtgrid",
+      "site": null,
+      "site_design": {
+        "density": "regular",
+        "hero": "code",
+        "mode": "dark",
+        "motion": "subtle",
+        "palette": {
+          "accent": {
+            "dark": "#ff9a8a",
+            "light": "#b42318"
+          },
+          "brand": {
+            "dark": "#a5b4fc",
+            "light": "#3730a3"
+          },
+          "neutral": "cool"
+        },
+        "seed": 2981060037,
+        "shape": {
+          "border": "hairline",
+          "radius": "sharp"
+        },
+        "template": "gazette",
+        "texture": {
+          "field": "contour",
+          "grain": "fine"
+        },
+        "type": "martian"
+      },
+      "site_target": "https://vtgrid.avarok.net",
+      "status": "pending",
+      "status_reason": "not yet published, released or deployed",
+      "status_source": "derived",
+      "tagline": "terminal screen for Python",
+      "topics": [
+        "ansi-escape-codes",
+        "apache-2-0",
+        "drop-in-replacement",
+        "escape-sequences",
+        "high-performance",
+        "mit-license",
+        "no-std",
+        "pty",
+        "pyo3",
+        "pyte",
+        "python",
+        "rust",
+        "screen-scraping",
+        "terminal",
+        "terminal-emulator",
+        "tui",
+        "vt100",
+        "xterm"
       ]
     },
     {
@@ -2614,9 +2726,9 @@
   "subtitle": "Open-source software from Avarok, by category",
   "title": "The Avarok portfolio",
   "totals": {
-    "active": 17,
+    "active": 18,
     "launched": 8,
     "pending": 5,
-    "projects": 30
+    "projects": 31
   }
 }

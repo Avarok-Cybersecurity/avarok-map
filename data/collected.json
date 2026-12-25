@@ -15,7 +15,7 @@
         "url": "https://blog.thomaspbraun.com/"
       }
     ],
-    "source": "https://github.com/tbraun96/tbraun96/blob/2d960d7a2ffd4a4a8a7c5600bb7f551b800a7d31/content/career.json",
+    "source": "https://github.com/tbraun96/tbraun96/blob/b6a5986e33fe767a3db823315b34ed38f399a081/content/career.json",
     "website": "https://thomaspbraun.com"
   },
   "live_stats_up": true,
@@ -939,15 +939,15 @@
     },
     "spanwise": {
       "accent": "#4fd1c5",
-      "description": "Intervals for Python with a Rust core: a drop-in replacement for portion 2.6",
+      "description": "Intervals and IntervalDict for Python with a Rust core: a drop-in replacement for portion 2.6.4, 13.7× faster on incremental unions (72 ms vs 987 ms)",
       "evidence": {
-        "deployed": false,
+        "deployed": true,
         "published": false,
         "released": false
       },
       "last_commit": {
         "date": "2026-12-25",
-        "sha": "aa1a20f954a08db8f56961c8455bbac543649b41"
+        "sha": "ea343d3a11991666d97f0a0c84ba00a5c9347ce8"
       },
       "latest_release": null,
       "logo": {
@@ -1139,6 +1139,48 @@
         "webassembly",
         "worker-pool",
         "worker-threads"
+      ]
+    },
+    "vtgrid": {
+      "accent": "#ff9a8a",
+      "description": "In-memory VT100/xterm terminal screen for Python with a Rust core: a drop-in replacement for pyte 0.8.2 (same classes, buffer and override calls; pyte's own suite passes), 70x faster on a 1 MB recording. MIT OR Apache-2.0.",
+      "evidence": {
+        "deployed": false,
+        "published": false,
+        "released": false
+      },
+      "last_commit": {
+        "date": "2026-12-25",
+        "sha": "3877ca2bb82d672aa699e9d34d80e258359cd2ad"
+      },
+      "latest_release": null,
+      "logo": {
+        "media_type": "image/svg+xml",
+        "path": "assets/mark-ondark.svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" role=\"img\" aria-label=\"vtgrid\">\n  <title>vtgrid</title>\n  <rect x=\"6\" y=\"6\" width=\"16\" height=\"16\" rx=\"3.5\" fill=\"#a5b4fc\"/>\n  <rect x=\"26\" y=\"6\" width=\"16\" height=\"16\" rx=\"3.5\" fill=\"#a5b4fc\"/>\n  <rect x=\"46\" y=\"6\" width=\"16\" height=\"16\" rx=\"3.5\" fill=\"#a5b4fc\"/>\n  <rect x=\"6\" y=\"26\" width=\"16\" height=\"16\" rx=\"3.5\" fill=\"#a5b4fc\"/>\n  <rect x=\"26\" y=\"26\" width=\"16\" height=\"16\" rx=\"3.5\" fill=\"#a5b4fc\"/>\n  <rect x=\"47.5\" y=\"27.5\" width=\"13\" height=\"13\" rx=\"3\" fill=\"none\" stroke=\"#a5b4fc\" stroke-width=\"3\" opacity=\"0.45\"/>\n  <rect x=\"6\" y=\"46\" width=\"16\" height=\"16\" rx=\"3.5\" fill=\"#a5b4fc\"/>\n  <rect x=\"26\" y=\"46\" width=\"16\" height=\"16\" rx=\"3.5\" fill=\"#ff9a8a\"/>\n  <rect x=\"47.5\" y=\"47.5\" width=\"13\" height=\"13\" rx=\"3\" fill=\"none\" stroke=\"#a5b4fc\" stroke-width=\"3\" opacity=\"0.45\"/>\n</svg>"
+      },
+      "packages": [],
+      "repo": "https://github.com/Avarok-Cybersecurity/vtgrid",
+      "site": "https://vtgrid.avarok.net",
+      "topics": [
+        "ansi-escape-codes",
+        "apache-2-0",
+        "drop-in-replacement",
+        "escape-sequences",
+        "high-performance",
+        "mit-license",
+        "no-std",
+        "pty",
+        "pyo3",
+        "pyte",
+        "python",
+        "rust",
+        "screen-scraping",
+        "terminal",
+        "terminal-emulator",
+        "tui",
+        "vt100",
+        "xterm"
       ]
     },
     "zstd-rs": {
@@ -1668,6 +1710,27 @@
         "3.2%",
         "97%"
       ]
+    },
+    "https://github.com/Avarok-Cybersecurity/vtgrid/blob/c6e4d3a54c0b0faa1cf789219c8cc83d0b617fb9/README.md": {
+      "figures": [
+        "100%",
+        "163.28x",
+        "163x",
+        "1x",
+        "3%",
+        "45.37x",
+        "48.43x",
+        "5.50x",
+        "69.97x",
+        "70.0%",
+        "70.0x",
+        "70x",
+        "90.09x",
+        "97%"
+      ]
+    },
+    "https://github.com/Avarok-Cybersecurity/vtgrid/blob/c6e4d3a54c0b0faa1cf789219c8cc83d0b617fb9/docs/COMPAT.md": {
+      "figures": []
     },
     "https://github.com/Avarok-Cybersecurity/zstd-rs/blob/3d276a737b3e248d9e08c2c8abe08e27bd42e446/README.md": {
       "figures": [

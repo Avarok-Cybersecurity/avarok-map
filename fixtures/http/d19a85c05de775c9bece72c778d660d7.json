@@ -1,0 +1,7 @@
+{
+ "url": "https://api.github.com/repos/Avarok-Cybersecurity/vtgrid/contents/assets/palette.json?ref=3877ca2bb82d672aa699e9d34d80e258359cd2ad",
+ "accept": "application/vnd.github.raw+json",
+ "status": 200,
+ "contentType": "application/vnd.github.raw+json; charset=utf-8",
+ "bodyBase64": "ewogICJuYW1lIjogInZ0Z3JpZCIsCiAgImFjY2VudCI6IHsgImxpZ2h0IjogIiNiNDIzMTgiLCAiZGFyayI6ICIjZmY5YThhIiB9LAogICJicmFuZCI6IHsgImxpZ2h0IjogIiMzNzMwYTMiLCAiZGFyayI6ICIjYTViNGZjIiB9LAogICJtYXJrIjogewogICAgImxpZ2h0IjogeyAiY3Vyc29yIjogIiNiNDIzMTgiLCAiY2VsbCI6ICIjMzczMGEzIiB9LAogICAgImRhcmsiOiB7ICJjdXJzb3IiOiAiI2ZmOWE4YSIsICJjZWxsIjogIiNhNWI0ZmMiIH0KICB9Cn0K"
+}

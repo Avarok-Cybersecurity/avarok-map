@@ -539,6 +539,39 @@ projects:
             source: https://github.com/Avarok-Cybersecurity/spanwise/blob/d7bcfae5c0a7c07f016ac8145fa6f8e1b760307b/docs/COMPAT.md
     site_design: {"template": "gazette", "seed": 847817408, "mode": "light", "palette": {"accent": {"light": "#0d7377", "dark": "#4fd1c5"}, "brand": {"light": "#b91c1c", "dark": "#fca5a5"}, "neutral": "cool"}, "type": "newsreader", "hero": "chart", "texture": {"grain": "fine", "field": "none"}, "shape": {"radius": "soft", "border": "hairline"}, "density": "regular", "motion": "subtle"}
 
+  - id: vtgrid
+    name: vtgrid
+    tagline: terminal screen for Python
+    repo: Avarok-Cybersecurity/vtgrid
+    site: null
+    category: copyleft
+    order: 14
+    status: null
+    headline:
+      text: "70.0× faster than pyte 0.8.2 on a 1 MB terminal recording, ending in the same screen"
+      source: https://github.com/Avarok-Cybersecurity/vtgrid/blob/c6e4d3a54c0b0faa1cf789219c8cc83d0b617fb9/README.md
+    packages: [{ registry: pypi, name: vtgrid }]
+    replaces:
+      - name: "pyte"
+        url: https://pypi.org/project/pyte/
+        registry: "pypi:pyte"
+        license: "LGPL-3.0"
+        reference_version: "0.8.2"
+        benchmark:
+          headline: "70.0× faster on a 1 MB terminal recording into an 80×24 screen"
+          source: https://github.com/Avarok-Cybersecurity/vtgrid/blob/c6e4d3a54c0b0faa1cf789219c8cc83d0b617fb9/README.md
+        reasons_obsoleted:
+          - kind: license
+            text: "MIT OR Apache-2.0; pyte is LGPL-3.0"
+            source: https://github.com/Avarok-Cybersecurity/vtgrid/blob/c6e4d3a54c0b0faa1cf789219c8cc83d0b617fb9/README.md
+          - kind: speed
+            text: "70.0× faster than pyte 0.8.2 on a 1 MB terminal recording (17.3 vs 1,207 ms) and 163× with HistoryScreen"
+            source: https://github.com/Avarok-Cybersecurity/vtgrid/blob/c6e4d3a54c0b0faa1cf789219c8cc83d0b617fb9/README.md
+          - kind: api-compat
+            text: "A drop-in replacement: import vtgrid as pyte, with pyte's own suite (114 passed, 1 expected failure) passing unmodified"
+            source: https://github.com/Avarok-Cybersecurity/vtgrid/blob/c6e4d3a54c0b0faa1cf789219c8cc83d0b617fb9/docs/COMPAT.md
+    site_design: {"template": "gazette", "seed": 2981060037, "mode": "dark", "palette": {"accent": {"light": "#b42318", "dark": "#ff9a8a"}, "brand": {"light": "#3730a3", "dark": "#a5b4fc"}, "neutral": "cool"}, "type": "martian", "hero": "code", "texture": {"grain": "fine", "field": "contour"}, "shape": {"radius": "sharp", "border": "hairline"}, "density": "regular", "motion": "subtle"}
+
   # AI / Inference
   - id: atlas
     name: atlas
