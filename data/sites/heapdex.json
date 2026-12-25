@@ -89,6 +89,13 @@
       "tagline": "intervals for Python"
     },
     {
+      "headline": "70.0× faster than pyte 0.8.2 on a 1 MB terminal recording, ending in the same screen",
+      "id": "vtgrid",
+      "name": "vtgrid",
+      "site": "https://vtgrid.avarok.net",
+      "tagline": "terminal screen for Python"
+    },
+    {
       "headline": "LLM inference engine in pure Rust and CUDA, with an OpenAI-compatible server",
       "id": "atlas",
       "name": "atlas",

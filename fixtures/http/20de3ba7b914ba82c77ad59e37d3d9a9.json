@@ -1,0 +1,7 @@
+{
+ "url": "https://api.github.com/repos/Avarok-Cybersecurity/figtrim/contents/assets/palette.json?ref=4f406e3667001487b7f58b5919a6169d79c20212",
+ "accept": "application/vnd.github.raw+json",
+ "status": 200,
+ "contentType": "application/vnd.github.raw+json; charset=utf-8",
+ "bodyBase64": "ewogICJuYW1lIjogImZpZ3RyaW0iLAogICJhY2NlbnQiOiB7ICJsaWdodCI6ICIjNDMzOGNhIiwgImRhcmsiOiAiI2E1YjRmYyIgfSwKICAiYnJhbmQiOiB7ICJsaWdodCI6ICIjYTE2MjA3IiwgImRhcmsiOiAiI2ZhY2MxNSIgfSwKICAibWFyayI6IHsKICAgICJsaWdodCI6IHsgImRpZ2l0IjogIiM0MzM4Y2EiLCAiY3V0IjogIiNhMTYyMDciIH0sCiAgICAiZGFyayI6IHsgImRpZ2l0IjogIiNhNWI0ZmMiLCAiY3V0IjogIiNmYWNjMTUiIH0KICB9Cn0K"
+}
