@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-25",
+  "as_of": "2026-12-28",
   "author": {
     "name": "Thomas Braun",
     "profiles": [
@@ -58,9 +58,9 @@
     "Avarok-Cybersecurity/Citadel-Protocol": "1dcbbb81c0b195200930bce84b4a2d29c044b96a",
     "Avarok-Cybersecurity/atlas": "eae65c07a0daa8073a9edff77199a45254bfa34a",
     "Avarok-Cybersecurity/atsgate": "fe89a9f5874d0fd0756816a4c6569adaa57a5fce",
-    "Avarok-Cybersecurity/avocet": "991832ffd3c03a3792e6834756d5e349e7e3377c",
+    "Avarok-Cybersecurity/avocet": "320de795c5b1cb79c3328193c6a0a95eb7ff2d6b",
     "Avarok-Cybersecurity/ccox": "75f9c887a3b733f840b7dc6248c6187913664617",
-    "Avarok-Cybersecurity/citadel-workspace": "1332fec1bbc8d2cbd73d7097b2e2788cbccc378b",
+    "Avarok-Cybersecurity/citadel-workspace": "085b2266cfc8fddd7712036a3283c94d2c79d2a9",
     "Avarok-Cybersecurity/contourist": "64e9c59c00f9ca3381b65a5f29a5996db6c3b49e",
     "Avarok-Cybersecurity/dgx-vllm": "ead7ae7d321f9adafe4add2b72fd69c3445b1466",
     "Avarok-Cybersecurity/figtrim": "cfd41187e7bfb938596c8500cf310d5ccb1f219e",
@@ -1197,8 +1197,8 @@
       "headline_source": "https://github.com/Avarok-Cybersecurity/avocet",
       "id": "avocet",
       "last_commit": {
-        "date": "2026-12-25",
-        "sha": "991832ffd3c03a3792e6834756d5e349e7e3377c"
+        "date": "2026-12-28",
+        "sha": "320de795c5b1cb79c3328193c6a0a95eb7ff2d6b"
       },
       "latest_release": null,
       "logo": {
@@ -1520,7 +1520,7 @@
       "evidence": {
         "deployed": true,
         "published": false,
-        "released": false
+        "released": true
       },
       "headline": "37.0× faster than ansi2html 1.9.5 on a 1 MB coloured log, one thread, with identical output",
       "headline_source": "https://github.com/Avarok-Cybersecurity/hueline/blob/79a0674a41f7a0a16cd733d75866648783180ed4/README.md",
@@ -1529,7 +1529,10 @@
         "date": "2026-12-25",
         "sha": "c53bb79679e3b8b1923896d6a8f6d4b0f06ed67a"
       },
-      "latest_release": null,
+      "latest_release": {
+        "date": "2026-12-28",
+        "tag": "v0.1.0"
+      },
       "logo": {
         "media_type": "image/svg+xml",
         "path": "assets/mark-ondark.svg",
@@ -1600,7 +1603,7 @@
       },
       "site_target": "https://hueline.avarok.net",
       "status": "active",
-      "status_reason": "deployed; commit within 14 days",
+      "status_reason": "deployed, released; commit within 14 days",
       "status_source": "derived",
       "tagline": "ANSI to HTML",
       "topics": [
@@ -2095,12 +2098,12 @@
       "headline_source": "https://github.com/Avarok-Cybersecurity/citadel-workspace/blob/1821ed2182e28fb995f9ed7edc738702c85ea7c2/README.md",
       "id": "citadel-workspace",
       "last_commit": {
-        "date": "2026-12-25",
-        "sha": "1332fec1bbc8d2cbd73d7097b2e2788cbccc378b"
+        "date": "2026-12-28",
+        "sha": "085b2266cfc8fddd7712036a3283c94d2c79d2a9"
       },
       "latest_release": {
-        "date": "2026-12-25",
-        "tag": "agent-v0.15.38"
+        "date": "2026-12-28",
+        "tag": "agent-v0.15.40"
       },
       "logo": {
         "media_type": "image/svg+xml",

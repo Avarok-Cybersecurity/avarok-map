@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-25",
+  "as_of": "2026-12-28",
   "live_stats": "https://city.avarok.net",
   "projects": [
     {
@@ -656,7 +656,10 @@
       "description": "Fast ANSI-to-HTML for Python in Rust: a drop-in replacement for ansi2html 1.9.5 with byte-identical output. MIT OR Apache-2.0.",
       "headline": "37.0× faster than ansi2html 1.9.5 on a 1 MB coloured log, one thread, with identical output",
       "id": "hueline",
-      "latest_release": null,
+      "latest_release": {
+        "date": "2026-12-28",
+        "tag": "v0.1.0"
+      },
       "name": "hueline",
       "packages": [],
       "replaces": [
@@ -881,8 +884,8 @@
       "headline": "A post-quantum, peer-to-peer collaborative workspace",
       "id": "citadel-workspace",
       "latest_release": {
-        "date": "2026-12-25",
-        "tag": "agent-v0.15.38"
+        "date": "2026-12-28",
+        "tag": "agent-v0.15.40"
       },
       "name": "Citadel Workspace",
       "packages": [],

@@ -87,8 +87,8 @@
         "released": false
       },
       "last_commit": {
-        "date": "2026-12-25",
-        "sha": "991832ffd3c03a3792e6834756d5e349e7e3377c"
+        "date": "2026-12-28",
+        "sha": "320de795c5b1cb79c3328193c6a0a95eb7ff2d6b"
       },
       "latest_release": null,
       "logo": {
@@ -170,12 +170,12 @@
         "released": true
       },
       "last_commit": {
-        "date": "2026-12-25",
-        "sha": "1332fec1bbc8d2cbd73d7097b2e2788cbccc378b"
+        "date": "2026-12-28",
+        "sha": "085b2266cfc8fddd7712036a3283c94d2c79d2a9"
       },
       "latest_release": {
-        "date": "2026-12-25",
-        "tag": "agent-v0.15.38"
+        "date": "2026-12-28",
+        "tag": "agent-v0.15.40"
       },
       "logo": {
         "media_type": "image/svg+xml",
@@ -586,13 +586,16 @@
       "evidence": {
         "deployed": true,
         "published": false,
-        "released": false
+        "released": true
       },
       "last_commit": {
         "date": "2026-12-25",
         "sha": "c53bb79679e3b8b1923896d6a8f6d4b0f06ed67a"
       },
-      "latest_release": null,
+      "latest_release": {
+        "date": "2026-12-28",
+        "tag": "v0.1.0"
+      },
       "logo": {
         "media_type": "image/svg+xml",
         "path": "assets/mark-ondark.svg",

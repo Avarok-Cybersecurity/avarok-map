@@ -46,5 +46,6 @@
   "sameAs": [
     "https://github.com/Avarok-Cybersecurity/hueline"
   ],
+  "softwareVersion": "0.1.0",
   "url": "https://hueline.avarok.net"
 }
