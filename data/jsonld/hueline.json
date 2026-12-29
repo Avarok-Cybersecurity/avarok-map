@@ -10,7 +10,7 @@
     "@type": "Brand",
     "name": "Avarok"
   },
-  "dateModified": "2026-12-25",
+  "dateModified": "2026-12-29",
   "description": "37.0× faster than ansi2html 1.9.5 on a 1 MB coloured log, one thread, with identical output",
   "isSimilarTo": [
     {
@@ -44,7 +44,8 @@
     "url": "https://avarok.net"
   },
   "sameAs": [
-    "https://github.com/Avarok-Cybersecurity/hueline"
+    "https://github.com/Avarok-Cybersecurity/hueline",
+    "https://pypi.org/project/hueline/"
   ],
   "softwareVersion": "0.1.0",
   "url": "https://hueline.avarok.net"

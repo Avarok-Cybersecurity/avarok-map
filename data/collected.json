@@ -88,7 +88,7 @@
       },
       "last_commit": {
         "date": "2026-12-28",
-        "sha": "320de795c5b1cb79c3328193c6a0a95eb7ff2d6b"
+        "sha": "2d69af667f72b5b889aad935e2fa3bd10c9aa480"
       },
       "latest_release": null,
       "logo": {
@@ -170,12 +170,12 @@
         "released": true
       },
       "last_commit": {
-        "date": "2026-12-28",
-        "sha": "085b2266cfc8fddd7712036a3283c94d2c79d2a9"
+        "date": "2026-12-29",
+        "sha": "bf033bb45353b136fea344a6c38c89b9ddce745f"
       },
       "latest_release": {
-        "date": "2026-12-28",
-        "tag": "agent-v0.15.40"
+        "date": "2026-12-29",
+        "tag": "agent-v0.15.42"
       },
       "logo": {
         "media_type": "image/svg+xml",
@@ -585,12 +585,12 @@
       "description": "Fast ANSI-to-HTML for Python in Rust: a drop-in replacement for ansi2html 1.9.5 with byte-identical output. MIT OR Apache-2.0.",
       "evidence": {
         "deployed": true,
-        "published": false,
+        "published": true,
         "released": true
       },
       "last_commit": {
-        "date": "2026-12-25",
-        "sha": "c53bb79679e3b8b1923896d6a8f6d4b0f06ed67a"
+        "date": "2026-12-29",
+        "sha": "86b0473f4050fc9a770b93acc8af7f37a7df278d"
       },
       "latest_release": {
         "date": "2026-12-28",
@@ -601,7 +601,15 @@
         "path": "assets/mark-ondark.svg",
         "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" role=\"img\" aria-label=\"hueline\">\n  <title>hueline</title>\n  <rect x=\"6\" y=\"12\" width=\"30\" height=\"9\" rx=\"4.5\" fill=\"#fdba74\"/>\n  <rect x=\"40\" y=\"12\" width=\"18\" height=\"9\" rx=\"4.5\" fill=\"#d8b4fe\"/>\n  <rect x=\"6\" y=\"28\" width=\"14\" height=\"9\" rx=\"4.5\" fill=\"#d8b4fe\"/>\n  <rect x=\"24\" y=\"28\" width=\"34\" height=\"9\" rx=\"4.5\" fill=\"#fdba74\"/>\n  <rect x=\"6\" y=\"44\" width=\"24\" height=\"9\" rx=\"4.5\" fill=\"#fdba74\"/>\n  <rect x=\"34\" y=\"42\" width=\"10\" height=\"13\" rx=\"1.5\" fill=\"#d8b4fe\"/>\n</svg>"
       },
-      "packages": [],
+      "packages": [
+        {
+          "date": "2026-12-28",
+          "name": "hueline",
+          "registry": "pypi",
+          "url": "https://pypi.org/project/hueline/",
+          "version": "0.1.0"
+        }
+      ],
       "repo": "https://github.com/Avarok-Cybersecurity/hueline",
       "site": "https://hueline.avarok.net",
       "topics": [

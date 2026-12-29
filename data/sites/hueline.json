@@ -201,7 +201,14 @@
       "tagline": "resume scorer"
     }
   ],
-  "packages": [],
+  "packages": [
+    {
+      "name": "hueline",
+      "registry": "pypi",
+      "url": "https://pypi.org/project/hueline/",
+      "version": "0.1.0"
+    }
+  ],
   "replaces": [
     {
       "benchmark": {
