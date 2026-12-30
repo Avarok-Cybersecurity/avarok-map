@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-29",
+  "as_of": "2026-12-30",
   "author": {
     "name": "Thomas Braun",
     "profiles": [
@@ -60,7 +60,7 @@
     "Avarok-Cybersecurity/atsgate": "fe89a9f5874d0fd0756816a4c6569adaa57a5fce",
     "Avarok-Cybersecurity/avocet": "2d69af667f72b5b889aad935e2fa3bd10c9aa480",
     "Avarok-Cybersecurity/ccox": "75f9c887a3b733f840b7dc6248c6187913664617",
-    "Avarok-Cybersecurity/citadel-workspace": "bf033bb45353b136fea344a6c38c89b9ddce745f",
+    "Avarok-Cybersecurity/citadel-workspace": "f40c2586c193d8a967084f411a3a3a66c96996a2",
     "Avarok-Cybersecurity/contourist": "64e9c59c00f9ca3381b65a5f29a5996db6c3b49e",
     "Avarok-Cybersecurity/dgx-vllm": "ead7ae7d321f9adafe4add2b72fd69c3445b1466",
     "Avarok-Cybersecurity/figtrim": "cfd41187e7bfb938596c8500cf310d5ccb1f219e",
@@ -2106,12 +2106,12 @@
       "headline_source": "https://github.com/Avarok-Cybersecurity/citadel-workspace/blob/1821ed2182e28fb995f9ed7edc738702c85ea7c2/README.md",
       "id": "citadel-workspace",
       "last_commit": {
-        "date": "2026-12-29",
-        "sha": "bf033bb45353b136fea344a6c38c89b9ddce745f"
+        "date": "2026-12-30",
+        "sha": "f40c2586c193d8a967084f411a3a3a66c96996a2"
       },
       "latest_release": {
         "date": "2026-12-29",
-        "tag": "agent-v0.15.42"
+        "tag": "agent-v0.15.43"
       },
       "logo": {
         "media_type": "image/svg+xml",

@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-29",
+  "as_of": "2026-12-30",
   "live_stats": "https://city.avarok.net",
   "projects": [
     {
@@ -892,7 +892,7 @@
       "id": "citadel-workspace",
       "latest_release": {
         "date": "2026-12-29",
-        "tag": "agent-v0.15.42"
+        "tag": "agent-v0.15.43"
       },
       "name": "Citadel Workspace",
       "packages": [],

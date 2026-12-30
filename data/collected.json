@@ -170,12 +170,12 @@
         "released": true
       },
       "last_commit": {
-        "date": "2026-12-29",
-        "sha": "bf033bb45353b136fea344a6c38c89b9ddce745f"
+        "date": "2026-12-30",
+        "sha": "f40c2586c193d8a967084f411a3a3a66c96996a2"
       },
       "latest_release": {
         "date": "2026-12-29",
-        "tag": "agent-v0.15.42"
+        "tag": "agent-v0.15.43"
       },
       "logo": {
         "media_type": "image/svg+xml",
