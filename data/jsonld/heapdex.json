@@ -10,7 +10,7 @@
     "@type": "Brand",
     "name": "Avarok"
   },
-  "dateModified": "2026-12-25",
+  "dateModified": "2026-12-31",
   "description": "pop 3.38× faster than priority-queue 2.7.0 at one million elements",
   "isSimilarTo": [
     {
@@ -47,6 +47,6 @@
     "https://github.com/Avarok-Cybersecurity/heapdex",
     "https://crates.io/crates/heapdex"
   ],
-  "softwareVersion": "0.1.0",
+  "softwareVersion": "0.1.1",
   "url": "https://heapdex.avarok.net"
 }

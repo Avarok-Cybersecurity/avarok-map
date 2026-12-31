@@ -1,0 +1,7 @@
+{
+ "url": "https://crates.io/api/v1/crates/flintstack",
+ "accept": "application/json",
+ "status": 404,
+ "contentType": "application/json",
+ "bodyBase64": "eyJlcnJvcnMiOlt7ImRldGFpbCI6ImNyYXRlIGBmbGludHN0YWNrYCBkb2VzIG5vdCBleGlzdCJ9XX0="
+}
