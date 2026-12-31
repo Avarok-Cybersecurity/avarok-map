@@ -194,7 +194,14 @@
       "tagline": "resume scorer"
     }
   ],
-  "packages": [],
+  "packages": [
+    {
+      "name": "flintstack",
+      "registry": "crates.io",
+      "url": "https://crates.io/crates/flintstack",
+      "version": "0.1.0"
+    }
+  ],
   "replaces": [
     {
       "benchmark": {

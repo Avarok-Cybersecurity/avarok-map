@@ -1,6 +1,6 @@
 {
   "@context": "https://schema.org",
-  "@id": "https://github.com/Avarok-Cybersecurity/flintstack#software",
+  "@id": "https://flintstack.avarok.net#software",
   "@type": [
     "SoftwareApplication",
     "Product"
@@ -43,5 +43,10 @@
     "name": "Avarok",
     "url": "https://avarok.net"
   },
-  "url": "https://github.com/Avarok-Cybersecurity/flintstack"
+  "sameAs": [
+    "https://github.com/Avarok-Cybersecurity/flintstack",
+    "https://crates.io/crates/flintstack"
+  ],
+  "softwareVersion": "0.1.0",
+  "url": "https://flintstack.avarok.net"
 }

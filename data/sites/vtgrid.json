@@ -103,6 +103,13 @@
       "tagline": "geohashes for Python"
     },
     {
+      "headline": "3.14× faster than inferno 0.12.8 from perf output to the finished flame graph, with identical output",
+      "id": "flintstack",
+      "name": "flintstack",
+      "site": "https://flintstack.avarok.net",
+      "tagline": "flame graphs"
+    },
+    {
       "headline": "LLM inference engine in pure Rust and CUDA, with an OpenAI-compatible server",
       "id": "atlas",
       "name": "atlas",
