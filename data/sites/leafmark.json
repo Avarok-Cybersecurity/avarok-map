@@ -211,34 +211,34 @@
     {
       "benchmark": {
         "headline": "106×–401× faster on one thread and 125×–1,071× faster on 16 cores",
-        "source": "https://github.com/Avarok-Cybersecurity/leafmark/blob/16787ec95b9d26c466d5e2649df6ec3c3ee5f81c/README.md"
+        "source": "https://github.com/Avarok-Cybersecurity/leafmark/blob/48e44625577b97211c5154f98219be379bd02ddc/README.md"
       },
       "license": "AGPL-3.0 or commercial",
       "name": "pymupdf4llm",
       "reasons_obsoleted": [
         {
           "kind": "license",
-          "source": "https://github.com/Avarok-Cybersecurity/leafmark/blob/16787ec95b9d26c466d5e2649df6ec3c3ee5f81c/README.md",
+          "source": "https://github.com/Avarok-Cybersecurity/leafmark/blob/48e44625577b97211c5154f98219be379bd02ddc/README.md",
           "text": "MIT OR Apache-2.0; pymupdf4llm and PyMuPDF wrap MuPDF, which is AGPL-3.0"
         },
         {
           "kind": "speed",
-          "source": "https://github.com/Avarok-Cybersecurity/leafmark/blob/16787ec95b9d26c466d5e2649df6ec3c3ee5f81c/README.md",
+          "source": "https://github.com/Avarok-Cybersecurity/leafmark/blob/48e44625577b97211c5154f98219be379bd02ddc/README.md",
           "text": "106×–401× faster than pymupdf4llm 2.3 on one thread"
         },
         {
           "kind": "pure-rust",
-          "source": "https://github.com/Avarok-Cybersecurity/leafmark/blob/16787ec95b9d26c466d5e2649df6ec3c3ee5f81c/README.md",
+          "source": "https://github.com/Avarok-Cybersecurity/leafmark/blob/48e44625577b97211c5154f98219be379bd02ddc/README.md",
           "text": "Pure Rust: no MuPDF"
         },
         {
           "kind": "wasm",
-          "source": "https://github.com/Avarok-Cybersecurity/leafmark/blob/16787ec95b9d26c466d5e2649df6ec3c3ee5f81c/README.md",
+          "source": "https://github.com/Avarok-Cybersecurity/leafmark/blob/48e44625577b97211c5154f98219be379bd02ddc/README.md",
           "text": "Builds for wasm32-unknown-unknown, packaged for Node, bundlers and the web"
         },
         {
           "kind": "api-compat",
-          "source": "https://github.com/Avarok-Cybersecurity/leafmark/blob/16787ec95b9d26c466d5e2649df6ec3c3ee5f81c/README.md",
+          "source": "https://github.com/Avarok-Cybersecurity/leafmark/blob/48e44625577b97211c5154f98219be379bd02ddc/README.md",
           "text": "A drop-in for pymupdf4llm's to_markdown with the classic engine"
         }
       ],

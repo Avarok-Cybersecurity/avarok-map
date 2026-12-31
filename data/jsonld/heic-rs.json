@@ -10,7 +10,7 @@
     "@type": "Brand",
     "name": "Avarok"
   },
-  "dateModified": "2026-12-25",
+  "dateModified": "2026-12-31",
   "description": "Pure-Rust HEIC decoding, 4.28× faster than the heic crate",
   "isSimilarTo": [
     {
@@ -47,6 +47,6 @@
     "https://github.com/tbraun96/heic-rs",
     "https://crates.io/crates/heic-rs"
   ],
-  "softwareVersion": "0.2.0",
+  "softwareVersion": "0.2.1",
   "url": "https://heic-rs.avarok.net"
 }

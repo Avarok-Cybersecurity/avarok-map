@@ -199,24 +199,24 @@
     {
       "benchmark": {
         "headline": "5.11× faster building and formatting on one thread; 6.64× faster formatting a built value",
-        "source": "https://github.com/Avarok-Cybersecurity/tinto/blob/ae26ea9e4b2fc0a00d26f13c103c65483b8726e6/README.md"
+        "source": "https://github.com/Avarok-Cybersecurity/tinto/blob/d041ea607db707e3538005f69354161832fb2ffc/README.md"
       },
       "license": "MPL-2.0",
       "name": "colored",
       "reasons_obsoleted": [
         {
           "kind": "license",
-          "source": "https://github.com/Avarok-Cybersecurity/tinto/blob/ae26ea9e4b2fc0a00d26f13c103c65483b8726e6/README.md",
+          "source": "https://github.com/Avarok-Cybersecurity/tinto/blob/d041ea607db707e3538005f69354161832fb2ffc/README.md",
           "text": "MIT OR Apache-2.0; colored is MPL-2.0"
         },
         {
           "kind": "speed",
-          "source": "https://github.com/Avarok-Cybersecurity/tinto/blob/ae26ea9e4b2fc0a00d26f13c103c65483b8726e6/README.md",
+          "source": "https://github.com/Avarok-Cybersecurity/tinto/blob/d041ea607db707e3538005f69354161832fb2ffc/README.md",
           "text": "5.11× faster than colored 3.1.1 on one thread"
         },
         {
           "kind": "api-compat",
-          "source": "https://github.com/Avarok-Cybersecurity/tinto/blob/ae26ea9e4b2fc0a00d26f13c103c65483b8726e6/README.md",
+          "source": "https://github.com/Avarok-Cybersecurity/tinto/blob/d041ea607db707e3538005f69354161832fb2ffc/README.md",
           "text": "A drop-in replacement: colored's integration test and examples pass unmodified"
         }
       ],

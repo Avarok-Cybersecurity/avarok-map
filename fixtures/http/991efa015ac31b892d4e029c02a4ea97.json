@@ -1,0 +1,7 @@
+{
+ "url": "https://api.github.com/repos/Avarok-Cybersecurity/perennial/contents/assets/palette.json?ref=98241dcb9574d5dec74ca8b421e57e98ee3d9c44",
+ "accept": "application/vnd.github.raw+json",
+ "status": 200,
+ "contentType": "application/vnd.github.raw+json; charset=utf-8",
+ "bodyBase64": "ewogICJuYW1lIjogInBlcmVubmlhbCIsCiAgImFjY2VudCI6IHsgImxpZ2h0IjogIiNiZTEyM2MiLCAiZGFyayI6ICIjZmI3ZjkxIiB9LAogICJtYXJrIjogewogICAgImxpZ2h0IjogeyAic2hhcmVkIjogIiM2RTU5QTUiLCAiZnJlc2giOiAiI2JlMTIzYyIgfSwKICAgICJkYXJrIjogeyAic2hhcmVkIjogIiM5Qjg3RjUiLCAiZnJlc2giOiAiI2ZiN2Y5MSIgfQogIH0KfQo="
+}

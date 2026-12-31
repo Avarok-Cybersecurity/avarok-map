@@ -199,29 +199,29 @@
     {
       "benchmark": {
         "headline": "axe.run 1.4–3.0× faster under the same rules, exact mode",
-        "source": "https://github.com/Avarok-Cybersecurity/glance/blob/7f4e2a1158f075e477e8881da720a30032928f47/README.md"
+        "source": "https://github.com/Avarok-Cybersecurity/glance/blob/af598657cb42dd477c04d44193487eb7f23b5faf/README.md"
       },
       "license": "MPL-2.0",
       "name": "axe-core",
       "reasons_obsoleted": [
         {
           "kind": "license",
-          "source": "https://github.com/Avarok-Cybersecurity/glance/blob/7f4e2a1158f075e477e8881da720a30032928f47/README.md",
+          "source": "https://github.com/Avarok-Cybersecurity/glance/blob/af598657cb42dd477c04d44193487eb7f23b5faf/README.md",
           "text": "MIT OR Apache-2.0; axe-core is MPL-2.0"
         },
         {
           "kind": "speed",
-          "source": "https://github.com/Avarok-Cybersecurity/glance/blob/7f4e2a1158f075e477e8881da720a30032928f47/README.md",
+          "source": "https://github.com/Avarok-Cybersecurity/glance/blob/af598657cb42dd477c04d44193487eb7f23b5faf/README.md",
           "text": "axe.run 1.4–3.0× faster than axe-core 4.14.1 under the same rules"
         },
         {
           "kind": "api-compat",
-          "source": "https://github.com/Avarok-Cybersecurity/glance/blob/7f4e2a1158f075e477e8881da720a30032928f47/README.md",
+          "source": "https://github.com/Avarok-Cybersecurity/glance/blob/af598657cb42dd477c04d44193487eb7f23b5faf/README.md",
           "text": "The same window.axe API, options and results object for the rules it implements"
         },
         {
           "kind": "wasm",
-          "source": "https://github.com/Avarok-Cybersecurity/glance/blob/7f4e2a1158f075e477e8881da720a30032928f47/README.md",
+          "source": "https://github.com/Avarok-Cybersecurity/glance/blob/af598657cb42dd477c04d44193487eb7f23b5faf/README.md",
           "text": "Rules run in a no_std Rust core compiled to wasm32-unknown-unknown"
         }
       ],

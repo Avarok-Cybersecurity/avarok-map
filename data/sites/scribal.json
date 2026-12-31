@@ -199,24 +199,24 @@
     {
       "benchmark": {
         "headline": "15.8× faster on one thread and 117× faster on 16 threads",
-        "source": "https://github.com/Avarok-Cybersecurity/scribal/blob/901d5e5fb487aa30fa907045512a8cf5b3117eee/README.md"
+        "source": "https://github.com/Avarok-Cybersecurity/scribal/blob/4ffb20dd361ba9de76476ddcbb8d589d71096707/README.md"
       },
       "license": "GPL-3.0-or-later",
       "name": "html2text",
       "reasons_obsoleted": [
         {
           "kind": "license",
-          "source": "https://github.com/Avarok-Cybersecurity/scribal/blob/901d5e5fb487aa30fa907045512a8cf5b3117eee/README.md",
+          "source": "https://github.com/Avarok-Cybersecurity/scribal/blob/4ffb20dd361ba9de76476ddcbb8d589d71096707/README.md",
           "text": "MIT OR Apache-2.0; html2text is GPL-3.0-or-later"
         },
         {
           "kind": "speed",
-          "source": "https://github.com/Avarok-Cybersecurity/scribal/blob/901d5e5fb487aa30fa907045512a8cf5b3117eee/README.md",
+          "source": "https://github.com/Avarok-Cybersecurity/scribal/blob/4ffb20dd361ba9de76476ddcbb8d589d71096707/README.md",
           "text": "15.8× faster than html2text 2025.4.15 on one thread"
         },
         {
           "kind": "api-compat",
-          "source": "https://github.com/Avarok-Cybersecurity/scribal/blob/901d5e5fb487aa30fa907045512a8cf5b3117eee/README.md",
+          "source": "https://github.com/Avarok-Cybersecurity/scribal/blob/4ffb20dd361ba9de76476ddcbb8d589d71096707/README.md",
           "text": "A drop-in replacement: import scribal as html2text gives the same function"
         }
       ],

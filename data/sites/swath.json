@@ -199,34 +199,34 @@
     {
       "benchmark": {
         "headline": "1.17×–2.21× faster than libvips 8.19 on one thread",
-        "source": "https://github.com/Avarok-Cybersecurity/swath/blob/9d1afdd756b4e22111443c1a8cf86b4877351ed6/README.md"
+        "source": "https://github.com/Avarok-Cybersecurity/swath/blob/ae8c0d0fb42a17643e63c8b13d758e8cb6a8ea9e/README.md"
       },
       "license": "LGPL-2.1-or-later (library), MIT (bindings)",
       "name": "libvips",
       "reasons_obsoleted": [
         {
           "kind": "license",
-          "source": "https://github.com/Avarok-Cybersecurity/swath/blob/9d1afdd756b4e22111443c1a8cf86b4877351ed6/README.md",
+          "source": "https://github.com/Avarok-Cybersecurity/swath/blob/ae8c0d0fb42a17643e63c8b13d758e8cb6a8ea9e/README.md",
           "text": "MIT OR Apache-2.0; libvips is LGPL-2.1-or-later"
         },
         {
           "kind": "speed",
-          "source": "https://github.com/Avarok-Cybersecurity/swath/blob/9d1afdd756b4e22111443c1a8cf86b4877351ed6/README.md",
+          "source": "https://github.com/Avarok-Cybersecurity/swath/blob/ae8c0d0fb42a17643e63c8b13d758e8cb6a8ea9e/README.md",
           "text": "1.17×–2.21× faster than libvips 8.19 on one thread"
         },
         {
           "kind": "no-c-toolchain",
-          "source": "https://github.com/Avarok-Cybersecurity/swath/blob/9d1afdd756b4e22111443c1a8cf86b4877351ed6/README.md",
+          "source": "https://github.com/Avarok-Cybersecurity/swath/blob/ae8c0d0fb42a17643e63c8b13d758e8cb6a8ea9e/README.md",
           "text": "Pure Rust, with no C dependency"
         },
         {
           "kind": "wasm",
-          "source": "https://github.com/Avarok-Cybersecurity/swath/blob/9d1afdd756b4e22111443c1a8cf86b4877351ed6/README.md",
+          "source": "https://github.com/Avarok-Cybersecurity/swath/blob/ae8c0d0fb42a17643e63c8b13d758e8cb6a8ea9e/README.md",
           "text": "Builds for wasm32-unknown-unknown; libvips does not"
         },
         {
           "kind": "api-compat",
-          "source": "https://github.com/Avarok-Cybersecurity/swath/blob/9d1afdd756b4e22111443c1a8cf86b4877351ed6/README.md",
+          "source": "https://github.com/Avarok-Cybersecurity/swath/blob/ae8c0d0fb42a17643e63c8b13d758e8cb6a8ea9e/README.md",
           "text": "A drop-in for the libvips crate 2.3's operations for thumbnails, resizing and JPEG/PNG/WebP"
         }
       ],
