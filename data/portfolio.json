@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-30",
+  "as_of": "2026-12-31",
   "author": {
     "name": "Thomas Braun",
     "profiles": [
@@ -58,9 +58,9 @@
     "Avarok-Cybersecurity/Citadel-Protocol": "1dcbbb81c0b195200930bce84b4a2d29c044b96a",
     "Avarok-Cybersecurity/atlas": "eae65c07a0daa8073a9edff77199a45254bfa34a",
     "Avarok-Cybersecurity/atsgate": "fe89a9f5874d0fd0756816a4c6569adaa57a5fce",
-    "Avarok-Cybersecurity/avocet": "2d69af667f72b5b889aad935e2fa3bd10c9aa480",
+    "Avarok-Cybersecurity/avocet": "aea1500d9ea4e42245838e36b6572aa678b67641",
     "Avarok-Cybersecurity/ccox": "75f9c887a3b733f840b7dc6248c6187913664617",
-    "Avarok-Cybersecurity/citadel-workspace": "f40c2586c193d8a967084f411a3a3a66c96996a2",
+    "Avarok-Cybersecurity/citadel-workspace": "8e256000a5f7aff127b2e63f5922b01ac647a072",
     "Avarok-Cybersecurity/contourist": "64e9c59c00f9ca3381b65a5f29a5996db6c3b49e",
     "Avarok-Cybersecurity/dgx-vllm": "ead7ae7d321f9adafe4add2b72fd69c3445b1466",
     "Avarok-Cybersecurity/figtrim": "cfd41187e7bfb938596c8500cf310d5ccb1f219e",
@@ -1197,8 +1197,8 @@
       "headline_source": "https://github.com/Avarok-Cybersecurity/avocet",
       "id": "avocet",
       "last_commit": {
-        "date": "2026-12-28",
-        "sha": "2d69af667f72b5b889aad935e2fa3bd10c9aa480"
+        "date": "2026-12-31",
+        "sha": "aea1500d9ea4e42245838e36b6572aa678b67641"
       },
       "latest_release": null,
       "logo": {
@@ -2106,12 +2106,12 @@
       "headline_source": "https://github.com/Avarok-Cybersecurity/citadel-workspace/blob/1821ed2182e28fb995f9ed7edc738702c85ea7c2/README.md",
       "id": "citadel-workspace",
       "last_commit": {
-        "date": "2026-12-30",
-        "sha": "f40c2586c193d8a967084f411a3a3a66c96996a2"
+        "date": "2026-12-31",
+        "sha": "8e256000a5f7aff127b2e63f5922b01ac647a072"
       },
       "latest_release": {
-        "date": "2026-12-29",
-        "tag": "agent-v0.15.43"
+        "date": "2026-12-30",
+        "tag": "agent-v0.15.44"
       },
       "logo": {
         "media_type": "image/svg+xml",
@@ -2169,8 +2169,8 @@
       "site": "https://avarok.net",
       "site_design": null,
       "site_target": "https://avarok.net",
-      "status": "active",
-      "status_reason": "published, deployed, released; commit within 14 days",
+      "status": "launched",
+      "status_reason": "published, deployed, released",
       "status_source": "derived",
       "tagline": "post-quantum encryption SDK",
       "topics": [
@@ -2849,8 +2849,8 @@
   "subtitle": "Open-source software from Avarok, by category",
   "title": "The Avarok portfolio",
   "totals": {
-    "active": 20,
-    "launched": 8,
+    "active": 19,
+    "launched": 9,
     "pending": 4,
     "projects": 32
   }

@@ -87,8 +87,8 @@
         "released": false
       },
       "last_commit": {
-        "date": "2026-12-28",
-        "sha": "2d69af667f72b5b889aad935e2fa3bd10c9aa480"
+        "date": "2026-12-31",
+        "sha": "aea1500d9ea4e42245838e36b6572aa678b67641"
       },
       "latest_release": null,
       "logo": {
@@ -170,12 +170,12 @@
         "released": true
       },
       "last_commit": {
-        "date": "2026-12-30",
-        "sha": "f40c2586c193d8a967084f411a3a3a66c96996a2"
+        "date": "2026-12-31",
+        "sha": "8e256000a5f7aff127b2e63f5922b01ac647a072"
       },
       "latest_release": {
-        "date": "2026-12-29",
-        "tag": "agent-v0.15.43"
+        "date": "2026-12-30",
+        "tag": "agent-v0.15.44"
       },
       "logo": {
         "media_type": "image/svg+xml",

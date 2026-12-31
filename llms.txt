@@ -2,7 +2,7 @@
 
 > Open-source software from Avarok, by category. Published by Avarok (https://avarok.net).
 
-Data as of 2026-12-30. Machine-readable: data/projects.json in https://github.com/Avarok-Cybersecurity/avarok-map. Live download and usage statistics: https://city.avarok.net.
+Data as of 2026-12-31. Machine-readable: data/projects.json in https://github.com/Avarok-Cybersecurity/avarok-map. Live download and usage statistics: https://city.avarok.net.
 
 ## Making things right: Copyleft is dead
 
@@ -37,7 +37,7 @@ Inference engines and GPU toolchains for local AI
 Post-quantum, peer-to-peer communication
 
 - [Citadel Workspace](https://work.avarok.net): A post-quantum, peer-to-peer collaborative workspace. Launched, in active development; source: https://github.com/Avarok-Cybersecurity/citadel-workspace.
-- [Citadel Protocol SDK](https://avarok.net): Post-quantum endpoint-to-endpoint encryption for messaging, file-sharing, and secret remote file storage SDK. Launched, in active development; source: https://github.com/Avarok-Cybersecurity/Citadel-Protocol.
+- [Citadel Protocol SDK](https://avarok.net): Post-quantum endpoint-to-endpoint encryption for messaging, file-sharing, and secret remote file storage SDK. Launched; source: https://github.com/Avarok-Cybersecurity/Citadel-Protocol.
 - [intersession-layer-messaging](https://github.com/Avarok-Cybersecurity/intersession-layer-messaging): A metastable messenger that allows reliability between peers when peers go offline, are unreliable, and facing intermittent network conditions. In development.
 - [kyber-pke](https://github.com/Avarok-Cybersecurity/kyber-pke): PKE For Kyber - Encrypt and Decrypt Arbitrary Inputs. In development.
 

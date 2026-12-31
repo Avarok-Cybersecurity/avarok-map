@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-30",
+  "as_of": "2026-12-31",
   "live_stats": "https://city.avarok.net",
   "projects": [
     {
@@ -891,8 +891,8 @@
       "headline": "A post-quantum, peer-to-peer collaborative workspace",
       "id": "citadel-workspace",
       "latest_release": {
-        "date": "2026-12-29",
-        "tag": "agent-v0.15.43"
+        "date": "2026-12-30",
+        "tag": "agent-v0.15.44"
       },
       "name": "Citadel Workspace",
       "packages": [],
@@ -923,7 +923,7 @@
       "replaces": [],
       "repo": "https://github.com/Avarok-Cybersecurity/Citadel-Protocol",
       "site": "https://avarok.net",
-      "status": "active",
+      "status": "launched",
       "tagline": "post-quantum encryption SDK"
     },
     {
