@@ -27,7 +27,7 @@
       "title": "Making things right: Copyleft is dead"
     },
     {
-      "count": 3,
+      "count": 2,
       "id": "ai",
       "subtitle": "Inference engines and GPU toolchains for local AI",
       "title": "AI / Inference"
@@ -39,7 +39,7 @@
       "title": "Security"
     },
     {
-      "count": 6,
+      "count": 5,
       "id": "performance",
       "subtitle": "Fast, pure-Rust and Node.js building blocks",
       "title": "Performance and systems"
@@ -67,14 +67,12 @@
     "Avarok-Cybersecurity/geocrumb": "f566d485379811892722ba5e98a1708abb32afe9",
     "Avarok-Cybersecurity/geoharness": "85ccc0f1ab0dc9bb8737c09ab8b7056756bb1ee6",
     "Avarok-Cybersecurity/glance": "2b74640aaddc37476a6586c76efda06de0e83989",
-    "Avarok-Cybersecurity/gpu-async-reactor": "4ea55b1c04b3ef526f539f9d524a925c4f5d83cd",
     "Avarok-Cybersecurity/heapdex": "b67071e116f01fd7687d6a2c0b8ba0af1b7361ee",
     "Avarok-Cybersecurity/hueline": "86b0473f4050fc9a770b93acc8af7f37a7df278d",
     "Avarok-Cybersecurity/intersession-layer-messaging": "60b7f44ee1fe12e69cc9ecfd2971e92d46489fe5",
     "Avarok-Cybersecurity/kyber-pke": "76fc305b05f8970278592152bfb06e585eb1288f",
     "Avarok-Cybersecurity/lattice-db": "6631a825178ec7cfd396e54b20552ee5b32d91cc",
     "Avarok-Cybersecurity/leafmark": "26af233604e0cdc90810e9e3d63f268ecba5228e",
-    "Avarok-Cybersecurity/llmnet": "c3f0ea2f6405e95414175615773a3bd2269aa130",
     "Avarok-Cybersecurity/perennial": "4af1ac0e68030bc133fb6e94bc08c6aaf57f44d9",
     "Avarok-Cybersecurity/portolan": "ded4e1c3a545adeefc213ec47182d14d6d624ec1",
     "Avarok-Cybersecurity/rillz": "5c3160d2876a77a09b7fc9650b2236aebd7eed8f",
@@ -2060,41 +2058,6 @@
     },
     {
       "accent": null,
-      "category": "ai",
-      "description": "Orchestrated and composable AI topologies",
-      "evidence": {
-        "deployed": false,
-        "published": false,
-        "released": true
-      },
-      "headline": "Orchestrated and composable AI topologies",
-      "headline_source": "https://github.com/Avarok-Cybersecurity/llmnet",
-      "id": "llmnet",
-      "last_commit": {
-        "date": "2025-12-31",
-        "sha": "c3f0ea2f6405e95414175615773a3bd2269aa130"
-      },
-      "latest_release": {
-        "date": "2025-12-31",
-        "tag": "v-0.2.0"
-      },
-      "logo": null,
-      "name": "llmnet",
-      "order": 5,
-      "packages": [],
-      "replaces": [],
-      "repo": "https://github.com/Avarok-Cybersecurity/llmnet",
-      "site": null,
-      "site_design": null,
-      "site_target": null,
-      "status": "launched",
-      "status_reason": "released",
-      "status_source": "derived",
-      "tagline": "composable AI topologies",
-      "topics": []
-    },
-    {
-      "accent": null,
       "category": "security",
       "description": "A highly encrypted workspace for messaging, file-sharing, and general communication",
       "evidence": {
@@ -2657,57 +2620,6 @@
     },
     {
       "accent": null,
-      "category": "performance",
-      "description": "Await GPU work as a memory descriptor: no_std completion port, wait plans, deadline estimator and a FILL executor; CUDA, HIP and Metal backends.",
-      "evidence": {
-        "deployed": false,
-        "published": true,
-        "released": true
-      },
-      "headline": "Await GPU work as a memory descriptor: no_std completion port, wait plans, deadline estimator and a FILL executor; CUDA, HIP and Metal backends.",
-      "headline_source": "https://github.com/Avarok-Cybersecurity/gpu-async-reactor",
-      "id": "gpu-async-reactor",
-      "last_commit": {
-        "date": "2026-11-18",
-        "sha": "4ea55b1c04b3ef526f539f9d524a925c4f5d83cd"
-      },
-      "latest_release": {
-        "date": "2026-11-18",
-        "tag": "v0.1.2"
-      },
-      "logo": null,
-      "name": "gpu-async-reactor",
-      "order": 6,
-      "packages": [
-        {
-          "date": "2026-11-18",
-          "name": "gpu-async-reactor",
-          "registry": "crates.io",
-          "url": "https://crates.io/crates/gpu-async-reactor",
-          "version": "0.1.2"
-        }
-      ],
-      "replaces": [],
-      "repo": "https://github.com/Avarok-Cybersecurity/gpu-async-reactor",
-      "site": null,
-      "site_design": null,
-      "site_target": null,
-      "status": "launched",
-      "status_reason": "published, released",
-      "status_source": "derived",
-      "tagline": "async GPU completion",
-      "topics": [
-        "async",
-        "cuda",
-        "gpu",
-        "hip",
-        "metal",
-        "no-std",
-        "rust"
-      ]
-    },
-    {
-      "accent": null,
       "category": "tools",
       "description": "Build, make agent-ready (markdown twins, robots/llms/sitemap), gate on Lighthouse 100 + GEO score, and deploy any site to Cloudflare on the free plan.",
       "evidence": {
@@ -2850,8 +2762,8 @@
   "title": "The Avarok portfolio",
   "totals": {
     "active": 19,
-    "launched": 9,
+    "launched": 7,
     "pending": 4,
-    "projects": 32
+    "projects": 30
   }
 }

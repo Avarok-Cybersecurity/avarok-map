@@ -30,7 +30,6 @@ Inference engines and GPU toolchains for local AI
 
 - [atlas](https://atlasinference.io): LLM inference engine in pure Rust and CUDA, with an OpenAI-compatible server. Launched; source: https://github.com/Avarok-Cybersecurity/atlas.
 - [dgx-vllm](https://github.com/Avarok-Cybersecurity/dgx-vllm): A dedicated effort to make an optimized, bleeding edge vLLM image using Docker to support DGX comprehensively. Launched.
-- [llmnet](https://github.com/Avarok-Cybersecurity/llmnet): Orchestrated and composable AI topologies. Launched.
 
 ## Security
 
@@ -50,7 +49,6 @@ Fast, pure-Rust and Node.js building blocks
 - [rsadb](https://rsadb.avarok.net): Pure-Rust Android Debug Bridge (ADB) client: USB and TCP, no adb binary, no C. Launched, in active development; source: https://github.com/tbraun96/rsadb.
 - [lattice-db](https://avarok-cybersecurity.github.io/lattice-db/): Graph and vector database; 2-2.5x faster than Qdrant over HTTP. Launched; source: https://github.com/Avarok-Cybersecurity/lattice-db.
 - [rillz](https://github.com/Avarok-Cybersecurity/rillz): rillz: a no_std small-frame lossless codec for structured messages (CBOR, JSON, Yjs, markdown) — LZ77 over a trained dictionary + primed range coder; wasm32-unknown-unknown with zero imports. Launched.
-- [gpu-async-reactor](https://github.com/Avarok-Cybersecurity/gpu-async-reactor): Await GPU work as a memory descriptor: no_std completion port, wait plans, deadline estimator and a FILL executor; CUDA, HIP and Metal backends. Launched.
 
 ## Developer tools
 

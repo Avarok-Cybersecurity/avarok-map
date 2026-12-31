@@ -124,13 +124,6 @@
       "tagline": "vLLM for DGX"
     },
     {
-      "headline": "Orchestrated and composable AI topologies",
-      "id": "llmnet",
-      "name": "llmnet",
-      "site": "https://github.com/Avarok-Cybersecurity/llmnet",
-      "tagline": "composable AI topologies"
-    },
-    {
       "headline": "A post-quantum, peer-to-peer collaborative workspace",
       "id": "citadel-workspace",
       "name": "Citadel Workspace",
@@ -171,13 +164,6 @@
       "name": "lattice-db",
       "site": "https://avarok-cybersecurity.github.io/lattice-db/",
       "tagline": "graph and vector database"
-    },
-    {
-      "headline": "Await GPU work as a memory descriptor: no_std completion port, wait plans, deadline estimator and a FILL executor; CUDA, HIP and Metal backends.",
-      "id": "gpu-async-reactor",
-      "name": "gpu-async-reactor",
-      "site": "https://github.com/Avarok-Cybersecurity/gpu-async-reactor",
-      "tagline": "async GPU completion"
     },
     {
       "headline": "Build, make agent-ready (markdown twins, robots/llms/sitemap), gate on Lighthouse 100 + GEO score, and deploy any site to Cloudflare on the free plan.",

@@ -435,44 +435,6 @@
         "webassembly"
       ]
     },
-    "gpu-async-reactor": {
-      "accent": null,
-      "description": "Await GPU work as a memory descriptor: no_std completion port, wait plans, deadline estimator and a FILL executor; CUDA, HIP and Metal backends.",
-      "evidence": {
-        "deployed": false,
-        "published": true,
-        "released": true
-      },
-      "last_commit": {
-        "date": "2026-11-18",
-        "sha": "4ea55b1c04b3ef526f539f9d524a925c4f5d83cd"
-      },
-      "latest_release": {
-        "date": "2026-11-18",
-        "tag": "v0.1.2"
-      },
-      "logo": null,
-      "packages": [
-        {
-          "date": "2026-11-18",
-          "name": "gpu-async-reactor",
-          "registry": "crates.io",
-          "url": "https://crates.io/crates/gpu-async-reactor",
-          "version": "0.1.2"
-        }
-      ],
-      "repo": "https://github.com/Avarok-Cybersecurity/gpu-async-reactor",
-      "site": null,
-      "topics": [
-        "async",
-        "cuda",
-        "gpu",
-        "hip",
-        "metal",
-        "no-std",
-        "rust"
-      ]
-    },
     "heapdex": {
       "accent": "#fcaab6",
       "description": "Indexed priority queues for Rust (change priority, remove by item): a drop-in replacement for the priority-queue crate 2.7 whose own test suite passes unmodified. Pops 3.38x faster at one million items. No unsafe, no_std, MIT OR Apache-2.0.",
@@ -760,28 +722,6 @@
         "wasm",
         "webassembly"
       ]
-    },
-    "llmnet": {
-      "accent": null,
-      "description": "Orchestrated and composable AI topologies",
-      "evidence": {
-        "deployed": false,
-        "published": false,
-        "released": true
-      },
-      "last_commit": {
-        "date": "2025-12-31",
-        "sha": "c3f0ea2f6405e95414175615773a3bd2269aa130"
-      },
-      "latest_release": {
-        "date": "2025-12-31",
-        "tag": "v-0.2.0"
-      },
-      "logo": null,
-      "packages": [],
-      "repo": "https://github.com/Avarok-Cybersecurity/llmnet",
-      "site": null,
-      "topics": []
     },
     "perennial": {
       "accent": "#fb7f91",
