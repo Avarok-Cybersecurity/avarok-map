@@ -64,7 +64,7 @@
     "Avarok-Cybersecurity/contourist": "00b89efe48d0339da40af34b6727cfd07d3601eb",
     "Avarok-Cybersecurity/dgx-vllm": "ead7ae7d321f9adafe4add2b72fd69c3445b1466",
     "Avarok-Cybersecurity/figtrim": "8099e8e7e2501e6cf195f80c1c4dd1643b7990a8",
-    "Avarok-Cybersecurity/flintstack": "caa6170ab1ca2227ea98b7feb3fa0d5efa710111",
+    "Avarok-Cybersecurity/flintstack": "574abbf3ada04f5736fc601fd23250c45c998ec1",
     "Avarok-Cybersecurity/geocrumb": "261e1083b4a9ba01c34b4d7d52724d9001440955",
     "Avarok-Cybersecurity/geoharness": "85ccc0f1ab0dc9bb8737c09ab8b7056756bb1ee6",
     "Avarok-Cybersecurity/glance": "af598657cb42dd477c04d44193487eb7f23b5faf",
@@ -1973,18 +1973,21 @@
       "category": "copyleft",
       "description": "Interactive flame graph SVGs and profiler stack folding (perf, DTrace, sample, xctrace, VTune, GHC) in Rust. A drop-in replacement for the inferno crate 0.12. No unsafe.",
       "evidence": {
-        "deployed": false,
-        "published": false,
-        "released": false
+        "deployed": true,
+        "published": true,
+        "released": true
       },
       "headline": "3.14× faster than inferno 0.12.8 from perf output to the finished flame graph, with identical output",
       "headline_source": "https://github.com/Avarok-Cybersecurity/flintstack/blob/caa6170ab1ca2227ea98b7feb3fa0d5efa710111/README.md",
       "id": "flintstack",
       "last_commit": {
         "date": "2026-12-31",
-        "sha": "caa6170ab1ca2227ea98b7feb3fa0d5efa710111"
+        "sha": "574abbf3ada04f5736fc601fd23250c45c998ec1"
       },
-      "latest_release": null,
+      "latest_release": {
+        "date": "2026-12-31",
+        "tag": "v0.1.0"
+      },
       "logo": {
         "media_type": "image/svg+xml",
         "path": "assets/mark-ondark.svg",
@@ -1992,7 +1995,15 @@
       },
       "name": "flintstack",
       "order": 16,
-      "packages": [],
+      "packages": [
+        {
+          "date": "2026-12-31",
+          "name": "flintstack",
+          "registry": "crates.io",
+          "url": "https://crates.io/crates/flintstack",
+          "version": "0.1.0"
+        }
+      ],
       "replaces": [
         {
           "benchmark": {
@@ -2024,7 +2035,7 @@
         }
       ],
       "repo": "https://github.com/Avarok-Cybersecurity/flintstack",
-      "site": null,
+      "site": "https://flintstack.avarok.net",
       "site_design": {
         "density": "regular",
         "glass": {
@@ -2059,8 +2070,8 @@
         "type": "unbounded"
       },
       "site_target": "https://flintstack.avarok.net",
-      "status": "pending",
-      "status_reason": "not yet published, released or deployed",
+      "status": "active",
+      "status_reason": "published, deployed, released; commit within 14 days",
       "status_source": "derived",
       "tagline": "flame graphs",
       "topics": [
@@ -2878,9 +2889,9 @@
   "subtitle": "Open-source software from Avarok, by category",
   "title": "The Avarok portfolio",
   "totals": {
-    "active": 19,
+    "active": 20,
     "launched": 7,
-    "pending": 5,
+    "pending": 4,
     "projects": 31
   }
 }

@@ -838,9 +838,19 @@
       "description": "Interactive flame graph SVGs and profiler stack folding (perf, DTrace, sample, xctrace, VTune, GHC) in Rust. A drop-in replacement for the inferno crate 0.12. No unsafe.",
       "headline": "3.14× faster than inferno 0.12.8 from perf output to the finished flame graph, with identical output",
       "id": "flintstack",
-      "latest_release": null,
+      "latest_release": {
+        "date": "2026-12-31",
+        "tag": "v0.1.0"
+      },
       "name": "flintstack",
-      "packages": [],
+      "packages": [
+        {
+          "name": "flintstack",
+          "registry": "crates.io",
+          "url": "https://crates.io/crates/flintstack",
+          "version": "0.1.0"
+        }
+      ],
       "replaces": [
         {
           "benchmark": {
@@ -872,8 +882,8 @@
         }
       ],
       "repo": "https://github.com/Avarok-Cybersecurity/flintstack",
-      "site": null,
-      "status": "pending",
+      "site": "https://flintstack.avarok.net",
+      "status": "active",
       "tagline": "flame graphs"
     },
     {
