@@ -636,21 +636,6 @@ projects:
     replaces: []
     site_design: null
 
-  - id: llmnet
-    name: llmnet
-    tagline: composable AI topologies
-    repo: Avarok-Cybersecurity/llmnet
-    site: null
-    category: ai
-    order: 5
-    status: null
-    headline:
-      text: "Orchestrated and composable AI topologies"
-      source: https://github.com/Avarok-Cybersecurity/llmnet
-    packages: []
-    replaces: []
-    site_design: null
-
   # Security
   - id: citadel-workspace
     name: Citadel Workspace
@@ -809,21 +794,6 @@ projects:
     headline:
       text: "rillz: a no_std small-frame lossless codec for structured messages (CBOR, JSON, Yjs, markdown) — LZ77 over a trained dictionary + primed range coder; wasm32-unknown-unknown with zero imports"
       source: https://github.com/Avarok-Cybersecurity/rillz
-    packages: []
-    replaces: []
-    site_design: null
-
-  - id: gpu-async-reactor
-    name: gpu-async-reactor
-    tagline: async GPU completion
-    repo: Avarok-Cybersecurity/gpu-async-reactor
-    site: null
-    category: performance
-    order: 6
-    status: null
-    headline:
-      text: "Await GPU work as a memory descriptor: no_std completion port, wait plans, deadline estimator and a FILL executor; CUDA, HIP and Metal backends."
-      source: https://github.com/Avarok-Cybersecurity/gpu-async-reactor
     packages: []
     replaces: []
     site_design: null

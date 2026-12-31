@@ -869,23 +869,6 @@
       "tagline": "vLLM for DGX"
     },
     {
-      "category": "ai",
-      "description": "Orchestrated and composable AI topologies",
-      "headline": "Orchestrated and composable AI topologies",
-      "id": "llmnet",
-      "latest_release": {
-        "date": "2025-12-31",
-        "tag": "v-0.2.0"
-      },
-      "name": "llmnet",
-      "packages": [],
-      "replaces": [],
-      "repo": "https://github.com/Avarok-Cybersecurity/llmnet",
-      "site": null,
-      "status": "launched",
-      "tagline": "composable AI topologies"
-    },
-    {
       "category": "security",
       "description": "A highly encrypted workspace for messaging, file-sharing, and general communication",
       "headline": "A post-quantum, peer-to-peer collaborative workspace",
@@ -1106,30 +1089,6 @@
       "site": null,
       "status": "launched",
       "tagline": "small-frame lossless codec"
-    },
-    {
-      "category": "performance",
-      "description": "Await GPU work as a memory descriptor: no_std completion port, wait plans, deadline estimator and a FILL executor; CUDA, HIP and Metal backends.",
-      "headline": "Await GPU work as a memory descriptor: no_std completion port, wait plans, deadline estimator and a FILL executor; CUDA, HIP and Metal backends.",
-      "id": "gpu-async-reactor",
-      "latest_release": {
-        "date": "2026-11-18",
-        "tag": "v0.1.2"
-      },
-      "name": "gpu-async-reactor",
-      "packages": [
-        {
-          "name": "gpu-async-reactor",
-          "registry": "crates.io",
-          "url": "https://crates.io/crates/gpu-async-reactor",
-          "version": "0.1.2"
-        }
-      ],
-      "replaces": [],
-      "repo": "https://github.com/Avarok-Cybersecurity/gpu-async-reactor",
-      "site": null,
-      "status": "launched",
-      "tagline": "async GPU completion"
     },
     {
       "category": "tools",
