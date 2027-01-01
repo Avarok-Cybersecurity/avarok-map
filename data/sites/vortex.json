@@ -3,7 +3,7 @@
     "measured_at": "2027-01-01",
     "other_targets": [],
     "ours": {
-      "compiled_in": 0,
+      "compiled_in": null,
       "installed": 2,
       "name": "@avarok/vortex",
       "registry": "npm",
@@ -11,9 +11,9 @@
       "version": "0.1.1"
     },
     "platform": "x86_64-unknown-linux-gnu",
-    "summary": "dependencies: 2, piscina 2",
+    "summary": "dependencies: at least 2, piscina at least 2",
     "target": {
-      "compiled_in": 0,
+      "compiled_in": null,
       "installed": 2,
       "name": "piscina",
       "registry": "npm",

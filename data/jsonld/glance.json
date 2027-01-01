@@ -8,7 +8,7 @@
   "additionalProperty": {
     "@type": "PropertyValue",
     "name": "dependencies of version 0.1.2, all levels",
-    "value": 0
+    "value": 16
   },
   "applicationCategory": "DeveloperApplication",
   "brand": {
@@ -23,11 +23,6 @@
         "SoftwareApplication",
         "Product"
       ],
-      "additionalProperty": {
-        "@type": "PropertyValue",
-        "name": "dependencies of version 4.14.1, all levels",
-        "value": 0
-      },
       "name": "axe-core",
       "url": "https://www.npmjs.com/package/axe-core"
     }
@@ -38,11 +33,6 @@
         "SoftwareApplication",
         "Product"
       ],
-      "additionalProperty": {
-        "@type": "PropertyValue",
-        "name": "dependencies of version 4.14.1, all levels",
-        "value": 0
-      },
       "name": "axe-core",
       "url": "https://www.npmjs.com/package/axe-core"
     }

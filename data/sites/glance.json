@@ -3,21 +3,21 @@
     "measured_at": "2027-01-01",
     "other_targets": [],
     "ours": {
-      "compiled_in": 0,
+      "compiled_in": 16,
       "installed": 0,
       "name": "@avarok/glance",
       "registry": "npm",
-      "total": 0,
+      "total": 16,
       "version": "0.1.2"
     },
     "platform": "x86_64-unknown-linux-gnu",
-    "summary": "dependencies: 0, axe-core 0",
+    "summary": "dependencies: 16, axe-core at least 21",
     "target": {
-      "compiled_in": 0,
+      "compiled_in": null,
       "installed": 0,
       "name": "axe-core",
       "registry": "npm",
-      "total": 0,
+      "total": 21,
       "version": "4.14.1"
     }
   },
@@ -252,6 +252,11 @@
           "kind": "wasm",
           "source": "https://github.com/Avarok-Cybersecurity/glance/blob/af598657cb42dd477c04d44193487eb7f23b5faf/README.md",
           "text": "Rules run in a no_std Rust core compiled to wasm32-unknown-unknown"
+        },
+        {
+          "kind": "supply-chain",
+          "source": "https://github.com/Avarok-Cybersecurity/avarok-map/blob/main/data/dependencies.json",
+          "text": "16 dependencies on all levels; axe-core 4.14.1 has at least 21"
         }
       ],
       "reference_version": "4.14.1",

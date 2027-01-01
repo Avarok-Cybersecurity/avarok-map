@@ -80,8 +80,8 @@ $('project-select').addEventListener('change', (e) => select(e.target.value, fal
 
 // How one count is made up; what is not known is said, never shown as zero.
 const makeUp = (c) => (c.total === null ? 'not a registry package, so not counted'
-  : c.compiled_in === null ? `${c.installed} installed; what is compiled into them is not published`
-  : c.compiled_in ? `${c.installed} installed, ${c.compiled_in} compiled into the package` : '');
+  : c.compiled_in === null ? `${c.installed} installed${c.total > c.installed ? `, ${c.total - c.installed} more named as built in` : ''}; the full list of what is built in is not published`
+  : c.compiled_in ? `${c.installed} installed, ${c.compiled_in} built into the package` : '');
 function dependencyPanel(d) {
   if (!d) return '';
   const row = (c) => `<dt>${esc(c.name)} ${esc(c.version)}</dt><dd class="n">${c.total === null ? '—' : c.compiled_in === null ? `${full(c.total)}+` : full(c.total)}</dd><dd>${makeUp(c)}</dd>`;

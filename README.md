@@ -33,9 +33,9 @@ data/dependencies.json ─┘                data/footers/<id>.md, llms.txt,
 3. **`npm run count-dependencies`** counts, for every published project that replaces
    something, our dependencies and the replaced package's the same way into
    `data/dependencies.json`: every other package that reaches the user's machine, all
-   levels, run-time and build-time, default features, x86_64 Linux. For a compiled
-   Python wheel the libraries compiled into it count too, and where nobody publishes
-   them the total is marked as a lower bound. No downloaded code is run.
+   levels, run-time and build-time, default features, x86_64 Linux. What is
+   compiled or bundled into a Python wheel or an npm package counts too, and where
+   nobody publishes all of it the total is marked as a lower bound. No downloaded code is run.
 4. **`npm run build-city`** generates every other file from those. Nothing
    generated is edited by hand: `npm run build-city -- --check` fails CI when a
    generated file differs from what city.yaml produces.

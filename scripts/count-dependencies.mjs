@@ -6,7 +6,7 @@
 //   node scripts/count-dependencies.mjs --only a,b   measure these, keep the rest
 //   node scripts/count-dependencies.mjs --package crates.io:inferno@0.12.8
 //                                                    print one count, write nothing
-// Needs cargo, npm, python3 with pip, unzip and tar. No downloaded code is run.
+// Needs cargo, git, npm, python3 with pip, unzip and tar. No downloaded code is run.
 import { existsSync, mkdtempSync, readFileSync, writeFileSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { dirname, join, resolve } from 'node:path';
@@ -68,6 +68,6 @@ async function measureAll(only) {
 }
 
 function describe(c) {
-  const inside = c.registry === 'pypi' ? ` (installed ${c.installed}, compiled in ${c.compiled_in ?? 'not known'})` : '';
+  const inside = c.registry === 'pypi' || c.registry === 'npm' ? ` (installed ${c.installed}, compiled in ${c.compiled_in ?? 'not known'})` : '';
   return `${c.registry}:${c.name} ${c.version} = ${c.total ?? 'not known'}${inside}`;
 }

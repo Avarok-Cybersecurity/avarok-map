@@ -59,6 +59,22 @@ test('pypi: what is compiled in counts; where nobody says what it is, it is not 
   assert.equal((await countPackage({ registry: 'github', name: 'o/x', version: '1' }, {})).total, null);
 });
 
+const installed = (contents) => ({ lock: { packages: { 'node_modules/@o/x': { version: '1' }, 'node_modules/b': { version: '2' } } }, contents });
+const npm = (contents, tree) => ({ npmInstalled: async () => installed(contents), npmCargoTree: async () => tree });
+const X = { registry: 'npm', name: '@o/x', version: '1' };
+
+test('npm: the crates behind the WebAssembly count, and a bundle is at least what it lists', async () => {
+  const plain = { name: '@o/x', files: ['index.js'], thirdParty: '' };
+  const ours = await countPackage(X, npm([plain], { crate: 'x-wasm', stdout: 'x-wasm v1.0.0 (/w)|\nserde v1.0.1|\n' }));
+  assert.deepEqual([ours.total, ours.compiled_in, ours.packages], [2, 1, ['b@2', 'serde@1.0.1']]);
+  const pure = await countPackage(X, npm([plain], null));
+  assert.deepEqual([pure.total, pure.compiled_in], [1, 0]);
+  const binary = await countPackage(X, npm([plain, { name: 'b', files: ['b.node'], thirdParty: '' }], null));
+  assert.deepEqual([binary.total, binary.compiled_in], [1, null]);
+  const bundle = await countPackage(X, npm([{ ...plain, thirdParty: 'MIT\n  - doT.js; Copyright\n  - es6-promise;\n      Copyright\n' }], null));
+  assert.deepEqual([bundle.total, bundle.compiled_in, bundle.packages], [3, null, ['b@2', 'doT.js', 'es6-promise']]);
+});
+
 const n = (total, compiled_in = 0) => ({ total, compiled_in });
 test('the rule: fewer than the target, or none against none', () => {
   assert.equal(meetsRule({ ours: n(3), target: n(46) }), true);
