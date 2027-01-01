@@ -75,7 +75,7 @@
     "Avarok-Cybersecurity/lattice-db": "6631a825178ec7cfd396e54b20552ee5b32d91cc",
     "Avarok-Cybersecurity/leafmark": "8fc08baceeef200f93f1fa4a414cc553cc4258f2",
     "Avarok-Cybersecurity/leaptick": "ddf1b7b18f5a454066e9ffe167b2f500c053b27f",
-    "Avarok-Cybersecurity/mailslit": "2883985306fc7507a0173f0765adcee13cbf31aa",
+    "Avarok-Cybersecurity/mailslit": "7d97dd7ce75191adc44143406a5e33e7ffdd2037",
     "Avarok-Cybersecurity/perennial": "de93df3c60c38dcde84c179d2ab904dd60555872",
     "Avarok-Cybersecurity/portolan": "ded4e1c3a545adeefc213ec47182d14d6d624ec1",
     "Avarok-Cybersecurity/rillz": "5c3160d2876a77a09b7fc9650b2236aebd7eed8f",
@@ -2598,7 +2598,7 @@
       "id": "mailslit",
       "last_commit": {
         "date": "2027-01-01",
-        "sha": "2883985306fc7507a0173f0765adcee13cbf31aa"
+        "sha": "7d97dd7ce75191adc44143406a5e33e7ffdd2037"
       },
       "latest_release": {
         "date": "2027-01-01",
