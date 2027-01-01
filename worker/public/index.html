@@ -33,7 +33,7 @@
       Avarok <span>city</span>
     </a>
     <nav aria-label="Sections">
-      <a href="#totals">Totals</a><a href="#trends">Trends</a><a href="#skyline">Skyline</a><a href="#projects">Projects</a><a href="#project">One project</a><a href="#roads">Replaces</a><a href="#sources">Sources</a>
+      <a href="#why">Why</a><a href="#totals">Totals</a><a href="#trends">Trends</a><a href="#skyline">Skyline</a><a href="#projects">Projects</a><a href="#project">One project</a><a href="#roads">Replaces</a><a href="#sources">Sources</a>
     </nav>
     <span class="spacer"></span>
     <span class="fresh" title="When this data was collected"><i aria-hidden="true"></i><span id="fresh-text">Loading</span></span>
@@ -52,6 +52,15 @@
       <noscript><p class="note">The charts need JavaScript. The same data is at <a href="/api/city">/api/city</a>.</p></noscript>
     </div>
   </header>
+
+  <section class="glass card why" id="why" aria-labelledby="h-why">
+    <h2 id="h-why">Why we rebuild packages</h2>
+    <p>For a permissive licence, for speed, and for fewer ways in for a supply-chain attack: every package in a build is one more place where a mistake or a stolen account can reach you.</p>
+    <div class="why-two">
+      <div><h3>Close to zero dependencies</h3><p>Each building shows its count beside that of the package it replaces, whichever is lower. Fewer dependencies lower the risk; they do not stop every attack.</p></div>
+      <div><h3>Switching is one exactly pinned line</h3><p><code>old = {package="new", version="=1.2.3"}</code></p><p>No later version of ours reaches you before you choose it. The pin does not fix what ours depends on; your lock file does.</p></div>
+    </div>
+  </section>
 
   <div class="kpis" id="kpis" aria-label="Summary"></div>
 

@@ -16,7 +16,7 @@ const project = (over = {}) => ({
   id: 'p', name: 'P', category: 'c', headline: 'Fast.', site: 'https://p.avarok.net', repo: 'https://github.com/o/p',
   packages: [{ registry: 'crates.io', name: 'p', url: 'https://crates.io/crates/p', version: '1.2.0' }],
   latest_release: null, last_commit: { sha: 'a'.repeat(40), date: '2026-12-20T10:00:00Z' }, status: 'active',
-  replaces: [replacement('old', '2.0', 'GPL-3.0-only')], ...over,
+  replaces: [replacement('old', '2.0', 'GPL-3.0-only')], dependencies: null, ...over,
 });
 
 test('JSON-LD is SoftwareApplication + Product and states replacements with isSimilarTo and mentions only', () => {
@@ -76,4 +76,16 @@ test('every card of a project that replaces something says so in the committed i
   const withReplaces = portfolio.projects.filter((p) => p.replaces.length);
   assert.ok(withReplaces.length > 0);
   for (const p of withReplaces) assert.ok(svg.includes(`>Replaces ${p.replaces[0].name} `), p.id);
+});
+
+test('measured counts reach llms.txt and the JSON-LD; one not known in full is not given as a number', () => {
+  const count = (version, total, compiledIn) => ({ version, total, compiled_in: compiledIn });
+  const withCounts = (target) => project({ dependencies: { ours: count('1.0', 3, 0), target, other_targets: [], summary: 'dependencies: 3, old 46' } });
+  const doc = projectJsonLd(withCounts(count('2.0', 46, 0)), publisher);
+  assert.equal(doc.additionalProperty.value, 3);
+  assert.equal(doc.isSimilarTo[0].additionalProperty.value, 46);
+  assert.equal(projectJsonLd(withCounts(count('2.0', 11, null)), publisher).isSimilarTo[0].additionalProperty, undefined);
+  assert.equal(projectJsonLd(project(), publisher).additionalProperty, undefined);
+  const portfolio = { title: 'T', subtitle: 's', publisher, as_of: 'd', live_stats: null, categories: [{ id: 'c', title: 'Cat', subtitle: 'sub' }], projects: [{ ...withCounts(count('2.0', 46, 0)), category: 'c' }] };
+  assert.match(llmsTxt(portfolio), /; dependencies: 3, old 46; source:/);
 });

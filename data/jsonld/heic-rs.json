@@ -5,6 +5,11 @@
     "SoftwareApplication",
     "Product"
   ],
+  "additionalProperty": {
+    "@type": "PropertyValue",
+    "name": "dependencies of version 0.2.1, all levels",
+    "value": 6
+  },
   "applicationCategory": "DeveloperApplication",
   "brand": {
     "@type": "Brand",
@@ -18,6 +23,11 @@
         "SoftwareApplication",
         "Product"
       ],
+      "additionalProperty": {
+        "@type": "PropertyValue",
+        "name": "dependencies of version 0.1.6, all levels",
+        "value": 11
+      },
       "name": "heic",
       "url": "https://crates.io/crates/heic"
     }
@@ -28,6 +38,11 @@
         "SoftwareApplication",
         "Product"
       ],
+      "additionalProperty": {
+        "@type": "PropertyValue",
+        "name": "dependencies of version 0.1.6, all levels",
+        "value": 11
+      },
       "name": "heic",
       "url": "https://crates.io/crates/heic"
     }

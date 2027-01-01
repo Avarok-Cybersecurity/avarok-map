@@ -31,6 +31,8 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: npm run collect
+      - name: Count dependencies
+        run: npm run count-dependencies
       - name: Build the city
         run: npm run build-city
       - name: Test

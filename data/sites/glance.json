@@ -1,4 +1,26 @@
 {
+  "dependencies": {
+    "measured_at": "2027-01-01",
+    "other_targets": [],
+    "ours": {
+      "compiled_in": 0,
+      "installed": 0,
+      "name": "@avarok/glance",
+      "registry": "npm",
+      "total": 0,
+      "version": "0.1.2"
+    },
+    "platform": "x86_64-unknown-linux-gnu",
+    "summary": "dependencies: 0, axe-core 0",
+    "target": {
+      "compiled_in": 0,
+      "installed": 0,
+      "name": "axe-core",
+      "registry": "npm",
+      "total": 0,
+      "version": "4.14.1"
+    }
+  },
   "generated": "Generated from city.yaml in https://github.com/Avarok-Cybersecurity/avarok-map. Do not edit; open a pull request there.",
   "identity": {
     "category": {

@@ -7,7 +7,7 @@
   {
    "category": "copyleft",
    "description": "HTML to Markdown-structured text for Python: a drop-in replacement for html2text 2025.4 with a Rust core. Same API, same output, 15.8x faster.",
-   "headline": "15.8\u00d7 faster than html2text 2025.4.15 on one thread",
+   "headline": "15.8× faster than html2text 2025.4.15 on one thread",
    "id": "scribal",
    "latest_release": {
     "date": "2026-12-24",
@@ -25,7 +25,7 @@
    "replaces": [
     {
      "benchmark": {
-      "headline": "15.8\u00d7 faster on one thread and 117\u00d7 faster on 16 threads",
+      "headline": "15.8× faster on one thread and 117× faster on 16 threads",
       "source": "https://github.com/Avarok-Cybersecurity/scribal/blob/901d5e5fb487aa30fa907045512a8cf5b3117eee/README.md"
      },
      "license": "GPL-3.0-or-later",
@@ -39,7 +39,7 @@
       {
        "kind": "speed",
        "source": "https://github.com/Avarok-Cybersecurity/scribal/blob/901d5e5fb487aa30fa907045512a8cf5b3117eee/README.md",
-       "text": "15.8\u00d7 faster than html2text 2025.4.15 on one thread"
+       "text": "15.8× faster than html2text 2025.4.15 on one thread"
       },
       {
        "kind": "api-compat",
@@ -55,12 +55,34 @@
    "repo": "https://github.com/Avarok-Cybersecurity/scribal",
    "site": "https://scribal.avarok.net",
    "status": "active",
-   "tagline": "HTML to Markdown"
+   "tagline": "HTML to Markdown",
+   "dependencies": {
+    "measured_at": "2027-01-01",
+    "other_targets": [],
+    "ours": {
+     "compiled_in": 5,
+     "installed": 0,
+     "name": "scribal-md",
+     "registry": "pypi",
+     "total": 5,
+     "version": "0.1.1"
+    },
+    "platform": "x86_64-unknown-linux-gnu",
+    "summary": "dependencies: 5, html2text 0",
+    "target": {
+     "compiled_in": 0,
+     "installed": 0,
+     "name": "html2text",
+     "registry": "pypi",
+     "total": 0,
+     "version": "2025.4.15"
+    }
+   }
   },
   {
    "category": "copyleft",
    "description": "Persistent collections for Rust: a drop-in replacement for im and im-rc 15.1. HashMap, HashSet, OrdMap, OrdSet and an RRB Vector with O(1) clone; Vector concat 28.7x faster than imbl. MIT OR Apache-2.0, no unsafe.",
-   "headline": "Vector concatenation 28.7\u00d7 faster than imbl 7.0.2 and 41.5\u00d7 faster than im-rc 15.1.0",
+   "headline": "Vector concatenation 28.7× faster than imbl 7.0.2 and 41.5× faster than im-rc 15.1.0",
    "id": "perennial",
    "latest_release": {
     "date": "2026-12-02",
@@ -108,7 +130,7 @@
     },
     {
      "benchmark": {
-      "headline": "Vector concatenation 41.5\u00d7 faster at n = 100,000",
+      "headline": "Vector concatenation 41.5× faster at n = 100,000",
       "source": "https://github.com/Avarok-Cybersecurity/perennial/blob/bd50b85c865d514dcd4ac3b9b07a27315ef5597b/README.md"
      },
      "license": "MPL-2.0+",
@@ -117,7 +139,7 @@
       {
        "kind": "speed",
        "source": "https://github.com/Avarok-Cybersecurity/perennial/blob/bd50b85c865d514dcd4ac3b9b07a27315ef5597b/README.md",
-       "text": "Vector concatenation 41.5\u00d7 faster than im-rc 15.1.0"
+       "text": "Vector concatenation 41.5× faster than im-rc 15.1.0"
       },
       {
        "kind": "maintenance",
@@ -148,12 +170,43 @@
    "repo": "https://github.com/Avarok-Cybersecurity/perennial",
    "site": "https://perennial.avarok.net",
    "status": "active",
-   "tagline": "persistent collections"
+   "tagline": "persistent collections",
+   "dependencies": {
+    "measured_at": "2027-01-01",
+    "other_targets": [
+     {
+      "compiled_in": 0,
+      "installed": 6,
+      "name": "im-rc",
+      "registry": "crates.io",
+      "total": 6,
+      "version": "15.1.0"
+     }
+    ],
+    "ours": {
+     "compiled_in": 0,
+     "installed": 0,
+     "name": "perennial",
+     "registry": "crates.io",
+     "total": 0,
+     "version": "0.1.0"
+    },
+    "platform": "x86_64-unknown-linux-gnu",
+    "summary": "dependencies: 0, im 6",
+    "target": {
+     "compiled_in": 0,
+     "installed": 6,
+     "name": "im",
+     "registry": "crates.io",
+     "total": 6,
+     "version": "15.1.0"
+    }
+   }
   },
   {
    "category": "copyleft",
    "description": "An accessibility testing engine with axe-core 4.14.1's window.axe API and results object, its rules in Rust compiled to WebAssembly over a one-pass page snapshot. Clean-room, MIT OR Apache-2.0.",
-   "headline": "axe.run 1.4\u20133.0\u00d7 faster than axe-core 4.14.1",
+   "headline": "axe.run 1.4–3.0× faster than axe-core 4.14.1",
    "id": "glance",
    "latest_release": {
     "date": "2026-12-22",
@@ -171,7 +224,7 @@
    "replaces": [
     {
      "benchmark": {
-      "headline": "axe.run 1.4\u20133.0\u00d7 faster under the same rules, exact mode",
+      "headline": "axe.run 1.4–3.0× faster under the same rules, exact mode",
       "source": "https://github.com/Avarok-Cybersecurity/glance/blob/7f4e2a1158f075e477e8881da720a30032928f47/README.md"
      },
      "license": "MPL-2.0",
@@ -185,7 +238,7 @@
       {
        "kind": "speed",
        "source": "https://github.com/Avarok-Cybersecurity/glance/blob/7f4e2a1158f075e477e8881da720a30032928f47/README.md",
-       "text": "axe.run 1.4\u20133.0\u00d7 faster than axe-core 4.14.1 under the same rules"
+       "text": "axe.run 1.4–3.0× faster than axe-core 4.14.1 under the same rules"
       },
       {
        "kind": "api-compat",

@@ -1,4 +1,35 @@
 {
+  "dependencies": {
+    "measured_at": "2027-01-01",
+    "other_targets": [
+      {
+        "compiled_in": 0,
+        "installed": 6,
+        "name": "im-rc",
+        "registry": "crates.io",
+        "total": 6,
+        "version": "15.1.0"
+      }
+    ],
+    "ours": {
+      "compiled_in": 0,
+      "installed": 0,
+      "name": "perennial",
+      "registry": "crates.io",
+      "total": 0,
+      "version": "0.1.0"
+    },
+    "platform": "x86_64-unknown-linux-gnu",
+    "summary": "dependencies: 0, im 6",
+    "target": {
+      "compiled_in": 0,
+      "installed": 6,
+      "name": "im",
+      "registry": "crates.io",
+      "total": 6,
+      "version": "15.1.0"
+    }
+  },
   "generated": "Generated from city.yaml in https://github.com/Avarok-Cybersecurity/avarok-map. Do not edit; open a pull request there.",
   "identity": {
     "category": {
@@ -227,6 +258,11 @@
           "kind": "no_std",
           "source": "https://github.com/Avarok-Cybersecurity/perennial/blob/bd50b85c865d514dcd4ac3b9b07a27315ef5597b/README.md",
           "text": "no_std + alloc; builds for wasm32-unknown-unknown and thumbv7em-none-eabi in CI"
+        },
+        {
+          "kind": "supply-chain",
+          "source": "https://github.com/Avarok-Cybersecurity/avarok-map/blob/main/data/dependencies.json",
+          "text": "0 dependencies on all levels; im 15.1.0 has 6"
         }
       ],
       "reference_version": "15.1.0",
@@ -265,6 +301,11 @@
           "kind": "no_std",
           "source": "https://github.com/Avarok-Cybersecurity/perennial/blob/bd50b85c865d514dcd4ac3b9b07a27315ef5597b/README.md",
           "text": "no_std + alloc; builds for wasm32-unknown-unknown and thumbv7em-none-eabi in CI"
+        },
+        {
+          "kind": "supply-chain",
+          "source": "https://github.com/Avarok-Cybersecurity/avarok-map/blob/main/data/dependencies.json",
+          "text": "0 dependencies on all levels; im-rc 15.1.0 has 6"
         }
       ],
       "reference_version": "15.1.0",

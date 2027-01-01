@@ -1,4 +1,26 @@
 {
+  "dependencies": {
+    "measured_at": "2027-01-01",
+    "other_targets": [],
+    "ours": {
+      "compiled_in": 0,
+      "installed": 28,
+      "name": "swath",
+      "registry": "crates.io",
+      "total": 28,
+      "version": "0.2.0"
+    },
+    "platform": "x86_64-unknown-linux-gnu",
+    "summary": "dependencies: 28, libvips 7",
+    "target": {
+      "compiled_in": 0,
+      "installed": 7,
+      "name": "libvips",
+      "registry": "crates.io",
+      "total": 7,
+      "version": "2.3.0"
+    }
+  },
   "generated": "Generated from city.yaml in https://github.com/Avarok-Cybersecurity/avarok-map. Do not edit; open a pull request there.",
   "identity": {
     "category": {

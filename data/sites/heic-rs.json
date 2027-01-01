@@ -1,4 +1,26 @@
 {
+  "dependencies": {
+    "measured_at": "2027-01-01",
+    "other_targets": [],
+    "ours": {
+      "compiled_in": 0,
+      "installed": 6,
+      "name": "heic-rs",
+      "registry": "crates.io",
+      "total": 6,
+      "version": "0.2.1"
+    },
+    "platform": "x86_64-unknown-linux-gnu",
+    "summary": "dependencies: 6, heic 11",
+    "target": {
+      "compiled_in": 0,
+      "installed": 11,
+      "name": "heic",
+      "registry": "crates.io",
+      "total": 11,
+      "version": "0.1.6"
+    }
+  },
   "generated": "Generated from city.yaml in https://github.com/Avarok-Cybersecurity/avarok-map. Do not edit; open a pull request there.",
   "identity": {
     "category": {
@@ -230,6 +252,11 @@
           "kind": "wasm",
           "source": "https://github.com/tbraun96/heic-rs/blob/fac0a5b36e41ce4c4cb4ed239e026951482c22b3/README.md",
           "text": "no_std-friendly and wasm-ready"
+        },
+        {
+          "kind": "supply-chain",
+          "source": "https://github.com/Avarok-Cybersecurity/avarok-map/blob/main/data/dependencies.json",
+          "text": "6 dependencies on all levels; heic 0.1.6 has 11"
         }
       ],
       "reference_version": "0.1.6",

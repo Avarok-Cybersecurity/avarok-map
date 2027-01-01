@@ -59,7 +59,7 @@ function drawProjects() {
       const chips = p.packages.length ? p.packages.map((k) => `<span class="chip"><i style="background:var(${REG[k.reg].color})"></i>${REG[k.reg].label}</span>`).join('') : '<span class="chip">GitHub only</span>';
       const change = !p.daily ? NA : prev === 0 ? (cur ? '<span class="badge">new</span>' : '0') : delta(cur, prev);
       const depCell = deps == null ? '<abbr class="dim" title="Not available: npm and PyPI publish no dependents API, and this project has no crate">n/a</abbr>' : full(deps);
-      h += `<tr data-id="${p.id}" aria-selected="${p.id === selected}"><td class="c-name"><div class="pname">${logo(p)}<button type="button">${esc(p.name)}</button>${statusIcon(p.status)}</div></td>
+      h += `<tr data-id="${p.id}" aria-selected="${p.id === selected}"><td class="c-name"><div class="pname">${logo(p)}<button type="button">${esc(p.name)}</button>${statusIcon(p.status)}</div>${p.dependencies ? `<span class="pdeps">${esc(p.dependencies.summary)}</span>` : ''}</td>
         <td class="c-pk"><div class="chips">${chips}</div></td>
         <td class="c-spark">${p.daily ? sparkline(p.daily, color, 110, 30, `${p.name} daily downloads, 90 days`) : '<span class="badge">no daily series</span>'}</td>
         <td class="r c-d30">${m30 == null ? NA : full(m30)}</td><td class="r c-d7">${change}</td><td class="r c-all">${p.total == null ? NA : full(p.total)}</td>
@@ -78,6 +78,16 @@ const marksOn = (p, dates) => p.marks.map((r) => ({ i: dates.indexOf(r.date), la
 $('project-select').innerHTML = S.categories.map((c) => `<optgroup label="${esc(c.title)}">${live.filter((p) => p.cat === c.id).map((p) => `<option value="${p.id}">${esc(p.name)}</option>`).join('')}</optgroup>`).join('');
 $('project-select').addEventListener('change', (e) => select(e.target.value, false));
 
+// How one count is made up; what is not known is said, never shown as zero.
+const makeUp = (c) => (c.total === null ? 'not a registry package, so not counted'
+  : c.compiled_in === null ? `${c.installed} installed; what is compiled into them is not published`
+  : c.compiled_in ? `${c.installed} installed, ${c.compiled_in} compiled into the package` : '');
+function dependencyPanel(d) {
+  if (!d) return '';
+  const row = (c) => `<dt>${esc(c.name)} ${esc(c.version)}</dt><dd class="n">${c.total === null ? '—' : c.compiled_in === null ? `${full(c.total)}+` : full(c.total)}</dd><dd>${makeUp(c)}</dd>`;
+  return `<div class="panel" style="grid-column:span 12"><h4>Dependencies</h4><p>Every other package that reaches the user's machine: all levels, run-time and build-time, default features. Counted the same way for each, ${esc(d.platform)}, ${dateLabel(d.measured_at)}.</p><dl class="counts">${[d.ours, d.target, ...d.other_targets].map(row).join('')}</dl></div>`;
+}
+
 function drawProject() {
   const p = live.find((q) => q.id === selected);
   const m30 = p.daily ? window30(p.daily) : null, peak = p.daily ? Math.max(...p.daily) : null;
@@ -95,6 +105,7 @@ function drawProject() {
       <div><b>${p.marks.length}${p.marks.length >= 100 ? '+' : ''}</b><span>release days${first ? `, first package ${dayLabel(first)} ${first.slice(0, 4)}` : ''}</span></div>
     </div>
     <div class="pcharts">
+      ${dependencyPanel(p.dependencies)}
       <div class="panel" style="grid-column:span 12"><h4>Downloads per day</h4><p>Last 90 complete days, by registry. Diamonds mark releases. ${esc(gaps.join(' '))}</p><div class="legend" id="pd-legend"></div><div class="chart" id="pd-chart"></div><details class="table"><summary>Show as a table</summary><div class="tablewrap" id="pd-table"></div></details></div>
       <div class="panel" style="grid-column:span 6"><h4>GitHub stars</h4><p>Running total since the first star. Diamonds mark releases.</p><div class="chart" id="ps-chart"></div><details class="table"><summary>Show as a table</summary><div class="tablewrap" id="ps-table"></div></details></div>
       <div class="panel" style="grid-column:span 6"><h4>Crates that depend on it</h4><p id="pr-note"></p><div class="chart" id="pr-chart"></div><ul class="deps" id="pr-list"></ul></div>

@@ -43,6 +43,7 @@
           "repo",
           "packages",
           "replaces",
+          "dependencies",
           "status",
           "latest_release"
         ],
@@ -145,6 +146,9 @@
           "tagline": {
             "type": "string",
             "description": "A short noun phrase, e.g. \"HTML to Markdown\""
+          },
+          "dependencies": {
+            "$ref": "portfolio.schema.json#/$defs/dependencies"
           }
         }
       }

@@ -5,6 +5,11 @@
     "SoftwareApplication",
     "Product"
   ],
+  "additionalProperty": {
+    "@type": "PropertyValue",
+    "name": "dependencies of version 0.1.1, all levels",
+    "value": 5
+  },
   "applicationCategory": "DeveloperApplication",
   "brand": {
     "@type": "Brand",
@@ -18,6 +23,11 @@
         "SoftwareApplication",
         "Product"
       ],
+      "additionalProperty": {
+        "@type": "PropertyValue",
+        "name": "dependencies of version 2025.4.15, all levels",
+        "value": 0
+      },
       "name": "html2text",
       "url": "https://pypi.org/project/html2text/"
     }
@@ -28,6 +38,11 @@
         "SoftwareApplication",
         "Product"
       ],
+      "additionalProperty": {
+        "@type": "PropertyValue",
+        "name": "dependencies of version 2025.4.15, all levels",
+        "value": 0
+      },
       "name": "html2text",
       "url": "https://pypi.org/project/html2text/"
     }

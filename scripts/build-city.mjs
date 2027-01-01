@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Generates every derived file from city.yaml and data/collected.json.
+// Generates every derived file from city.yaml, data/collected.json and data/dependencies.json.
 //   npm run build-city              write the files
 //   npm run build-city -- --check   write nothing; fail if any file differs
 //   npm run build-city -- --sync-repos --dry-run|--apply [--only a,b]
@@ -28,7 +28,8 @@ const assets = {
 };
 const city = loadCity(readFileSync(resolve(root, 'city.yaml'), 'utf8'));
 const collected = JSON.parse(readFileSync(resolve(root, 'data/collected.json'), 'utf8'));
-const outputs = buildOutputs(city, collected, assets);
+const measured = JSON.parse(readFileSync(resolve(root, 'data/dependencies.json'), 'utf8'));
+const outputs = buildOutputs(city, collected, measured, assets);
 
 const drifted = [];
 for (const { path, bytes } of outputs) {
@@ -44,7 +45,7 @@ for (const path of staleGenerated(listDir, outputs)) {
   else rmSync(resolve(root, path));
 }
 if (check && drifted.length) {
-  process.stderr.write(`generated files differ from city.yaml + data/collected.json:\n  ${drifted.join('\n  ')}\nrun: npm run build-city\n`);
+  process.stderr.write(`generated files differ from city.yaml + data/collected.json + data/dependencies.json:\n  ${drifted.join('\n  ')}\nrun: npm run build-city\n`);
   process.exit(1);
 }
 process.stdout.write(`${check ? 'checked' : 'built'} ${outputs.length} files\n`);

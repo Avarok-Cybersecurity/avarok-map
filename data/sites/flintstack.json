@@ -1,4 +1,26 @@
 {
+  "dependencies": {
+    "measured_at": "2027-01-01",
+    "other_targets": [],
+    "ours": {
+      "compiled_in": 0,
+      "installed": 3,
+      "name": "flintstack",
+      "registry": "crates.io",
+      "total": 3,
+      "version": "0.1.0"
+    },
+    "platform": "x86_64-unknown-linux-gnu",
+    "summary": "dependencies: 3, inferno 46",
+    "target": {
+      "compiled_in": 0,
+      "installed": 46,
+      "name": "inferno",
+      "registry": "crates.io",
+      "total": 46,
+      "version": "0.12.8"
+    }
+  },
   "generated": "Generated from city.yaml in https://github.com/Avarok-Cybersecurity/avarok-map. Do not edit; open a pull request there.",
   "identity": {
     "category": {
@@ -225,6 +247,11 @@
           "kind": "api-compat",
           "source": "https://github.com/Avarok-Cybersecurity/flintstack/blob/caa6170ab1ca2227ea98b7feb3fa0d5efa710111/README.md",
           "text": "A drop-in replacement: rename the dependency, with inferno's own 220 tests passing unmodified"
+        },
+        {
+          "kind": "supply-chain",
+          "source": "https://github.com/Avarok-Cybersecurity/avarok-map/blob/main/data/dependencies.json",
+          "text": "3 dependencies on all levels; inferno 0.12.8 has 46"
         }
       ],
       "reference_version": "0.12.8",

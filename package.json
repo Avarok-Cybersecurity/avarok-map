@@ -12,6 +12,7 @@
     "collect": "node scripts/collect.mjs",
     "collect:record": "node scripts/collect.mjs --record fixtures/http",
     "collect:replay": "node scripts/collect.mjs --replay fixtures/http",
+    "count-dependencies": "node scripts/count-dependencies.mjs",
     "build-city": "node scripts/build-city.mjs",
     "test": "node --test test/"
   },

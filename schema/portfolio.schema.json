@@ -192,6 +192,7 @@
       "required": [
         "accent",
         "category",
+        "dependencies",
         "description",
         "evidence",
         "headline",
@@ -429,7 +430,7 @@
         },
         "replaces": {
           "type": "array",
-          "description": "As in city.yaml (schema/city.schema.json#/$defs/replacement)"
+          "description": "As in city.yaml (schema/city.schema.json#/$defs/replacement), plus the measured supply-chain reason"
         },
         "tagline": {
           "type": "string"
@@ -447,8 +448,111 @@
             "null"
           ],
           "description": "The configured site, deployed or not; site is set only once it answers"
+        },
+        "dependencies": {
+          "$ref": "#/$defs/dependencies"
         }
       }
+    },
+    "dependency_count": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "registry",
+        "name",
+        "version",
+        "total",
+        "installed",
+        "compiled_in"
+      ],
+      "properties": {
+        "registry": {
+          "enum": [
+            "crates.io",
+            "npm",
+            "pypi",
+            "docker",
+            "github"
+          ]
+        },
+        "name": {
+          "type": "string"
+        },
+        "version": {
+          "type": "string"
+        },
+        "total": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0,
+          "description": "Every other package on the user's machine: installed plus compiled_in. Null: not counted. A lower bound when compiled_in is null"
+        },
+        "installed": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0,
+          "description": "What the package manager installs besides the package itself"
+        },
+        "compiled_in": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0,
+          "description": "Libraries compiled into the distributed binary; null: not known"
+        }
+      }
+    },
+    "dependencies": {
+      "description": "Measured by scripts/count-dependencies.mjs: all levels, run-time and build-time, default features, the same way for both. Null for a project that replaces nothing or is not published",
+      "oneOf": [
+        {
+          "type": "null"
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "ours",
+            "target",
+            "other_targets",
+            "platform",
+            "measured_at",
+            "summary"
+          ],
+          "properties": {
+            "ours": {
+              "$ref": "#/$defs/dependency_count"
+            },
+            "target": {
+              "$ref": "#/$defs/dependency_count",
+              "description": "The first entry of replaces"
+            },
+            "other_targets": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/dependency_count"
+              },
+              "description": "The further entries of replaces, in order"
+            },
+            "platform": {
+              "type": "string"
+            },
+            "measured_at": {
+              "type": "string",
+              "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+              "description": "The day this result was first measured; the daily measurement replaces it when a number or version changes"
+            },
+            "summary": {
+              "type": "string"
+            }
+          }
+        }
+      ]
     }
   }
 }

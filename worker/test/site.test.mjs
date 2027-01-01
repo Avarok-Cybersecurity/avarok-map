@@ -74,6 +74,8 @@ test('the page adapter reads the /api/city document a collection builds', async 
   assert.equal(per.repo, 'https://github.com/Avarok-Cybersecurity/perennial');
   assert.equal(per.cat, 'copyleft');
   assert.equal(per.packages[0].reg, 'crates.io');
+  assert.equal(per.dependencies.summary, 'dependencies: 0, im 6');
+  assert.equal(S.projects.find((p) => p.id === 'glance').dependencies, null);
   assert.equal(per.packages[0].daily.length, 90);
   assert.equal(per.packages[0].daily.reduce((a, b) => a + b, 0), 26);
   const road = S.replaces.find((r) => r.name === 'html2text');

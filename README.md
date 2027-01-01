@@ -15,8 +15,8 @@ commit in the portfolio) · ◷ pending.
 ```
 city.yaml ──────────────┐
   (curated, sourced)    ├─ build-city ─▶ data/portfolio.json, data/projects.json,
-data/collected.json ────┘                data/jsonld/<id>.json, data/sites/<id>.json,
-                                         data/footers/<id>.md, llms.txt,
+data/collected.json ────┤                data/jsonld/<id>.json, data/sites/<id>.json,
+data/dependencies.json ─┘                data/footers/<id>.md, llms.txt,
                                          out/avarok-map.svg, out/avarok-map.png
   (collected live: versions, releases, commits, logos)
 ```
@@ -30,7 +30,13 @@ data/collected.json ────┘                data/jsonld/<id>.json, data/s
    `data/collected.json`: descriptions, sites, newest releases, head commits,
    registry versions (accepted only when the package names the same repository),
    logos and palettes from `assets/`, and the figures in every cited file.
-3. **`npm run build-city`** generates every other file from those two. Nothing
+3. **`npm run count-dependencies`** counts, for every published project that replaces
+   something, our dependencies and the replaced package's the same way into
+   `data/dependencies.json`: every other package that reaches the user's machine, all
+   levels, run-time and build-time, default features, x86_64 Linux. For a compiled
+   Python wheel the libraries compiled into it count too, and where nobody publishes
+   them the total is marked as a lower bound. No downloaded code is run.
+4. **`npm run build-city`** generates every other file from those. Nothing
    generated is edited by hand: `npm run build-city -- --check` fails CI when a
    generated file differs from what city.yaml produces.
 
@@ -44,7 +50,8 @@ repository was read at. Rendering uses resvg with the bundled
 | `npm run collect` | Live collection into `data/collected.json` (set `GITHUB_TOKEN` for the API rate limit) |
 | `npm run collect:record` | The same, saving every answer under `fixtures/http/` |
 | `npm run collect:replay` | Offline collection from those fixtures |
-| `npm run build-city` | Every generated file from city.yaml + data/collected.json (`-- --check` to verify only) |
+| `npm run count-dependencies` | `data/dependencies.json` (`-- --only a,b` for some projects, `-- --package crates.io:name@1.2.3` to print one count) |
+| `npm run build-city` | Every generated file from city.yaml + the two data files (`-- --check` to verify only) |
 | `CITY_SYNC_DIR=<empty dir> npm run build-city -- --sync-repos --dry-run` | What the mirror pull requests would change (`--apply` to open them, `--only a,b` to limit) |
 | `npm test` | Schema, figure sourcing, parsing, status rules, sanitising, determinism, geometry, contrast |
 
@@ -62,12 +69,12 @@ profile links in the footer are read from their career file at collection time.
 
 ## Updates
 
-- **Daily** ([`collect.yml`](.github/workflows/collect.yml)): collects, rebuilds, tests and commits whatever changed, through the GitHub API so the commit is signed.
+- **Daily** ([`collect.yml`](.github/workflows/collect.yml)): collects, counts dependencies, rebuilds, tests and commits whatever changed, through the GitHub API so the commit is signed.
 - **On every push and pull request** ([`ci.yml`](.github/workflows/ci.yml)): `build-city --check` and the tests.
 
 ## Adding or changing a project
 
-Edit `city.yaml`, run `npm run collect` and `npm run build-city`, and open a
+Edit `city.yaml`, run `npm run collect`, `npm run count-dependencies` and `npm run build-city`, and open a
 pull request. See [coordination/COORDINATION.md](coordination/COORDINATION.md).
 
 ## Licence

@@ -1,4 +1,26 @@
 {
+  "dependencies": {
+    "measured_at": "2027-01-01",
+    "other_targets": [],
+    "ours": {
+      "compiled_in": 0,
+      "installed": 4,
+      "name": "heapdex",
+      "registry": "crates.io",
+      "total": 4,
+      "version": "0.1.1"
+    },
+    "platform": "x86_64-unknown-linux-gnu",
+    "summary": "dependencies: 4, priority-queue 3",
+    "target": {
+      "compiled_in": 0,
+      "installed": 3,
+      "name": "priority-queue",
+      "registry": "crates.io",
+      "total": 3,
+      "version": "2.7.0"
+    }
+  },
   "generated": "Generated from city.yaml in https://github.com/Avarok-Cybersecurity/avarok-map. Do not edit; open a pull request there.",
   "identity": {
     "category": {

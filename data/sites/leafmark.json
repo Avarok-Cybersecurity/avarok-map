@@ -1,4 +1,26 @@
 {
+  "dependencies": {
+    "measured_at": "2027-01-01",
+    "other_targets": [],
+    "ours": {
+      "compiled_in": 36,
+      "installed": 0,
+      "name": "leafmark",
+      "registry": "pypi",
+      "total": 36,
+      "version": "0.1.1"
+    },
+    "platform": "x86_64-unknown-linux-gnu",
+    "summary": "dependencies: 36, pymupdf4llm at least 11",
+    "target": {
+      "compiled_in": null,
+      "installed": 11,
+      "name": "pymupdf4llm",
+      "registry": "pypi",
+      "total": 11,
+      "version": "2.3"
+    }
+  },
   "generated": "Generated from city.yaml in https://github.com/Avarok-Cybersecurity/avarok-map. Do not edit; open a pull request there.",
   "identity": {
     "category": {
