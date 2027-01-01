@@ -139,6 +139,13 @@
       "tagline": "time scales and epochs"
     },
     {
+      "headline": "279× faster than extract-msg 0.60.2 on 153 public mails, and 1.44× on the one that gains least",
+      "id": "mailslit",
+      "name": "mailslit",
+      "site": "https://github.com/Avarok-Cybersecurity/mailslit",
+      "tagline": "Outlook .msg files for Python"
+    },
+    {
       "headline": "LLM inference engine in pure Rust and CUDA, with an OpenAI-compatible server",
       "id": "atlas",
       "name": "atlas",

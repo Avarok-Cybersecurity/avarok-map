@@ -1,0 +1,7 @@
+{
+ "url": "https://api.github.com/repos/Avarok-Cybersecurity/mailslit/contents/assets/palette.json?ref=2883985306fc7507a0173f0765adcee13cbf31aa",
+ "accept": "application/vnd.github.raw+json",
+ "status": 200,
+ "contentType": "application/vnd.github.raw+json; charset=utf-8",
+ "bodyBase64": "ewogICJuYW1lIjogIm1haWxzbGl0IiwKICAiYWNjZW50IjogeyAibGlnaHQiOiAiIzlkMTc0ZCIsICJkYXJrIjogIiNmZjllYzQiIH0sCiAgImJyYW5kIjogeyAibGlnaHQiOiAiIzExNWU1OSIsICJkYXJrIjogIiM3ZWU4ZDQiIH0sCiAgIm1hcmsiOiB7CiAgICAibGlnaHQiOiB7ICJlbnZlbG9wZSI6ICIjOWQxNzRkIiwgImJsYWRlIjogIiMxMTVlNTkiIH0sCiAgICAiZGFyayI6IHsgImVudmVsb3BlIjogIiNmZjllYzQiLCAiYmxhZGUiOiAiIzdlZThkNCIgfQogIH0KfQo="
+}

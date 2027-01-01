@@ -5,6 +5,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { cargoPackages, isCompiled, npmPackages, pipPackages } from '../lib/deps/parse.mjs';
+import { SOURCE_ONLY, standInWheel } from '../lib/deps/source-only.mjs';
 import { comparisonsFor, countPackage, meetsRule, ourPackageFor, targetOf, withStableDate } from '../lib/deps/measure.mjs';
 import { dependenciesOf, withSupplyChainReason } from '../lib/build/dependencies.mjs';
 import { root } from './helpers.mjs';
@@ -134,4 +135,12 @@ test('the committed totals are the length of the committed lists', () => {
   for (const [id, p] of Object.entries(projects)) {
     for (const c of [p.ours, p.target, ...p.other_targets]) if (c && c.total !== null) assert.equal(c.packages.length, c.total, `${id}: ${c.name}`);
   }
+});
+
+test('a source-only package: pip gets its declared dependencies, and the source is named by its hash', () => {
+  const wheel = standInWheel({ name: 'a-b.c', version: '1.2', requires: ['d>=1'] });
+  assert.equal(wheel.file, 'a_b_c-1.2-py3-none-any.whl');
+  assert.equal(wheel.dir, 'a_b_c-1.2.dist-info');
+  assert.match(wheel.contents.METADATA, /^Name: a-b\.c\nVersion: 1\.2\nRequires-Dist: d>=1$/m);
+  for (const { sha256, requires } of SOURCE_ONLY) assert.ok(/^[0-9a-f]{64}$/.test(sha256) && Array.isArray(requires));
 });
