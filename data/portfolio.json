@@ -61,7 +61,7 @@
     "Avarok-Cybersecurity/avocet": "9fb5c141e95b8f1a64b1c0ac4141874f3972cbb4",
     "Avarok-Cybersecurity/ccox": "75f9c887a3b733f840b7dc6248c6187913664617",
     "Avarok-Cybersecurity/citadel-workspace": "bc55eb41f86694082dd11629385557d715f0cfeb",
-    "Avarok-Cybersecurity/contourist": "28e31da8c5699ac23921c901ebf5583fb8fd6afa",
+    "Avarok-Cybersecurity/contourist": "744767cb9703bfa5dc79dacc2fe81029ca02eb88",
     "Avarok-Cybersecurity/dgx-vllm": "ead7ae7d321f9adafe4add2b72fd69c3445b1466",
     "Avarok-Cybersecurity/figtrim": "47ac5cc8a403dda0304ffa8f6e56fedaff88e3a1",
     "Avarok-Cybersecurity/flintstack": "87d674bf0c50a4c69578f92338976c4044959dcc",
@@ -85,7 +85,7 @@
     "Avarok-Cybersecurity/vortex": "d26a28eb7fe2033c19ec02cefb07f6492f22f4c8",
     "Avarok-Cybersecurity/vtgrid": "87e9a2de9d504189d109de0fd69003c81a9a479d",
     "Avarok-Cybersecurity/zstd-rs": "1db46a8e3643b5cde232a69e3350b45aa48d1349",
-    "tbraun96/heic-rs": "6d786a2a549c0427406063467ad2cd9ca629ed55",
+    "tbraun96/heic-rs": "ba0badd5de0428642998c035c9ca7d9532e7cf7e",
     "tbraun96/rsadb": "28ae296b54f02de1818724c42817c099ffd0d22a"
   },
   "live_stats": "https://city.avarok.net",
@@ -794,7 +794,7 @@
       "id": "heic-rs",
       "last_commit": {
         "date": "2027-01-01",
-        "sha": "6d786a2a549c0427406063467ad2cd9ca629ed55"
+        "sha": "ba0badd5de0428642998c035c9ca7d9532e7cf7e"
       },
       "latest_release": {
         "date": "2027-01-01",
@@ -1483,15 +1483,15 @@
         "measured_at": "2027-01-01",
         "other_targets": [],
         "ours": {
-          "compiled_in": 14,
-          "installed": 76,
+          "compiled_in": 0,
+          "installed": 0,
           "name": "@avarok/contourist",
           "registry": "npm",
-          "total": 90,
-          "version": "0.1.1"
+          "total": 0,
+          "version": "0.2.1"
         },
         "platform": "x86_64-unknown-linux-gnu",
-        "summary": "dependencies: 90, potrace 76",
+        "summary": "dependencies: 0, potrace 76",
         "target": {
           "compiled_in": 0,
           "installed": 76,
@@ -1512,11 +1512,11 @@
       "id": "contourist",
       "last_commit": {
         "date": "2027-01-01",
-        "sha": "28e31da8c5699ac23921c901ebf5583fb8fd6afa"
+        "sha": "744767cb9703bfa5dc79dacc2fe81029ca02eb88"
       },
       "latest_release": {
-        "date": "2026-12-24",
-        "tag": "v0.1.1"
+        "date": "2027-01-01",
+        "tag": "v0.2.1"
       },
       "logo": {
         "media_type": "image/svg+xml",
@@ -1527,11 +1527,11 @@
       "order": 10,
       "packages": [
         {
-          "date": "2026-12-24",
+          "date": "2027-01-01",
           "name": "@avarok/contourist",
           "registry": "npm",
           "url": "https://www.npmjs.com/package/@avarok/contourist",
-          "version": "0.1.1"
+          "version": "0.2.1"
         }
       ],
       "replaces": [
@@ -1549,6 +1549,11 @@
               "kind": "api-compat",
               "source": "https://github.com/Avarok-Cybersecurity/contourist/blob/3cb5d287122343b9ed90e9038519702b3c5b2cdd/docs/spec/00-overview.md",
               "text": "Written from a black-box specification of potrace 2.1.8"
+            },
+            {
+              "kind": "supply-chain",
+              "source": "https://github.com/Avarok-Cybersecurity/avarok-map/blob/main/data/dependencies.json",
+              "text": "0 dependencies on all levels; potrace 2.1.8 has 76"
             }
           ],
           "reference_version": "2.1.8",

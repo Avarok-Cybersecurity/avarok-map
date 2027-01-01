@@ -197,11 +197,11 @@
       },
       "last_commit": {
         "date": "2027-01-01",
-        "sha": "28e31da8c5699ac23921c901ebf5583fb8fd6afa"
+        "sha": "744767cb9703bfa5dc79dacc2fe81029ca02eb88"
       },
       "latest_release": {
-        "date": "2026-12-24",
-        "tag": "v0.1.1"
+        "date": "2027-01-01",
+        "tag": "v0.2.1"
       },
       "logo": {
         "media_type": "image/svg+xml",
@@ -210,11 +210,11 @@
       },
       "packages": [
         {
-          "date": "2026-12-24",
+          "date": "2027-01-01",
           "name": "@avarok/contourist",
           "registry": "npm",
           "url": "https://www.npmjs.com/package/@avarok/contourist",
-          "version": "0.1.1"
+          "version": "0.2.1"
         }
       ],
       "repo": "https://github.com/Avarok-Cybersecurity/contourist",
@@ -551,7 +551,7 @@
       },
       "last_commit": {
         "date": "2027-01-01",
-        "sha": "6d786a2a549c0427406063467ad2cd9ca629ed55"
+        "sha": "ba0badd5de0428642998c035c9ca7d9532e7cf7e"
       },
       "latest_release": {
         "date": "2027-01-01",
