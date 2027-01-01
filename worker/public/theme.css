@@ -245,3 +245,5 @@ section { margin-top: 40px; }
 .load-error { color: var(--down); font-weight: 600; }
 /* Until the data arrives the sections are not laid out, so drawing them moves nothing already shown. */
 html:not(.ready) :is(.kpis, section:not(.why), footer) { display: none; }
+/* The badges hold their place until their numbers are known. */
+html:not(.ready) .legend-status { visibility: hidden; }
