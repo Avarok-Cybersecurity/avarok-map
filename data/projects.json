@@ -1286,7 +1286,7 @@
           "name": "mailslit",
           "registry": "pypi",
           "total": 4,
-          "version": "0.1.0"
+          "version": "0.2.0"
         },
         "platform": "x86_64-unknown-linux-gnu",
         "summary": "dependencies: 4, extract-msg at least 21",
@@ -1299,12 +1299,12 @@
           "version": "0.60.2"
         }
       },
-      "description": "Reads Outlook .msg files in Python and Rust: people, dates, text, HTML out of RTF, attachments, messages inside messages. The reading API of extract-msg 0.60.2 without its 21 dependencies. No unsafe code, runs in WebAssembly. MIT OR Apache-2.0.",
-      "headline": "279× faster than extract-msg 0.60.2 on 153 public mails, and 1.44× on the one that gains least",
+      "description": "Reads, saves and writes Outlook .msg files in Python and Rust: people, dates, text, HTML, attachments, PDF. The API of extract-msg 0.60.2 with 4 dependencies instead of 21. No unsafe code, runs in WebAssembly. MIT OR Apache-2.0.",
+      "headline": "454× faster than extract-msg 0.60.2 on 153 public mails, and 6.56× on the one that gains least",
       "id": "mailslit",
       "latest_release": {
         "date": "2027-01-01",
-        "tag": "v0.1.0"
+        "tag": "v0.2.0"
       },
       "name": "mailslit",
       "packages": [
@@ -1312,38 +1312,38 @@
           "name": "mailslit",
           "registry": "crates.io",
           "url": "https://crates.io/crates/mailslit",
-          "version": "0.1.0"
+          "version": "0.2.0"
         },
         {
           "name": "mailslit",
           "registry": "pypi",
           "url": "https://pypi.org/project/mailslit/",
-          "version": "0.1.0"
+          "version": "0.2.0"
         }
       ],
       "replaces": [
         {
           "benchmark": {
-            "headline": "279× faster on 153 public mails, and 1.44× on the one that gains least",
-            "source": "https://github.com/Avarok-Cybersecurity/mailslit/blob/2883985306fc7507a0173f0765adcee13cbf31aa/README.md"
+            "headline": "454× faster on 153 public mails, and 6.56× on the one that gains least",
+            "source": "https://github.com/Avarok-Cybersecurity/mailslit/blob/084b96126f69c7dbef9dcc8b098c8b222457c40b/README.md"
           },
           "license": "GPL-3.0",
           "name": "extract-msg",
           "reasons_obsoleted": [
             {
               "kind": "license",
-              "source": "https://github.com/Avarok-Cybersecurity/mailslit/blob/2883985306fc7507a0173f0765adcee13cbf31aa/README.md",
+              "source": "https://github.com/Avarok-Cybersecurity/mailslit/blob/084b96126f69c7dbef9dcc8b098c8b222457c40b/README.md",
               "text": "MIT OR Apache-2.0; extract-msg is GPL-3.0"
             },
             {
               "kind": "speed",
-              "source": "https://github.com/Avarok-Cybersecurity/mailslit/blob/2883985306fc7507a0173f0765adcee13cbf31aa/README.md",
-              "text": "279× faster than extract-msg 0.60.2 on 153 public mails (129 ms against 35.9 s)"
+              "source": "https://github.com/Avarok-Cybersecurity/mailslit/blob/084b96126f69c7dbef9dcc8b098c8b222457c40b/README.md",
+              "text": "454× faster than extract-msg 0.60.2 on 153 public mails (81.1 ms against 36.9 s)"
             },
             {
               "kind": "api-compat",
-              "source": "https://github.com/Avarok-Cybersecurity/mailslit/blob/2883985306fc7507a0173f0765adcee13cbf31aa/README.md",
-              "text": "For programs that read: import mailslit as extract_msg gives the same names and values. It does not save"
+              "source": "https://github.com/Avarok-Cybersecurity/mailslit/blob/084b96126f69c7dbef9dcc8b098c8b222457c40b/README.md",
+              "text": "import mailslit as extract_msg gives the same names and values. It saves as text, HTML, JSON and PDF, without another program"
             },
             {
               "kind": "supply-chain",
@@ -1357,7 +1357,7 @@
         }
       ],
       "repo": "https://github.com/Avarok-Cybersecurity/mailslit",
-      "site": null,
+      "site": "https://mailslit.avarok.net",
       "status": "active",
       "tagline": "Outlook .msg files for Python"
     },

@@ -125,10 +125,10 @@
       "tagline": "time scales and epochs"
     },
     {
-      "headline": "279× faster than extract-msg 0.60.2 on 153 public mails, and 1.44× on the one that gains least",
+      "headline": "454× faster than extract-msg 0.60.2 on 153 public mails, and 6.56× on the one that gains least",
       "id": "mailslit",
       "name": "mailslit",
-      "site": "https://github.com/Avarok-Cybersecurity/mailslit",
+      "site": "https://mailslit.avarok.net",
       "tagline": "Outlook .msg files for Python"
     },
     {
