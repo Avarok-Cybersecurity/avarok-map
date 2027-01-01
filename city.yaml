@@ -243,31 +243,26 @@ projects:
     order: 5
     status: null
     headline:
-      text: "Pure-Rust HEIC decoding, 4.28× faster than the heic crate"
-      source: https://github.com/tbraun96/heic-rs/blob/fac0a5b36e41ce4c4cb4ed239e026951482c22b3/README.md
+      text: "Pure-Rust HEIC, in the browser 2.4× faster than libheif-js on a 2048×1536 image"
+      source: https://github.com/tbraun96/heic-rs/blob/6d786a2a549c0427406063467ad2cd9ca629ed55/README.md
     packages: []
     replaces:
       - name: "heic"
         url: https://crates.io/crates/heic
         registry: "crates.io:heic"
         license: "AGPL-3.0-only or commercial"
-        reference_version: "0.1.6"
-        benchmark:
-          headline: "4.28× faster decoding a 2048×1536 image of twelve tiles"
-          source: https://github.com/tbraun96/heic-rs/blob/fac0a5b36e41ce4c4cb4ed239e026951482c22b3/README.md
+        reference_version: "0.2.1"
+        benchmark: null
         reasons_obsoleted:
           - kind: license
             text: "MIT OR Apache-2.0; the heic crate is AGPL-3.0"
-            source: https://github.com/tbraun96/heic-rs/blob/fac0a5b36e41ce4c4cb4ed239e026951482c22b3/README.md
-          - kind: speed
-            text: "4.28× faster than the heic crate on a twelve-tile image"
-            source: https://github.com/tbraun96/heic-rs/blob/fac0a5b36e41ce4c4cb4ed239e026951482c22b3/README.md
+            source: https://github.com/tbraun96/heic-rs/blob/6d786a2a549c0427406063467ad2cd9ca629ed55/README.md
           - kind: no-c-toolchain
             text: "No C toolchain and no unsafe"
-            source: https://github.com/tbraun96/heic-rs/blob/fac0a5b36e41ce4c4cb4ed239e026951482c22b3/README.md
+            source: https://github.com/tbraun96/heic-rs/blob/6d786a2a549c0427406063467ad2cd9ca629ed55/README.md
           - kind: wasm
             text: "no_std-friendly and wasm-ready"
-            source: https://github.com/tbraun96/heic-rs/blob/fac0a5b36e41ce4c4cb4ed239e026951482c22b3/README.md
+            source: https://github.com/tbraun96/heic-rs/blob/6d786a2a549c0427406063467ad2cd9ca629ed55/README.md
     site_design: {"template": "aurora", "seed": 3151693522, "mode": "auto", "palette": {"accent": {"light": "#1f7a2c", "dark": "#5fdc6b"}, "brand": {"light": "#0369a1", "dark": "#38bdf8"}, "neutral": "cool"}, "type": "bricolage", "hero": "chart", "texture": {"grain": "fine", "field": "aurora"}, "glass": {"blur": "high", "tint": "clear", "pattern": "plain"}, "shape": {"radius": "round", "border": "none"}, "density": "regular", "motion": "subtle"}
 
   - id: heapdex

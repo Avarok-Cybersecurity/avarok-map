@@ -7,7 +7,7 @@
   ],
   "additionalProperty": {
     "@type": "PropertyValue",
-    "name": "dependencies of version 0.2.1, all levels",
+    "name": "dependencies of version 0.2.2, all levels",
     "value": 6
   },
   "applicationCategory": "DeveloperApplication",
@@ -16,7 +16,7 @@
     "name": "Avarok"
   },
   "dateModified": "2027-01-01",
-  "description": "Pure-Rust HEIC decoding, 4.28× faster than the heic crate",
+  "description": "Pure-Rust HEIC, in the browser 2.4× faster than libheif-js on a 2048×1536 image",
   "isSimilarTo": [
     {
       "@type": [
@@ -25,8 +25,8 @@
       ],
       "additionalProperty": {
         "@type": "PropertyValue",
-        "name": "dependencies of version 0.1.6, all levels",
-        "value": 11
+        "name": "dependencies of version 0.2.1, all levels",
+        "value": 24
       },
       "name": "heic",
       "url": "https://crates.io/crates/heic"
@@ -40,8 +40,8 @@
       ],
       "additionalProperty": {
         "@type": "PropertyValue",
-        "name": "dependencies of version 0.1.6, all levels",
-        "value": 11
+        "name": "dependencies of version 0.2.1, all levels",
+        "value": 24
       },
       "name": "heic",
       "url": "https://crates.io/crates/heic"
@@ -62,6 +62,6 @@
     "https://github.com/tbraun96/heic-rs",
     "https://crates.io/crates/heic-rs"
   ],
-  "softwareVersion": "0.2.1",
+  "softwareVersion": "0.2.2",
   "url": "https://heic-rs.avarok.net"
 }

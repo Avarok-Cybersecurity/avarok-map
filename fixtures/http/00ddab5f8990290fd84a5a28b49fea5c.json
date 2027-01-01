@@ -1,0 +1,7 @@
+{
+ "url": "https://api.github.com/repos/Avarok-Cybersecurity/flintstack/contents/assets/palette.json?ref=87d674bf0c50a4c69578f92338976c4044959dcc",
+ "accept": "application/vnd.github.raw+json",
+ "status": 200,
+ "contentType": "application/vnd.github.raw+json; charset=utf-8",
+ "bodyBase64": "ewogICJuYW1lIjogImZsaW50c3RhY2siLAogICJhY2NlbnQiOiB7ICJsaWdodCI6ICIjYjQyMzE4IiwgImRhcmsiOiAiI2ZmOWY4NSIgfSwKICAiYnJhbmQiOiB7ICJsaWdodCI6ICIjMTU1ZTc1IiwgImRhcmsiOiAiIzY3ZThmOSIgfSwKICAibWFyayI6IHsKICAgICJsaWdodCI6IHsgImZyYW1lIjogIiNiNDIzMTgiLCAic3BhcmsiOiAiIzE1NWU3NSIgfSwKICAgICJkYXJrIjogeyAiZnJhbWUiOiAiI2ZmOWY4NSIsICJzcGFyayI6ICIjNjdlOGY5IiB9CiAgfQp9Cg=="
+}
