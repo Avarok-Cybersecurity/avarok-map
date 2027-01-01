@@ -15,7 +15,7 @@
         "url": "https://blog.thomaspbraun.com/"
       }
     ],
-    "source": "https://github.com/tbraun96/tbraun96/blob/80e268186940b016804a2da3bde5f5ee8eda0b22/content/career.json",
+    "source": "https://github.com/tbraun96/tbraun96/blob/de568e08e15a4a80e17e8e0950d703b879b63a22/content/career.json",
     "website": "https://thomaspbraun.com"
   },
   "live_stats_up": true,
@@ -88,7 +88,7 @@
       },
       "last_commit": {
         "date": "2027-01-01",
-        "sha": "d26bdfd3ae6da3c066639fd9784bd317b5581e01"
+        "sha": "9fb5c141e95b8f1a64b1c0ac4141874f3972cbb4"
       },
       "latest_release": null,
       "logo": {
@@ -424,7 +424,7 @@
       },
       "last_commit": {
         "date": "2027-01-01",
-        "sha": "03a6d0220893e2b38e5d42e8491e1e32ec798163"
+        "sha": "7a069033b4f4656dc770d8139a8b2840cd04cb8f"
       },
       "latest_release": null,
       "logo": null,
@@ -498,7 +498,7 @@
       },
       "last_commit": {
         "date": "2027-01-01",
-        "sha": "94e8d3d521ab7e79e7a43adcb5da7c182f1c53c7"
+        "sha": "28d36f0eb3c287c4513941dc72ba429a2130317c"
       },
       "latest_release": {
         "date": "2027-01-01",
@@ -543,7 +543,7 @@
     },
     "heic-rs": {
       "accent": null,
-      "description": "Pure-Rust HEIC/HEIF image decoder — no libheif, no C toolchain, no unsafe. Decodes iPhone and macOS HEIC photographs (grid tiles, 8/10-bit, 4:2:0/4:2:2/4:4:4) to RGB. no_std + WebAssembly ready, MIT OR Apache-2.0, and 4.28× faster than the heic crate. A CertifiedCopy crate (certified.sh).",
+      "description": "Pure-Rust HEIC/HEIF image decoder and encoder: no libheif, no C toolchain, no unsafe. Reads iPhone and macOS photographs (grid tiles, 8/10-bit, 4:2:0/4:2:2/4:4:4). no_std and WebAssembly ready, MIT OR Apache-2.0; in the browser 2.4× faster than libheif-js.",
       "evidence": {
         "deployed": true,
         "published": true,
@@ -551,11 +551,11 @@
       },
       "last_commit": {
         "date": "2027-01-01",
-        "sha": "c3c4607af2fea792adfb3234e6bf84f52e862b1e"
+        "sha": "6d786a2a549c0427406063467ad2cd9ca629ed55"
       },
       "latest_release": {
-        "date": "2026-12-31",
-        "tag": "v0.2.1"
+        "date": "2027-01-01",
+        "tag": "v0.2.2"
       },
       "logo": {
         "media_type": "image/svg+xml",
@@ -564,11 +564,11 @@
       },
       "packages": [
         {
-          "date": "2026-12-31",
+          "date": "2027-01-01",
           "name": "heic-rs",
           "registry": "crates.io",
           "url": "https://crates.io/crates/heic-rs",
-          "version": "0.2.1"
+          "version": "0.2.2"
         }
       ],
       "repo": "https://github.com/tbraun96/heic-rs",
@@ -1090,7 +1090,7 @@
       },
       "last_commit": {
         "date": "2027-01-01",
-        "sha": "d63d46c978c07511a91ac5ac6780fae7bf101074"
+        "sha": "7bfae108f6c4fbef2de6bc17fc191ff8aae50e9f"
       },
       "latest_release": {
         "date": "2026-12-31",
@@ -1145,7 +1145,7 @@
       },
       "last_commit": {
         "date": "2027-01-01",
-        "sha": "4952d39c503e4173ddc9fb3fc3054d2df3dd49ff"
+        "sha": "0c868c710cc5b649508464b24631e3c10585e71f"
       },
       "latest_release": {
         "date": "2026-12-31",
@@ -1952,47 +1952,17 @@
         "60%"
       ]
     },
-    "https://github.com/tbraun96/heic-rs/blob/fac0a5b36e41ce4c4cb4ed239e026951482c22b3/README.md": {
+    "https://github.com/tbraun96/heic-rs/blob/6d786a2a549c0427406063467ad2cd9ca629ed55/README.md": {
       "figures": [
-        "1.07x",
-        "1.0x",
-        "1.62x",
-        "1.90x",
+        "1.8x",
         "100%",
-        "11%",
-        "11.3x",
-        "14%",
-        "17.0x",
-        "2%",
+        "2.4%",
         "2.4x",
-        "21.1x",
-        "22.7x",
-        "23.3x",
-        "23.9x",
-        "24.2x",
-        "24.8x",
-        "24.9x",
-        "3.7x",
-        "30.2x",
-        "36.9x",
-        "38.5x",
-        "39.4x",
-        "4.28x",
-        "4.9x",
-        "41.4x",
-        "44.3x",
-        "5%",
-        "5.0x",
-        "5.2x",
-        "5.7x",
-        "51.0x",
-        "6.5x",
-        "7%",
-        "7.5x",
-        "7.8x",
-        "8%",
-        "9.3x",
-        "9.8x"
+        "2.5x",
+        "3%",
+        "31%",
+        "7.4x",
+        "97%"
       ]
     }
   }

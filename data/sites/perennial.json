@@ -64,7 +64,7 @@
       "tagline": "terminal colours"
     },
     {
-      "headline": "Pure-Rust HEIC decoding, 4.28× faster than the heic crate",
+      "headline": "Pure-Rust HEIC, in the browser 2.4× faster than libheif-js on a 2048×1536 image",
       "id": "heic-rs",
       "name": "heic-rs",
       "site": "https://heic-rs.avarok.net",

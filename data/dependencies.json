@@ -762,29 +762,42 @@
         ],
         "registry": "crates.io",
         "total": 6,
-        "version": "0.2.1"
+        "version": "0.2.2"
       },
       "platform": "x86_64-unknown-linux-gnu",
       "target": {
         "compiled_in": 0,
-        "installed": 11,
+        "installed": 24,
         "name": "heic",
         "packages": [
           "archmage-macros@0.9.33",
           "archmage@0.9.33",
+          "autocfg@1.5.2",
+          "bytemuck@1.25.2",
+          "bytemuck_derive@1.12.1",
           "enough@0.4.5",
+          "garb@0.3.0",
+          "heic-core@0.2.1",
+          "how-far@0.1.0",
+          "libm@0.2.16",
+          "linear-srgb@0.7.1",
+          "magemath@0.1.1",
           "magetypes@0.9.33",
           "memchr@2.8.4",
+          "num-traits@0.2.19",
+          "once_cell@1.21.4",
           "proc-macro2@1.0.113",
           "quote@1.0.47",
           "safe_unaligned_simd@0.2.5",
           "syn@3.0.15",
           "unicode-ident@1.0.27",
-          "whereat@0.1.5"
+          "whereat@0.1.5",
+          "zenpixels-convert@0.6.2",
+          "zenpixels@0.6.0"
         ],
         "registry": "crates.io",
-        "total": 11,
-        "version": "0.1.6"
+        "total": 24,
+        "version": "0.2.1"
       }
     },
     "hueline": {

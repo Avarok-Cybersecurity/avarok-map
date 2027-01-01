@@ -16,7 +16,7 @@
         "url": "https://blog.thomaspbraun.com/"
       }
     ],
-    "source": "https://github.com/tbraun96/tbraun96/blob/80e268186940b016804a2da3bde5f5ee8eda0b22/content/career.json",
+    "source": "https://github.com/tbraun96/tbraun96/blob/de568e08e15a4a80e17e8e0950d703b879b63a22/content/career.json",
     "website": "https://thomaspbraun.com"
   },
   "categories": [
@@ -58,7 +58,7 @@
     "Avarok-Cybersecurity/Citadel-Protocol": "1dcbbb81c0b195200930bce84b4a2d29c044b96a",
     "Avarok-Cybersecurity/atlas": "eae65c07a0daa8073a9edff77199a45254bfa34a",
     "Avarok-Cybersecurity/atsgate": "fe89a9f5874d0fd0756816a4c6569adaa57a5fce",
-    "Avarok-Cybersecurity/avocet": "d26bdfd3ae6da3c066639fd9784bd317b5581e01",
+    "Avarok-Cybersecurity/avocet": "9fb5c141e95b8f1a64b1c0ac4141874f3972cbb4",
     "Avarok-Cybersecurity/ccox": "75f9c887a3b733f840b7dc6248c6187913664617",
     "Avarok-Cybersecurity/citadel-workspace": "bc55eb41f86694082dd11629385557d715f0cfeb",
     "Avarok-Cybersecurity/contourist": "28e31da8c5699ac23921c901ebf5583fb8fd6afa",
@@ -66,9 +66,9 @@
     "Avarok-Cybersecurity/figtrim": "47ac5cc8a403dda0304ffa8f6e56fedaff88e3a1",
     "Avarok-Cybersecurity/flintstack": "87d674bf0c50a4c69578f92338976c4044959dcc",
     "Avarok-Cybersecurity/geocrumb": "4a85cced2da1d9c547d616cc95ec5f3fcc96bdac",
-    "Avarok-Cybersecurity/geoharness": "03a6d0220893e2b38e5d42e8491e1e32ec798163",
+    "Avarok-Cybersecurity/geoharness": "7a069033b4f4656dc770d8139a8b2840cd04cb8f",
     "Avarok-Cybersecurity/glance": "ece968d433d36a9fb46d99c34cc3bd2de0925747",
-    "Avarok-Cybersecurity/heapdex": "94e8d3d521ab7e79e7a43adcb5da7c182f1c53c7",
+    "Avarok-Cybersecurity/heapdex": "28d36f0eb3c287c4513941dc72ba429a2130317c",
     "Avarok-Cybersecurity/hueline": "d4cfa6dc403dfb72cfa0db938be11c0d894deb4c",
     "Avarok-Cybersecurity/intersession-layer-messaging": "60b7f44ee1fe12e69cc9ecfd2971e92d46489fe5",
     "Avarok-Cybersecurity/kyber-pke": "76fc305b05f8970278592152bfb06e585eb1288f",
@@ -80,12 +80,12 @@
     "Avarok-Cybersecurity/rillz": "5c3160d2876a77a09b7fc9650b2236aebd7eed8f",
     "Avarok-Cybersecurity/scribal": "73dc3b3de222b4166b513fbd856bfb5905bf52a6",
     "Avarok-Cybersecurity/spanwise": "d64ed1a5301f0b7194ad0aa9878dc235ec94ff4e",
-    "Avarok-Cybersecurity/swath": "d63d46c978c07511a91ac5ac6780fae7bf101074",
-    "Avarok-Cybersecurity/tinto": "4952d39c503e4173ddc9fb3fc3054d2df3dd49ff",
+    "Avarok-Cybersecurity/swath": "7bfae108f6c4fbef2de6bc17fc191ff8aae50e9f",
+    "Avarok-Cybersecurity/tinto": "0c868c710cc5b649508464b24631e3c10585e71f",
     "Avarok-Cybersecurity/vortex": "d26a28eb7fe2033c19ec02cefb07f6492f22f4c8",
     "Avarok-Cybersecurity/vtgrid": "87e9a2de9d504189d109de0fd69003c81a9a479d",
     "Avarok-Cybersecurity/zstd-rs": "1db46a8e3643b5cde232a69e3350b45aa48d1349",
-    "tbraun96/heic-rs": "c3c4607af2fea792adfb3234e6bf84f52e862b1e",
+    "tbraun96/heic-rs": "6d786a2a549c0427406063467ad2cd9ca629ed55",
     "tbraun96/rsadb": "28ae296b54f02de1818724c42817c099ffd0d22a"
   },
   "live_stats": "https://city.avarok.net",
@@ -645,7 +645,7 @@
       "id": "tinto",
       "last_commit": {
         "date": "2027-01-01",
-        "sha": "4952d39c503e4173ddc9fb3fc3054d2df3dd49ff"
+        "sha": "0c868c710cc5b649508464b24631e3c10585e71f"
       },
       "latest_release": {
         "date": "2026-12-31",
@@ -770,35 +770,35 @@
           "name": "heic-rs",
           "registry": "crates.io",
           "total": 6,
-          "version": "0.2.1"
+          "version": "0.2.2"
         },
         "platform": "x86_64-unknown-linux-gnu",
-        "summary": "dependencies: 6, heic 11",
+        "summary": "dependencies: 6, heic 24",
         "target": {
           "compiled_in": 0,
-          "installed": 11,
+          "installed": 24,
           "name": "heic",
           "registry": "crates.io",
-          "total": 11,
-          "version": "0.1.6"
+          "total": 24,
+          "version": "0.2.1"
         }
       },
-      "description": "Pure-Rust HEIC/HEIF image decoder — no libheif, no C toolchain, no unsafe. Decodes iPhone and macOS HEIC photographs (grid tiles, 8/10-bit, 4:2:0/4:2:2/4:4:4) to RGB. no_std + WebAssembly ready, MIT OR Apache-2.0, and 4.28× faster than the heic crate. A CertifiedCopy crate (certified.sh).",
+      "description": "Pure-Rust HEIC/HEIF image decoder and encoder: no libheif, no C toolchain, no unsafe. Reads iPhone and macOS photographs (grid tiles, 8/10-bit, 4:2:0/4:2:2/4:4:4). no_std and WebAssembly ready, MIT OR Apache-2.0; in the browser 2.4× faster than libheif-js.",
       "evidence": {
         "deployed": true,
         "published": true,
         "released": true
       },
-      "headline": "Pure-Rust HEIC decoding, 4.28× faster than the heic crate",
-      "headline_source": "https://github.com/tbraun96/heic-rs/blob/fac0a5b36e41ce4c4cb4ed239e026951482c22b3/README.md",
+      "headline": "Pure-Rust HEIC, in the browser 2.4× faster than libheif-js on a 2048×1536 image",
+      "headline_source": "https://github.com/tbraun96/heic-rs/blob/6d786a2a549c0427406063467ad2cd9ca629ed55/README.md",
       "id": "heic-rs",
       "last_commit": {
         "date": "2027-01-01",
-        "sha": "c3c4607af2fea792adfb3234e6bf84f52e862b1e"
+        "sha": "6d786a2a549c0427406063467ad2cd9ca629ed55"
       },
       "latest_release": {
-        "date": "2026-12-31",
-        "tag": "v0.2.1"
+        "date": "2027-01-01",
+        "tag": "v0.2.2"
       },
       "logo": {
         "media_type": "image/svg+xml",
@@ -809,49 +809,41 @@
       "order": 5,
       "packages": [
         {
-          "date": "2026-12-31",
+          "date": "2027-01-01",
           "name": "heic-rs",
           "registry": "crates.io",
           "url": "https://crates.io/crates/heic-rs",
-          "version": "0.2.1"
+          "version": "0.2.2"
         }
       ],
       "replaces": [
         {
-          "benchmark": {
-            "headline": "4.28× faster decoding a 2048×1536 image of twelve tiles",
-            "source": "https://github.com/tbraun96/heic-rs/blob/fac0a5b36e41ce4c4cb4ed239e026951482c22b3/README.md"
-          },
+          "benchmark": null,
           "license": "AGPL-3.0-only or commercial",
           "name": "heic",
           "reasons_obsoleted": [
             {
               "kind": "license",
-              "source": "https://github.com/tbraun96/heic-rs/blob/fac0a5b36e41ce4c4cb4ed239e026951482c22b3/README.md",
+              "source": "https://github.com/tbraun96/heic-rs/blob/6d786a2a549c0427406063467ad2cd9ca629ed55/README.md",
               "text": "MIT OR Apache-2.0; the heic crate is AGPL-3.0"
             },
             {
-              "kind": "speed",
-              "source": "https://github.com/tbraun96/heic-rs/blob/fac0a5b36e41ce4c4cb4ed239e026951482c22b3/README.md",
-              "text": "4.28× faster than the heic crate on a twelve-tile image"
-            },
-            {
               "kind": "no-c-toolchain",
-              "source": "https://github.com/tbraun96/heic-rs/blob/fac0a5b36e41ce4c4cb4ed239e026951482c22b3/README.md",
+              "source": "https://github.com/tbraun96/heic-rs/blob/6d786a2a549c0427406063467ad2cd9ca629ed55/README.md",
               "text": "No C toolchain and no unsafe"
             },
             {
               "kind": "wasm",
-              "source": "https://github.com/tbraun96/heic-rs/blob/fac0a5b36e41ce4c4cb4ed239e026951482c22b3/README.md",
+              "source": "https://github.com/tbraun96/heic-rs/blob/6d786a2a549c0427406063467ad2cd9ca629ed55/README.md",
               "text": "no_std-friendly and wasm-ready"
             },
             {
               "kind": "supply-chain",
               "source": "https://github.com/Avarok-Cybersecurity/avarok-map/blob/main/data/dependencies.json",
-              "text": "6 dependencies on all levels; heic 0.1.6 has 11"
+              "text": "6 dependencies on all levels; heic 0.2.1 has 24"
             }
           ],
-          "reference_version": "0.1.6",
+          "reference_version": "0.2.1",
           "registry": "crates.io:heic",
           "url": "https://crates.io/crates/heic"
         }
@@ -954,7 +946,7 @@
       "id": "heapdex",
       "last_commit": {
         "date": "2027-01-01",
-        "sha": "94e8d3d521ab7e79e7a43adcb5da7c182f1c53c7"
+        "sha": "28d36f0eb3c287c4513941dc72ba429a2130317c"
       },
       "latest_release": {
         "date": "2027-01-01",
@@ -1269,7 +1261,7 @@
       "id": "swath",
       "last_commit": {
         "date": "2027-01-01",
-        "sha": "d63d46c978c07511a91ac5ac6780fae7bf101074"
+        "sha": "7bfae108f6c4fbef2de6bc17fc191ff8aae50e9f"
       },
       "latest_release": {
         "date": "2026-12-31",
@@ -1409,7 +1401,7 @@
       "id": "avocet",
       "last_commit": {
         "date": "2027-01-01",
-        "sha": "d26bdfd3ae6da3c066639fd9784bd317b5581e01"
+        "sha": "9fb5c141e95b8f1a64b1c0ac4141874f3972cbb4"
       },
       "latest_release": null,
       "logo": {
@@ -3330,7 +3322,7 @@
       "id": "geoharness",
       "last_commit": {
         "date": "2027-01-01",
-        "sha": "03a6d0220893e2b38e5d42e8491e1e32ec798163"
+        "sha": "7a069033b4f4656dc770d8139a8b2840cd04cb8f"
       },
       "latest_release": null,
       "logo": null,

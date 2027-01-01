@@ -1,0 +1,7 @@
+{
+ "url": "https://api.github.com/repos/Avarok-Cybersecurity/leaptick/contents/assets/palette.json?ref=ddf1b7b18f5a454066e9ffe167b2f500c053b27f",
+ "accept": "application/vnd.github.raw+json",
+ "status": 200,
+ "contentType": "application/vnd.github.raw+json; charset=utf-8",
+ "bodyBase64": "ewogICJuYW1lIjogImxlYXB0aWNrIiwKICAiYWNjZW50IjogeyAibGlnaHQiOiAiIzM3MzBhMyIsICJkYXJrIjogIiNhNWI0ZmMiIH0sCiAgImJyYW5kIjogeyAibGlnaHQiOiAiIzlhNGEwMCIsICJkYXJrIjogIiNmYmJmMjQiIH0sCiAgIm1hcmsiOiB7CiAgICAibGlnaHQiOiB7ICJkaWFsIjogIiMzNzMwYTMiLCAibGVhcCI6ICIjYzI1NzBjIiB9LAogICAgImRhcmsiOiB7ICJkaWFsIjogIiNhNWI0ZmMiLCAibGVhcCI6ICIjZmJiZjI0IiB9CiAgfQp9Cg=="
+}
