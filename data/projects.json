@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-31",
+  "as_of": "2027-01-01",
   "live_stats": "https://city.avarok.net",
   "projects": [
     {
@@ -1124,7 +1124,7 @@
           "name": "flintstack",
           "registry": "crates.io",
           "total": 3,
-          "version": "0.1.0"
+          "version": "0.1.1"
         },
         "platform": "x86_64-unknown-linux-gnu",
         "summary": "dependencies: 3, inferno 46",
@@ -1138,7 +1138,7 @@
         }
       },
       "description": "Interactive flame graph SVGs and profiler stack folding (perf, DTrace, sample, xctrace, VTune, GHC) in Rust. A drop-in replacement for the inferno crate 0.12. No unsafe.",
-      "headline": "3.14× faster than inferno 0.12.8 from perf output to the finished flame graph, with identical output",
+      "headline": "2.30× faster than inferno 0.12.8 from a recording of the Rust compiler to the finished flame graph",
       "id": "flintstack",
       "latest_release": {
         "date": "2026-12-31",
@@ -1150,31 +1150,31 @@
           "name": "flintstack",
           "registry": "crates.io",
           "url": "https://crates.io/crates/flintstack",
-          "version": "0.1.0"
+          "version": "0.1.1"
         }
       ],
       "replaces": [
         {
           "benchmark": {
-            "headline": "3.14× faster from 81.1 MB of perf output to the finished SVG, 4 threads",
-            "source": "https://github.com/Avarok-Cybersecurity/flintstack/blob/caa6170ab1ca2227ea98b7feb3fa0d5efa710111/README.md"
+            "headline": "2.30× faster from a 9.75 MB recording of the Rust compiler to the finished SVG, 4 threads",
+            "source": "https://github.com/Avarok-Cybersecurity/flintstack/blob/97e9b9072ee1a91b001046a17c2e7ba378738356/README.md"
           },
           "license": "CDDL-1.0",
           "name": "inferno",
           "reasons_obsoleted": [
             {
               "kind": "license",
-              "source": "https://github.com/Avarok-Cybersecurity/flintstack/blob/caa6170ab1ca2227ea98b7feb3fa0d5efa710111/README.md",
+              "source": "https://github.com/Avarok-Cybersecurity/flintstack/blob/97e9b9072ee1a91b001046a17c2e7ba378738356/README.md",
               "text": "MIT OR Apache-2.0; inferno is CDDL-1.0"
             },
             {
               "kind": "speed",
-              "source": "https://github.com/Avarok-Cybersecurity/flintstack/blob/caa6170ab1ca2227ea98b7feb3fa0d5efa710111/README.md",
-              "text": "3.14× faster than inferno 0.12.8 from perf output to the finished SVG (132 vs 416 ms, 4 threads) and 4.12× at drawing"
+              "source": "https://github.com/Avarok-Cybersecurity/flintstack/blob/97e9b9072ee1a91b001046a17c2e7ba378738356/README.md",
+              "text": "2.30× faster than inferno 0.12.8 from a 9.75 MB recording of the Rust compiler to the finished SVG (15.0 vs 34.5 ms, 4 threads), up to 3.37× on other recordings"
             },
             {
               "kind": "api-compat",
-              "source": "https://github.com/Avarok-Cybersecurity/flintstack/blob/caa6170ab1ca2227ea98b7feb3fa0d5efa710111/README.md",
+              "source": "https://github.com/Avarok-Cybersecurity/flintstack/blob/97e9b9072ee1a91b001046a17c2e7ba378738356/README.md",
               "text": "A drop-in replacement: rename the dependency, with inferno's own 220 tests passing unmodified"
             },
             {

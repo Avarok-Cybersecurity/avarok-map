@@ -15,7 +15,7 @@
     "@type": "Brand",
     "name": "Avarok"
   },
-  "dateModified": "2026-12-31",
+  "dateModified": "2027-01-01",
   "description": "Bitmap to SVG tracing for JavaScript, compatible with potrace 2.1 (work in progress).",
   "isSimilarTo": [
     {

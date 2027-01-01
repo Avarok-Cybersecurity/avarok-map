@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-31",
+  "as_of": "2027-01-01",
   "author": {
     "name": "Thomas Braun",
     "profiles": [
@@ -16,7 +16,7 @@
         "url": "https://blog.thomaspbraun.com/"
       }
     ],
-    "source": "https://github.com/tbraun96/tbraun96/blob/3bdcf75a60f411d6b2088e84094126accbd5a17f/content/career.json",
+    "source": "https://github.com/tbraun96/tbraun96/blob/fcd0ecde839cb692ce858516e7b7f3d718e9f56e/content/career.json",
     "website": "https://thomaspbraun.com"
   },
   "categories": [
@@ -58,34 +58,34 @@
     "Avarok-Cybersecurity/Citadel-Protocol": "1dcbbb81c0b195200930bce84b4a2d29c044b96a",
     "Avarok-Cybersecurity/atlas": "eae65c07a0daa8073a9edff77199a45254bfa34a",
     "Avarok-Cybersecurity/atsgate": "fe89a9f5874d0fd0756816a4c6569adaa57a5fce",
-    "Avarok-Cybersecurity/avocet": "10eca882f5209b6970659f5bac85186bb194c311",
+    "Avarok-Cybersecurity/avocet": "a5a207c818ff7490476fec37d7be9b8f7a52fab1",
     "Avarok-Cybersecurity/ccox": "75f9c887a3b733f840b7dc6248c6187913664617",
     "Avarok-Cybersecurity/citadel-workspace": "1c5768884f6f93e346c01004cf7013b2e4bfb7e1",
-    "Avarok-Cybersecurity/contourist": "00b89efe48d0339da40af34b6727cfd07d3601eb",
+    "Avarok-Cybersecurity/contourist": "c171f55cb303d490bbfa1bbd981cb4d5c8dea8de",
     "Avarok-Cybersecurity/dgx-vllm": "ead7ae7d321f9adafe4add2b72fd69c3445b1466",
-    "Avarok-Cybersecurity/figtrim": "8099e8e7e2501e6cf195f80c1c4dd1643b7990a8",
-    "Avarok-Cybersecurity/flintstack": "574abbf3ada04f5736fc601fd23250c45c998ec1",
-    "Avarok-Cybersecurity/geocrumb": "261e1083b4a9ba01c34b4d7d52724d9001440955",
+    "Avarok-Cybersecurity/figtrim": "c517cc053744cc09a07cf15d79ebd43328d2dea5",
+    "Avarok-Cybersecurity/flintstack": "97e9b9072ee1a91b001046a17c2e7ba378738356",
+    "Avarok-Cybersecurity/geocrumb": "69953d0f5979c9d767f086bc72b4b67890569bcb",
     "Avarok-Cybersecurity/geoharness": "85ccc0f1ab0dc9bb8737c09ab8b7056756bb1ee6",
-    "Avarok-Cybersecurity/glance": "af598657cb42dd477c04d44193487eb7f23b5faf",
-    "Avarok-Cybersecurity/heapdex": "b4e17641968a50e9c9c092a3c571ce4d33546725",
-    "Avarok-Cybersecurity/hueline": "7244b55294260278607417dde95933b628f0ce3c",
+    "Avarok-Cybersecurity/glance": "49a5e6d6b3f99fc71a8d41131566c4f237712df2",
+    "Avarok-Cybersecurity/heapdex": "b9de4c6636a986a2be001ae99f9303a88ed67200",
+    "Avarok-Cybersecurity/hueline": "10c992a27787a3a2a52b539c9f86e24b6d3ccc57",
     "Avarok-Cybersecurity/intersession-layer-messaging": "60b7f44ee1fe12e69cc9ecfd2971e92d46489fe5",
     "Avarok-Cybersecurity/kyber-pke": "76fc305b05f8970278592152bfb06e585eb1288f",
     "Avarok-Cybersecurity/lattice-db": "6631a825178ec7cfd396e54b20552ee5b32d91cc",
-    "Avarok-Cybersecurity/leafmark": "48e44625577b97211c5154f98219be379bd02ddc",
-    "Avarok-Cybersecurity/perennial": "98241dcb9574d5dec74ca8b421e57e98ee3d9c44",
+    "Avarok-Cybersecurity/leafmark": "dbb24958979d355aa9a8f69dfcf417aa5359242a",
+    "Avarok-Cybersecurity/perennial": "081c18f2e101900d27723e092951ea28b400f81e",
     "Avarok-Cybersecurity/portolan": "ded4e1c3a545adeefc213ec47182d14d6d624ec1",
     "Avarok-Cybersecurity/rillz": "5c3160d2876a77a09b7fc9650b2236aebd7eed8f",
-    "Avarok-Cybersecurity/scribal": "4ffb20dd361ba9de76476ddcbb8d589d71096707",
-    "Avarok-Cybersecurity/spanwise": "50aa01afc021bb3eee26ea2509c3e54c908c0638",
-    "Avarok-Cybersecurity/swath": "ae8c0d0fb42a17643e63c8b13d758e8cb6a8ea9e",
-    "Avarok-Cybersecurity/tinto": "d041ea607db707e3538005f69354161832fb2ffc",
-    "Avarok-Cybersecurity/vortex": "ed947598b07703677f88346567d9d373b1599ab1",
-    "Avarok-Cybersecurity/vtgrid": "9af5d84bc4bb49fe7a62faa80dac3a5a822c2a37",
-    "Avarok-Cybersecurity/zstd-rs": "bcbc4cc04bb4d377cc3f1cb6a48041a1bdbd8426",
-    "tbraun96/heic-rs": "9e1659075a00ada4887bacee8f03fd19092ecc9a",
-    "tbraun96/rsadb": "b7aec723123e28a89a97ad796d6fca522d321155"
+    "Avarok-Cybersecurity/scribal": "f40696ee49bf430e52154fbf10b036d6b557277c",
+    "Avarok-Cybersecurity/spanwise": "4ee73bdb47c0418169c0e2a3a3b70163a1e6b3a3",
+    "Avarok-Cybersecurity/swath": "d63d46c978c07511a91ac5ac6780fae7bf101074",
+    "Avarok-Cybersecurity/tinto": "4841d51d1fb392b0020f1dc15382c8a0e309ace7",
+    "Avarok-Cybersecurity/vortex": "6ed5346024f11c28ef6054ff05374cd7e3f14edc",
+    "Avarok-Cybersecurity/vtgrid": "d1f13baddc14af9d8d86fc83a94935cfd7fc057c",
+    "Avarok-Cybersecurity/zstd-rs": "2856760baa073e324b82f202b7c72272a81b9442",
+    "tbraun96/heic-rs": "11eca4d4033bdb77dc557cfe8619f9220935cc09",
+    "tbraun96/rsadb": "28ae296b54f02de1818724c42817c099ffd0d22a"
   },
   "live_stats": "https://city.avarok.net",
   "projects": [
@@ -125,7 +125,7 @@
       "id": "leafmark",
       "last_commit": {
         "date": "2026-12-31",
-        "sha": "48e44625577b97211c5154f98219be379bd02ddc"
+        "sha": "dbb24958979d355aa9a8f69dfcf417aa5359242a"
       },
       "latest_release": {
         "date": "2026-12-31",
@@ -293,7 +293,7 @@
       "id": "scribal",
       "last_commit": {
         "date": "2026-12-31",
-        "sha": "4ffb20dd361ba9de76476ddcbb8d589d71096707"
+        "sha": "f40696ee49bf430e52154fbf10b036d6b557277c"
       },
       "latest_release": {
         "date": "2026-12-31",
@@ -444,8 +444,8 @@
       "headline_source": "https://github.com/Avarok-Cybersecurity/perennial/blob/bd50b85c865d514dcd4ac3b9b07a27315ef5597b/README.md",
       "id": "perennial",
       "last_commit": {
-        "date": "2026-12-31",
-        "sha": "98241dcb9574d5dec74ca8b421e57e98ee3d9c44"
+        "date": "2027-01-01",
+        "sha": "081c18f2e101900d27723e092951ea28b400f81e"
       },
       "latest_release": {
         "date": "2026-12-02",
@@ -643,8 +643,8 @@
       "headline_source": "https://github.com/Avarok-Cybersecurity/tinto/blob/d041ea607db707e3538005f69354161832fb2ffc/README.md",
       "id": "tinto",
       "last_commit": {
-        "date": "2026-12-31",
-        "sha": "d041ea607db707e3538005f69354161832fb2ffc"
+        "date": "2027-01-01",
+        "sha": "4841d51d1fb392b0020f1dc15382c8a0e309ace7"
       },
       "latest_release": {
         "date": "2026-12-31",
@@ -792,8 +792,8 @@
       "headline_source": "https://github.com/tbraun96/heic-rs/blob/fac0a5b36e41ce4c4cb4ed239e026951482c22b3/README.md",
       "id": "heic-rs",
       "last_commit": {
-        "date": "2026-12-31",
-        "sha": "9e1659075a00ada4887bacee8f03fd19092ecc9a"
+        "date": "2027-01-01",
+        "sha": "11eca4d4033bdb77dc557cfe8619f9220935cc09"
       },
       "latest_release": {
         "date": "2026-12-31",
@@ -952,8 +952,8 @@
       "headline_source": "https://github.com/Avarok-Cybersecurity/heapdex/blob/beac6259228788b8b8384b5f46033646dc8185f7/README.md",
       "id": "heapdex",
       "last_commit": {
-        "date": "2026-12-31",
-        "sha": "b4e17641968a50e9c9c092a3c571ce4d33546725"
+        "date": "2027-01-01",
+        "sha": "b9de4c6636a986a2be001ae99f9303a88ed67200"
       },
       "latest_release": {
         "date": "2026-12-23",
@@ -1101,8 +1101,8 @@
       "headline_source": "https://github.com/Avarok-Cybersecurity/glance/blob/af598657cb42dd477c04d44193487eb7f23b5faf/README.md",
       "id": "glance",
       "last_commit": {
-        "date": "2026-12-31",
-        "sha": "af598657cb42dd477c04d44193487eb7f23b5faf"
+        "date": "2027-01-01",
+        "sha": "49a5e6d6b3f99fc71a8d41131566c4f237712df2"
       },
       "latest_release": {
         "date": "2026-12-31",
@@ -1262,8 +1262,8 @@
       "headline_source": "https://github.com/Avarok-Cybersecurity/swath/blob/ae8c0d0fb42a17643e63c8b13d758e8cb6a8ea9e/README.md",
       "id": "swath",
       "last_commit": {
-        "date": "2026-12-31",
-        "sha": "ae8c0d0fb42a17643e63c8b13d758e8cb6a8ea9e"
+        "date": "2027-01-01",
+        "sha": "d63d46c978c07511a91ac5ac6780fae7bf101074"
       },
       "latest_release": {
         "date": "2026-12-31",
@@ -1402,8 +1402,8 @@
       "headline_source": "https://github.com/Avarok-Cybersecurity/avocet",
       "id": "avocet",
       "last_commit": {
-        "date": "2026-12-31",
-        "sha": "10eca882f5209b6970659f5bac85186bb194c311"
+        "date": "2027-01-01",
+        "sha": "a5a207c818ff7490476fec37d7be9b8f7a52fab1"
       },
       "latest_release": null,
       "logo": {
@@ -1513,8 +1513,8 @@
       "headline_source": "https://github.com/Avarok-Cybersecurity/contourist",
       "id": "contourist",
       "last_commit": {
-        "date": "2026-12-31",
-        "sha": "00b89efe48d0339da40af34b6727cfd07d3601eb"
+        "date": "2027-01-01",
+        "sha": "c171f55cb303d490bbfa1bbd981cb4d5c8dea8de"
       },
       "latest_release": {
         "date": "2026-12-24",
@@ -1648,8 +1648,8 @@
       "headline_source": "https://github.com/Avarok-Cybersecurity/figtrim/blob/57a1fdaaa80b94b903cc8e6271fa90e1e432e004/README.md",
       "id": "figtrim",
       "last_commit": {
-        "date": "2026-12-31",
-        "sha": "8099e8e7e2501e6cf195f80c1c4dd1643b7990a8"
+        "date": "2027-01-01",
+        "sha": "c517cc053744cc09a07cf15d79ebd43328d2dea5"
       },
       "latest_release": {
         "date": "2026-12-24",
@@ -1802,8 +1802,8 @@
       "headline_source": "https://github.com/Avarok-Cybersecurity/hueline/blob/79a0674a41f7a0a16cd733d75866648783180ed4/README.md",
       "id": "hueline",
       "last_commit": {
-        "date": "2026-12-31",
-        "sha": "7244b55294260278607417dde95933b628f0ce3c"
+        "date": "2027-01-01",
+        "sha": "10c992a27787a3a2a52b539c9f86e24b6d3ccc57"
       },
       "latest_release": {
         "date": "2026-12-28",
@@ -1926,8 +1926,8 @@
       "headline_source": "https://github.com/Avarok-Cybersecurity/spanwise/blob/d7bcfae5c0a7c07f016ac8145fa6f8e1b760307b/README.md",
       "id": "spanwise",
       "last_commit": {
-        "date": "2026-12-31",
-        "sha": "50aa01afc021bb3eee26ea2509c3e54c908c0638"
+        "date": "2027-01-01",
+        "sha": "4ee73bdb47c0418169c0e2a3a3b70163a1e6b3a3"
       },
       "latest_release": null,
       "logo": {
@@ -2038,8 +2038,8 @@
       "headline_source": "https://github.com/Avarok-Cybersecurity/vtgrid/blob/c6e4d3a54c0b0faa1cf789219c8cc83d0b617fb9/README.md",
       "id": "vtgrid",
       "last_commit": {
-        "date": "2026-12-31",
-        "sha": "9af5d84bc4bb49fe7a62faa80dac3a5a822c2a37"
+        "date": "2027-01-01",
+        "sha": "d1f13baddc14af9d8d86fc83a94935cfd7fc057c"
       },
       "latest_release": null,
       "logo": {
@@ -2150,8 +2150,8 @@
       "headline_source": "https://github.com/Avarok-Cybersecurity/geocrumb/blob/933b07a4e6ca3a02815ab461146a58a211b3822f/README.md",
       "id": "geocrumb",
       "last_commit": {
-        "date": "2026-12-31",
-        "sha": "261e1083b4a9ba01c34b4d7d52724d9001440955"
+        "date": "2027-01-01",
+        "sha": "69953d0f5979c9d767f086bc72b4b67890569bcb"
       },
       "latest_release": null,
       "logo": {
@@ -2260,7 +2260,7 @@
           "name": "flintstack",
           "registry": "crates.io",
           "total": 3,
-          "version": "0.1.0"
+          "version": "0.1.1"
         },
         "platform": "x86_64-unknown-linux-gnu",
         "summary": "dependencies: 3, inferno 46",
@@ -2279,12 +2279,12 @@
         "published": true,
         "released": true
       },
-      "headline": "3.14× faster than inferno 0.12.8 from perf output to the finished flame graph, with identical output",
-      "headline_source": "https://github.com/Avarok-Cybersecurity/flintstack/blob/caa6170ab1ca2227ea98b7feb3fa0d5efa710111/README.md",
+      "headline": "2.30× faster than inferno 0.12.8 from a recording of the Rust compiler to the finished flame graph",
+      "headline_source": "https://github.com/Avarok-Cybersecurity/flintstack/blob/97e9b9072ee1a91b001046a17c2e7ba378738356/README.md",
       "id": "flintstack",
       "last_commit": {
-        "date": "2026-12-31",
-        "sha": "574abbf3ada04f5736fc601fd23250c45c998ec1"
+        "date": "2027-01-01",
+        "sha": "97e9b9072ee1a91b001046a17c2e7ba378738356"
       },
       "latest_release": {
         "date": "2026-12-31",
@@ -2299,35 +2299,35 @@
       "order": 16,
       "packages": [
         {
-          "date": "2026-12-31",
+          "date": "2027-01-01",
           "name": "flintstack",
           "registry": "crates.io",
           "url": "https://crates.io/crates/flintstack",
-          "version": "0.1.0"
+          "version": "0.1.1"
         }
       ],
       "replaces": [
         {
           "benchmark": {
-            "headline": "3.14× faster from 81.1 MB of perf output to the finished SVG, 4 threads",
-            "source": "https://github.com/Avarok-Cybersecurity/flintstack/blob/caa6170ab1ca2227ea98b7feb3fa0d5efa710111/README.md"
+            "headline": "2.30× faster from a 9.75 MB recording of the Rust compiler to the finished SVG, 4 threads",
+            "source": "https://github.com/Avarok-Cybersecurity/flintstack/blob/97e9b9072ee1a91b001046a17c2e7ba378738356/README.md"
           },
           "license": "CDDL-1.0",
           "name": "inferno",
           "reasons_obsoleted": [
             {
               "kind": "license",
-              "source": "https://github.com/Avarok-Cybersecurity/flintstack/blob/caa6170ab1ca2227ea98b7feb3fa0d5efa710111/README.md",
+              "source": "https://github.com/Avarok-Cybersecurity/flintstack/blob/97e9b9072ee1a91b001046a17c2e7ba378738356/README.md",
               "text": "MIT OR Apache-2.0; inferno is CDDL-1.0"
             },
             {
               "kind": "speed",
-              "source": "https://github.com/Avarok-Cybersecurity/flintstack/blob/caa6170ab1ca2227ea98b7feb3fa0d5efa710111/README.md",
-              "text": "3.14× faster than inferno 0.12.8 from perf output to the finished SVG (132 vs 416 ms, 4 threads) and 4.12× at drawing"
+              "source": "https://github.com/Avarok-Cybersecurity/flintstack/blob/97e9b9072ee1a91b001046a17c2e7ba378738356/README.md",
+              "text": "2.30× faster than inferno 0.12.8 from a 9.75 MB recording of the Rust compiler to the finished SVG (15.0 vs 34.5 ms, 4 threads), up to 3.37× on other recordings"
             },
             {
               "kind": "api-compat",
-              "source": "https://github.com/Avarok-Cybersecurity/flintstack/blob/caa6170ab1ca2227ea98b7feb3fa0d5efa710111/README.md",
+              "source": "https://github.com/Avarok-Cybersecurity/flintstack/blob/97e9b9072ee1a91b001046a17c2e7ba378738356/README.md",
               "text": "A drop-in replacement: rename the dependency, with inferno's own 220 tests passing unmodified"
             },
             {
@@ -2686,8 +2686,8 @@
       "headline_source": "https://github.com/Avarok-Cybersecurity/vortex/blob/895208c845b71ce5ac0f11c45336b618858e92ef/README.md",
       "id": "vortex",
       "last_commit": {
-        "date": "2026-12-31",
-        "sha": "ed947598b07703677f88346567d9d373b1599ab1"
+        "date": "2027-01-01",
+        "sha": "6ed5346024f11c28ef6054ff05374cd7e3f14edc"
       },
       "latest_release": {
         "date": "2026-11-29",
@@ -2831,8 +2831,8 @@
       "headline_source": "https://github.com/Avarok-Cybersecurity/zstd-rs/blob/3d276a737b3e248d9e08c2c8abe08e27bd42e446/README.md",
       "id": "zstd-rs",
       "last_commit": {
-        "date": "2026-12-31",
-        "sha": "bcbc4cc04bb4d377cc3f1cb6a48041a1bdbd8426"
+        "date": "2027-01-01",
+        "sha": "2856760baa073e324b82f202b7c72272a81b9442"
       },
       "latest_release": {
         "date": "2026-09-28",
@@ -2946,8 +2946,8 @@
       "headline_source": "https://github.com/tbraun96/rsadb",
       "id": "rsadb",
       "last_commit": {
-        "date": "2026-12-31",
-        "sha": "b7aec723123e28a89a97ad796d6fca522d321155"
+        "date": "2027-01-01",
+        "sha": "28ae296b54f02de1818724c42817c099ffd0d22a"
       },
       "latest_release": {
         "date": "2026-09-12",

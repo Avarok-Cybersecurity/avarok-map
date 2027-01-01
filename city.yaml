@@ -614,8 +614,8 @@ projects:
     order: 16
     status: null
     headline:
-      text: "3.14× faster than inferno 0.12.8 from perf output to the finished flame graph, with identical output"
-      source: https://github.com/Avarok-Cybersecurity/flintstack/blob/caa6170ab1ca2227ea98b7feb3fa0d5efa710111/README.md
+      text: "2.30× faster than inferno 0.12.8 from a recording of the Rust compiler to the finished flame graph"
+      source: https://github.com/Avarok-Cybersecurity/flintstack/blob/97e9b9072ee1a91b001046a17c2e7ba378738356/README.md
     packages: [{ registry: crates.io, name: flintstack }]
     replaces:
       - name: "inferno"
@@ -624,18 +624,18 @@ projects:
         license: "CDDL-1.0"
         reference_version: "0.12.8"
         benchmark:
-          headline: "3.14× faster from 81.1 MB of perf output to the finished SVG, 4 threads"
-          source: https://github.com/Avarok-Cybersecurity/flintstack/blob/caa6170ab1ca2227ea98b7feb3fa0d5efa710111/README.md
+          headline: "2.30× faster from a 9.75 MB recording of the Rust compiler to the finished SVG, 4 threads"
+          source: https://github.com/Avarok-Cybersecurity/flintstack/blob/97e9b9072ee1a91b001046a17c2e7ba378738356/README.md
         reasons_obsoleted:
           - kind: license
             text: "MIT OR Apache-2.0; inferno is CDDL-1.0"
-            source: https://github.com/Avarok-Cybersecurity/flintstack/blob/caa6170ab1ca2227ea98b7feb3fa0d5efa710111/README.md
+            source: https://github.com/Avarok-Cybersecurity/flintstack/blob/97e9b9072ee1a91b001046a17c2e7ba378738356/README.md
           - kind: speed
-            text: "3.14× faster than inferno 0.12.8 from perf output to the finished SVG (132 vs 416 ms, 4 threads) and 4.12× at drawing"
-            source: https://github.com/Avarok-Cybersecurity/flintstack/blob/caa6170ab1ca2227ea98b7feb3fa0d5efa710111/README.md
+            text: "2.30× faster than inferno 0.12.8 from a 9.75 MB recording of the Rust compiler to the finished SVG (15.0 vs 34.5 ms, 4 threads), up to 3.37× on other recordings"
+            source: https://github.com/Avarok-Cybersecurity/flintstack/blob/97e9b9072ee1a91b001046a17c2e7ba378738356/README.md
           - kind: api-compat
             text: "A drop-in replacement: rename the dependency, with inferno's own 220 tests passing unmodified"
-            source: https://github.com/Avarok-Cybersecurity/flintstack/blob/caa6170ab1ca2227ea98b7feb3fa0d5efa710111/README.md
+            source: https://github.com/Avarok-Cybersecurity/flintstack/blob/97e9b9072ee1a91b001046a17c2e7ba378738356/README.md
     site_design: {"template": "reeded", "seed": 1893402217, "mode": "dark", "palette": {"accent": {"light": "#b42318", "dark": "#ff9f85"}, "brand": {"light": "#155e75", "dark": "#67e8f9"}, "neutral": "warm"}, "type": "unbounded", "hero": "chart", "texture": {"grain": "fine", "field": "rays"}, "glass": {"blur": "high", "tint": "smoke", "pattern": "reeded"}, "shape": {"radius": "sharp", "border": "hairline"}, "density": "regular", "motion": "subtle"}
 
   # AI / Inference

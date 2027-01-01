@@ -230,7 +230,7 @@
         ],
         "registry": "crates.io",
         "total": 3,
-        "version": "0.1.0"
+        "version": "0.1.1"
       },
       "platform": "x86_64-unknown-linux-gnu",
       "target": {

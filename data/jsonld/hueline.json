@@ -15,7 +15,7 @@
     "@type": "Brand",
     "name": "Avarok"
   },
-  "dateModified": "2026-12-31",
+  "dateModified": "2027-01-01",
   "description": "37.0× faster than ansi2html 1.9.5 on a 1 MB coloured log, one thread, with identical output",
   "isSimilarTo": [
     {

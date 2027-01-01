@@ -15,7 +15,7 @@
     "@type": "Brand",
     "name": "Avarok"
   },
-  "dateModified": "2026-12-31",
+  "dateModified": "2027-01-01",
   "description": "Pure-Rust HEIC decoding, 4.28× faster than the heic crate",
   "isSimilarTo": [
     {

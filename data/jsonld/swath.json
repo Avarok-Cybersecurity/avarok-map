@@ -15,7 +15,7 @@
     "@type": "Brand",
     "name": "Avarok"
   },
-  "dateModified": "2026-12-31",
+  "dateModified": "2027-01-01",
   "description": "1.17×–2.21× faster than libvips 8.19 on one thread",
   "isSimilarTo": [
     {
