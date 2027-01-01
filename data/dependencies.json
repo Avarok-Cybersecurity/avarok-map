@@ -853,6 +853,56 @@
         "version": "4.3.3"
       }
     },
+    "mailslit": {
+      "measured_at": "2027-01-01",
+      "other_targets": [],
+      "ours": {
+        "compiled_in": 4,
+        "installed": 0,
+        "name": "mailslit",
+        "packages": [
+          "libc@0.2.192",
+          "once_cell@1.21.4",
+          "pyo3-ffi@0.30.1",
+          "pyo3@0.30.1"
+        ],
+        "registry": "pypi",
+        "total": 4,
+        "version": "0.1.0"
+      },
+      "platform": "x86_64-unknown-linux-gnu",
+      "target": {
+        "compiled_in": null,
+        "installed": 21,
+        "name": "extract-msg",
+        "packages": [
+          "beautifulsoup4@4.15.0",
+          "cffi@2.1.1",
+          "colorclass@2.2.2",
+          "compressed-rtf@1.0.7",
+          "cryptography@51.0.1",
+          "easygui@0.98.3",
+          "ebcdic@2.0.1",
+          "lark@1.3.1",
+          "msoffcrypto-tool@6.1.2",
+          "olefile@0.47",
+          "oletools@0.60.2",
+          "pcodedmp@1.2.6",
+          "pycparser@3.13",
+          "pyparsing@3.3.4",
+          "red-black-tree-mod@1.22",
+          "rtfde@0.1.2.2",
+          "soupsieve@4.1.6",
+          "tinycss2@1.5.1",
+          "typing-extensions@4.16.0",
+          "tzlocal@5.4.5",
+          "webencodings@0.6.1"
+        ],
+        "registry": "pypi",
+        "total": 21,
+        "version": "0.60.2"
+      }
+    },
     "perennial": {
       "measured_at": "2027-01-01",
       "other_targets": [

@@ -831,6 +831,66 @@
         "webassembly"
       ]
     },
+    "mailslit": {
+      "accent": "#ff9ec4",
+      "description": "Reads Outlook .msg files in Python and Rust: people, dates, text, HTML out of RTF, attachments, messages inside messages. The reading API of extract-msg 0.60.2 without its 21 dependencies. No unsafe code, runs in WebAssembly. MIT OR Apache-2.0.",
+      "evidence": {
+        "deployed": false,
+        "published": true,
+        "released": true
+      },
+      "last_commit": {
+        "date": "2027-01-01",
+        "sha": "2883985306fc7507a0173f0765adcee13cbf31aa"
+      },
+      "latest_release": {
+        "date": "2027-01-01",
+        "tag": "v0.1.0"
+      },
+      "logo": {
+        "media_type": "image/svg+xml",
+        "path": "assets/mark-ondark.svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" role=\"img\" aria-label=\"mailslit\">\n  <title>mailslit</title>\n  <mask id=\"fold\"><rect width=\"64\" height=\"64\" fill=\"#fff\"/><path d=\"M13 34.5 L32 47.5 L51 34.5\" fill=\"none\" stroke=\"#000\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></mask>\n  <path d=\"M5 27 H59 V53 A4 4 0 0 1 55 57 H9 A4 4 0 0 1 5 53 Z\" fill=\"#ff9ec4\" mask=\"url(#fold)\"/>\n  <path d=\"M5 22.5 L5 17.5 L50 6.5 L51.6 12 Z\" fill=\"#ff9ec4\"/>\n  <path d=\"M36 21 L62 14.5 L62 20 L42 24 Z\" fill=\"#7ee8d4\"/>\n</svg>"
+      },
+      "packages": [
+        {
+          "date": "2027-01-01",
+          "name": "mailslit",
+          "registry": "crates.io",
+          "url": "https://crates.io/crates/mailslit",
+          "version": "0.1.0"
+        },
+        {
+          "date": "2027-01-01",
+          "name": "mailslit",
+          "registry": "pypi",
+          "url": "https://pypi.org/project/mailslit/",
+          "version": "0.1.0"
+        }
+      ],
+      "repo": "https://github.com/Avarok-Cybersecurity/mailslit",
+      "site": "https://mailslit.avarok.net",
+      "topics": [
+        "attachments",
+        "compound-file",
+        "email",
+        "email-parser",
+        "extract-msg",
+        "mail-parser",
+        "msg",
+        "no-std",
+        "outlook",
+        "outlook-msg",
+        "parser",
+        "pyo3",
+        "python",
+        "python-library",
+        "rtf",
+        "rust",
+        "rust-crate",
+        "webassembly"
+      ]
+    },
     "perennial": {
       "accent": "#fb7f91",
       "description": "Persistent collections for Rust: a drop-in replacement for im and im-rc 15.1. HashMap, HashSet, OrdMap, OrdSet and an RRB Vector with O(1) clone; Vector concat 28.7x faster than imbl. MIT OR Apache-2.0, no unsafe.",
@@ -1691,6 +1751,28 @@
         "7.86x",
         "8.15x",
         "97%"
+      ]
+    },
+    "https://github.com/Avarok-Cybersecurity/mailslit/blob/2883985306fc7507a0173f0765adcee13cbf31aa/README.md": {
+      "figures": [
+        "1.44x",
+        "100%",
+        "11.2x",
+        "115x",
+        "129x",
+        "14.4x",
+        "15.0x",
+        "2.59x",
+        "2027%",
+        "25.6x",
+        "279%",
+        "279x",
+        "3%",
+        "4%",
+        "622%",
+        "8.57x",
+        "97%",
+        "990x"
       ]
     },
     "https://github.com/Avarok-Cybersecurity/perennial/blob/bd50b85c865d514dcd4ac3b9b07a27315ef5597b/README.md": {

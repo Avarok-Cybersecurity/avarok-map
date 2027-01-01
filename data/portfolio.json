@@ -21,7 +21,7 @@
   },
   "categories": [
     {
-      "count": 17,
+      "count": 18,
       "id": "copyleft",
       "subtitle": "Permissively licensed (MIT OR Apache-2.0) rewrites that outrun the copyleft originals",
       "title": "Making things right: Copyleft is dead"
@@ -75,6 +75,7 @@
     "Avarok-Cybersecurity/lattice-db": "6631a825178ec7cfd396e54b20552ee5b32d91cc",
     "Avarok-Cybersecurity/leafmark": "8fc08baceeef200f93f1fa4a414cc553cc4258f2",
     "Avarok-Cybersecurity/leaptick": "ddf1b7b18f5a454066e9ffe167b2f500c053b27f",
+    "Avarok-Cybersecurity/mailslit": "2883985306fc7507a0173f0765adcee13cbf31aa",
     "Avarok-Cybersecurity/perennial": "de93df3c60c38dcde84c179d2ab904dd60555872",
     "Avarok-Cybersecurity/portolan": "ded4e1c3a545adeefc213ec47182d14d6d624ec1",
     "Avarok-Cybersecurity/rillz": "5c3160d2876a77a09b7fc9650b2236aebd7eed8f",
@@ -2562,6 +2563,162 @@
       ]
     },
     {
+      "accent": "#ff9ec4",
+      "category": "copyleft",
+      "dependencies": {
+        "measured_at": "2027-01-01",
+        "other_targets": [],
+        "ours": {
+          "compiled_in": 4,
+          "installed": 0,
+          "name": "mailslit",
+          "registry": "pypi",
+          "total": 4,
+          "version": "0.1.0"
+        },
+        "platform": "x86_64-unknown-linux-gnu",
+        "summary": "dependencies: 4, extract-msg at least 21",
+        "target": {
+          "compiled_in": null,
+          "installed": 21,
+          "name": "extract-msg",
+          "registry": "pypi",
+          "total": 21,
+          "version": "0.60.2"
+        }
+      },
+      "description": "Reads Outlook .msg files in Python and Rust: people, dates, text, HTML out of RTF, attachments, messages inside messages. The reading API of extract-msg 0.60.2 without its 21 dependencies. No unsafe code, runs in WebAssembly. MIT OR Apache-2.0.",
+      "evidence": {
+        "deployed": false,
+        "published": true,
+        "released": true
+      },
+      "headline": "279× faster than extract-msg 0.60.2 on 153 public mails, and 1.44× on the one that gains least",
+      "headline_source": "https://github.com/Avarok-Cybersecurity/mailslit/blob/2883985306fc7507a0173f0765adcee13cbf31aa/README.md",
+      "id": "mailslit",
+      "last_commit": {
+        "date": "2027-01-01",
+        "sha": "2883985306fc7507a0173f0765adcee13cbf31aa"
+      },
+      "latest_release": {
+        "date": "2027-01-01",
+        "tag": "v0.1.0"
+      },
+      "logo": {
+        "media_type": "image/svg+xml",
+        "path": "assets/mark-ondark.svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" role=\"img\" aria-label=\"mailslit\">\n  <title>mailslit</title>\n  <mask id=\"fold\"><rect width=\"64\" height=\"64\" fill=\"#fff\"/><path d=\"M13 34.5 L32 47.5 L51 34.5\" fill=\"none\" stroke=\"#000\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></mask>\n  <path d=\"M5 27 H59 V53 A4 4 0 0 1 55 57 H9 A4 4 0 0 1 5 53 Z\" fill=\"#ff9ec4\" mask=\"url(#fold)\"/>\n  <path d=\"M5 22.5 L5 17.5 L50 6.5 L51.6 12 Z\" fill=\"#ff9ec4\"/>\n  <path d=\"M36 21 L62 14.5 L62 20 L42 24 Z\" fill=\"#7ee8d4\"/>\n</svg>"
+      },
+      "name": "mailslit",
+      "order": 18,
+      "packages": [
+        {
+          "date": "2027-01-01",
+          "name": "mailslit",
+          "registry": "crates.io",
+          "url": "https://crates.io/crates/mailslit",
+          "version": "0.1.0"
+        },
+        {
+          "date": "2027-01-01",
+          "name": "mailslit",
+          "registry": "pypi",
+          "url": "https://pypi.org/project/mailslit/",
+          "version": "0.1.0"
+        }
+      ],
+      "replaces": [
+        {
+          "benchmark": {
+            "headline": "279× faster on 153 public mails, and 1.44× on the one that gains least",
+            "source": "https://github.com/Avarok-Cybersecurity/mailslit/blob/2883985306fc7507a0173f0765adcee13cbf31aa/README.md"
+          },
+          "license": "GPL-3.0",
+          "name": "extract-msg",
+          "reasons_obsoleted": [
+            {
+              "kind": "license",
+              "source": "https://github.com/Avarok-Cybersecurity/mailslit/blob/2883985306fc7507a0173f0765adcee13cbf31aa/README.md",
+              "text": "MIT OR Apache-2.0; extract-msg is GPL-3.0"
+            },
+            {
+              "kind": "speed",
+              "source": "https://github.com/Avarok-Cybersecurity/mailslit/blob/2883985306fc7507a0173f0765adcee13cbf31aa/README.md",
+              "text": "279× faster than extract-msg 0.60.2 on 153 public mails (129 ms against 35.9 s)"
+            },
+            {
+              "kind": "api-compat",
+              "source": "https://github.com/Avarok-Cybersecurity/mailslit/blob/2883985306fc7507a0173f0765adcee13cbf31aa/README.md",
+              "text": "For programs that read: import mailslit as extract_msg gives the same names and values. It does not save"
+            },
+            {
+              "kind": "supply-chain",
+              "source": "https://github.com/Avarok-Cybersecurity/avarok-map/blob/main/data/dependencies.json",
+              "text": "4 dependencies on all levels; extract-msg 0.60.2 has at least 21"
+            }
+          ],
+          "reference_version": "0.60.2",
+          "registry": "pypi:extract-msg",
+          "url": "https://pypi.org/project/extract-msg/"
+        }
+      ],
+      "repo": "https://github.com/Avarok-Cybersecurity/mailslit",
+      "site": null,
+      "site_design": {
+        "density": "airy",
+        "hero": "code",
+        "mode": "auto",
+        "motion": "subtle",
+        "palette": {
+          "accent": {
+            "dark": "#ff9ec4",
+            "light": "#9d174d"
+          },
+          "brand": {
+            "dark": "#7ee8d4",
+            "light": "#115e59"
+          },
+          "neutral": "warm"
+        },
+        "seed": 2874100963,
+        "shape": {
+          "border": "hairline",
+          "radius": "soft"
+        },
+        "template": "gazette",
+        "texture": {
+          "field": "contour",
+          "grain": "fine"
+        },
+        "type": "bricolage"
+      },
+      "site_target": "https://mailslit.avarok.net",
+      "status": "active",
+      "status_reason": "published, released; commit within 14 days",
+      "status_source": "derived",
+      "tagline": "Outlook .msg files for Python",
+      "topics": [
+        "attachments",
+        "compound-file",
+        "email",
+        "email-parser",
+        "extract-msg",
+        "mail-parser",
+        "msg",
+        "no-std",
+        "outlook",
+        "outlook-msg",
+        "parser",
+        "pyo3",
+        "python",
+        "python-library",
+        "rtf",
+        "rust",
+        "rust-crate",
+        "webassembly"
+      ]
+    },
+    {
       "accent": null,
       "category": "ai",
       "dependencies": null,
@@ -3459,9 +3616,9 @@
   "subtitle": "Open-source software from Avarok, by category",
   "title": "The Avarok portfolio",
   "totals": {
-    "active": 21,
+    "active": 22,
     "launched": 7,
     "pending": 4,
-    "projects": 32
+    "projects": 33
   }
 }

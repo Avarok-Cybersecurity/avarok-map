@@ -666,6 +666,39 @@ projects:
             source: https://github.com/Avarok-Cybersecurity/leaptick/blob/764e744c6f9a1247fc265fcf2f0844035f7d852b/README.md
     site_design: {"template": "aurora", "seed": 2640712018, "mode": "dark", "palette": {"accent": {"light": "#3730a3", "dark": "#a5b4fc"}, "brand": {"light": "#9a4a00", "dark": "#fbbf24"}, "neutral": "cool"}, "type": "syne", "hero": "number", "texture": {"grain": "fine", "field": "contour"}, "glass": {"blur": "mid", "tint": "smoke", "pattern": "plain"}, "shape": {"radius": "round", "border": "hairline"}, "density": "regular", "motion": "subtle"}
 
+  - id: mailslit
+    name: mailslit
+    tagline: Outlook .msg files for Python
+    repo: Avarok-Cybersecurity/mailslit
+    site: null
+    category: copyleft
+    order: 18
+    status: null
+    headline:
+      text: "279× faster than extract-msg 0.60.2 on 153 public mails, and 1.44× on the one that gains least"
+      source: https://github.com/Avarok-Cybersecurity/mailslit/blob/2883985306fc7507a0173f0765adcee13cbf31aa/README.md
+    packages: [{ registry: pypi, name: mailslit }, { registry: crates.io, name: mailslit }]
+    replaces:
+      - name: "extract-msg"
+        url: https://pypi.org/project/extract-msg/
+        registry: "pypi:extract-msg"
+        license: "GPL-3.0"
+        reference_version: "0.60.2"
+        benchmark:
+          headline: "279× faster on 153 public mails, and 1.44× on the one that gains least"
+          source: https://github.com/Avarok-Cybersecurity/mailslit/blob/2883985306fc7507a0173f0765adcee13cbf31aa/README.md
+        reasons_obsoleted:
+          - kind: license
+            text: "MIT OR Apache-2.0; extract-msg is GPL-3.0"
+            source: https://github.com/Avarok-Cybersecurity/mailslit/blob/2883985306fc7507a0173f0765adcee13cbf31aa/README.md
+          - kind: speed
+            text: "279× faster than extract-msg 0.60.2 on 153 public mails (129 ms against 35.9 s)"
+            source: https://github.com/Avarok-Cybersecurity/mailslit/blob/2883985306fc7507a0173f0765adcee13cbf31aa/README.md
+          - kind: api-compat
+            text: "For programs that read: import mailslit as extract_msg gives the same names and values. It does not save"
+            source: https://github.com/Avarok-Cybersecurity/mailslit/blob/2883985306fc7507a0173f0765adcee13cbf31aa/README.md
+    site_design: {"template": "gazette", "seed": 2874100963, "mode": "auto", "palette": {"accent": {"light": "#9d174d", "dark": "#ff9ec4"}, "brand": {"light": "#115e59", "dark": "#7ee8d4"}, "neutral": "warm"}, "type": "bricolage", "hero": "code", "texture": {"grain": "fine", "field": "contour"}, "shape": {"radius": "soft", "border": "hairline"}, "density": "airy", "motion": "subtle"}
+
   # AI / Inference
   - id: atlas
     name: atlas

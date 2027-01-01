@@ -25,6 +25,7 @@ Permissively licensed (MIT OR Apache-2.0) rewrites that outrun the copyleft orig
 - [geocrumb](https://geocrumb.avarok.net): 84.6× faster than geohash2 1.1 at encoding a point, with identical strings. Launched, in active development; replaces geohash2 1.1 · AGPL-3.0-or-later; source: https://github.com/Avarok-Cybersecurity/geocrumb.
 - [flintstack](https://flintstack.avarok.net): 2.30× faster than inferno 0.12.8 from a recording of the Rust compiler to the finished flame graph. Launched, in active development; replaces inferno 0.12.8 · CDDL-1.0; dependencies: 3, inferno 46; source: https://github.com/Avarok-Cybersecurity/flintstack.
 - [leaptick](https://leaptick.avarok.net): 15.65× faster than hifitime 4.3.3 from the epoch of a satellite navigation record to its GPS week. Launched, in active development; replaces hifitime 4.3.3 · MPL-2.0; dependencies: 0, hifitime 19; source: https://github.com/Avarok-Cybersecurity/leaptick.
+- [mailslit](https://github.com/Avarok-Cybersecurity/mailslit): 279× faster than extract-msg 0.60.2 on 153 public mails, and 1.44× on the one that gains least. Launched, in active development; replaces extract-msg 0.60.2 · GPL-3.0; dependencies: 4, extract-msg at least 21.
 
 ## AI / Inference
 
