@@ -108,3 +108,13 @@ test('a source that is not all answered gets one short sentence, with no task na
     'Stars for 1 of 29 repositories is being refreshed (GitHub rate limit), and 2 of 29 repositories have no answer yet; showing values from 6 h ago, or — where none has arrived.');
   for (const s of [sourceStatus(k({ failing: 2, never_answered: 2 }), names, now)]) assert.doesNotMatch(s, /HTTP|\d{3} from|\//);
 });
+
+test('the status badges hold their place before the data arrives', () => {
+  const read = (file) => readFileSync(resolve(root, 'public', file), 'utf8');
+  const status = /export const STATUS = \{(.*?)\};/.exec(read('view.js'))[1];
+  const label = (s) => new RegExp(`\\b${s}: '([^']+)'`).exec(status)[1];
+  const order = /\$\('status-legend'\)\.innerHTML = \[([^\]]+)\]/.exec(read('app.js'))[1].match(/\w+/g);
+  const held = /id="status-legend">(.*?)<\/div>/.exec(template)[1];
+  assert.deepEqual([...held.matchAll(/<\/svg>([^<]+) <b/g)].map((m) => m[1]), order.map(label));
+  assert.match(read('theme.css'), /html:not\(\.ready\) \.legend-status \{ visibility: hidden; \}/);
+});
