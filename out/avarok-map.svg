@@ -207,11 +207,11 @@
 <image x="1233" y="1681" width="42" height="42" preserveAspectRatio="xMidYMid meet" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9Im1haWxzbGl0Ij4KICA8dGl0bGU+bWFpbHNsaXQ8L3RpdGxlPgogIDxtYXNrIGlkPSJmb2xkIj48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIGZpbGw9IiNmZmYiLz48cGF0aCBkPSJNMTMgMzQuNSBMMzIgNDcuNSBMNTEgMzQuNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjQuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PC9tYXNrPgogIDxwYXRoIGQ9Ik01IDI3IEg1OSBWNTMgQTQgNCAwIDAgMSA1NSA1NyBIOSBBNCA0IDAgMCAxIDUgNTMgWiIgZmlsbD0iI2ZmOWVjNCIgbWFzaz0idXJsKCNmb2xkKSIvPgogIDxwYXRoIGQ9Ik01IDIyLjUgTDUgMTcuNSBMNTAgNi41IEw1MS42IDEyIFoiIGZpbGw9IiNmZjllYzQiLz4KICA8cGF0aCBkPSJNMzYgMjEgTDYyIDE0LjUgTDYyIDIwIEw0MiAyNCBaIiBmaWxsPSIjN2VlOGQ0Ii8+Cjwvc3ZnPg=="><title>mailslit</title></image>
 <g transform="translate(1690 1672) scale(1.25)"><circle cx="12" cy="12" r="11.2" fill="#34d399" fill-opacity="0.14" stroke="#34d399" stroke-opacity="0.55" stroke-width="1"/><path d="M16.89 9.72A5.4 5.4 0 0 0 7.11 9.72M9.41 8.51L7.11 9.72L6.55 7.18M7.11 14.28A5.4 5.4 0 0 0 16.89 14.28M14.59 15.49L16.89 14.28L17.45 16.82" fill="none" stroke="#34d399" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></g>
 <text x="1302" y="1697" font-family="Inter" font-size="23" font-weight="700" fill="#eef1f8">mailslit</text>
-<text x="1302" y="1723" font-family="Inter" font-size="14" font-weight="500" fill="#a3aec6">crates.io 0.1.0 · PyPI 0.1.0</text>
-<text x="1224" y="1768" font-family="Inter" font-size="17" font-weight="500" fill="#eef1f8">279× faster than extract-msg 0.60.2 on 153 public mails, and</text>
-<text x="1224" y="1792" font-family="Inter" font-size="17" font-weight="500" fill="#eef1f8">1.44× on the one that gains least</text>
+<text x="1302" y="1723" font-family="Inter" font-size="14" font-weight="500" fill="#a3aec6">crates.io 0.2.0 · PyPI 0.1.0</text>
+<text x="1224" y="1768" font-family="Inter" font-size="17" font-weight="500" fill="#eef1f8">454× faster than extract-msg 0.60.2 on 153 public mails, and</text>
+<text x="1224" y="1792" font-family="Inter" font-size="17" font-weight="500" fill="#eef1f8">6.56× on the one that gains least</text>
 <text x="1224" y="1826" font-family="Inter" font-size="14" font-weight="500" fill="#a3aec6">Replaces extract-msg 0.60.2 · GPL-3.0</text>
-<text x="1224" y="1854" font-family="Inter" font-size="14" font-weight="600" fill="#ff9ec4">github.com/Avarok-Cybersecurity/mailslit</text>
+<text x="1224" y="1854" font-family="Inter" font-size="14" font-weight="600" fill="#ff9ec4">mailslit.avarok.net</text>
 <text x="64" y="1970" font-family="Inter" font-size="28" font-weight="700" fill="#eef1f8">AI / Inference</text>
 <rect x="265" y="1949" width="92" height="28" rx="14" fill="#a78bfa" fill-opacity="0.16"/>
 <text x="277" y="1968" font-family="Inter" font-size="14" font-weight="600" fill="#a78bfa">2 projects</text>

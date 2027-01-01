@@ -15,7 +15,7 @@
         "url": "https://blog.thomaspbraun.com/"
       }
     ],
-    "source": "https://github.com/tbraun96/tbraun96/blob/de568e08e15a4a80e17e8e0950d703b879b63a22/content/career.json",
+    "source": "https://github.com/tbraun96/tbraun96/blob/5c862de6c9b533a6b061c2e62280817d5244dfa2/content/career.json",
     "website": "https://thomaspbraun.com"
   },
   "live_stats_up": true,
@@ -833,19 +833,19 @@
     },
     "mailslit": {
       "accent": "#ff9ec4",
-      "description": "Reads Outlook .msg files in Python and Rust: people, dates, text, HTML out of RTF, attachments, messages inside messages. The reading API of extract-msg 0.60.2 without its 21 dependencies. No unsafe code, runs in WebAssembly. MIT OR Apache-2.0.",
+      "description": "Reads, saves and writes Outlook .msg files in Python and Rust: people, dates, text, HTML, attachments, PDF. The API of extract-msg 0.60.2 with 4 dependencies instead of 21. No unsafe code, runs in WebAssembly. MIT OR Apache-2.0.",
       "evidence": {
-        "deployed": false,
+        "deployed": true,
         "published": true,
         "released": true
       },
       "last_commit": {
         "date": "2027-01-01",
-        "sha": "7d97dd7ce75191adc44143406a5e33e7ffdd2037"
+        "sha": "084b96126f69c7dbef9dcc8b098c8b222457c40b"
       },
       "latest_release": {
         "date": "2027-01-01",
-        "tag": "v0.1.0"
+        "tag": "v0.2.0"
       },
       "logo": {
         "media_type": "image/svg+xml",
@@ -858,7 +858,7 @@
           "name": "mailslit",
           "registry": "crates.io",
           "url": "https://crates.io/crates/mailslit",
-          "version": "0.1.0"
+          "version": "0.2.0"
         },
         {
           "date": "2027-01-01",
@@ -1753,26 +1753,30 @@
         "97%"
       ]
     },
-    "https://github.com/Avarok-Cybersecurity/mailslit/blob/2883985306fc7507a0173f0765adcee13cbf31aa/README.md": {
+    "https://github.com/Avarok-Cybersecurity/mailslit/blob/084b96126f69c7dbef9dcc8b098c8b222457c40b/README.md": {
       "figures": [
-        "1.44x",
         "100%",
-        "11.2x",
-        "115x",
-        "129x",
-        "14.4x",
-        "15.0x",
-        "2.59x",
+        "127x",
+        "13.1x",
+        "16.2x",
         "2027%",
-        "25.6x",
-        "279%",
-        "279x",
+        "211x",
         "3%",
+        "3.67x",
         "4%",
+        "454%",
+        "454x",
+        "5.96x",
+        "6.56x",
         "622%",
-        "8.57x",
-        "97%",
-        "990x"
+        "7.06x",
+        "7.84x",
+        "8.44x",
+        "9.35x",
+        "91.2x",
+        "95.2x",
+        "955x",
+        "97%"
       ]
     },
     "https://github.com/Avarok-Cybersecurity/perennial/blob/bd50b85c865d514dcd4ac3b9b07a27315ef5597b/README.md": {

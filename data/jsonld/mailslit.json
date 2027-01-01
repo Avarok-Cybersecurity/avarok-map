@@ -1,6 +1,6 @@
 {
   "@context": "https://schema.org",
-  "@id": "https://github.com/Avarok-Cybersecurity/mailslit#software",
+  "@id": "https://mailslit.avarok.net#software",
   "@type": [
     "SoftwareApplication",
     "Product"
@@ -16,7 +16,7 @@
     "name": "Avarok"
   },
   "dateModified": "2027-01-01",
-  "description": "279× faster than extract-msg 0.60.2 on 153 public mails, and 1.44× on the one that gains least",
+  "description": "454× faster than extract-msg 0.60.2 on 153 public mails, and 6.56× on the one that gains least",
   "isSimilarTo": [
     {
       "@type": [
@@ -49,9 +49,10 @@
     "url": "https://avarok.net"
   },
   "sameAs": [
+    "https://github.com/Avarok-Cybersecurity/mailslit",
     "https://crates.io/crates/mailslit",
     "https://pypi.org/project/mailslit/"
   ],
-  "softwareVersion": "0.1.0",
-  "url": "https://github.com/Avarok-Cybersecurity/mailslit"
+  "softwareVersion": "0.2.0",
+  "url": "https://mailslit.avarok.net"
 }
