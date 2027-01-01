@@ -7,7 +7,7 @@
       "repo": "Avarok-Cybersecurity/avarok-map",
       "branch": "feat/supply-chain",
       "state": "in-progress",
-      "summary": "Measured dependency counts in the data and on the city page; exact pins in the package repositories.",
+      "summary": "Measured dependency counts in the data and on the city page: pull request 25 is green and waits for review.",
       "updated": "2026-12-31"
     },
     {
