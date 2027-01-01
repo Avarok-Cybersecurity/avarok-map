@@ -88,7 +88,7 @@
       },
       "last_commit": {
         "date": "2027-01-01",
-        "sha": "a5a207c818ff7490476fec37d7be9b8f7a52fab1"
+        "sha": "659679f9609a1bbef0d20a1d83c8943811b76ea1"
       },
       "latest_release": null,
       "logo": {
@@ -170,8 +170,8 @@
         "released": true
       },
       "last_commit": {
-        "date": "2026-12-31",
-        "sha": "1c5768884f6f93e346c01004cf7013b2e4bfb7e1"
+        "date": "2027-01-01",
+        "sha": "bc55eb41f86694082dd11629385557d715f0cfeb"
       },
       "latest_release": {
         "date": "2026-12-31",
@@ -197,7 +197,7 @@
       },
       "last_commit": {
         "date": "2027-01-01",
-        "sha": "c171f55cb303d490bbfa1bbd981cb4d5c8dea8de"
+        "sha": "28e31da8c5699ac23921c901ebf5583fb8fd6afa"
       },
       "latest_release": {
         "date": "2026-12-24",
@@ -276,7 +276,7 @@
       },
       "last_commit": {
         "date": "2027-01-01",
-        "sha": "c517cc053744cc09a07cf15d79ebd43328d2dea5"
+        "sha": "8003d5fa2d322f8931599491049b5ba1f6719867"
       },
       "latest_release": {
         "date": "2026-12-24",
@@ -332,8 +332,8 @@
         "sha": "97e9b9072ee1a91b001046a17c2e7ba378738356"
       },
       "latest_release": {
-        "date": "2026-12-31",
-        "tag": "v0.1.0"
+        "date": "2027-01-01",
+        "tag": "v0.1.1"
       },
       "logo": {
         "media_type": "image/svg+xml",
@@ -443,7 +443,7 @@
       },
       "last_commit": {
         "date": "2027-01-01",
-        "sha": "49a5e6d6b3f99fc71a8d41131566c4f237712df2"
+        "sha": "ece968d433d36a9fb46d99c34cc3bd2de0925747"
       },
       "latest_release": {
         "date": "2026-12-31",
@@ -551,7 +551,7 @@
       },
       "last_commit": {
         "date": "2027-01-01",
-        "sha": "11eca4d4033bdb77dc557cfe8619f9220935cc09"
+        "sha": "c3c4607af2fea792adfb3234e6bf84f52e862b1e"
       },
       "latest_release": {
         "date": "2026-12-31",
@@ -786,7 +786,7 @@
       },
       "last_commit": {
         "date": "2027-01-01",
-        "sha": "081c18f2e101900d27723e092951ea28b400f81e"
+        "sha": "c5c54a31c81b9fd8c7450692dc2cdb5c8935ba3d"
       },
       "latest_release": {
         "date": "2026-12-02",
@@ -1090,7 +1090,7 @@
       },
       "last_commit": {
         "date": "2027-01-01",
-        "sha": "4841d51d1fb392b0020f1dc15382c8a0e309ace7"
+        "sha": "822a0e6655b349a733221f5960ab340a72fa6ba7"
       },
       "latest_release": {
         "date": "2026-12-31",
@@ -1143,11 +1143,11 @@
       },
       "last_commit": {
         "date": "2027-01-01",
-        "sha": "6ed5346024f11c28ef6054ff05374cd7e3f14edc"
+        "sha": "7a37bd6574dacd2f7bbecd5e2313b1663403a7f0"
       },
       "latest_release": {
-        "date": "2026-11-29",
-        "tag": "v0.1.1"
+        "date": "2027-01-01",
+        "tag": "v0.2.0"
       },
       "logo": {
         "media_type": "image/svg+xml",
@@ -1156,11 +1156,11 @@
       },
       "packages": [
         {
-          "date": "2026-11-29",
+          "date": "2027-01-01",
           "name": "@avarok/vortex",
           "registry": "npm",
           "url": "https://www.npmjs.com/package/@avarok/vortex",
-          "version": "0.1.1"
+          "version": "0.2.0"
         }
       ],
       "repo": "https://github.com/Avarok-Cybersecurity/vortex",
@@ -1239,7 +1239,7 @@
       },
       "last_commit": {
         "date": "2027-01-01",
-        "sha": "2856760baa073e324b82f202b7c72272a81b9442"
+        "sha": "1bde4840caf9e90388916a43cacd6b5752887951"
       },
       "latest_release": {
         "date": "2026-09-28",

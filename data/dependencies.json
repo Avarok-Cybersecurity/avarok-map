@@ -1169,16 +1169,13 @@
       "measured_at": "2027-01-01",
       "other_targets": [],
       "ours": {
-        "compiled_in": null,
-        "installed": 2,
+        "compiled_in": 0,
+        "installed": 0,
         "name": "@avarok/vortex",
-        "packages": [
-          "@napi-rs/nice-linux-x64-gnu@1.1.1",
-          "@napi-rs/nice@1.1.1"
-        ],
+        "packages": [],
         "registry": "npm",
-        "total": 2,
-        "version": "0.1.1"
+        "total": 0,
+        "version": "0.2.0"
       },
       "platform": "x86_64-unknown-linux-gnu",
       "target": {
