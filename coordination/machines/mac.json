@@ -1,14 +1,14 @@
 {
   "host": "mac",
-  "updated": "2026-12-24",
+  "updated": "2026-12-31",
   "work": [
     {
       "project": "avarok-map",
       "repo": "Avarok-Cybersecurity/avarok-map",
-      "branch": "main",
-      "state": "done",
-      "summary": "First version shipped: infographic, collector, daily collection and this coordination protocol.",
-      "updated": "2026-12-24"
+      "branch": "feat/supply-chain",
+      "state": "in-progress",
+      "summary": "Measured dependency counts in the data and on the city page; exact pins in the package repositories.",
+      "updated": "2026-12-31"
     },
     {
       "project": "contourist",
