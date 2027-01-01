@@ -776,6 +776,50 @@
         "webassembly"
       ]
     },
+    "leaptick": {
+      "accent": "#a5b4fc",
+      "description": "Epochs and durations with nanosecond precision in UTC, TAI, TT, ET, TDB, GPS, Galileo and BeiDou time. A drop-in replacement for the hifitime crate with no dependencies and no unsafe.",
+      "evidence": {
+        "deployed": false,
+        "published": false,
+        "released": false
+      },
+      "last_commit": {
+        "date": "2027-01-01",
+        "sha": "764e744c6f9a1247fc265fcf2f0844035f7d852b"
+      },
+      "latest_release": null,
+      "logo": {
+        "media_type": "image/svg+xml",
+        "path": "assets/mark-ondark.svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" fill=\"none\" role=\"img\" aria-label=\"leaptick\">\n  <title>leaptick</title>\n  <path d=\"M29 19 L29 10\" stroke=\"#a5b4fc\" stroke-width=\"5.5\" stroke-linecap=\"round\"/>\n  <path d=\"M41.5 13.35 L46 5.56\" stroke=\"#fbbf24\" stroke-width=\"7\" stroke-linecap=\"round\"/>\n  <path d=\"M42.86 27 L50.65 22.5\" stroke=\"#a5b4fc\" stroke-width=\"5.5\" stroke-linecap=\"round\"/>\n  <path d=\"M45 35 L54 35\" stroke=\"#a5b4fc\" stroke-width=\"5.5\" stroke-linecap=\"round\"/>\n  <path d=\"M42.86 43 L50.65 47.5\" stroke=\"#a5b4fc\" stroke-width=\"5.5\" stroke-linecap=\"round\"/>\n  <path d=\"M37 48.86 L41.5 56.65\" stroke=\"#a5b4fc\" stroke-width=\"5.5\" stroke-linecap=\"round\"/>\n  <path d=\"M29 51 L29 60\" stroke=\"#a5b4fc\" stroke-width=\"5.5\" stroke-linecap=\"round\"/>\n  <path d=\"M21 48.86 L16.5 56.65\" stroke=\"#a5b4fc\" stroke-width=\"5.5\" stroke-linecap=\"round\"/>\n  <path d=\"M15.14 43 L7.35 47.5\" stroke=\"#a5b4fc\" stroke-width=\"5.5\" stroke-linecap=\"round\"/>\n  <path d=\"M13 35 L4 35\" stroke=\"#a5b4fc\" stroke-width=\"5.5\" stroke-linecap=\"round\"/>\n  <path d=\"M15.14 27 L7.35 22.5\" stroke=\"#a5b4fc\" stroke-width=\"5.5\" stroke-linecap=\"round\"/>\n  <path d=\"M21 21.14 L16.5 13.35\" stroke=\"#a5b4fc\" stroke-width=\"5.5\" stroke-linecap=\"round\"/>\n  <circle cx=\"29\" cy=\"35\" r=\"5\" fill=\"#fbbf24\"/>\n</svg>"
+      },
+      "packages": [],
+      "repo": "https://github.com/Avarok-Cybersecurity/leaptick",
+      "site": "https://leaptick.avarok.net",
+      "topics": [
+        "aerospace",
+        "astrodynamics",
+        "astronomy",
+        "beidou",
+        "duration",
+        "ephemeris",
+        "epoch",
+        "galileo",
+        "gnss",
+        "gps",
+        "hifitime",
+        "leap-seconds",
+        "no-std",
+        "rust",
+        "rust-library",
+        "tai",
+        "time",
+        "time-scales",
+        "utc",
+        "webassembly"
+      ]
+    },
     "perennial": {
       "accent": "#fb7f91",
       "description": "Persistent collections for Rust: a drop-in replacement for im and im-rc 15.1. HashMap, HashSet, OrdMap, OrdSet and an RRB Vector with O(1) clone; Vector concat 28.7x faster than imbl. MIT OR Apache-2.0, no unsafe.",
@@ -1591,6 +1635,51 @@
         "93401%",
         "97%",
         "978x"
+      ]
+    },
+    "https://github.com/Avarok-Cybersecurity/leaptick/blob/764e744c6f9a1247fc265fcf2f0844035f7d852b/README.md": {
+      "figures": [
+        "0%",
+        "1.04x",
+        "1.20x",
+        "1.25x",
+        "1.27x",
+        "1.41x",
+        "1.42x",
+        "10.00x",
+        "10.35x",
+        "100%",
+        "11.40x",
+        "15.25x",
+        "15.65%",
+        "15.65x",
+        "16.70x",
+        "17.87x",
+        "2.21x",
+        "2.80x",
+        "3%",
+        "3.05x",
+        "3.13x",
+        "3.24x",
+        "3.30x",
+        "3.39x",
+        "3.98x",
+        "4.11x",
+        "4.21x",
+        "4.65x",
+        "4.77x",
+        "5.09x",
+        "6.01x",
+        "6.10x",
+        "6.31x",
+        "67.22x",
+        "7.18x",
+        "7.30x",
+        "7.33x",
+        "7.54x",
+        "7.86x",
+        "8.15x",
+        "97%"
       ]
     },
     "https://github.com/Avarok-Cybersecurity/perennial/blob/bd50b85c865d514dcd4ac3b9b07a27315ef5597b/README.md": {

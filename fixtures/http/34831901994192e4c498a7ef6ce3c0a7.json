@@ -1,0 +1,7 @@
+{
+ "url": "https://api.github.com/repos/Avarok-Cybersecurity/tinto/contents/assets/palette.json?ref=822a0e6655b349a733221f5960ab340a72fa6ba7",
+ "accept": "application/vnd.github.raw+json",
+ "status": 200,
+ "contentType": "application/vnd.github.raw+json; charset=utf-8",
+ "bodyBase64": "ewogICJuYW1lIjogInRpbnRvIiwKICAiYWNjZW50IjogeyAibGlnaHQiOiAiIzFkNGVkOCIsICJkYXJrIjogIiM3YWEyZmYiIH0sCiAgIm1hcmsiOiB7CiAgICAibGlnaHQiOiB7ICJpbmsiOiAiIzZFNTlBNSIsICJkeWUiOiAiIzFkNGVkOCIgfSwKICAgICJkYXJrIjogeyAiaW5rIjogIiM5Qjg3RjUiLCAiZHllIjogIiM3YWEyZmYiIH0KICB9Cn0K"
+}
