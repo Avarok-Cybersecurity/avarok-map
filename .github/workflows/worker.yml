@@ -90,14 +90,14 @@ jobs:
         run: |
           set -euo pipefail
           # A run that fails to record the page (a Lighthouse runtime error such as
-          # NO_NAVSTART, not a score) is taken once more; every score still faces the gate.
+          # NO_NAVSTART, not a score) is taken again, five times at most; every score still faces the gate.
           for i in 1 2 3; do
             for form in mobile desktop; do
               preset=(); [ "$form" = desktop ] && preset=(--preset=desktop)
-              for attempt in 1 2; do
+              for attempt in 1 2 3 4 5; do
                 npx --yes "lighthouse@${LIGHTHOUSE_VERSION}" http://127.0.0.1:8787/ "${preset[@]}" --quiet \
                   --chrome-flags="--headless=new --no-sandbox" --output=json --output-path="$RUNNER_TEMP/lh-$form-$i.json" && break
-                [ "$attempt" = 2 ] && exit 1
+                [ "$attempt" = 5 ] && exit 1
               done
             done
           done
@@ -175,14 +175,14 @@ jobs:
           curl -fsS https://city.avarok.net/ | grep -q 'rel="author"'
           curl -fsSI https://city.avarok.net/ | grep -qi '^cache-control:.*no-transform'
           # A run that fails to record the page (a Lighthouse runtime error such as
-          # NO_NAVSTART, not a score) is taken once more; every score still faces the gate.
+          # NO_NAVSTART, not a score) is taken again, five times at most; every score still faces the gate.
           for i in 1 2 3; do
             for form in mobile desktop; do
               preset=(); [ "$form" = desktop ] && preset=(--preset=desktop)
-              for attempt in 1 2; do
+              for attempt in 1 2 3 4 5; do
                 npx --yes "lighthouse@${LIGHTHOUSE_VERSION}" https://city.avarok.net/ "${preset[@]}" --quiet \
                   --chrome-flags="--headless=new --no-sandbox" --output=json --output-path="$RUNNER_TEMP/live-$form-$i.json" && break
-                [ "$attempt" = 2 ] && exit 1
+                [ "$attempt" = 5 ] && exit 1
               done
             done
           done

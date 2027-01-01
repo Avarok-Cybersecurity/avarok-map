@@ -220,4 +220,4 @@ footer { margin-top: 40px; padding: 0 4px; color: var(--ink-3); font-size: 12.5p
 @media (min-width: 761px) { .ptable td.c-stats { display: none; } }
 /* Narrower tables keep the dependency counts; what goes is in the building's own panel. */
 @media (min-width: 761px) and (max-width: 1300px) { .ptable :is(.c-deps, .c-rel) { display: none; } }
-@media (min-width: 761px) and (max-width: 1080px) { .ptable :is(.c-stars, .c-d7) { display: none; } .ptable td { padding-inline: 7px; } }
+@media (min-width: 761px) and (max-width: 1080px) { .ptable :is(.c-stars, .c-d7) { display: none; } .ptable :is(th, td) { padding-inline: 7px; } }
