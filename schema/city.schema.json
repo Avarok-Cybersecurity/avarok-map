@@ -351,8 +351,10 @@
                   "wasm",
                   "no_std",
                   "maintenance",
-                  "api-compat"
-                ]
+                  "api-compat",
+                  "supply-chain"
+                ],
+                "description": "supply-chain is never written in city.yaml: the build adds it from data/dependencies.json where the replaced package has more dependencies"
               },
               "text": {
                 "$ref": "#/$defs/text"

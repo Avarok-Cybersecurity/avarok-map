@@ -113,6 +113,7 @@ export function buildModel({ catalog, packages, daily, releases, tasks, lists },
       repo_created: repoFacts?.created ?? null,
       dependents: crates.length ? crates.flatMap((k) => k.dependents ?? []).sort((a, b) => (a.date < b.date ? -1 : a.date > b.date ? 1 : a.name < b.name ? -1 : 1)) : null,
       replaces,
+      dependencies: p.dependencies ?? null,
       releases: projectReleases,
       sources: [...own.flatMap((k) => k.sources), ...(gh ? taskFor.get(gh) ?? [] : [])],
     };

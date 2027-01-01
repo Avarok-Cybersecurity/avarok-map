@@ -8,7 +8,7 @@ const author = { name: 'Thomas Braun', website: 'https://thomaspbraun.com', sour
   profiles: [{ label: 'GitHub', url: 'https://github.com/tbraun96' }, { label: 'LinkedIn', url: 'https://linkedin.com/in/tpbraun' }] };
 const proj = (id, status, over = {}) => {
   const p = { id, name: id, tagline: `${id} thing`, headline: `${id} headline`, category: 'c', status,
-    site: `https://${id}.avarok.net`, repo: `https://github.com/o/${id}`, packages: [], replaces: [], site_design: null, ...over };
+    site: `https://${id}.avarok.net`, repo: `https://github.com/o/${id}`, packages: [], replaces: [], dependencies: null, site_design: null, ...over };
   return { site_target: p.site, ...p };
 };
 const portfolio = { author, categories: [{ id: 'c', title: 'Cat' }],
@@ -18,7 +18,7 @@ const SHA = 'f'.repeat(40);
 test('the network is every other shipped project, in city order, site or else repo', () => {
   assert.deepEqual(network(portfolio, 'a').map((n) => [n.id, n.site]), [['b', 'https://github.com/o/b'], ['d', 'https://d.avarok.net']]);
   const doc = siteInput(portfolio, portfolio.projects[0]);
-  assert.deepEqual(Object.keys(doc).sort(), ['generated', 'identity', 'network', 'packages', 'replaces', 'site_design']);
+  assert.deepEqual(Object.keys(doc).sort(), ['dependencies', 'generated', 'identity', 'network', 'packages', 'replaces', 'site_design']);
   assert.deepEqual(doc.identity.category, { id: 'c', title: 'Cat' });
 });
 

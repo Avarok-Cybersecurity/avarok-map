@@ -175,10 +175,25 @@ export function projectsFile(json) {
     });
     return {
       id: p.id, name: String(p.name), category: String(p.category), status: p.status, headline: p.headline ?? null,
-      repo, site: p.site ?? null, position, packages, replaces,
+      repo, site: p.site ?? null, position, packages, replaces, dependencies: dependencyCounts(p.dependencies ?? null, p.id),
     };
   });
   return { as_of: day(json.as_of, 'projects.json as_of'), projects };
+}
+
+// The measured dependency counts, or null for a project without any (and for
+// data from before they were measured). A null number stays null: not known.
+function dependencyCounts(d, id) {
+  if (d === null) return null;
+  const whole = (v, what) => {
+    if (v !== null && !(Number.isInteger(v) && v >= 0)) fail('projects.json', `${id}: bad dependency count ${what}`);
+    return v;
+  };
+  const count = (c, what) => ({ name: String(c?.name), version: String(c?.version), total: whole(c?.total, what), installed: whole(c?.installed, what), compiled_in: whole(c?.compiled_in, what) });
+  return {
+    ours: count(d.ours, 'ours'), target: count(d.target, 'target'), other_targets: (d.other_targets ?? []).map((c) => count(c, 'other_targets')),
+    platform: String(d.platform), measured_at: day(d.measured_at, `projects.json ${id} measured_at`), summary: String(d.summary),
+  };
 }
 
 // avarok-map's data/portfolio.json, read only for presentation: category

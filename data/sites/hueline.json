@@ -1,4 +1,26 @@
 {
+  "dependencies": {
+    "measured_at": "2027-01-01",
+    "other_targets": [],
+    "ours": {
+      "compiled_in": 5,
+      "installed": 0,
+      "name": "hueline",
+      "registry": "pypi",
+      "total": 5,
+      "version": "0.1.0"
+    },
+    "platform": "x86_64-unknown-linux-gnu",
+    "summary": "dependencies: 5, ansi2html 0",
+    "target": {
+      "compiled_in": 0,
+      "installed": 0,
+      "name": "ansi2html",
+      "registry": "pypi",
+      "total": 0,
+      "version": "1.9.5"
+    }
+  },
   "generated": "Generated from city.yaml in https://github.com/Avarok-Cybersecurity/avarok-map. Do not edit; open a pull request there.",
   "identity": {
     "category": {
@@ -103,7 +125,7 @@
       "tagline": "geohashes for Python"
     },
     {
-      "headline": "3.14× faster than inferno 0.12.8 from perf output to the finished flame graph, with identical output",
+      "headline": "2.30× faster than inferno 0.12.8 from a recording of the Rust compiler to the finished flame graph",
       "id": "flintstack",
       "name": "flintstack",
       "site": "https://flintstack.avarok.net",

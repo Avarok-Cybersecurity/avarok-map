@@ -5,12 +5,17 @@
     "SoftwareApplication",
     "Product"
   ],
+  "additionalProperty": {
+    "@type": "PropertyValue",
+    "name": "dependencies of version 0.1.2, all levels",
+    "value": 16
+  },
   "applicationCategory": "DeveloperApplication",
   "brand": {
     "@type": "Brand",
     "name": "Avarok"
   },
-  "dateModified": "2026-12-31",
+  "dateModified": "2027-01-01",
   "description": "axe.run 1.4–3.0× faster than axe-core 4.14.1",
   "isSimilarTo": [
     {

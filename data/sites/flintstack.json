@@ -1,4 +1,26 @@
 {
+  "dependencies": {
+    "measured_at": "2027-01-01",
+    "other_targets": [],
+    "ours": {
+      "compiled_in": 0,
+      "installed": 3,
+      "name": "flintstack",
+      "registry": "crates.io",
+      "total": 3,
+      "version": "0.1.1"
+    },
+    "platform": "x86_64-unknown-linux-gnu",
+    "summary": "dependencies: 3, inferno 46",
+    "target": {
+      "compiled_in": 0,
+      "installed": 46,
+      "name": "inferno",
+      "registry": "crates.io",
+      "total": 46,
+      "version": "0.12.8"
+    }
+  },
   "generated": "Generated from city.yaml in https://github.com/Avarok-Cybersecurity/avarok-map. Do not edit; open a pull request there.",
   "identity": {
     "category": {
@@ -199,32 +221,37 @@
       "name": "flintstack",
       "registry": "crates.io",
       "url": "https://crates.io/crates/flintstack",
-      "version": "0.1.0"
+      "version": "0.1.1"
     }
   ],
   "replaces": [
     {
       "benchmark": {
-        "headline": "3.14× faster from 81.1 MB of perf output to the finished SVG, 4 threads",
-        "source": "https://github.com/Avarok-Cybersecurity/flintstack/blob/caa6170ab1ca2227ea98b7feb3fa0d5efa710111/README.md"
+        "headline": "2.30× faster from a 9.75 MB recording of the Rust compiler to the finished SVG, 4 threads",
+        "source": "https://github.com/Avarok-Cybersecurity/flintstack/blob/97e9b9072ee1a91b001046a17c2e7ba378738356/README.md"
       },
       "license": "CDDL-1.0",
       "name": "inferno",
       "reasons_obsoleted": [
         {
           "kind": "license",
-          "source": "https://github.com/Avarok-Cybersecurity/flintstack/blob/caa6170ab1ca2227ea98b7feb3fa0d5efa710111/README.md",
+          "source": "https://github.com/Avarok-Cybersecurity/flintstack/blob/97e9b9072ee1a91b001046a17c2e7ba378738356/README.md",
           "text": "MIT OR Apache-2.0; inferno is CDDL-1.0"
         },
         {
           "kind": "speed",
-          "source": "https://github.com/Avarok-Cybersecurity/flintstack/blob/caa6170ab1ca2227ea98b7feb3fa0d5efa710111/README.md",
-          "text": "3.14× faster than inferno 0.12.8 from perf output to the finished SVG (132 vs 416 ms, 4 threads) and 4.12× at drawing"
+          "source": "https://github.com/Avarok-Cybersecurity/flintstack/blob/97e9b9072ee1a91b001046a17c2e7ba378738356/README.md",
+          "text": "2.30× faster than inferno 0.12.8 from a 9.75 MB recording of the Rust compiler to the finished SVG (15.0 vs 34.5 ms, 4 threads), up to 3.37× on other recordings"
         },
         {
           "kind": "api-compat",
-          "source": "https://github.com/Avarok-Cybersecurity/flintstack/blob/caa6170ab1ca2227ea98b7feb3fa0d5efa710111/README.md",
+          "source": "https://github.com/Avarok-Cybersecurity/flintstack/blob/97e9b9072ee1a91b001046a17c2e7ba378738356/README.md",
           "text": "A drop-in replacement: rename the dependency, with inferno's own 220 tests passing unmodified"
+        },
+        {
+          "kind": "supply-chain",
+          "source": "https://github.com/Avarok-Cybersecurity/avarok-map/blob/main/data/dependencies.json",
+          "text": "3 dependencies on all levels; inferno 0.12.8 has 46"
         }
       ],
       "reference_version": "0.12.8",

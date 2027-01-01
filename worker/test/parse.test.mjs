@@ -74,6 +74,17 @@ test('projects.json: what to track and how to describe it, validated', () => {
   assert.throws(() => parse.projectsFile(only({ ...one, replaces: [{ ...one.replaces[0], registry: 'github:../x' }] })), /replaces/);
 });
 
+test('projects.json: measured dependency counts pass through; absent is null, and a number that is none is refused', () => {
+  const file = fixture('catalog-projects.json');
+  const one = file.projects.find((p) => p.id === 'perennial');
+  const read = (dependencies) => parse.projectsFile({ ...file, projects: [{ ...one, dependencies }] }).projects[0].dependencies;
+  assert.deepEqual([read(one.dependencies).ours.total, read(one.dependencies).target.total, read(one.dependencies).other_targets.length], [0, 6, 1]);
+  assert.equal(read(one.dependencies).summary, 'dependencies: 0, im 6');
+  assert.equal(read(undefined), null);
+  assert.equal(read({ ...one.dependencies, target: { ...one.dependencies.target, total: null } }).target.total, null);
+  for (const bad of [-1, 1.5, '3', undefined]) assert.throws(() => read({ ...one.dependencies, ours: { ...one.dependencies.ours, total: bad } }), /bad dependency count/);
+});
+
 test('portfolio.json: category titles, accents and logos only', () => {
   const { categories, looks } = parse.portfolioPresentation(fixture('catalog-portfolio.json'));
   assert.deepEqual(categories.map((c) => c.id), ['copyleft', 'ai', 'security']);

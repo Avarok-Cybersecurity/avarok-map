@@ -5,7 +5,7 @@ import { ageOf, sourceStatus } from './adapt.js';
 import { select } from './buildings.js';
 
 // ---------- roads ----------
-const KIND = { license: 'Licence', speed: 'Speed', 'api-compat': 'Drop-in API', wasm: 'WebAssembly', no_std: 'no_std', 'pure-rust': 'Pure Rust', 'no-c-toolchain': 'No C toolchain', maintenance: 'Maintained' };
+const KIND = { license: 'Licence', speed: 'Speed', 'api-compat': 'Drop-in API', wasm: 'WebAssembly', no_std: 'no_std', 'pure-rust': 'Pure Rust', 'no-c-toolchain': 'No C toolchain', maintenance: 'Maintained', 'supply-chain': 'Fewer dependencies' };
 const byId = Object.fromEntries(S.projects.map((p) => [p.id, p]));
 const regOf = (r) => REG[r] ?? { label: 'GitHub', color: '--c-neutral' };
 const counted = S.replaces.filter((l) => l.d30 > 0);

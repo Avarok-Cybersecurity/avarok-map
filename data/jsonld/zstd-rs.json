@@ -5,12 +5,17 @@
     "SoftwareApplication",
     "Product"
   ],
+  "additionalProperty": {
+    "@type": "PropertyValue",
+    "name": "dependencies of version 0.1.0, all levels",
+    "value": 0
+  },
   "applicationCategory": "DeveloperApplication",
   "brand": {
     "@type": "Brand",
     "name": "Avarok"
   },
-  "dateModified": "2026-12-31",
+  "dateModified": "2027-01-01",
   "description": "Pure-Rust, no_std Zstandard; level 1 compresses 2.8-7x faster than ruzstd",
   "isSimilarTo": [
     {

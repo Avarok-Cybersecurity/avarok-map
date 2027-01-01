@@ -1,9 +1,31 @@
 {
-  "as_of": "2026-12-31",
+  "as_of": "2027-01-01",
   "live_stats": "https://city.avarok.net",
   "projects": [
     {
       "category": "copyleft",
+      "dependencies": {
+        "measured_at": "2027-01-01",
+        "other_targets": [],
+        "ours": {
+          "compiled_in": 36,
+          "installed": 0,
+          "name": "leafmark",
+          "registry": "pypi",
+          "total": 36,
+          "version": "0.1.1"
+        },
+        "platform": "x86_64-unknown-linux-gnu",
+        "summary": "dependencies: 36, pymupdf4llm at least 11",
+        "target": {
+          "compiled_in": null,
+          "installed": 11,
+          "name": "pymupdf4llm",
+          "registry": "pypi",
+          "total": 11,
+          "version": "2.3"
+        }
+      },
       "description": "PDF to Markdown and text extraction in pure Rust: a drop-in for pymupdf4llm's to_markdown and PyMuPDF's get_text, for Python, Rust and WebAssembly. MIT OR Apache-2.0.",
       "headline": "106×–401× faster than pymupdf4llm 2.3 on one thread",
       "id": "leafmark",
@@ -79,6 +101,28 @@
     },
     {
       "category": "copyleft",
+      "dependencies": {
+        "measured_at": "2027-01-01",
+        "other_targets": [],
+        "ours": {
+          "compiled_in": 5,
+          "installed": 0,
+          "name": "scribal-md",
+          "registry": "pypi",
+          "total": 5,
+          "version": "0.1.1"
+        },
+        "platform": "x86_64-unknown-linux-gnu",
+        "summary": "dependencies: 5, html2text 0",
+        "target": {
+          "compiled_in": 0,
+          "installed": 0,
+          "name": "html2text",
+          "registry": "pypi",
+          "total": 0,
+          "version": "2025.4.15"
+        }
+      },
       "description": "HTML to Markdown-structured text for Python: a drop-in replacement for html2text 2025.4 with a Rust core. Same API, same output, 15.8x faster.",
       "headline": "15.8× faster than html2text 2025.4.15 on one thread",
       "id": "scribal",
@@ -132,6 +176,37 @@
     },
     {
       "category": "copyleft",
+      "dependencies": {
+        "measured_at": "2027-01-01",
+        "other_targets": [
+          {
+            "compiled_in": 0,
+            "installed": 6,
+            "name": "im-rc",
+            "registry": "crates.io",
+            "total": 6,
+            "version": "15.1.0"
+          }
+        ],
+        "ours": {
+          "compiled_in": 0,
+          "installed": 0,
+          "name": "perennial",
+          "registry": "crates.io",
+          "total": 0,
+          "version": "0.1.0"
+        },
+        "platform": "x86_64-unknown-linux-gnu",
+        "summary": "dependencies: 0, im 6",
+        "target": {
+          "compiled_in": 0,
+          "installed": 6,
+          "name": "im",
+          "registry": "crates.io",
+          "total": 6,
+          "version": "15.1.0"
+        }
+      },
       "description": "Persistent collections for Rust: a drop-in replacement for im and im-rc 15.1. HashMap, HashSet, OrdMap, OrdSet and an RRB Vector with O(1) clone; Vector concat 28.7x faster than imbl. MIT OR Apache-2.0, no unsafe.",
       "headline": "Vector concatenation 28.7× faster than imbl 7.0.2 and 41.5× faster than im-rc 15.1.0",
       "id": "perennial",
@@ -173,6 +248,11 @@
               "kind": "no_std",
               "source": "https://github.com/Avarok-Cybersecurity/perennial/blob/bd50b85c865d514dcd4ac3b9b07a27315ef5597b/README.md",
               "text": "no_std + alloc; builds for wasm32-unknown-unknown and thumbv7em-none-eabi in CI"
+            },
+            {
+              "kind": "supply-chain",
+              "source": "https://github.com/Avarok-Cybersecurity/avarok-map/blob/main/data/dependencies.json",
+              "text": "0 dependencies on all levels; im 15.1.0 has 6"
             }
           ],
           "reference_version": "15.1.0",
@@ -211,6 +291,11 @@
               "kind": "no_std",
               "source": "https://github.com/Avarok-Cybersecurity/perennial/blob/bd50b85c865d514dcd4ac3b9b07a27315ef5597b/README.md",
               "text": "no_std + alloc; builds for wasm32-unknown-unknown and thumbv7em-none-eabi in CI"
+            },
+            {
+              "kind": "supply-chain",
+              "source": "https://github.com/Avarok-Cybersecurity/avarok-map/blob/main/data/dependencies.json",
+              "text": "0 dependencies on all levels; im-rc 15.1.0 has 6"
             }
           ],
           "reference_version": "15.1.0",
@@ -225,6 +310,28 @@
     },
     {
       "category": "copyleft",
+      "dependencies": {
+        "measured_at": "2027-01-01",
+        "other_targets": [],
+        "ours": {
+          "compiled_in": 0,
+          "installed": 0,
+          "name": "tinto",
+          "registry": "crates.io",
+          "total": 0,
+          "version": "0.1.0"
+        },
+        "platform": "x86_64-unknown-linux-gnu",
+        "summary": "dependencies: 0, colored 0",
+        "target": {
+          "compiled_in": 0,
+          "installed": 0,
+          "name": "colored",
+          "registry": "crates.io",
+          "total": 0,
+          "version": "3.1.1"
+        }
+      },
       "description": "Terminal colours and styles for Rust: a drop-in replacement for the colored crate 3.1 with the same API and output bytes, formatting without allocation. 5.11× faster than colored 3.1.1 (build + format, one thread). MIT OR Apache-2.0.",
       "headline": "5.11× faster than colored 3.1.1 on one thread",
       "id": "tinto",
@@ -278,6 +385,28 @@
     },
     {
       "category": "copyleft",
+      "dependencies": {
+        "measured_at": "2027-01-01",
+        "other_targets": [],
+        "ours": {
+          "compiled_in": 0,
+          "installed": 6,
+          "name": "heic-rs",
+          "registry": "crates.io",
+          "total": 6,
+          "version": "0.2.1"
+        },
+        "platform": "x86_64-unknown-linux-gnu",
+        "summary": "dependencies: 6, heic 11",
+        "target": {
+          "compiled_in": 0,
+          "installed": 11,
+          "name": "heic",
+          "registry": "crates.io",
+          "total": 11,
+          "version": "0.1.6"
+        }
+      },
       "description": "Pure-Rust HEIC/HEIF image decoder — no libheif, no C toolchain, no unsafe. Decodes iPhone and macOS HEIC photographs (grid tiles, 8/10-bit, 4:2:0/4:2:2/4:4:4) to RGB. no_std + WebAssembly ready, MIT OR Apache-2.0, and 4.28× faster than the heic crate. A CertifiedCopy crate (certified.sh).",
       "headline": "Pure-Rust HEIC decoding, 4.28× faster than the heic crate",
       "id": "heic-rs",
@@ -322,6 +451,11 @@
               "kind": "wasm",
               "source": "https://github.com/tbraun96/heic-rs/blob/fac0a5b36e41ce4c4cb4ed239e026951482c22b3/README.md",
               "text": "no_std-friendly and wasm-ready"
+            },
+            {
+              "kind": "supply-chain",
+              "source": "https://github.com/Avarok-Cybersecurity/avarok-map/blob/main/data/dependencies.json",
+              "text": "6 dependencies on all levels; heic 0.1.6 has 11"
             }
           ],
           "reference_version": "0.1.6",
@@ -336,6 +470,28 @@
     },
     {
       "category": "copyleft",
+      "dependencies": {
+        "measured_at": "2027-01-01",
+        "other_targets": [],
+        "ours": {
+          "compiled_in": 0,
+          "installed": 4,
+          "name": "heapdex",
+          "registry": "crates.io",
+          "total": 4,
+          "version": "0.1.1"
+        },
+        "platform": "x86_64-unknown-linux-gnu",
+        "summary": "dependencies: 4, priority-queue 3",
+        "target": {
+          "compiled_in": 0,
+          "installed": 3,
+          "name": "priority-queue",
+          "registry": "crates.io",
+          "total": 3,
+          "version": "2.7.0"
+        }
+      },
       "description": "Indexed priority queues for Rust (change priority, remove by item): a drop-in replacement for the priority-queue crate 2.7 whose own test suite passes unmodified. Pops 3.38x faster at one million items. No unsafe, no_std, MIT OR Apache-2.0.",
       "headline": "pop 3.38× faster than priority-queue 2.7.0 at one million elements",
       "id": "heapdex",
@@ -394,6 +550,28 @@
     },
     {
       "category": "copyleft",
+      "dependencies": {
+        "measured_at": "2027-01-01",
+        "other_targets": [],
+        "ours": {
+          "compiled_in": 16,
+          "installed": 0,
+          "name": "@avarok/glance",
+          "registry": "npm",
+          "total": 16,
+          "version": "0.1.2"
+        },
+        "platform": "x86_64-unknown-linux-gnu",
+        "summary": "dependencies: 16, axe-core at least 21",
+        "target": {
+          "compiled_in": null,
+          "installed": 0,
+          "name": "axe-core",
+          "registry": "npm",
+          "total": 21,
+          "version": "4.14.1"
+        }
+      },
       "description": "An accessibility testing engine with axe-core 4.14.1's window.axe API and results object, its rules in Rust compiled to WebAssembly over a one-pass page snapshot. Clean-room, MIT OR Apache-2.0.",
       "headline": "axe.run 1.4–3.0× faster than axe-core 4.14.1",
       "id": "glance",
@@ -438,6 +616,11 @@
               "kind": "wasm",
               "source": "https://github.com/Avarok-Cybersecurity/glance/blob/af598657cb42dd477c04d44193487eb7f23b5faf/README.md",
               "text": "Rules run in a no_std Rust core compiled to wasm32-unknown-unknown"
+            },
+            {
+              "kind": "supply-chain",
+              "source": "https://github.com/Avarok-Cybersecurity/avarok-map/blob/main/data/dependencies.json",
+              "text": "16 dependencies on all levels; axe-core 4.14.1 has at least 21"
             }
           ],
           "reference_version": "4.14.1",
@@ -452,6 +635,28 @@
     },
     {
       "category": "copyleft",
+      "dependencies": {
+        "measured_at": "2027-01-01",
+        "other_targets": [],
+        "ours": {
+          "compiled_in": 0,
+          "installed": 28,
+          "name": "swath",
+          "registry": "crates.io",
+          "total": 28,
+          "version": "0.2.0"
+        },
+        "platform": "x86_64-unknown-linux-gnu",
+        "summary": "dependencies: 28, libvips 7",
+        "target": {
+          "compiled_in": 0,
+          "installed": 7,
+          "name": "libvips",
+          "registry": "crates.io",
+          "total": 7,
+          "version": "2.3.0"
+        }
+      },
       "description": "Pure-Rust drop-in for the libvips crate 2.3: thumbnails, resize, crop, blur, sharpen, colour conversion and JPEG/PNG/WebP, behaving like libvips 8.19 with no C library. Builds for wasm32. Faster than libvips on one thread (1.17-2.21x) and up to 8.9x on all cores (Apple M3 Max). MIT OR Apache-2.0.",
       "headline": "1.17×–2.21× faster than libvips 8.19 on one thread",
       "id": "swath",
@@ -515,6 +720,7 @@
     },
     {
       "category": "copyleft",
+      "dependencies": null,
       "description": "Pure-Rust H.264/AVC encoder, compatible with the x264 crate API. MIT OR Apache-2.0.",
       "headline": "Pure-Rust H.264/AVC encoder, compatible with the x264 crate API. MIT OR Apache-2.0.",
       "id": "avocet",
@@ -550,6 +756,28 @@
     },
     {
       "category": "copyleft",
+      "dependencies": {
+        "measured_at": "2027-01-01",
+        "other_targets": [],
+        "ours": {
+          "compiled_in": 14,
+          "installed": 76,
+          "name": "@avarok/contourist",
+          "registry": "npm",
+          "total": 90,
+          "version": "0.1.1"
+        },
+        "platform": "x86_64-unknown-linux-gnu",
+        "summary": "dependencies: 90, potrace 76",
+        "target": {
+          "compiled_in": 0,
+          "installed": 76,
+          "name": "potrace",
+          "registry": "npm",
+          "total": 76,
+          "version": "2.1.8"
+        }
+      },
       "description": "Bitmap to SVG tracing for Node.js: a drop-in replacement for potrace 2.1 with byte-identical SVG, 2.2x faster, a Rust core in WebAssembly. MIT OR Apache-2.0.",
       "headline": "Bitmap to SVG tracing for JavaScript, compatible with potrace 2.1 (work in progress).",
       "id": "contourist",
@@ -595,6 +823,28 @@
     },
     {
       "category": "copyleft",
+      "dependencies": {
+        "measured_at": "2027-01-01",
+        "other_targets": [],
+        "ours": {
+          "compiled_in": 0,
+          "installed": 0,
+          "name": "figtrim",
+          "registry": "crates.io",
+          "total": 0,
+          "version": "0.1.0"
+        },
+        "platform": "x86_64-unknown-linux-gnu",
+        "summary": "dependencies: 0, dtoa-short 1",
+        "target": {
+          "compiled_in": 0,
+          "installed": 1,
+          "name": "dtoa-short",
+          "registry": "crates.io",
+          "total": 1,
+          "version": "0.4.0"
+        }
+      },
       "description": "figtrim: a drop-in replacement for the dtoa-short crate (Rust). Formats f32/f64 to short decimal text with byte-identical output. MIT OR Apache-2.0.",
       "headline": "2.13× faster than dtoa-short 0.4.0 on random f32 values, with identical output",
       "id": "figtrim",
@@ -639,6 +889,11 @@
               "kind": "no_std",
               "source": "https://github.com/Avarok-Cybersecurity/figtrim/blob/57a1fdaaa80b94b903cc8e6271fa90e1e432e004/README.md",
               "text": "no_std, no dependencies and no unsafe"
+            },
+            {
+              "kind": "supply-chain",
+              "source": "https://github.com/Avarok-Cybersecurity/avarok-map/blob/main/data/dependencies.json",
+              "text": "0 dependencies on all levels; dtoa-short 0.4.0 has 1"
             }
           ],
           "reference_version": "0.4.0",
@@ -653,6 +908,28 @@
     },
     {
       "category": "copyleft",
+      "dependencies": {
+        "measured_at": "2027-01-01",
+        "other_targets": [],
+        "ours": {
+          "compiled_in": 5,
+          "installed": 0,
+          "name": "hueline",
+          "registry": "pypi",
+          "total": 5,
+          "version": "0.1.0"
+        },
+        "platform": "x86_64-unknown-linux-gnu",
+        "summary": "dependencies: 5, ansi2html 0",
+        "target": {
+          "compiled_in": 0,
+          "installed": 0,
+          "name": "ansi2html",
+          "registry": "pypi",
+          "total": 0,
+          "version": "1.9.5"
+        }
+      },
       "description": "Fast ANSI-to-HTML for Python in Rust: a drop-in replacement for ansi2html 1.9.5 with byte-identical output. MIT OR Apache-2.0.",
       "headline": "37.0× faster than ansi2html 1.9.5 on a 1 MB coloured log, one thread, with identical output",
       "id": "hueline",
@@ -706,6 +983,7 @@
     },
     {
       "category": "copyleft",
+      "dependencies": null,
       "description": "Intervals and IntervalDict for Python with a Rust core: a drop-in replacement for portion 2.6.4, 13.7× faster on incremental unions (72 ms vs 987 ms)",
       "headline": "13.7× faster than portion 2.6.4 on 2,000 incremental unions, with identical results",
       "id": "spanwise",
@@ -749,6 +1027,7 @@
     },
     {
       "category": "copyleft",
+      "dependencies": null,
       "description": "In-memory VT100/xterm terminal screen for Python with a Rust core: a drop-in replacement for pyte 0.8.2 (same classes, buffer and override calls; pyte's own suite passes), 70x faster on a 1 MB recording. MIT OR Apache-2.0.",
       "headline": "70.0× faster than pyte 0.8.2 on a 1 MB terminal recording, ending in the same screen",
       "id": "vtgrid",
@@ -792,6 +1071,7 @@
     },
     {
       "category": "copyleft",
+      "dependencies": null,
       "description": "Geohash encode and decode for Python with a Rust core: a drop-in replacement for geohash2 1.1. Same strings and exceptions, 122 ns per encode (84.6x faster). MIT OR Apache-2.0.",
       "headline": "84.6× faster than geohash2 1.1 at encoding a point, with identical strings",
       "id": "geocrumb",
@@ -835,8 +1115,30 @@
     },
     {
       "category": "copyleft",
+      "dependencies": {
+        "measured_at": "2027-01-01",
+        "other_targets": [],
+        "ours": {
+          "compiled_in": 0,
+          "installed": 3,
+          "name": "flintstack",
+          "registry": "crates.io",
+          "total": 3,
+          "version": "0.1.1"
+        },
+        "platform": "x86_64-unknown-linux-gnu",
+        "summary": "dependencies: 3, inferno 46",
+        "target": {
+          "compiled_in": 0,
+          "installed": 46,
+          "name": "inferno",
+          "registry": "crates.io",
+          "total": 46,
+          "version": "0.12.8"
+        }
+      },
       "description": "Interactive flame graph SVGs and profiler stack folding (perf, DTrace, sample, xctrace, VTune, GHC) in Rust. A drop-in replacement for the inferno crate 0.12. No unsafe.",
-      "headline": "3.14× faster than inferno 0.12.8 from perf output to the finished flame graph, with identical output",
+      "headline": "2.30× faster than inferno 0.12.8 from a recording of the Rust compiler to the finished flame graph",
       "id": "flintstack",
       "latest_release": {
         "date": "2026-12-31",
@@ -848,32 +1150,37 @@
           "name": "flintstack",
           "registry": "crates.io",
           "url": "https://crates.io/crates/flintstack",
-          "version": "0.1.0"
+          "version": "0.1.1"
         }
       ],
       "replaces": [
         {
           "benchmark": {
-            "headline": "3.14× faster from 81.1 MB of perf output to the finished SVG, 4 threads",
-            "source": "https://github.com/Avarok-Cybersecurity/flintstack/blob/caa6170ab1ca2227ea98b7feb3fa0d5efa710111/README.md"
+            "headline": "2.30× faster from a 9.75 MB recording of the Rust compiler to the finished SVG, 4 threads",
+            "source": "https://github.com/Avarok-Cybersecurity/flintstack/blob/97e9b9072ee1a91b001046a17c2e7ba378738356/README.md"
           },
           "license": "CDDL-1.0",
           "name": "inferno",
           "reasons_obsoleted": [
             {
               "kind": "license",
-              "source": "https://github.com/Avarok-Cybersecurity/flintstack/blob/caa6170ab1ca2227ea98b7feb3fa0d5efa710111/README.md",
+              "source": "https://github.com/Avarok-Cybersecurity/flintstack/blob/97e9b9072ee1a91b001046a17c2e7ba378738356/README.md",
               "text": "MIT OR Apache-2.0; inferno is CDDL-1.0"
             },
             {
               "kind": "speed",
-              "source": "https://github.com/Avarok-Cybersecurity/flintstack/blob/caa6170ab1ca2227ea98b7feb3fa0d5efa710111/README.md",
-              "text": "3.14× faster than inferno 0.12.8 from perf output to the finished SVG (132 vs 416 ms, 4 threads) and 4.12× at drawing"
+              "source": "https://github.com/Avarok-Cybersecurity/flintstack/blob/97e9b9072ee1a91b001046a17c2e7ba378738356/README.md",
+              "text": "2.30× faster than inferno 0.12.8 from a 9.75 MB recording of the Rust compiler to the finished SVG (15.0 vs 34.5 ms, 4 threads), up to 3.37× on other recordings"
             },
             {
               "kind": "api-compat",
-              "source": "https://github.com/Avarok-Cybersecurity/flintstack/blob/caa6170ab1ca2227ea98b7feb3fa0d5efa710111/README.md",
+              "source": "https://github.com/Avarok-Cybersecurity/flintstack/blob/97e9b9072ee1a91b001046a17c2e7ba378738356/README.md",
               "text": "A drop-in replacement: rename the dependency, with inferno's own 220 tests passing unmodified"
+            },
+            {
+              "kind": "supply-chain",
+              "source": "https://github.com/Avarok-Cybersecurity/avarok-map/blob/main/data/dependencies.json",
+              "text": "3 dependencies on all levels; inferno 0.12.8 has 46"
             }
           ],
           "reference_version": "0.12.8",
@@ -888,6 +1195,7 @@
     },
     {
       "category": "ai",
+      "dependencies": null,
       "description": "Pure Rust Inference Engine",
       "headline": "LLM inference engine in pure Rust and CUDA, with an OpenAI-compatible server",
       "id": "atlas",
@@ -902,6 +1210,7 @@
     },
     {
       "category": "ai",
+      "dependencies": null,
       "description": "A dedicated effort to make an optimized, bleeding edge vLLM image using Docker to support DGX comprehensively",
       "headline": "A dedicated effort to make an optimized, bleeding edge vLLM image using Docker to support DGX comprehensively",
       "id": "dgx-vllm",
@@ -923,6 +1232,7 @@
     },
     {
       "category": "security",
+      "dependencies": null,
       "description": "A highly encrypted workspace for messaging, file-sharing, and general communication",
       "headline": "A post-quantum, peer-to-peer collaborative workspace",
       "id": "citadel-workspace",
@@ -940,6 +1250,7 @@
     },
     {
       "category": "security",
+      "dependencies": null,
       "description": "Post-quantum endpoint-to-endpoint encryption for messaging, file-sharing, and secret remote file storage SDK",
       "headline": "Post-quantum endpoint-to-endpoint encryption for messaging, file-sharing, and secret remote file storage SDK",
       "id": "citadel-protocol",
@@ -964,6 +1275,7 @@
     },
     {
       "category": "security",
+      "dependencies": null,
       "description": "A metastable messenger that allows reliability between peers when peers go offline, are unreliable, and facing intermittent network conditions",
       "headline": "A metastable messenger that allows reliability between peers when peers go offline, are unreliable, and facing intermittent network conditions",
       "id": "intersession-layer-messaging",
@@ -978,6 +1290,7 @@
     },
     {
       "category": "security",
+      "dependencies": null,
       "description": "PKE For Kyber - Encrypt and Decrypt Arbitrary Inputs",
       "headline": "PKE For Kyber - Encrypt and Decrypt Arbitrary Inputs",
       "id": "kyber-pke",
@@ -992,6 +1305,28 @@
     },
     {
       "category": "performance",
+      "dependencies": {
+        "measured_at": "2027-01-01",
+        "other_targets": [],
+        "ours": {
+          "compiled_in": null,
+          "installed": 2,
+          "name": "@avarok/vortex",
+          "registry": "npm",
+          "total": 2,
+          "version": "0.1.1"
+        },
+        "platform": "x86_64-unknown-linux-gnu",
+        "summary": "dependencies: at least 2, piscina at least 2",
+        "target": {
+          "compiled_in": null,
+          "installed": 2,
+          "name": "piscina",
+          "registry": "npm",
+          "total": 2,
+          "version": "5.3.2"
+        }
+      },
       "description": "Drop-in replacement for piscina 5.3.2: a Node.js worker thread pool with a lock-free shared-memory core, in plain JS (default) or Rust/WebAssembly, passing piscina's own test suite unmodified.",
       "headline": "Throughput 1.3–5.2× piscina 5.3.2's in every benchmark cell",
       "id": "vortex",
@@ -1040,6 +1375,28 @@
     },
     {
       "category": "performance",
+      "dependencies": {
+        "measured_at": "2027-01-01",
+        "other_targets": [],
+        "ours": {
+          "compiled_in": 0,
+          "installed": 0,
+          "name": "zstd-rs",
+          "registry": "crates.io",
+          "total": 0,
+          "version": "0.1.0"
+        },
+        "platform": "x86_64-unknown-linux-gnu",
+        "summary": "dependencies: 0, zstd not counted",
+        "target": {
+          "compiled_in": null,
+          "installed": null,
+          "name": "facebook/zstd",
+          "registry": "github",
+          "total": null,
+          "version": "1.5.7"
+        }
+      },
       "description": "Pure-Rust, no_std, wasm32-ready Zstandard (RFC 8878) compressor and decompressor with dictionary support; interoperates with the reference C zstd in both directions",
       "headline": "Pure-Rust, no_std Zstandard; level 1 compresses 2.8-7x faster than ruzstd",
       "id": "zstd-rs",
@@ -1080,6 +1437,7 @@
     },
     {
       "category": "performance",
+      "dependencies": null,
       "description": "Pure-Rust Android Debug Bridge (ADB) client library and CLI: USB and TCP, no adb binary, no adb server, no libusb, no C. Async (tokio), MIT OR Apache-2.0.",
       "headline": "Pure-Rust Android Debug Bridge (ADB) client: USB and TCP, no adb binary, no C",
       "id": "rsadb",
@@ -1104,6 +1462,7 @@
     },
     {
       "category": "performance",
+      "dependencies": null,
       "description": "🦀 A high-performance WASM-compatible Hybrid Graph/Vector DB that can run in the frontend to power AI apps",
       "headline": "Graph and vector database; 2-2.5x faster than Qdrant over HTTP",
       "id": "lattice-db",
@@ -1121,6 +1480,7 @@
     },
     {
       "category": "performance",
+      "dependencies": null,
       "description": "rillz: a no_std small-frame lossless codec for structured messages (CBOR, JSON, Yjs, markdown) — LZ77 over a trained dictionary + primed range coder; wasm32-unknown-unknown with zero imports",
       "headline": "rillz: a no_std small-frame lossless codec for structured messages (CBOR, JSON, Yjs, markdown) — LZ77 over a trained dictionary + primed range coder; wasm32-unknown-unknown with zero imports",
       "id": "rillz",
@@ -1145,6 +1505,7 @@
     },
     {
       "category": "tools",
+      "dependencies": null,
       "description": "Build, make agent-ready (markdown twins, robots/llms/sitemap), gate on Lighthouse 100 + GEO score, and deploy any site to Cloudflare on the free plan.",
       "headline": "Build, make agent-ready (markdown twins, robots/llms/sitemap), gate on Lighthouse 100 + GEO score, and deploy any site to Cloudflare on the free plan.",
       "id": "geoharness",
@@ -1159,6 +1520,7 @@
     },
     {
       "category": "tools",
+      "dependencies": null,
       "description": "CCOX, the Code Compliance Oracle: a GitHub Action that checks a PR diff against Markdown compliance definitions with an LLM and fails on violations.",
       "headline": "CCOX, the Code Compliance Oracle: a GitHub Action that checks a PR diff against Markdown compliance definitions with an LLM and fails on violations.",
       "id": "ccox",
@@ -1176,6 +1538,7 @@
     },
     {
       "category": "tools",
+      "dependencies": null,
       "description": "Deterministic, evidence-carrying resume scorer in pure Rust, shipped as a GitHub Action. Docs: ats.express",
       "headline": "Deterministic, evidence-carrying resume scorer in pure Rust, shipped as a GitHub Action. Docs: ats.express",
       "id": "atsgate",
@@ -1193,6 +1556,7 @@
     },
     {
       "category": "tools",
+      "dependencies": null,
       "description": "Declare the ports between an application and its services; check code, profiles and deployments against them.",
       "headline": "Declare the ports between an application and its services; check code, profiles and deployments against them.",
       "id": "portolan",

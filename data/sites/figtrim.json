@@ -1,4 +1,26 @@
 {
+  "dependencies": {
+    "measured_at": "2027-01-01",
+    "other_targets": [],
+    "ours": {
+      "compiled_in": 0,
+      "installed": 0,
+      "name": "figtrim",
+      "registry": "crates.io",
+      "total": 0,
+      "version": "0.1.0"
+    },
+    "platform": "x86_64-unknown-linux-gnu",
+    "summary": "dependencies: 0, dtoa-short 1",
+    "target": {
+      "compiled_in": 0,
+      "installed": 1,
+      "name": "dtoa-short",
+      "registry": "crates.io",
+      "total": 1,
+      "version": "0.4.0"
+    }
+  },
   "generated": "Generated from city.yaml in https://github.com/Avarok-Cybersecurity/avarok-map. Do not edit; open a pull request there.",
   "identity": {
     "category": {
@@ -103,7 +125,7 @@
       "tagline": "geohashes for Python"
     },
     {
-      "headline": "3.14× faster than inferno 0.12.8 from perf output to the finished flame graph, with identical output",
+      "headline": "2.30× faster than inferno 0.12.8 from a recording of the Rust compiler to the finished flame graph",
       "id": "flintstack",
       "name": "flintstack",
       "site": "https://flintstack.avarok.net",
@@ -230,6 +252,11 @@
           "kind": "no_std",
           "source": "https://github.com/Avarok-Cybersecurity/figtrim/blob/57a1fdaaa80b94b903cc8e6271fa90e1e432e004/README.md",
           "text": "no_std, no dependencies and no unsafe"
+        },
+        {
+          "kind": "supply-chain",
+          "source": "https://github.com/Avarok-Cybersecurity/avarok-map/blob/main/data/dependencies.json",
+          "text": "0 dependencies on all levels; dtoa-short 0.4.0 has 1"
         }
       ],
       "reference_version": "0.4.0",

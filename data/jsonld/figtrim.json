@@ -5,12 +5,17 @@
     "SoftwareApplication",
     "Product"
   ],
+  "additionalProperty": {
+    "@type": "PropertyValue",
+    "name": "dependencies of version 0.1.0, all levels",
+    "value": 0
+  },
   "applicationCategory": "DeveloperApplication",
   "brand": {
     "@type": "Brand",
     "name": "Avarok"
   },
-  "dateModified": "2026-12-31",
+  "dateModified": "2027-01-01",
   "description": "2.13× faster than dtoa-short 0.4.0 on random f32 values, with identical output",
   "isSimilarTo": [
     {
@@ -18,6 +23,11 @@
         "SoftwareApplication",
         "Product"
       ],
+      "additionalProperty": {
+        "@type": "PropertyValue",
+        "name": "dependencies of version 0.4.0, all levels",
+        "value": 1
+      },
       "name": "dtoa-short",
       "url": "https://crates.io/crates/dtoa-short"
     }
@@ -28,6 +38,11 @@
         "SoftwareApplication",
         "Product"
       ],
+      "additionalProperty": {
+        "@type": "PropertyValue",
+        "name": "dependencies of version 0.4.0, all levels",
+        "value": 1
+      },
       "name": "dtoa-short",
       "url": "https://crates.io/crates/dtoa-short"
     }

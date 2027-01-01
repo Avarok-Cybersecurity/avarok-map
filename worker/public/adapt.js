@@ -19,6 +19,7 @@ export function adapt(doc) {
     starred: p.starred,
     releases: p.releases,
     dependents: p.dependents,
+    dependencies: p.dependencies ?? null,
   }));
   const replaces = doc.projects.flatMap((p) => p.replaces.map((r) => ({
     project: p.id,

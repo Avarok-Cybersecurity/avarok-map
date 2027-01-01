@@ -58,6 +58,7 @@ function cityPage(model) {
       dependents: p.dependents,
       releases: p.releases.map(({ tag, published }) => ({ tag, date: published })),
       replaces: p.replaces,
+      dependencies: p.dependencies,
       latest: p.latest,
     })),
   };
