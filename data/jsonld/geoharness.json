@@ -10,7 +10,7 @@
     "@type": "Brand",
     "name": "Avarok"
   },
-  "dateModified": "2026-12-24",
+  "dateModified": "2027-01-01",
   "description": "Build, make agent-ready (markdown twins, robots/llms/sitemap), gate on Lighthouse 100 + GEO score, and deploy any site to Cloudflare on the free plan.",
   "name": "geoharness",
   "offers": {

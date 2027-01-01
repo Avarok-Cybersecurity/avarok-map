@@ -16,7 +16,7 @@
         "url": "https://blog.thomaspbraun.com/"
       }
     ],
-    "source": "https://github.com/tbraun96/tbraun96/blob/fcd0ecde839cb692ce858516e7b7f3d718e9f56e/content/career.json",
+    "source": "https://github.com/tbraun96/tbraun96/blob/80e268186940b016804a2da3bde5f5ee8eda0b22/content/career.json",
     "website": "https://thomaspbraun.com"
   },
   "categories": [
@@ -58,7 +58,7 @@
     "Avarok-Cybersecurity/Citadel-Protocol": "1dcbbb81c0b195200930bce84b4a2d29c044b96a",
     "Avarok-Cybersecurity/atlas": "eae65c07a0daa8073a9edff77199a45254bfa34a",
     "Avarok-Cybersecurity/atsgate": "fe89a9f5874d0fd0756816a4c6569adaa57a5fce",
-    "Avarok-Cybersecurity/avocet": "659679f9609a1bbef0d20a1d83c8943811b76ea1",
+    "Avarok-Cybersecurity/avocet": "fa9ec3277291b08807cf9d9b8b3dcf757b51d0c1",
     "Avarok-Cybersecurity/ccox": "75f9c887a3b733f840b7dc6248c6187913664617",
     "Avarok-Cybersecurity/citadel-workspace": "bc55eb41f86694082dd11629385557d715f0cfeb",
     "Avarok-Cybersecurity/contourist": "28e31da8c5699ac23921c901ebf5583fb8fd6afa",
@@ -66,7 +66,7 @@
     "Avarok-Cybersecurity/figtrim": "8003d5fa2d322f8931599491049b5ba1f6719867",
     "Avarok-Cybersecurity/flintstack": "97e9b9072ee1a91b001046a17c2e7ba378738356",
     "Avarok-Cybersecurity/geocrumb": "69953d0f5979c9d767f086bc72b4b67890569bcb",
-    "Avarok-Cybersecurity/geoharness": "85ccc0f1ab0dc9bb8737c09ab8b7056756bb1ee6",
+    "Avarok-Cybersecurity/geoharness": "03a6d0220893e2b38e5d42e8491e1e32ec798163",
     "Avarok-Cybersecurity/glance": "ece968d433d36a9fb46d99c34cc3bd2de0925747",
     "Avarok-Cybersecurity/heapdex": "b9de4c6636a986a2be001ae99f9303a88ed67200",
     "Avarok-Cybersecurity/hueline": "10c992a27787a3a2a52b539c9f86e24b6d3ccc57",
@@ -74,7 +74,7 @@
     "Avarok-Cybersecurity/kyber-pke": "76fc305b05f8970278592152bfb06e585eb1288f",
     "Avarok-Cybersecurity/lattice-db": "6631a825178ec7cfd396e54b20552ee5b32d91cc",
     "Avarok-Cybersecurity/leafmark": "dbb24958979d355aa9a8f69dfcf417aa5359242a",
-    "Avarok-Cybersecurity/leaptick": "764e744c6f9a1247fc265fcf2f0844035f7d852b",
+    "Avarok-Cybersecurity/leaptick": "4400dca46674586883a9447c6ff71f24f6337eb2",
     "Avarok-Cybersecurity/perennial": "c5c54a31c81b9fd8c7450692dc2cdb5c8935ba3d",
     "Avarok-Cybersecurity/portolan": "ded4e1c3a545adeefc213ec47182d14d6d624ec1",
     "Avarok-Cybersecurity/rillz": "5c3160d2876a77a09b7fc9650b2236aebd7eed8f",
@@ -1404,7 +1404,7 @@
       "id": "avocet",
       "last_commit": {
         "date": "2027-01-01",
-        "sha": "659679f9609a1bbef0d20a1d83c8943811b76ea1"
+        "sha": "fa9ec3277291b08807cf9d9b8b3dcf757b51d0c1"
       },
       "latest_release": null,
       "logo": {
@@ -2406,21 +2406,45 @@
     {
       "accent": "#a5b4fc",
       "category": "copyleft",
-      "dependencies": null,
+      "dependencies": {
+        "measured_at": "2027-01-01",
+        "other_targets": [],
+        "ours": {
+          "compiled_in": 0,
+          "installed": 0,
+          "name": "leaptick",
+          "registry": "crates.io",
+          "total": 0,
+          "version": "0.1.0"
+        },
+        "platform": "x86_64-unknown-linux-gnu",
+        "summary": "dependencies: 0, hifitime 19",
+        "target": {
+          "compiled_in": 0,
+          "installed": 19,
+          "name": "hifitime",
+          "registry": "crates.io",
+          "total": 19,
+          "version": "4.3.3"
+        }
+      },
       "description": "Epochs and durations with nanosecond precision in UTC, TAI, TT, ET, TDB, GPS, Galileo and BeiDou time. A drop-in replacement for the hifitime crate with no dependencies and no unsafe.",
       "evidence": {
-        "deployed": false,
-        "published": false,
-        "released": false
+        "deployed": true,
+        "published": true,
+        "released": true
       },
       "headline": "15.65× faster than hifitime 4.3.3 from the epoch of a satellite navigation record to its GPS week",
       "headline_source": "https://github.com/Avarok-Cybersecurity/leaptick/blob/764e744c6f9a1247fc265fcf2f0844035f7d852b/README.md",
       "id": "leaptick",
       "last_commit": {
         "date": "2027-01-01",
-        "sha": "764e744c6f9a1247fc265fcf2f0844035f7d852b"
+        "sha": "4400dca46674586883a9447c6ff71f24f6337eb2"
       },
-      "latest_release": null,
+      "latest_release": {
+        "date": "2027-01-01",
+        "tag": "v0.1.0"
+      },
       "logo": {
         "media_type": "image/svg+xml",
         "path": "assets/mark-ondark.svg",
@@ -2428,7 +2452,15 @@
       },
       "name": "leaptick",
       "order": 17,
-      "packages": [],
+      "packages": [
+        {
+          "date": "2027-01-01",
+          "name": "leaptick",
+          "registry": "crates.io",
+          "url": "https://crates.io/crates/leaptick",
+          "version": "0.1.0"
+        }
+      ],
       "replaces": [
         {
           "benchmark": {
@@ -2452,6 +2484,11 @@
               "kind": "api-compat",
               "source": "https://github.com/Avarok-Cybersecurity/leaptick/blob/764e744c6f9a1247fc265fcf2f0844035f7d852b/README.md",
               "text": "A drop-in replacement: rename the dependency, with hifitime's own 131 tests for its default features passing unmodified"
+            },
+            {
+              "kind": "supply-chain",
+              "source": "https://github.com/Avarok-Cybersecurity/avarok-map/blob/main/data/dependencies.json",
+              "text": "0 dependencies on all levels; hifitime 4.3.3 has 19"
             }
           ],
           "reference_version": "4.3.3",
@@ -2460,7 +2497,7 @@
         }
       ],
       "repo": "https://github.com/Avarok-Cybersecurity/leaptick",
-      "site": null,
+      "site": "https://leaptick.avarok.net",
       "site_design": {
         "density": "regular",
         "glass": {
@@ -2495,8 +2532,8 @@
         "type": "syne"
       },
       "site_target": "https://leaptick.avarok.net",
-      "status": "pending",
-      "status_reason": "not yet published, released or deployed",
+      "status": "active",
+      "status_reason": "published, deployed, released; commit within 14 days",
       "status_source": "derived",
       "tagline": "time scales and epochs",
       "topics": [
@@ -3287,8 +3324,8 @@
       "headline_source": "https://github.com/Avarok-Cybersecurity/geoharness",
       "id": "geoharness",
       "last_commit": {
-        "date": "2026-12-24",
-        "sha": "85ccc0f1ab0dc9bb8737c09ab8b7056756bb1ee6"
+        "date": "2027-01-01",
+        "sha": "03a6d0220893e2b38e5d42e8491e1e32ec798163"
       },
       "latest_release": null,
       "logo": null,
@@ -3420,9 +3457,9 @@
   "subtitle": "Open-source software from Avarok, by category",
   "title": "The Avarok portfolio",
   "totals": {
-    "active": 20,
+    "active": 21,
     "launched": 7,
-    "pending": 5,
+    "pending": 4,
     "projects": 32
   }
 }

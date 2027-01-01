@@ -118,6 +118,13 @@
       "tagline": "flame graphs"
     },
     {
+      "headline": "15.65× faster than hifitime 4.3.3 from the epoch of a satellite navigation record to its GPS week",
+      "id": "leaptick",
+      "name": "leaptick",
+      "site": "https://leaptick.avarok.net",
+      "tagline": "time scales and epochs"
+    },
+    {
       "headline": "A dedicated effort to make an optimized, bleeding edge vLLM image using Docker to support DGX comprehensively",
       "id": "dgx-vllm",
       "name": "dgx-vllm",

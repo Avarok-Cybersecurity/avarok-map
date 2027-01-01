@@ -15,7 +15,7 @@
         "url": "https://blog.thomaspbraun.com/"
       }
     ],
-    "source": "https://github.com/tbraun96/tbraun96/blob/fcd0ecde839cb692ce858516e7b7f3d718e9f56e/content/career.json",
+    "source": "https://github.com/tbraun96/tbraun96/blob/80e268186940b016804a2da3bde5f5ee8eda0b22/content/career.json",
     "website": "https://thomaspbraun.com"
   },
   "live_stats_up": true,
@@ -88,7 +88,7 @@
       },
       "last_commit": {
         "date": "2027-01-01",
-        "sha": "659679f9609a1bbef0d20a1d83c8943811b76ea1"
+        "sha": "fa9ec3277291b08807cf9d9b8b3dcf757b51d0c1"
       },
       "latest_release": null,
       "logo": {
@@ -423,8 +423,8 @@
         "released": false
       },
       "last_commit": {
-        "date": "2026-12-24",
-        "sha": "85ccc0f1ab0dc9bb8737c09ab8b7056756bb1ee6"
+        "date": "2027-01-01",
+        "sha": "03a6d0220893e2b38e5d42e8491e1e32ec798163"
       },
       "latest_release": null,
       "logo": null,
@@ -780,21 +780,32 @@
       "accent": "#a5b4fc",
       "description": "Epochs and durations with nanosecond precision in UTC, TAI, TT, ET, TDB, GPS, Galileo and BeiDou time. A drop-in replacement for the hifitime crate with no dependencies and no unsafe.",
       "evidence": {
-        "deployed": false,
-        "published": false,
-        "released": false
+        "deployed": true,
+        "published": true,
+        "released": true
       },
       "last_commit": {
         "date": "2027-01-01",
-        "sha": "764e744c6f9a1247fc265fcf2f0844035f7d852b"
+        "sha": "4400dca46674586883a9447c6ff71f24f6337eb2"
       },
-      "latest_release": null,
+      "latest_release": {
+        "date": "2027-01-01",
+        "tag": "v0.1.0"
+      },
       "logo": {
         "media_type": "image/svg+xml",
         "path": "assets/mark-ondark.svg",
         "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" fill=\"none\" role=\"img\" aria-label=\"leaptick\">\n  <title>leaptick</title>\n  <path d=\"M29 19 L29 10\" stroke=\"#a5b4fc\" stroke-width=\"5.5\" stroke-linecap=\"round\"/>\n  <path d=\"M41.5 13.35 L46 5.56\" stroke=\"#fbbf24\" stroke-width=\"7\" stroke-linecap=\"round\"/>\n  <path d=\"M42.86 27 L50.65 22.5\" stroke=\"#a5b4fc\" stroke-width=\"5.5\" stroke-linecap=\"round\"/>\n  <path d=\"M45 35 L54 35\" stroke=\"#a5b4fc\" stroke-width=\"5.5\" stroke-linecap=\"round\"/>\n  <path d=\"M42.86 43 L50.65 47.5\" stroke=\"#a5b4fc\" stroke-width=\"5.5\" stroke-linecap=\"round\"/>\n  <path d=\"M37 48.86 L41.5 56.65\" stroke=\"#a5b4fc\" stroke-width=\"5.5\" stroke-linecap=\"round\"/>\n  <path d=\"M29 51 L29 60\" stroke=\"#a5b4fc\" stroke-width=\"5.5\" stroke-linecap=\"round\"/>\n  <path d=\"M21 48.86 L16.5 56.65\" stroke=\"#a5b4fc\" stroke-width=\"5.5\" stroke-linecap=\"round\"/>\n  <path d=\"M15.14 43 L7.35 47.5\" stroke=\"#a5b4fc\" stroke-width=\"5.5\" stroke-linecap=\"round\"/>\n  <path d=\"M13 35 L4 35\" stroke=\"#a5b4fc\" stroke-width=\"5.5\" stroke-linecap=\"round\"/>\n  <path d=\"M15.14 27 L7.35 22.5\" stroke=\"#a5b4fc\" stroke-width=\"5.5\" stroke-linecap=\"round\"/>\n  <path d=\"M21 21.14 L16.5 13.35\" stroke=\"#a5b4fc\" stroke-width=\"5.5\" stroke-linecap=\"round\"/>\n  <circle cx=\"29\" cy=\"35\" r=\"5\" fill=\"#fbbf24\"/>\n</svg>"
       },
-      "packages": [],
+      "packages": [
+        {
+          "date": "2027-01-01",
+          "name": "leaptick",
+          "registry": "crates.io",
+          "url": "https://crates.io/crates/leaptick",
+          "version": "0.1.0"
+        }
+      ],
       "repo": "https://github.com/Avarok-Cybersecurity/leaptick",
       "site": "https://leaptick.avarok.net",
       "topics": [

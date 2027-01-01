@@ -1195,13 +1195,44 @@
     },
     {
       "category": "copyleft",
-      "dependencies": null,
+      "dependencies": {
+        "measured_at": "2027-01-01",
+        "other_targets": [],
+        "ours": {
+          "compiled_in": 0,
+          "installed": 0,
+          "name": "leaptick",
+          "registry": "crates.io",
+          "total": 0,
+          "version": "0.1.0"
+        },
+        "platform": "x86_64-unknown-linux-gnu",
+        "summary": "dependencies: 0, hifitime 19",
+        "target": {
+          "compiled_in": 0,
+          "installed": 19,
+          "name": "hifitime",
+          "registry": "crates.io",
+          "total": 19,
+          "version": "4.3.3"
+        }
+      },
       "description": "Epochs and durations with nanosecond precision in UTC, TAI, TT, ET, TDB, GPS, Galileo and BeiDou time. A drop-in replacement for the hifitime crate with no dependencies and no unsafe.",
       "headline": "15.65× faster than hifitime 4.3.3 from the epoch of a satellite navigation record to its GPS week",
       "id": "leaptick",
-      "latest_release": null,
+      "latest_release": {
+        "date": "2027-01-01",
+        "tag": "v0.1.0"
+      },
       "name": "leaptick",
-      "packages": [],
+      "packages": [
+        {
+          "name": "leaptick",
+          "registry": "crates.io",
+          "url": "https://crates.io/crates/leaptick",
+          "version": "0.1.0"
+        }
+      ],
       "replaces": [
         {
           "benchmark": {
@@ -1225,6 +1256,11 @@
               "kind": "api-compat",
               "source": "https://github.com/Avarok-Cybersecurity/leaptick/blob/764e744c6f9a1247fc265fcf2f0844035f7d852b/README.md",
               "text": "A drop-in replacement: rename the dependency, with hifitime's own 131 tests for its default features passing unmodified"
+            },
+            {
+              "kind": "supply-chain",
+              "source": "https://github.com/Avarok-Cybersecurity/avarok-map/blob/main/data/dependencies.json",
+              "text": "0 dependencies on all levels; hifitime 4.3.3 has 19"
             }
           ],
           "reference_version": "4.3.3",
@@ -1233,8 +1269,8 @@
         }
       ],
       "repo": "https://github.com/Avarok-Cybersecurity/leaptick",
-      "site": null,
-      "status": "pending",
+      "site": "https://leaptick.avarok.net",
+      "status": "active",
       "tagline": "time scales and epochs"
     },
     {
