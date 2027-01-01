@@ -63,28 +63,28 @@
     "Avarok-Cybersecurity/citadel-workspace": "bc55eb41f86694082dd11629385557d715f0cfeb",
     "Avarok-Cybersecurity/contourist": "28e31da8c5699ac23921c901ebf5583fb8fd6afa",
     "Avarok-Cybersecurity/dgx-vllm": "ead7ae7d321f9adafe4add2b72fd69c3445b1466",
-    "Avarok-Cybersecurity/figtrim": "8003d5fa2d322f8931599491049b5ba1f6719867",
-    "Avarok-Cybersecurity/flintstack": "97e9b9072ee1a91b001046a17c2e7ba378738356",
-    "Avarok-Cybersecurity/geocrumb": "69953d0f5979c9d767f086bc72b4b67890569bcb",
+    "Avarok-Cybersecurity/figtrim": "47ac5cc8a403dda0304ffa8f6e56fedaff88e3a1",
+    "Avarok-Cybersecurity/flintstack": "87d674bf0c50a4c69578f92338976c4044959dcc",
+    "Avarok-Cybersecurity/geocrumb": "4a85cced2da1d9c547d616cc95ec5f3fcc96bdac",
     "Avarok-Cybersecurity/geoharness": "03a6d0220893e2b38e5d42e8491e1e32ec798163",
     "Avarok-Cybersecurity/glance": "ece968d433d36a9fb46d99c34cc3bd2de0925747",
-    "Avarok-Cybersecurity/heapdex": "58a2787f7cb13dd0642f48df39603c20005c3f67",
-    "Avarok-Cybersecurity/hueline": "10c992a27787a3a2a52b539c9f86e24b6d3ccc57",
+    "Avarok-Cybersecurity/heapdex": "94e8d3d521ab7e79e7a43adcb5da7c182f1c53c7",
+    "Avarok-Cybersecurity/hueline": "d4cfa6dc403dfb72cfa0db938be11c0d894deb4c",
     "Avarok-Cybersecurity/intersession-layer-messaging": "60b7f44ee1fe12e69cc9ecfd2971e92d46489fe5",
     "Avarok-Cybersecurity/kyber-pke": "76fc305b05f8970278592152bfb06e585eb1288f",
     "Avarok-Cybersecurity/lattice-db": "6631a825178ec7cfd396e54b20552ee5b32d91cc",
-    "Avarok-Cybersecurity/leafmark": "dbb24958979d355aa9a8f69dfcf417aa5359242a",
-    "Avarok-Cybersecurity/leaptick": "4400dca46674586883a9447c6ff71f24f6337eb2",
-    "Avarok-Cybersecurity/perennial": "c5c54a31c81b9fd8c7450692dc2cdb5c8935ba3d",
+    "Avarok-Cybersecurity/leafmark": "8fc08baceeef200f93f1fa4a414cc553cc4258f2",
+    "Avarok-Cybersecurity/leaptick": "ddf1b7b18f5a454066e9ffe167b2f500c053b27f",
+    "Avarok-Cybersecurity/perennial": "de93df3c60c38dcde84c179d2ab904dd60555872",
     "Avarok-Cybersecurity/portolan": "ded4e1c3a545adeefc213ec47182d14d6d624ec1",
     "Avarok-Cybersecurity/rillz": "5c3160d2876a77a09b7fc9650b2236aebd7eed8f",
-    "Avarok-Cybersecurity/scribal": "f40696ee49bf430e52154fbf10b036d6b557277c",
-    "Avarok-Cybersecurity/spanwise": "4ee73bdb47c0418169c0e2a3a3b70163a1e6b3a3",
+    "Avarok-Cybersecurity/scribal": "73dc3b3de222b4166b513fbd856bfb5905bf52a6",
+    "Avarok-Cybersecurity/spanwise": "d64ed1a5301f0b7194ad0aa9878dc235ec94ff4e",
     "Avarok-Cybersecurity/swath": "d63d46c978c07511a91ac5ac6780fae7bf101074",
-    "Avarok-Cybersecurity/tinto": "822a0e6655b349a733221f5960ab340a72fa6ba7",
-    "Avarok-Cybersecurity/vortex": "7a37bd6574dacd2f7bbecd5e2313b1663403a7f0",
-    "Avarok-Cybersecurity/vtgrid": "d1f13baddc14af9d8d86fc83a94935cfd7fc057c",
-    "Avarok-Cybersecurity/zstd-rs": "1bde4840caf9e90388916a43cacd6b5752887951",
+    "Avarok-Cybersecurity/tinto": "4952d39c503e4173ddc9fb3fc3054d2df3dd49ff",
+    "Avarok-Cybersecurity/vortex": "d26a28eb7fe2033c19ec02cefb07f6492f22f4c8",
+    "Avarok-Cybersecurity/vtgrid": "87e9a2de9d504189d109de0fd69003c81a9a479d",
+    "Avarok-Cybersecurity/zstd-rs": "1db46a8e3643b5cde232a69e3350b45aa48d1349",
     "tbraun96/heic-rs": "c3c4607af2fea792adfb3234e6bf84f52e862b1e",
     "tbraun96/rsadb": "28ae296b54f02de1818724c42817c099ffd0d22a"
   },
@@ -125,8 +125,8 @@
       "headline_source": "https://github.com/Avarok-Cybersecurity/leafmark/blob/48e44625577b97211c5154f98219be379bd02ddc/README.md",
       "id": "leafmark",
       "last_commit": {
-        "date": "2026-12-31",
-        "sha": "dbb24958979d355aa9a8f69dfcf417aa5359242a"
+        "date": "2027-01-01",
+        "sha": "8fc08baceeef200f93f1fa4a414cc553cc4258f2"
       },
       "latest_release": {
         "date": "2026-12-31",
@@ -293,8 +293,8 @@
       "headline_source": "https://github.com/Avarok-Cybersecurity/scribal/blob/4ffb20dd361ba9de76476ddcbb8d589d71096707/README.md",
       "id": "scribal",
       "last_commit": {
-        "date": "2026-12-31",
-        "sha": "f40696ee49bf430e52154fbf10b036d6b557277c"
+        "date": "2027-01-01",
+        "sha": "73dc3b3de222b4166b513fbd856bfb5905bf52a6"
       },
       "latest_release": {
         "date": "2026-12-31",
@@ -446,7 +446,7 @@
       "id": "perennial",
       "last_commit": {
         "date": "2027-01-01",
-        "sha": "c5c54a31c81b9fd8c7450692dc2cdb5c8935ba3d"
+        "sha": "de93df3c60c38dcde84c179d2ab904dd60555872"
       },
       "latest_release": {
         "date": "2026-12-02",
@@ -645,7 +645,7 @@
       "id": "tinto",
       "last_commit": {
         "date": "2027-01-01",
-        "sha": "822a0e6655b349a733221f5960ab340a72fa6ba7"
+        "sha": "4952d39c503e4173ddc9fb3fc3054d2df3dd49ff"
       },
       "latest_release": {
         "date": "2026-12-31",
@@ -930,7 +930,7 @@
           "name": "heapdex",
           "registry": "crates.io",
           "total": 0,
-          "version": "0.2.0"
+          "version": "0.2.1"
         },
         "platform": "x86_64-unknown-linux-gnu",
         "summary": "dependencies: 0, priority-queue 3",
@@ -954,11 +954,11 @@
       "id": "heapdex",
       "last_commit": {
         "date": "2027-01-01",
-        "sha": "58a2787f7cb13dd0642f48df39603c20005c3f67"
+        "sha": "94e8d3d521ab7e79e7a43adcb5da7c182f1c53c7"
       },
       "latest_release": {
         "date": "2027-01-01",
-        "tag": "v0.2.0"
+        "tag": "v0.2.1"
       },
       "logo": {
         "media_type": "image/svg+xml",
@@ -973,7 +973,7 @@
           "name": "heapdex",
           "registry": "crates.io",
           "url": "https://crates.io/crates/heapdex",
-          "version": "0.2.0"
+          "version": "0.2.1"
         }
       ],
       "replaces": [
@@ -1655,7 +1655,7 @@
       "id": "figtrim",
       "last_commit": {
         "date": "2027-01-01",
-        "sha": "8003d5fa2d322f8931599491049b5ba1f6719867"
+        "sha": "47ac5cc8a403dda0304ffa8f6e56fedaff88e3a1"
       },
       "latest_release": {
         "date": "2026-12-24",
@@ -1809,7 +1809,7 @@
       "id": "hueline",
       "last_commit": {
         "date": "2027-01-01",
-        "sha": "10c992a27787a3a2a52b539c9f86e24b6d3ccc57"
+        "sha": "d4cfa6dc403dfb72cfa0db938be11c0d894deb4c"
       },
       "latest_release": {
         "date": "2026-12-28",
@@ -1933,7 +1933,7 @@
       "id": "spanwise",
       "last_commit": {
         "date": "2027-01-01",
-        "sha": "4ee73bdb47c0418169c0e2a3a3b70163a1e6b3a3"
+        "sha": "d64ed1a5301f0b7194ad0aa9878dc235ec94ff4e"
       },
       "latest_release": null,
       "logo": {
@@ -2045,7 +2045,7 @@
       "id": "vtgrid",
       "last_commit": {
         "date": "2027-01-01",
-        "sha": "d1f13baddc14af9d8d86fc83a94935cfd7fc057c"
+        "sha": "87e9a2de9d504189d109de0fd69003c81a9a479d"
       },
       "latest_release": null,
       "logo": {
@@ -2157,7 +2157,7 @@
       "id": "geocrumb",
       "last_commit": {
         "date": "2027-01-01",
-        "sha": "69953d0f5979c9d767f086bc72b4b67890569bcb"
+        "sha": "4a85cced2da1d9c547d616cc95ec5f3fcc96bdac"
       },
       "latest_release": null,
       "logo": {
@@ -2290,7 +2290,7 @@
       "id": "flintstack",
       "last_commit": {
         "date": "2027-01-01",
-        "sha": "97e9b9072ee1a91b001046a17c2e7ba378738356"
+        "sha": "87d674bf0c50a4c69578f92338976c4044959dcc"
       },
       "latest_release": {
         "date": "2027-01-01",
@@ -2444,7 +2444,7 @@
       "id": "leaptick",
       "last_commit": {
         "date": "2027-01-01",
-        "sha": "4400dca46674586883a9447c6ff71f24f6337eb2"
+        "sha": "ddf1b7b18f5a454066e9ffe167b2f500c053b27f"
       },
       "latest_release": {
         "date": "2027-01-01",
@@ -2673,8 +2673,8 @@
         "sha": "bc55eb41f86694082dd11629385557d715f0cfeb"
       },
       "latest_release": {
-        "date": "2026-12-31",
-        "tag": "agent-v0.15.45"
+        "date": "2027-01-01",
+        "tag": "agent-v0.15.46"
       },
       "logo": {
         "media_type": "image/svg+xml",
@@ -2863,7 +2863,7 @@
       "id": "vortex",
       "last_commit": {
         "date": "2027-01-01",
-        "sha": "7a37bd6574dacd2f7bbecd5e2313b1663403a7f0"
+        "sha": "d26a28eb7fe2033c19ec02cefb07f6492f22f4c8"
       },
       "latest_release": {
         "date": "2027-01-01",
@@ -3013,7 +3013,7 @@
       "id": "zstd-rs",
       "last_commit": {
         "date": "2027-01-01",
-        "sha": "1bde4840caf9e90388916a43cacd6b5752887951"
+        "sha": "1db46a8e3643b5cde232a69e3350b45aa48d1349"
       },
       "latest_release": {
         "date": "2026-09-28",

@@ -479,7 +479,7 @@
           "name": "heapdex",
           "registry": "crates.io",
           "total": 0,
-          "version": "0.2.0"
+          "version": "0.2.1"
         },
         "platform": "x86_64-unknown-linux-gnu",
         "summary": "dependencies: 0, priority-queue 3",
@@ -497,7 +497,7 @@
       "id": "heapdex",
       "latest_release": {
         "date": "2027-01-01",
-        "tag": "v0.2.0"
+        "tag": "v0.2.1"
       },
       "name": "heapdex",
       "packages": [
@@ -505,7 +505,7 @@
           "name": "heapdex",
           "registry": "crates.io",
           "url": "https://crates.io/crates/heapdex",
-          "version": "0.2.0"
+          "version": "0.2.1"
         }
       ],
       "replaces": [
@@ -1322,8 +1322,8 @@
       "headline": "A post-quantum, peer-to-peer collaborative workspace",
       "id": "citadel-workspace",
       "latest_release": {
-        "date": "2026-12-31",
-        "tag": "agent-v0.15.45"
+        "date": "2027-01-01",
+        "tag": "agent-v0.15.46"
       },
       "name": "Citadel Workspace",
       "packages": [],
