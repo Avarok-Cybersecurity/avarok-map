@@ -1194,6 +1194,50 @@
       "tagline": "flame graphs"
     },
     {
+      "category": "copyleft",
+      "dependencies": null,
+      "description": "Epochs and durations with nanosecond precision in UTC, TAI, TT, ET, TDB, GPS, Galileo and BeiDou time. A drop-in replacement for the hifitime crate with no dependencies and no unsafe.",
+      "headline": "15.65× faster than hifitime 4.3.3 from the epoch of a satellite navigation record to its GPS week",
+      "id": "leaptick",
+      "latest_release": null,
+      "name": "leaptick",
+      "packages": [],
+      "replaces": [
+        {
+          "benchmark": {
+            "headline": "15.65× faster from the epoch of a satellite navigation record to its GPS week",
+            "source": "https://github.com/Avarok-Cybersecurity/leaptick/blob/764e744c6f9a1247fc265fcf2f0844035f7d852b/README.md"
+          },
+          "license": "MPL-2.0",
+          "name": "hifitime",
+          "reasons_obsoleted": [
+            {
+              "kind": "license",
+              "source": "https://github.com/Avarok-Cybersecurity/leaptick/blob/764e744c6f9a1247fc265fcf2f0844035f7d852b/README.md",
+              "text": "MIT OR Apache-2.0; hifitime is MPL-2.0"
+            },
+            {
+              "kind": "speed",
+              "source": "https://github.com/Avarok-Cybersecurity/leaptick/blob/764e744c6f9a1247fc265fcf2f0844035f7d852b/README.md",
+              "text": "15.65× faster than hifitime 4.3.3 from the epoch of a satellite navigation record to its GPS week (13.0 vs 203 ns), 1.20× at the least"
+            },
+            {
+              "kind": "api-compat",
+              "source": "https://github.com/Avarok-Cybersecurity/leaptick/blob/764e744c6f9a1247fc265fcf2f0844035f7d852b/README.md",
+              "text": "A drop-in replacement: rename the dependency, with hifitime's own 131 tests for its default features passing unmodified"
+            }
+          ],
+          "reference_version": "4.3.3",
+          "registry": "crates.io:hifitime",
+          "url": "https://crates.io/crates/hifitime"
+        }
+      ],
+      "repo": "https://github.com/Avarok-Cybersecurity/leaptick",
+      "site": null,
+      "status": "pending",
+      "tagline": "time scales and epochs"
+    },
+    {
       "category": "ai",
       "dependencies": null,
       "description": "Pure Rust Inference Engine",

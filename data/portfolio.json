@@ -21,7 +21,7 @@
   },
   "categories": [
     {
-      "count": 16,
+      "count": 17,
       "id": "copyleft",
       "subtitle": "Permissively licensed (MIT OR Apache-2.0) rewrites that outrun the copyleft originals",
       "title": "Making things right: Copyleft is dead"
@@ -74,6 +74,7 @@
     "Avarok-Cybersecurity/kyber-pke": "76fc305b05f8970278592152bfb06e585eb1288f",
     "Avarok-Cybersecurity/lattice-db": "6631a825178ec7cfd396e54b20552ee5b32d91cc",
     "Avarok-Cybersecurity/leafmark": "dbb24958979d355aa9a8f69dfcf417aa5359242a",
+    "Avarok-Cybersecurity/leaptick": "764e744c6f9a1247fc265fcf2f0844035f7d852b",
     "Avarok-Cybersecurity/perennial": "c5c54a31c81b9fd8c7450692dc2cdb5c8935ba3d",
     "Avarok-Cybersecurity/portolan": "ded4e1c3a545adeefc213ec47182d14d6d624ec1",
     "Avarok-Cybersecurity/rillz": "5c3160d2876a77a09b7fc9650b2236aebd7eed8f",
@@ -2403,6 +2404,125 @@
       ]
     },
     {
+      "accent": "#a5b4fc",
+      "category": "copyleft",
+      "dependencies": null,
+      "description": "Epochs and durations with nanosecond precision in UTC, TAI, TT, ET, TDB, GPS, Galileo and BeiDou time. A drop-in replacement for the hifitime crate with no dependencies and no unsafe.",
+      "evidence": {
+        "deployed": false,
+        "published": false,
+        "released": false
+      },
+      "headline": "15.65× faster than hifitime 4.3.3 from the epoch of a satellite navigation record to its GPS week",
+      "headline_source": "https://github.com/Avarok-Cybersecurity/leaptick/blob/764e744c6f9a1247fc265fcf2f0844035f7d852b/README.md",
+      "id": "leaptick",
+      "last_commit": {
+        "date": "2027-01-01",
+        "sha": "764e744c6f9a1247fc265fcf2f0844035f7d852b"
+      },
+      "latest_release": null,
+      "logo": {
+        "media_type": "image/svg+xml",
+        "path": "assets/mark-ondark.svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" fill=\"none\" role=\"img\" aria-label=\"leaptick\">\n  <title>leaptick</title>\n  <path d=\"M29 19 L29 10\" stroke=\"#a5b4fc\" stroke-width=\"5.5\" stroke-linecap=\"round\"/>\n  <path d=\"M41.5 13.35 L46 5.56\" stroke=\"#fbbf24\" stroke-width=\"7\" stroke-linecap=\"round\"/>\n  <path d=\"M42.86 27 L50.65 22.5\" stroke=\"#a5b4fc\" stroke-width=\"5.5\" stroke-linecap=\"round\"/>\n  <path d=\"M45 35 L54 35\" stroke=\"#a5b4fc\" stroke-width=\"5.5\" stroke-linecap=\"round\"/>\n  <path d=\"M42.86 43 L50.65 47.5\" stroke=\"#a5b4fc\" stroke-width=\"5.5\" stroke-linecap=\"round\"/>\n  <path d=\"M37 48.86 L41.5 56.65\" stroke=\"#a5b4fc\" stroke-width=\"5.5\" stroke-linecap=\"round\"/>\n  <path d=\"M29 51 L29 60\" stroke=\"#a5b4fc\" stroke-width=\"5.5\" stroke-linecap=\"round\"/>\n  <path d=\"M21 48.86 L16.5 56.65\" stroke=\"#a5b4fc\" stroke-width=\"5.5\" stroke-linecap=\"round\"/>\n  <path d=\"M15.14 43 L7.35 47.5\" stroke=\"#a5b4fc\" stroke-width=\"5.5\" stroke-linecap=\"round\"/>\n  <path d=\"M13 35 L4 35\" stroke=\"#a5b4fc\" stroke-width=\"5.5\" stroke-linecap=\"round\"/>\n  <path d=\"M15.14 27 L7.35 22.5\" stroke=\"#a5b4fc\" stroke-width=\"5.5\" stroke-linecap=\"round\"/>\n  <path d=\"M21 21.14 L16.5 13.35\" stroke=\"#a5b4fc\" stroke-width=\"5.5\" stroke-linecap=\"round\"/>\n  <circle cx=\"29\" cy=\"35\" r=\"5\" fill=\"#fbbf24\"/>\n</svg>"
+      },
+      "name": "leaptick",
+      "order": 17,
+      "packages": [],
+      "replaces": [
+        {
+          "benchmark": {
+            "headline": "15.65× faster from the epoch of a satellite navigation record to its GPS week",
+            "source": "https://github.com/Avarok-Cybersecurity/leaptick/blob/764e744c6f9a1247fc265fcf2f0844035f7d852b/README.md"
+          },
+          "license": "MPL-2.0",
+          "name": "hifitime",
+          "reasons_obsoleted": [
+            {
+              "kind": "license",
+              "source": "https://github.com/Avarok-Cybersecurity/leaptick/blob/764e744c6f9a1247fc265fcf2f0844035f7d852b/README.md",
+              "text": "MIT OR Apache-2.0; hifitime is MPL-2.0"
+            },
+            {
+              "kind": "speed",
+              "source": "https://github.com/Avarok-Cybersecurity/leaptick/blob/764e744c6f9a1247fc265fcf2f0844035f7d852b/README.md",
+              "text": "15.65× faster than hifitime 4.3.3 from the epoch of a satellite navigation record to its GPS week (13.0 vs 203 ns), 1.20× at the least"
+            },
+            {
+              "kind": "api-compat",
+              "source": "https://github.com/Avarok-Cybersecurity/leaptick/blob/764e744c6f9a1247fc265fcf2f0844035f7d852b/README.md",
+              "text": "A drop-in replacement: rename the dependency, with hifitime's own 131 tests for its default features passing unmodified"
+            }
+          ],
+          "reference_version": "4.3.3",
+          "registry": "crates.io:hifitime",
+          "url": "https://crates.io/crates/hifitime"
+        }
+      ],
+      "repo": "https://github.com/Avarok-Cybersecurity/leaptick",
+      "site": null,
+      "site_design": {
+        "density": "regular",
+        "glass": {
+          "blur": "mid",
+          "pattern": "plain",
+          "tint": "smoke"
+        },
+        "hero": "number",
+        "mode": "dark",
+        "motion": "subtle",
+        "palette": {
+          "accent": {
+            "dark": "#a5b4fc",
+            "light": "#3730a3"
+          },
+          "brand": {
+            "dark": "#fbbf24",
+            "light": "#9a4a00"
+          },
+          "neutral": "cool"
+        },
+        "seed": 2640712018,
+        "shape": {
+          "border": "hairline",
+          "radius": "round"
+        },
+        "template": "aurora",
+        "texture": {
+          "field": "contour",
+          "grain": "fine"
+        },
+        "type": "syne"
+      },
+      "site_target": "https://leaptick.avarok.net",
+      "status": "pending",
+      "status_reason": "not yet published, released or deployed",
+      "status_source": "derived",
+      "tagline": "time scales and epochs",
+      "topics": [
+        "aerospace",
+        "astrodynamics",
+        "astronomy",
+        "beidou",
+        "duration",
+        "ephemeris",
+        "epoch",
+        "galileo",
+        "gnss",
+        "gps",
+        "hifitime",
+        "leap-seconds",
+        "no-std",
+        "rust",
+        "rust-library",
+        "tai",
+        "time",
+        "time-scales",
+        "utc",
+        "webassembly"
+      ]
+    },
+    {
       "accent": null,
       "category": "ai",
       "dependencies": null,
@@ -3302,7 +3422,7 @@
   "totals": {
     "active": 20,
     "launched": 7,
-    "pending": 4,
-    "projects": 31
+    "pending": 5,
+    "projects": 32
   }
 }

@@ -638,6 +638,39 @@ projects:
             source: https://github.com/Avarok-Cybersecurity/flintstack/blob/97e9b9072ee1a91b001046a17c2e7ba378738356/README.md
     site_design: {"template": "reeded", "seed": 1893402217, "mode": "dark", "palette": {"accent": {"light": "#b42318", "dark": "#ff9f85"}, "brand": {"light": "#155e75", "dark": "#67e8f9"}, "neutral": "warm"}, "type": "unbounded", "hero": "chart", "texture": {"grain": "fine", "field": "rays"}, "glass": {"blur": "high", "tint": "smoke", "pattern": "reeded"}, "shape": {"radius": "sharp", "border": "hairline"}, "density": "regular", "motion": "subtle"}
 
+  - id: leaptick
+    name: leaptick
+    tagline: time scales and epochs
+    repo: Avarok-Cybersecurity/leaptick
+    site: null
+    category: copyleft
+    order: 17
+    status: null
+    headline:
+      text: "15.65× faster than hifitime 4.3.3 from the epoch of a satellite navigation record to its GPS week"
+      source: https://github.com/Avarok-Cybersecurity/leaptick/blob/764e744c6f9a1247fc265fcf2f0844035f7d852b/README.md
+    packages: [{ registry: crates.io, name: leaptick }]
+    replaces:
+      - name: "hifitime"
+        url: https://crates.io/crates/hifitime
+        registry: "crates.io:hifitime"
+        license: "MPL-2.0"
+        reference_version: "4.3.3"
+        benchmark:
+          headline: "15.65× faster from the epoch of a satellite navigation record to its GPS week"
+          source: https://github.com/Avarok-Cybersecurity/leaptick/blob/764e744c6f9a1247fc265fcf2f0844035f7d852b/README.md
+        reasons_obsoleted:
+          - kind: license
+            text: "MIT OR Apache-2.0; hifitime is MPL-2.0"
+            source: https://github.com/Avarok-Cybersecurity/leaptick/blob/764e744c6f9a1247fc265fcf2f0844035f7d852b/README.md
+          - kind: speed
+            text: "15.65× faster than hifitime 4.3.3 from the epoch of a satellite navigation record to its GPS week (13.0 vs 203 ns), 1.20× at the least"
+            source: https://github.com/Avarok-Cybersecurity/leaptick/blob/764e744c6f9a1247fc265fcf2f0844035f7d852b/README.md
+          - kind: api-compat
+            text: "A drop-in replacement: rename the dependency, with hifitime's own 131 tests for its default features passing unmodified"
+            source: https://github.com/Avarok-Cybersecurity/leaptick/blob/764e744c6f9a1247fc265fcf2f0844035f7d852b/README.md
+    site_design: {"template": "aurora", "seed": 2640712018, "mode": "dark", "palette": {"accent": {"light": "#3730a3", "dark": "#a5b4fc"}, "brand": {"light": "#9a4a00", "dark": "#fbbf24"}, "neutral": "cool"}, "type": "syne", "hero": "number", "texture": {"grain": "fine", "field": "contour"}, "glass": {"blur": "mid", "tint": "smoke", "pattern": "plain"}, "shape": {"radius": "round", "border": "hairline"}, "density": "regular", "motion": "subtle"}
+
   # AI / Inference
   - id: atlas
     name: atlas
