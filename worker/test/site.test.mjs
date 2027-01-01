@@ -75,6 +75,7 @@ test('the page adapter reads the /api/city document a collection builds', async 
   assert.equal(per.cat, 'copyleft');
   assert.equal(per.packages[0].reg, 'crates.io');
   assert.equal(per.dependencies.summary, 'dependencies: 0, im 6');
+  assert.deepEqual(S.replaces.filter((l) => l.project === 'perennial').map((l) => [l.name, l.dependencies.total]), [['im', 6], ['im-rc', 6]]);
   assert.equal(S.projects.find((p) => p.id === 'glance').dependencies, null);
   assert.equal(per.packages[0].daily.length, 90);
   assert.equal(per.packages[0].daily.reduce((a, b) => a + b, 0), 26);

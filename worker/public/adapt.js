@@ -21,8 +21,9 @@ export function adapt(doc) {
     dependents: p.dependents,
     dependencies: p.dependencies ?? null,
   }));
-  const replaces = doc.projects.flatMap((p) => p.replaces.map((r) => ({
+  const replaces = doc.projects.flatMap((p) => p.replaces.map((r, i) => ({
     project: p.id,
+    dependencies: (p.dependencies ? [p.dependencies.target, ...p.dependencies.other_targets] : [])[i] ?? null,
     name: r.name,
     registry: r.registry,
     license: r.license,

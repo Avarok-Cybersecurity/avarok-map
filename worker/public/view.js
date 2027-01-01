@@ -31,6 +31,9 @@ export const statusIcon = (s) => `<svg class="st st-${s}" role="img" aria-label=
 export const window7 = (d, end = LAST) => sum(d.slice(Math.max(0, end - 6), end + 1));
 export const window30 = (d, end = LAST) => sum(d.slice(Math.max(0, end - 29), end + 1));
 
+// A measured dependency count: '46', '21+' for a lower bound, null where nobody could count.
+export const depCount = (c) => (c == null || c.total === null ? null : `${full(c.total)}${c.compiled_in === null ? '+' : ''}`);
+
 export const live = S.projects.filter((p) => p.status !== 'pending');
 for (const p of S.projects) {
   const withSeries = p.packages.filter((k) => k.daily);

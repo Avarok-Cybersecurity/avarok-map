@@ -3,7 +3,9 @@ import assert from 'node:assert/strict';
 import { collect } from '../lib/collect/collect.mjs';
 import { buildPortfolio } from '../lib/build/portfolio.mjs';
 import { loadCity } from '../lib/city/load.mjs';
-import { mapFetcher, careerRoutes } from './helpers.mjs';
+import { countsFor, mapFetcher, careerRoutes } from './helpers.mjs';
+
+const portfolioOf = (city, collected) => buildPortfolio(city, collected, countsFor(city, collected));
 
 const GH = 'https://api.github.com/repos/o/alpha';
 const SHA = 'a'.repeat(40);
@@ -69,7 +71,7 @@ test('a package whose repository field names another repo is not counted', async
 test('status, headline and order come from city.yaml; facts from collection', async () => {
   const city = loadCity(cityYaml());
   const { collected } = await collect(city, world(), { concurrency: 3 });
-  const portfolio = buildPortfolio(city, collected, { projects: {} });
+  const portfolio = portfolioOf(city, collected);
   assert.deepEqual(portfolio.projects.map((p) => p.id), ['alpha', 'zed', 'aardvark', 'beta']);
   const alpha = portfolio.projects[0];
   assert.equal(alpha.headline, '3× faster than the old one');
@@ -84,7 +86,7 @@ test('status, headline and order come from city.yaml; facts from collection', as
 test('a city.yaml status override wins over derivation', async () => {
   const city = loadCity(cityYaml('pending'));
   const { collected } = await collect(city, world(), { concurrency: 1 });
-  const alpha = buildPortfolio(city, collected, { projects: {} }).projects.find((p) => p.id === 'alpha');
+  const alpha = portfolioOf(city, collected).projects.find((p) => p.id === 'alpha');
   assert.equal(alpha.status, 'pending');
   assert.equal(alpha.status_source, 'city');
 });
@@ -106,10 +108,10 @@ test('a site that does not answer is not listed, but stays the deploy target', a
   const f = world();
   const down = { ...f, status: async (url) => (url === 'https://alpha.example' ? 503 : f.status(url)) };
   const { collected } = await collect(city, down, { concurrency: 1 });
-  const alpha = buildPortfolio(city, collected, { projects: {} }).projects.find((p) => p.id === 'alpha');
+  const alpha = portfolioOf(city, collected).projects.find((p) => p.id === 'alpha');
   assert.equal(alpha.site, null);
   assert.equal(alpha.site_target, 'https://alpha.example');
-  const up = buildPortfolio(city, (await collect(city, f, { concurrency: 1 })).collected, { projects: {} }).projects.find((p) => p.id === 'alpha');
+  const up = portfolioOf(city, (await collect(city, f, { concurrency: 1 })).collected).projects.find((p) => p.id === 'alpha');
   assert.equal(up.site, 'https://alpha.example');
 });
 
@@ -117,6 +119,6 @@ test('the live-stats link is published only once it answers', async () => {
   const city = loadCity(cityYaml());
   const f = world();
   const up = { ...f, status: async (url) => (url === 'https://stats.example' ? 200 : f.status(url)) };
-  assert.equal(buildPortfolio(city, (await collect(city, f, { concurrency: 1 })).collected, { projects: {} }).live_stats, null);
-  assert.equal(buildPortfolio(city, (await collect(city, up, { concurrency: 1 })).collected, { projects: {} }).live_stats, 'https://stats.example');
+  assert.equal(portfolioOf(city, (await collect(city, f, { concurrency: 1 })).collected).live_stats, null);
+  assert.equal(portfolioOf(city, (await collect(city, up, { concurrency: 1 })).collected).live_stats, 'https://stats.example');
 });

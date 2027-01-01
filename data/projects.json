@@ -1250,7 +1250,21 @@
     },
     {
       "category": "security",
-      "dependencies": null,
+      "dependencies": {
+        "measured_at": "2027-01-01",
+        "other_targets": [],
+        "ours": {
+          "compiled_in": 0,
+          "installed": 350,
+          "name": "citadel_sdk",
+          "registry": "crates.io",
+          "total": 350,
+          "version": "0.15.0"
+        },
+        "platform": "x86_64-unknown-linux-gnu",
+        "summary": "dependencies: 350",
+        "target": null
+      },
       "description": "Post-quantum endpoint-to-endpoint encryption for messaging, file-sharing, and secret remote file storage SDK",
       "headline": "Post-quantum endpoint-to-endpoint encryption for messaging, file-sharing, and secret remote file storage SDK",
       "id": "citadel-protocol",
@@ -1437,7 +1451,21 @@
     },
     {
       "category": "performance",
-      "dependencies": null,
+      "dependencies": {
+        "measured_at": "2027-01-01",
+        "other_targets": [],
+        "ours": {
+          "compiled_in": 0,
+          "installed": 82,
+          "name": "rsadb",
+          "registry": "crates.io",
+          "total": 82,
+          "version": "0.1.1"
+        },
+        "platform": "x86_64-unknown-linux-gnu",
+        "summary": "dependencies: 82",
+        "target": null
+      },
       "description": "Pure-Rust Android Debug Bridge (ADB) client library and CLI: USB and TCP, no adb binary, no adb server, no libusb, no C. Async (tokio), MIT OR Apache-2.0.",
       "headline": "Pure-Rust Android Debug Bridge (ADB) client: USB and TCP, no adb binary, no C",
       "id": "rsadb",
@@ -1480,7 +1508,21 @@
     },
     {
       "category": "performance",
-      "dependencies": null,
+      "dependencies": {
+        "measured_at": "2027-01-01",
+        "other_targets": [],
+        "ours": {
+          "compiled_in": 0,
+          "installed": 0,
+          "name": "rillz",
+          "registry": "crates.io",
+          "total": 0,
+          "version": "0.1.0"
+        },
+        "platform": "x86_64-unknown-linux-gnu",
+        "summary": "dependencies: 0",
+        "target": null
+      },
       "description": "rillz: a no_std small-frame lossless codec for structured messages (CBOR, JSON, Yjs, markdown) — LZ77 over a trained dictionary + primed range coder; wasm32-unknown-unknown with zero imports",
       "headline": "rillz: a no_std small-frame lossless codec for structured messages (CBOR, JSON, Yjs, markdown) — LZ77 over a trained dictionary + primed range coder; wasm32-unknown-unknown with zero imports",
       "id": "rillz",

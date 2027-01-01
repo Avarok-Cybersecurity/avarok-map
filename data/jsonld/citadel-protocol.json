@@ -5,6 +5,11 @@
     "SoftwareApplication",
     "Product"
   ],
+  "additionalProperty": {
+    "@type": "PropertyValue",
+    "name": "dependencies of version 0.15.0, all levels",
+    "value": 350
+  },
   "applicationCategory": "DeveloperApplication",
   "brand": {
     "@type": "Brand",

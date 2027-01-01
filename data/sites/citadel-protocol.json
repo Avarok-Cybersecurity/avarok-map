@@ -1,5 +1,19 @@
 {
-  "dependencies": null,
+  "dependencies": {
+    "measured_at": "2027-01-01",
+    "other_targets": [],
+    "ours": {
+      "compiled_in": 0,
+      "installed": 350,
+      "name": "citadel_sdk",
+      "registry": "crates.io",
+      "total": 350,
+      "version": "0.15.0"
+    },
+    "platform": "x86_64-unknown-linux-gnu",
+    "summary": "dependencies: 350",
+    "target": null
+  },
   "generated": "Generated from city.yaml in https://github.com/Avarok-Cybersecurity/avarok-map. Do not edit; open a pull request there.",
   "identity": {
     "category": {

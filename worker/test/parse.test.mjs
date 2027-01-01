@@ -82,6 +82,7 @@ test('projects.json: measured dependency counts pass through; absent is null, an
   assert.equal(read(one.dependencies).summary, 'dependencies: 0, im 6');
   assert.equal(read(undefined), null);
   assert.equal(read({ ...one.dependencies, target: { ...one.dependencies.target, total: null } }).target.total, null);
+  assert.equal(read({ ...one.dependencies, target: null }).target, null);
   for (const bad of [-1, 1.5, '3', undefined]) assert.throws(() => read({ ...one.dependencies, ours: { ...one.dependencies.ours, total: bad } }), /bad dependency count/);
 });
 
