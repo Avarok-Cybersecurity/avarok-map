@@ -5,7 +5,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { cargoPackages, isCompiled, npmPackages, pipPackages } from '../lib/deps/parse.mjs';
-import { countPackage, meetsRule, ourPackageFor, targetOf, withStableDate } from '../lib/deps/measure.mjs';
+import { comparisonsFor, countPackage, meetsRule, ourPackageFor, targetOf, withStableDate } from '../lib/deps/measure.mjs';
 import { dependenciesOf, withSupplyChainReason } from '../lib/build/dependencies.mjs';
 import { root } from './helpers.mjs';
 
@@ -112,6 +112,16 @@ test('the sentence and the reason follow the numbers; no reason where ours is no
   for (const [o, t] of [[5, [0]], [2, [2]], [0, [0]], [36, [11, null]], [0, [null, null]]]) assert.deepEqual(reasons(o, t), []);
 });
 
+test('a package that replaces nothing is counted alone; an image or a repository is not counted', () => {
+  const alone = { id: 'new', replaces: [] };
+  assert.deepEqual(comparisonsFor(alone, mine), [{ name: null, target: null, ours: mine[0] }]);
+  assert.deepEqual(comparisonsFor(alone, [{ registry: 'docker', name: 'x', version: 'latest' }]), []);
+  const held = measured(3, [46]); Object.assign(held.projects.new, { target: null });
+  const d = dependenciesOf(alone, mine, held);
+  assert.deepEqual([d.target, d.summary], [null, 'dependencies: 3']);
+  assert.throws(() => dependenciesOf(alone, mine, measured(3, [46])), /run npm run count-dependencies/);
+});
+
 test('numbers of another version stop the build; an unpublished project has none', () => {
   const newer = [{ ...mine[0], version: '1.1' }];
   assert.throws(() => dependenciesOf(spec, newer, measured(3, [46])), /does not hold crates\.io:new@1\.1/);
@@ -122,6 +132,6 @@ test('numbers of another version stop the build; an unpublished project has none
 test('the committed totals are the length of the committed lists', () => {
   const { projects } = JSON.parse(readFileSync(resolve(root, 'data/dependencies.json'), 'utf8'));
   for (const [id, p] of Object.entries(projects)) {
-    for (const c of [p.ours, p.target, ...p.other_targets]) if (c.total !== null) assert.equal(c.packages.length, c.total, `${id}: ${c.name}`);
+    for (const c of [p.ours, p.target, ...p.other_targets]) if (c && c.total !== null) assert.equal(c.packages.length, c.total, `${id}: ${c.name}`);
   }
 });

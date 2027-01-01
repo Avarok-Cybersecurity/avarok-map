@@ -1,6 +1,6 @@
 // The skyline, the table of every building, and one building in detail.
 import { compact, lineChart, sparkline, table } from './charts.js';
-import { S, $, DAYS, LAST, END, REG, STATUS, statusIcon, window7, window30, live, delta, logo, starsOf, esc, full, dayLabel, dateLabel } from './view.js';
+import { S, $, DAYS, LAST, END, REG, STATUS, statusIcon, window7, window30, live, delta, depCount, logo, starsOf, esc, full, dayLabel, dateLabel } from './view.js';
 
 const byDownloads = live.filter((p) => p.daily).sort((a, b) => window30(b.daily) - window30(a.daily));
 let selected = (byDownloads[0] || live[0])?.id ?? null;
@@ -45,26 +45,30 @@ $('sky').addEventListener('keydown', (e) => { const b = e.target.closest('[data-
 // ---------- projects table ----------
 const NA = '<span class="dim">n/a</span>';
 const relDate = (iso) => (iso.slice(0, 4) === END.slice(0, 4) ? dayLabel(iso) : dateLabel(iso));
+const ownDeps = (p) => depCount(p.dependencies?.ours) ?? '<abbr class="dim" title="Not counted: no package on crates.io, npm or PyPI">n/a</abbr>';
+// What it replaces, with the same count; nothing where it replaces nothing.
+const replacedDeps = (p) => S.replaces.filter((l) => l.project === p.id).map((l) => `<span class="old"><b>${depCount(l.dependencies) ?? '<abbr class="dim" title="Not counted">n/a</abbr>'}</b> ${esc(l.name)}</span>`).join('');
 function drawProjects() {
-  let h = `<thead><tr><th scope="col">Project</th><th scope="col">Packages</th><th scope="col">90 days</th><th scope="col" class="r">30 days</th><th scope="col" class="r">7-day change</th><th scope="col" class="r">All time</th><th scope="col" class="r">Stars</th><th scope="col" class="r">Dependents</th><th scope="col">Latest release</th></tr></thead><tbody>`;
+  let h = `<thead><tr><th scope="col">Project</th><th scope="col">Packages</th><th scope="col" class="r">Dependencies</th><th scope="col">In what it replaces</th><th scope="col">90 days</th><th scope="col" class="r">30 days</th><th scope="col" class="r c-d7">7-day change</th><th scope="col" class="r">All time</th><th scope="col" class="r c-stars">Stars</th><th scope="col" class="r c-deps">Dependents</th><th scope="col" class="c-rel">Latest release</th></tr></thead><tbody>`;
   for (const c of S.categories) {
     const ps = S.projects.filter((q) => q.cat === c.id);
     if (!ps.length) continue;
-    h += `<tr class="cat"><td colspan="9">${esc(c.title)}<small>${esc(c.subtitle)}</small></td></tr>`;
+    h += `<tr class="cat"><td colspan="11">${esc(c.title)}<small>${esc(c.subtitle)}</small></td></tr>`;
     for (const p of ps) {
-      if (p.status === 'pending') { h += `<tr class="pend"><td class="c-name"><div class="pname">${logo(p)}<span>${esc(p.name)}</span>${statusIcon(p.status)}</div></td><td colspan="8" class="c-pk">In development. No public statistics.</td></tr>`; continue; }
+      if (p.status === 'pending') { h += `<tr class="pend"><td class="c-name"><div class="pname">${logo(p)}<span>${esc(p.name)}</span>${statusIcon(p.status)}</div></td><td colspan="10" class="c-pk">In development. No public statistics.</td></tr>`; continue; }
       const m30 = p.daily ? window30(p.daily) : null, cur = p.daily ? window7(p.daily) : 0, prev = p.daily ? window7(p.daily, LAST - 7) : 0;
       const deps = p.dependents ? p.dependents.length : null, rel = p.marks[p.marks.length - 1];
       const color = REG[(p.packages.find((k) => k.daily) || {}).reg]?.color || '--c-neutral';
       const chips = p.packages.length ? p.packages.map((k) => `<span class="chip"><i style="background:var(${REG[k.reg].color})"></i>${REG[k.reg].label}</span>`).join('') : '<span class="chip">GitHub only</span>';
       const change = !p.daily ? NA : prev === 0 ? (cur ? '<span class="badge">new</span>' : '0') : delta(cur, prev);
       const depCell = deps == null ? '<abbr class="dim" title="Not available: npm and PyPI publish no dependents API, and this project has no crate">n/a</abbr>' : full(deps);
-      h += `<tr data-id="${p.id}" aria-selected="${p.id === selected}"><td class="c-name"><div class="pname">${logo(p)}<button type="button">${esc(p.name)}</button>${statusIcon(p.status)}</div>${p.dependencies ? `<span class="pdeps">${esc(p.dependencies.summary)}</span>` : ''}</td>
+      h += `<tr data-id="${p.id}" aria-selected="${p.id === selected}"><td class="c-name"><div class="pname">${logo(p)}<button type="button">${esc(p.name)}</button>${statusIcon(p.status)}</div></td>
         <td class="c-pk"><div class="chips">${chips}</div></td>
+        <td class="r c-own">${ownDeps(p)}</td><td class="c-old">${replacedDeps(p)}</td>
         <td class="c-spark">${p.daily ? sparkline(p.daily, color, 110, 30, `${p.name} daily downloads, 90 days`) : '<span class="badge">no daily series</span>'}</td>
         <td class="r c-d30">${m30 == null ? NA : full(m30)}</td><td class="r c-d7">${change}</td><td class="r c-all">${p.total == null ? NA : full(p.total)}</td>
         <td class="r c-stars">${starsOf(p)}</td><td class="r c-deps">${depCell}</td><td class="c-rel">${rel ? `${esc(rel.tag)} <span style="color:var(--ink-3)">${relDate(rel.date)}</span>` : 'none'}</td>
-        <td class="c-stats"><span>${p.total == null ? 'No download counts' : `${compact(p.total)} all time`}</span><span>${starsOf(p)} ${p.stars === 1 ? 'star' : 'stars'}</span>${deps ? `<span>${deps} ${deps === 1 ? 'dependent' : 'dependents'}</span>` : ''}${rel ? `<span>${esc(rel.tag)}, ${relDate(rel.date)}</span>` : ''}</td></tr>`;
+        <td class="c-stats">${p.dependencies ? `<span class="c-cmp">${esc(p.dependencies.summary)}</span>` : ''}<span>${p.total == null ? 'No download counts' : `${compact(p.total)} all time`}</span><span>${starsOf(p)} ${p.stars === 1 ? 'star' : 'stars'}</span>${deps ? `<span>${deps} ${deps === 1 ? 'dependent' : 'dependents'}</span>` : ''}${rel ? `<span>${esc(rel.tag)}, ${relDate(rel.date)}</span>` : ''}</td></tr>`;
     }
   }
   $('ptable').innerHTML = h + '</tbody>';
@@ -84,8 +88,8 @@ const makeUp = (c) => (c.total === null ? 'not a registry package, so not counte
   : c.compiled_in ? `${c.installed} installed, ${c.compiled_in} built into the package` : '');
 function dependencyPanel(d) {
   if (!d) return '';
-  const row = (c) => `<dt>${esc(c.name)} ${esc(c.version)}</dt><dd class="n">${c.total === null ? '—' : c.compiled_in === null ? `${full(c.total)}+` : full(c.total)}</dd><dd>${makeUp(c)}</dd>`;
-  return `<div class="panel" style="grid-column:span 12"><h4>Dependencies</h4><p>Every other package that reaches the user's machine: all levels, run-time and build-time, default features. Counted the same way for each, ${esc(d.platform)}, ${dateLabel(d.measured_at)}.</p><dl class="counts">${[d.ours, d.target, ...d.other_targets].map(row).join('')}</dl></div>`;
+  const row = (c) => `<dt>${esc(c.name)} ${esc(c.version)}</dt><dd class="n">${depCount(c) ?? '—'}</dd><dd>${makeUp(c)}</dd>`;
+  return `<div class="panel" style="grid-column:span 12"><h4>Dependencies</h4><p>Every other package that reaches the user's machine: all levels, run-time and build-time, default features. Counted the same way for each, ${esc(d.platform)}, ${dateLabel(d.measured_at)}.</p><dl class="counts">${[d.ours, d.target, ...d.other_targets].filter(Boolean).map(row).join('')}</dl></div>`;
 }
 
 function drawProject() {

@@ -191,7 +191,7 @@ function dependencyCounts(d, id) {
   };
   const count = (c, what) => ({ name: String(c?.name), version: String(c?.version), total: whole(c?.total, what), installed: whole(c?.installed, what), compiled_in: whole(c?.compiled_in, what) });
   return {
-    ours: count(d.ours, 'ours'), target: count(d.target, 'target'), other_targets: (d.other_targets ?? []).map((c) => count(c, 'other_targets')),
+    ours: count(d.ours, 'ours'), target: d.target === null ? null : count(d.target, 'target'), other_targets: (d.other_targets ?? []).map((c) => count(c, 'other_targets')),
     platform: String(d.platform), measured_at: day(d.measured_at, `projects.json ${id} measured_at`), summary: String(d.summary),
   };
 }

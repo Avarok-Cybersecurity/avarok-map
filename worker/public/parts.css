@@ -87,7 +87,8 @@ tbody tr:last-child td { border-bottom: 0; }
 .why-two { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 32px; margin-top: 16px; }
 .why-two p { margin-top: 4px; color: var(--ink-2); font-size: 14px; max-width: 60ch; }
 .why code { font-family: var(--font-mono); font-size: 12.5px; color: var(--ink); overflow-wrap: anywhere; }
-.pdeps { display: block; margin: 2px 0 0 38px; font-size: 12px; color: var(--ink-2); font-variant-numeric: tabular-nums; }
+.c-old .old { display: block; white-space: nowrap; font-size: 12.5px; color: var(--ink-2); } .c-old b { display: inline-block; min-width: 3ch; text-align: right; margin-right: 4px; font-weight: 600; color: var(--ink); }
+.c-own, .c-old, .ndeps { font-variant-numeric: tabular-nums; } .c-own { font-weight: 600; } .ndeps b { color: var(--ink); }
 .counts { display: grid; grid-template-columns: max-content max-content minmax(0, 1fr); gap: 6px 16px; margin: 8px 0 0; font-size: 13px; }
 .counts dt { font-weight: 600; overflow-wrap: anywhere; }
 .counts dd { margin: 0; color: var(--ink-2); }
@@ -198,7 +199,8 @@ footer { margin-top: 40px; padding: 0 4px; color: var(--ink-3); font-size: 12.5p
   .ptable td.c-pk { grid-column: 1; }
   .ptable td.c-d30, .ptable td.c-d7, .ptable td.c-all, .ptable td.c-stars, .ptable td.c-deps, .ptable td.c-rel { display: inline-block; font-size: 12px; color: var(--ink-2); text-align: left; }
   .ptable td.c-stats { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 12px; color: var(--ink-2); }
-  .ptable td.c-d30, .ptable td.c-d7, .ptable td.c-all, .ptable td.c-stars, .ptable td.c-deps, .ptable td.c-rel { display: none; }
+  .ptable td.c-own, .ptable td.c-old, .ptable td.c-d30, .ptable td.c-d7, .ptable td.c-all, .ptable td.c-stars, .ptable td.c-deps, .ptable td.c-rel { display: none; }
+  .ptable .c-cmp { flex-basis: 100%; }
   .ptable tr[aria-selected="true"] { background: var(--accent-soft); border-radius: 12px; }
   /* roads stack */
   .road { grid-template-columns: 1fr; }
@@ -216,3 +218,6 @@ footer { margin-top: 40px; padding: 0 4px; color: var(--ink-3); font-size: 12.5p
   .srcs td[data-l]::before { content: attr(data-l) ": "; color: var(--ink-3); font-size: 12px; }
 }
 @media (min-width: 761px) { .ptable td.c-stats { display: none; } }
+/* Narrower tables keep the dependency counts; what goes is in the building's own panel. */
+@media (min-width: 761px) and (max-width: 1300px) { .ptable :is(.c-deps, .c-rel) { display: none; } }
+@media (min-width: 761px) and (max-width: 1080px) { .ptable :is(.c-stars, .c-d7) { display: none; } .ptable td { padding-inline: 7px; } }

@@ -1,6 +1,6 @@
 #!/usr/bin/env node
-// Counts the dependencies of every published project that replaces a package,
-// and of what it replaces, the same way on the same platform and day, into
+// Counts the dependencies of every published project, and of what it
+// replaces if it replaces something, the same way on the same platform and day, into
 // data/dependencies.json.
 //   node scripts/count-dependencies.mjs              measure every project
 //   node scripts/count-dependencies.mjs --only a,b   measure these, keep the rest
@@ -14,7 +14,7 @@ import { fileURLToPath } from 'node:url';
 import { loadCity } from '../lib/city/load.mjs';
 import { canonicalJson } from '../lib/canonical-json.mjs';
 import { packageTools } from '../lib/io/package-tools.mjs';
-import { PLATFORM, countPackage, meetsRule, ourPackageFor, targetOf, withStableDate } from '../lib/deps/measure.mjs';
+import { PLATFORM, countPackage, comparisonsFor, meetsRule, withStableDate } from '../lib/deps/measure.mjs';
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const args = process.argv.slice(2);
@@ -41,25 +41,23 @@ async function measureAll(only) {
   const previous = existsSync(outPath) ? JSON.parse(readFileSync(outPath, 'utf8')).projects : {};
   const measuredAt = new Date().toISOString().slice(0, 10);
   const projects = {};
-  for (const spec of city.projects.filter((p) => p.replaces.length > 0)) {
+  for (const spec of city.projects) {
     if (only && !only.includes(spec.id)) {
       if (previous[spec.id]) projects[spec.id] = previous[spec.id];
       continue;
     }
     const published = collected.projects[spec.id].packages;
     const comparisons = [];
-    for (const replaced of spec.replaces) {
-      const target = targetOf(replaced);
-      const ours = ourPackageFor(published, target.registry);
-      if (ours === null) continue;
-      comparisons.push({ ours: await countPackage(ours, tools), target: await countPackage(target, tools) });
+    for (const { ours, target } of comparisonsFor(spec, published)) {
+      comparisons.push({ ours: await countPackage(ours, tools), target: target && await countPackage(target, tools) });
     }
     if (comparisons.length === 0) {
-      process.stdout.write(`${spec.id}: not published, not counted\n`);
+      process.stdout.write(`${spec.id}: no package to count\n`);
       continue;
     }
     for (const c of comparisons) {
-      process.stdout.write(`${spec.id}: ${describe(c.ours)} | ${describe(c.target)} | ${{ true: 'ok', false: 'NOT LOWER', null: 'not known' }[meetsRule(c)]}\n`);
+      const against = c.target ? `${describe(c.target)} | ${{ true: 'ok', false: 'NOT LOWER', null: 'not known' }[meetsRule(c)]}` : 'replaces nothing';
+      process.stdout.write(`${spec.id}: ${describe(c.ours)} | ${against}\n`);
     }
     const [{ ours, target }, ...others] = comparisons;
     projects[spec.id] = withStableDate(previous[spec.id], { ours, target, other_targets: others.map((o) => o.target), platform: PLATFORM.triple, measured_at: measuredAt });

@@ -2,7 +2,7 @@
 import { readFileSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { ourPackageFor, targetOf } from '../lib/deps/measure.mjs';
+import { comparisonsFor } from '../lib/deps/measure.mjs';
 import { THEME } from '../lib/render/theme.mjs';
 
 export const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
@@ -46,10 +46,10 @@ export function countsFor(city, collected) {
   const count = (k, total) => ({ registry: k.registry, name: k.name, version: k.version, total, installed: total, compiled_in: 0, packages: [] });
   const projects = {};
   for (const p of city.projects) {
-    const targets = p.replaces.map(targetOf).filter((t) => ourPackageFor(collected.projects[p.id]?.packages ?? [], t.registry));
-    if (targets.length === 0) continue;
-    const [target, ...others] = targets.map((t) => count(t, 2));
-    projects[p.id] = { ours: count(ourPackageFor(collected.projects[p.id].packages, target.registry), 1), target, other_targets: others, platform: 'x86_64-unknown-linux-gnu', measured_at: '2026-12-31' };
+    const pairs = comparisonsFor(p, collected.projects[p.id]?.packages ?? []);
+    if (pairs.length === 0) continue;
+    const [target, ...others] = pairs.map((c) => c.target && count(c.target, 2));
+    projects[p.id] = { ours: count(pairs[0].ours, 1), target, other_targets: others, platform: 'x86_64-unknown-linux-gnu', measured_at: '2026-12-31' };
   }
   return { schema_version: 1, projects };
 }

@@ -508,7 +508,7 @@
       }
     },
     "dependencies": {
-      "description": "Measured by scripts/count-dependencies.mjs: all levels, run-time and build-time, default features, the same way for both. Null for a project that replaces nothing or is not published",
+      "description": "Measured by scripts/count-dependencies.mjs: all levels, run-time and build-time, default features, the same way for both. Null for a project without a package that can be counted",
       "oneOf": [
         {
           "type": "null"
@@ -529,8 +529,15 @@
               "$ref": "#/$defs/dependency_count"
             },
             "target": {
-              "$ref": "#/$defs/dependency_count",
-              "description": "The first entry of replaces"
+              "oneOf": [
+                {
+                  "type": "null"
+                },
+                {
+                  "$ref": "#/$defs/dependency_count"
+                }
+              ],
+              "description": "The first entry of replaces; null where the project replaces nothing"
             },
             "other_targets": {
               "type": "array",
