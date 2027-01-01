@@ -2,12 +2,17 @@
 // logic lives in api.mjs and collect.mjs.
 import { serve } from './api.mjs';
 import { readConfig, runCollection } from './collect.mjs';
+import { cachedReader } from './document-cache.mjs';
 import { lastBuilt, readDocument } from './store.mjs';
 
 export default {
-  async fetch(request, env) {
+  async fetch(request, env, ctx) {
     return serve(request, {
-      readDocument: (path) => readDocument(env.DB, path),
+      readDocument: cachedReader((path) => readDocument(env.DB, path), {
+        cache: caches.default,
+        origin: new URL(request.url).origin,
+        defer: (p) => ctx.waitUntil(p),
+      }),
       lastBuilt: () => lastBuilt(env.DB),
       limiter: env.LIMITER,
     });
