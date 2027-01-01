@@ -1286,7 +1286,7 @@
           "name": "mailslit",
           "registry": "pypi",
           "total": 4,
-          "version": "0.1.0"
+          "version": "0.2.0"
         },
         "platform": "x86_64-unknown-linux-gnu",
         "summary": "dependencies: 4, extract-msg at least 21",
@@ -1318,7 +1318,7 @@
           "name": "mailslit",
           "registry": "pypi",
           "url": "https://pypi.org/project/mailslit/",
-          "version": "0.1.0"
+          "version": "0.2.0"
         }
       ],
       "replaces": [
