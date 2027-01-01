@@ -88,7 +88,7 @@
       },
       "last_commit": {
         "date": "2027-01-01",
-        "sha": "fa9ec3277291b08807cf9d9b8b3dcf757b51d0c1"
+        "sha": "d26bdfd3ae6da3c066639fd9784bd317b5581e01"
       },
       "latest_release": null,
       "logo": {
@@ -498,11 +498,11 @@
       },
       "last_commit": {
         "date": "2027-01-01",
-        "sha": "b9de4c6636a986a2be001ae99f9303a88ed67200"
+        "sha": "58a2787f7cb13dd0642f48df39603c20005c3f67"
       },
       "latest_release": {
-        "date": "2026-12-23",
-        "tag": "v0.1.0"
+        "date": "2027-01-01",
+        "tag": "v0.2.0"
       },
       "logo": {
         "media_type": "image/svg+xml",
@@ -511,11 +511,11 @@
       },
       "packages": [
         {
-          "date": "2026-12-31",
+          "date": "2027-01-01",
           "name": "heapdex",
           "registry": "crates.io",
           "url": "https://crates.io/crates/heapdex",
-          "version": "0.1.1"
+          "version": "0.2.0"
         }
       ],
       "repo": "https://github.com/Avarok-Cybersecurity/heapdex",

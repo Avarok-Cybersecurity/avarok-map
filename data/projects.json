@@ -475,14 +475,14 @@
         "other_targets": [],
         "ours": {
           "compiled_in": 0,
-          "installed": 4,
+          "installed": 0,
           "name": "heapdex",
           "registry": "crates.io",
-          "total": 4,
-          "version": "0.1.1"
+          "total": 0,
+          "version": "0.2.0"
         },
         "platform": "x86_64-unknown-linux-gnu",
-        "summary": "dependencies: 4, priority-queue 3",
+        "summary": "dependencies: 0, priority-queue 3",
         "target": {
           "compiled_in": 0,
           "installed": 3,
@@ -496,8 +496,8 @@
       "headline": "pop 3.38× faster than priority-queue 2.7.0 at one million elements",
       "id": "heapdex",
       "latest_release": {
-        "date": "2026-12-23",
-        "tag": "v0.1.0"
+        "date": "2027-01-01",
+        "tag": "v0.2.0"
       },
       "name": "heapdex",
       "packages": [
@@ -505,7 +505,7 @@
           "name": "heapdex",
           "registry": "crates.io",
           "url": "https://crates.io/crates/heapdex",
-          "version": "0.1.1"
+          "version": "0.2.0"
         }
       ],
       "replaces": [
@@ -536,6 +536,11 @@
               "kind": "no_std",
               "source": "https://github.com/Avarok-Cybersecurity/heapdex/blob/beac6259228788b8b8384b5f46033646dc8185f7/README.md",
               "text": "no_std + alloc, and no unsafe"
+            },
+            {
+              "kind": "supply-chain",
+              "source": "https://github.com/Avarok-Cybersecurity/avarok-map/blob/main/data/dependencies.json",
+              "text": "0 dependencies on all levels; priority-queue 2.7.0 has 3"
             }
           ],
           "reference_version": "2.7.0",

@@ -7,8 +7,8 @@
   ],
   "additionalProperty": {
     "@type": "PropertyValue",
-    "name": "dependencies of version 0.1.1, all levels",
-    "value": 4
+    "name": "dependencies of version 0.2.0, all levels",
+    "value": 0
   },
   "applicationCategory": "DeveloperApplication",
   "brand": {
@@ -62,6 +62,6 @@
     "https://github.com/Avarok-Cybersecurity/heapdex",
     "https://crates.io/crates/heapdex"
   ],
-  "softwareVersion": "0.1.1",
+  "softwareVersion": "0.2.0",
   "url": "https://heapdex.avarok.net"
 }

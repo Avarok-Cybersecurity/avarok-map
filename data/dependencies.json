@@ -723,17 +723,12 @@
       "other_targets": [],
       "ours": {
         "compiled_in": 0,
-        "installed": 4,
+        "installed": 0,
         "name": "heapdex",
-        "packages": [
-          "equivalent@1.0.3",
-          "hashbrown@0.16.1",
-          "hashbrown@0.17.2",
-          "indexmap@2.15.0"
-        ],
+        "packages": [],
         "registry": "crates.io",
-        "total": 4,
-        "version": "0.1.1"
+        "total": 0,
+        "version": "0.2.0"
       },
       "platform": "x86_64-unknown-linux-gnu",
       "target": {

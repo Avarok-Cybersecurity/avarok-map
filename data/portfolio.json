@@ -58,7 +58,7 @@
     "Avarok-Cybersecurity/Citadel-Protocol": "1dcbbb81c0b195200930bce84b4a2d29c044b96a",
     "Avarok-Cybersecurity/atlas": "eae65c07a0daa8073a9edff77199a45254bfa34a",
     "Avarok-Cybersecurity/atsgate": "fe89a9f5874d0fd0756816a4c6569adaa57a5fce",
-    "Avarok-Cybersecurity/avocet": "fa9ec3277291b08807cf9d9b8b3dcf757b51d0c1",
+    "Avarok-Cybersecurity/avocet": "d26bdfd3ae6da3c066639fd9784bd317b5581e01",
     "Avarok-Cybersecurity/ccox": "75f9c887a3b733f840b7dc6248c6187913664617",
     "Avarok-Cybersecurity/citadel-workspace": "bc55eb41f86694082dd11629385557d715f0cfeb",
     "Avarok-Cybersecurity/contourist": "28e31da8c5699ac23921c901ebf5583fb8fd6afa",
@@ -68,7 +68,7 @@
     "Avarok-Cybersecurity/geocrumb": "69953d0f5979c9d767f086bc72b4b67890569bcb",
     "Avarok-Cybersecurity/geoharness": "03a6d0220893e2b38e5d42e8491e1e32ec798163",
     "Avarok-Cybersecurity/glance": "ece968d433d36a9fb46d99c34cc3bd2de0925747",
-    "Avarok-Cybersecurity/heapdex": "b9de4c6636a986a2be001ae99f9303a88ed67200",
+    "Avarok-Cybersecurity/heapdex": "58a2787f7cb13dd0642f48df39603c20005c3f67",
     "Avarok-Cybersecurity/hueline": "10c992a27787a3a2a52b539c9f86e24b6d3ccc57",
     "Avarok-Cybersecurity/intersession-layer-messaging": "60b7f44ee1fe12e69cc9ecfd2971e92d46489fe5",
     "Avarok-Cybersecurity/kyber-pke": "76fc305b05f8970278592152bfb06e585eb1288f",
@@ -926,14 +926,14 @@
         "other_targets": [],
         "ours": {
           "compiled_in": 0,
-          "installed": 4,
+          "installed": 0,
           "name": "heapdex",
           "registry": "crates.io",
-          "total": 4,
-          "version": "0.1.1"
+          "total": 0,
+          "version": "0.2.0"
         },
         "platform": "x86_64-unknown-linux-gnu",
-        "summary": "dependencies: 4, priority-queue 3",
+        "summary": "dependencies: 0, priority-queue 3",
         "target": {
           "compiled_in": 0,
           "installed": 3,
@@ -954,11 +954,11 @@
       "id": "heapdex",
       "last_commit": {
         "date": "2027-01-01",
-        "sha": "b9de4c6636a986a2be001ae99f9303a88ed67200"
+        "sha": "58a2787f7cb13dd0642f48df39603c20005c3f67"
       },
       "latest_release": {
-        "date": "2026-12-23",
-        "tag": "v0.1.0"
+        "date": "2027-01-01",
+        "tag": "v0.2.0"
       },
       "logo": {
         "media_type": "image/svg+xml",
@@ -969,11 +969,11 @@
       "order": 6,
       "packages": [
         {
-          "date": "2026-12-31",
+          "date": "2027-01-01",
           "name": "heapdex",
           "registry": "crates.io",
           "url": "https://crates.io/crates/heapdex",
-          "version": "0.1.1"
+          "version": "0.2.0"
         }
       ],
       "replaces": [
@@ -1004,6 +1004,11 @@
               "kind": "no_std",
               "source": "https://github.com/Avarok-Cybersecurity/heapdex/blob/beac6259228788b8b8384b5f46033646dc8185f7/README.md",
               "text": "no_std + alloc, and no unsafe"
+            },
+            {
+              "kind": "supply-chain",
+              "source": "https://github.com/Avarok-Cybersecurity/avarok-map/blob/main/data/dependencies.json",
+              "text": "0 dependencies on all levels; priority-queue 2.7.0 has 3"
             }
           ],
           "reference_version": "2.7.0",
@@ -1404,7 +1409,7 @@
       "id": "avocet",
       "last_commit": {
         "date": "2027-01-01",
-        "sha": "fa9ec3277291b08807cf9d9b8b3dcf757b51d0c1"
+        "sha": "d26bdfd3ae6da3c066639fd9784bd317b5581e01"
       },
       "latest_release": null,
       "logo": {
