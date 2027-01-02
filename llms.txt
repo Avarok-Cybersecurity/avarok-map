@@ -31,6 +31,7 @@ Permissively licensed (MIT OR Apache-2.0) rewrites that outrun the copyleft orig
 - [uasift](https://uasift.avarok.net): 9.55× faster than ua-parser-js 2.0.11 on 10,100 real user agents, with identical results. Launched, in active development; replaces ua-parser-js 2.0.11 · AGPL-3.0-or-later; dependencies: 0, ua-parser-js 3; source: https://github.com/Avarok-Cybersecurity/uasift.
 - [jsontint](https://jsontint.avarok.net): 7.86× faster than colored_json 5.0.0 at colouring 632 KB of real JSON text. Launched, in active development; replaces colored_json 5.0.0 · EPL-2.0; dependencies: 0, colored_json 7; source: https://github.com/Avarok-Cybersecurity/jsontint.
 - [billhook](https://billhook.avarok.net): 1,716× faster than tred 16.1.2 on the commit graph of Git 2.47.0, and 1.88× on the graph that gains least. Launched, in active development; replaces tred 16.1.2 · EPL-2.0; dependencies: 0, tred not counted; source: https://github.com/Avarok-Cybersecurity/billhook.
+- [tuckpoint](https://github.com/Avarok-Cybersecurity/tuckpoint): 27.6× faster than crudini 0.9.6 in a shell script that sets 100 options in PHP's php.ini, and 11.2× with all changes in one call. Launched, in active development; replaces crudini 0.9.6 · GPL-2.0-only; dependencies: 0, crudini 1.
 
 ## AI / Inference
 

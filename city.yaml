@@ -865,6 +865,39 @@ projects:
             source: https://github.com/Avarok-Cybersecurity/billhook/blob/18f40ae345fdc02dca0fe2597590ec6fc0437bf6/README.md
     site_design: {"template": "blueprint", "seed": 1328199869, "mode": "light", "palette": {"accent": {"light": "#3f6212", "dark": "#bef264"}, "brand": {"light": "#9a3412", "dark": "#fdba74"}, "neutral": "warm"}, "type": "sora", "hero": "chart", "texture": {"grain": "fine", "field": "contour"}, "shape": {"radius": "sharp", "border": "hairline"}, "density": "regular", "motion": "subtle"}
 
+  - id: tuckpoint
+    name: tuckpoint
+    tagline: INI files from the shell
+    repo: Avarok-Cybersecurity/tuckpoint
+    site: null
+    category: copyleft
+    order: 24
+    status: null
+    headline:
+      text: "27.6× faster than crudini 0.9.6 in a shell script that sets 100 options in PHP's php.ini, and 11.2× with all changes in one call"
+      source: https://github.com/Avarok-Cybersecurity/tuckpoint/blob/1f632269a23dc19230b9db6ff0e7568c233fb4b4/README.md
+    packages: [{ registry: crates.io, name: tuckpoint }]
+    replaces:
+      - name: "crudini"
+        url: https://github.com/pixelb/crudini
+        registry: "pypi:crudini"
+        license: "GPL-2.0-only"
+        reference_version: "0.9.6"
+        benchmark:
+          headline: "27.6× faster in a shell script that sets 100 options in PHP's php.ini"
+          source: https://github.com/Avarok-Cybersecurity/tuckpoint/blob/1f632269a23dc19230b9db6ff0e7568c233fb4b4/README.md
+        reasons_obsoleted:
+          - kind: license
+            text: "MIT OR Apache-2.0; crudini is GPL-2.0-only"
+            source: https://github.com/Avarok-Cybersecurity/tuckpoint/blob/1f632269a23dc19230b9db6ff0e7568c233fb4b4/README.md
+          - kind: speed
+            text: "27.6× faster than crudini 0.9.6 in a shell script that sets 100 options in php.ini (1.55 vs 42.6 ms a call), because no Python starts; 11.2× at the least, with all changes in one call"
+            source: https://github.com/Avarok-Cybersecurity/tuckpoint/blob/1f632269a23dc19230b9db6ff0e7568c233fb4b4/README.md
+          - kind: api-compat
+            text: "The same command line, with crudini's own 158 tests passing unmodified. It is no Python module"
+            source: https://github.com/Avarok-Cybersecurity/tuckpoint/blob/1f632269a23dc19230b9db6ff0e7568c233fb4b4/README.md
+    site_design: {"template": "gazette", "seed": 1126045317, "mode": "dark", "palette": {"accent": {"light": "#9f2241", "dark": "#ff8fa1"}, "brand": {"light": "#155e75", "dark": "#67e8f9"}, "neutral": "warm"}, "type": "sora", "hero": "code", "texture": {"grain": "fine", "field": "contour"}, "shape": {"radius": "sharp", "border": "hairline"}, "density": "regular", "motion": "subtle"}
+
   - id: atlas
     name: atlas
     tagline: LLM inference engine

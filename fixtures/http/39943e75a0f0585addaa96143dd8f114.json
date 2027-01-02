@@ -1,0 +1,7 @@
+{
+ "url": "https://api.github.com/repos/Avarok-Cybersecurity/abacist/contents/assets/palette.json?ref=19bf2add96d554a9feda681805c502a99d60a2e5",
+ "accept": "application/vnd.github.raw+json",
+ "status": 200,
+ "contentType": "application/vnd.github.raw+json; charset=utf-8",
+ "bodyBase64": "ewogICJuYW1lIjogImFiYWNpc3QiLAogICJhY2NlbnQiOiB7CiAgICAibGlnaHQiOiAiIzBmNWY0ZiIsCiAgICAiZGFyayI6ICIjN2ZkY2MwIgogIH0sCiAgImJyYW5kIjogewogICAgImxpZ2h0IjogIiM5MzQyMGYiLAogICAgImRhcmsiOiAiI2Y3YjI3YSIKICB9LAogICJtYXJrIjogewogICAgImxpZ2h0IjogewogICAgICAiZnJhbWUiOiAiIzBmNWY0ZiIsCiAgICAgICJiZWFkIjogIiMwZjVmNGYiLAogICAgICAibW92ZWQiOiAiI2MyNTcwYyIKICAgIH0sCiAgICAiZGFyayI6IHsKICAgICAgImZyYW1lIjogIiM3ZmRjYzAiLAogICAgICAiYmVhZCI6ICIjN2ZkY2MwIiwKICAgICAgIm1vdmVkIjogIiNmN2IyN2EiCiAgICB9CiAgfQp9Cg=="
+}
