@@ -1,6 +1,6 @@
 {
   "@context": "https://schema.org",
-  "@id": "https://github.com/Avarok-Cybersecurity/jsontint#software",
+  "@id": "https://jsontint.avarok.net#software",
   "@type": [
     "SoftwareApplication",
     "Product"
@@ -59,8 +59,9 @@
     "url": "https://avarok.net"
   },
   "sameAs": [
+    "https://github.com/Avarok-Cybersecurity/jsontint",
     "https://crates.io/crates/jsontint"
   ],
   "softwareVersion": "0.1.0",
-  "url": "https://github.com/Avarok-Cybersecurity/jsontint"
+  "url": "https://jsontint.avarok.net"
 }

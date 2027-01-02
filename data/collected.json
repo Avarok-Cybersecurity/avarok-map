@@ -15,11 +15,64 @@
         "url": "https://blog.thomaspbraun.com/"
       }
     ],
-    "source": "https://github.com/tbraun96/tbraun96/blob/4bbe882c59646b854c4d2c275a8c375d45e3fc9f/content/career.json",
+    "source": "https://github.com/tbraun96/tbraun96/blob/fa05ab073302804c6602ea40f757bb1ce3bbcee3/content/career.json",
     "website": "https://thomaspbraun.com"
   },
   "live_stats_up": true,
   "projects": {
+    "abacist": {
+      "accent": "#7fdcc0",
+      "description": "Evaluates formulas with numbers, strings, variables and functions in Rust: a drop-in replacement for evalexpr 11.3.1, its last MIT release, without dependencies or unsafe code. MIT OR Apache-2.0.",
+      "evidence": {
+        "deployed": true,
+        "published": true,
+        "released": true
+      },
+      "last_commit": {
+        "date": "2027-01-02",
+        "sha": "3f09a87e0a133375b2ea82782dfae0e86eec808b"
+      },
+      "latest_release": {
+        "date": "2027-01-02",
+        "tag": "v0.1.1"
+      },
+      "logo": {
+        "media_type": "image/svg+xml",
+        "path": "assets/mark-ondark.svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" fill=\"none\" role=\"img\" aria-label=\"abacist\">\n  <title>abacist</title>\n  <rect x=\"7\" y=\"6\" width=\"50\" height=\"52\" rx=\"7\" stroke=\"#7fdcc0\" stroke-width=\"4\"/>\n  <path d=\"M7 17H57\" stroke=\"#7fdcc0\" stroke-width=\"2\"/>\n  <rect x=\"11\" y=\"11.5\" width=\"7\" height=\"11\" rx=\"3\" fill=\"#7fdcc0\"/>\n  <rect x=\"19.5\" y=\"11.5\" width=\"7\" height=\"11\" rx=\"3\" fill=\"#7fdcc0\"/>\n  <rect x=\"28\" y=\"11.5\" width=\"7\" height=\"11\" rx=\"3\" fill=\"#7fdcc0\"/>\n  <rect x=\"46\" y=\"11.5\" width=\"7\" height=\"11\" rx=\"3\" fill=\"#f7b27a\"/>\n  <path d=\"M7 32H57\" stroke=\"#7fdcc0\" stroke-width=\"2\"/>\n  <rect x=\"11\" y=\"26.5\" width=\"7\" height=\"11\" rx=\"3\" fill=\"#7fdcc0\"/>\n  <rect x=\"29\" y=\"26.5\" width=\"7\" height=\"11\" rx=\"3\" fill=\"#f7b27a\"/>\n  <rect x=\"37.5\" y=\"26.5\" width=\"7\" height=\"11\" rx=\"3\" fill=\"#f7b27a\"/>\n  <rect x=\"46\" y=\"26.5\" width=\"7\" height=\"11\" rx=\"3\" fill=\"#f7b27a\"/>\n  <path d=\"M7 47H57\" stroke=\"#7fdcc0\" stroke-width=\"2\"/>\n  <rect x=\"11\" y=\"41.5\" width=\"7\" height=\"11\" rx=\"3\" fill=\"#7fdcc0\"/>\n  <rect x=\"19.5\" y=\"41.5\" width=\"7\" height=\"11\" rx=\"3\" fill=\"#7fdcc0\"/>\n  <rect x=\"37.5\" y=\"41.5\" width=\"7\" height=\"11\" rx=\"3\" fill=\"#f7b27a\"/>\n  <rect x=\"46\" y=\"41.5\" width=\"7\" height=\"11\" rx=\"3\" fill=\"#f7b27a\"/>\n</svg>"
+      },
+      "packages": [
+        {
+          "date": "2027-01-02",
+          "name": "abacist",
+          "registry": "crates.io",
+          "url": "https://crates.io/crates/abacist",
+          "version": "0.1.1"
+        }
+      ],
+      "repo": "https://github.com/Avarok-Cybersecurity/abacist",
+      "site": "https://abacist.avarok.net",
+      "topics": [
+        "calculator",
+        "drop-in-replacement",
+        "evalexpr",
+        "expression-evaluator",
+        "expression-parser",
+        "formula",
+        "formula-evaluator",
+        "high-performance",
+        "interpreter",
+        "math-parser",
+        "mit-license",
+        "no-std",
+        "parser",
+        "rule-engine",
+        "rules",
+        "rust",
+        "rust-library",
+        "webassembly"
+      ]
+    },
     "atlas": {
       "accent": null,
       "description": "Pure Rust Inference Engine",
@@ -105,13 +158,13 @@
       "accent": "#bef264",
       "description": "Removes the edges of a Graphviz DOT graph that longer paths already imply (transitive reduction, the job of tred) and leaves the rest of the text as it was. A Rust program and library without dependencies or unsafe code.",
       "evidence": {
-        "deployed": false,
+        "deployed": true,
         "published": true,
         "released": true
       },
       "last_commit": {
         "date": "2027-01-02",
-        "sha": "18f40ae345fdc02dca0fe2597590ec6fc0437bf6"
+        "sha": "284c30f5a3351cfa9824a0e9fd3033cf7305e2f4"
       },
       "latest_release": {
         "date": "2027-01-02",
@@ -779,13 +832,13 @@
       "accent": "#7ce8b9",
       "description": "Pretty-print JSON with terminal colours, in Rust. The output of colored_json 5.0 without dependencies. MIT OR Apache-2.0",
       "evidence": {
-        "deployed": false,
+        "deployed": true,
         "published": true,
         "released": true
       },
       "last_commit": {
         "date": "2027-01-02",
-        "sha": "bc7411f4cc07357cdb047ca240f390870a5c7420"
+        "sha": "306af1277d8023fb7cfc36bb9407baeeba48bd71"
       },
       "latest_release": {
         "date": "2027-01-02",
@@ -1671,6 +1724,48 @@
   },
   "schema_version": 1,
   "sources": {
+    "https://github.com/Avarok-Cybersecurity/abacist/blob/3f09a87e0a133375b2ea82782dfae0e86eec808b/README.md": {
+      "figures": [
+        "1.52x",
+        "1.65x",
+        "1.70x",
+        "1.74x",
+        "1.76x",
+        "1.86x",
+        "100%",
+        "2.10x",
+        "2.15x",
+        "2.17x",
+        "2.39x",
+        "2.40x",
+        "2.45x",
+        "2.56x",
+        "2.71x",
+        "2.74x",
+        "2.79x",
+        "2.88x",
+        "2.92x",
+        "2.94x",
+        "3%",
+        "3.07x",
+        "3.20x",
+        "3.23x",
+        "3.27x",
+        "3.32x",
+        "3.65x",
+        "3.69x",
+        "3.77x",
+        "4.03x",
+        "4.14x",
+        "4.16x",
+        "4.53%",
+        "4.53x",
+        "4.67x",
+        "4.86x",
+        "5.26x",
+        "97%"
+      ]
+    },
     "https://github.com/Avarok-Cybersecurity/atlas/blob/eae65c07a0daa8073a9edff77199a45254bfa34a/README.md": {
       "figures": [
         "1.01x",
