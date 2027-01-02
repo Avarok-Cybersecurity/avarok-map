@@ -123,7 +123,8 @@
 }
 
 * { box-sizing: border-box; }
-html { scroll-behavior: smooth; scroll-padding-top: 76px; }
+/* The scroll bar's place is kept, so the page does not step aside when the sections arrive. */
+html { scroll-behavior: smooth; scroll-padding-top: 76px; scrollbar-gutter: stable; }
 body {
   margin: 0;
   background: var(--bg);
