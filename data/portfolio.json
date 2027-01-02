@@ -16,7 +16,7 @@
         "url": "https://blog.thomaspbraun.com/"
       }
     ],
-    "source": "https://github.com/tbraun96/tbraun96/blob/4bbe882c59646b854c4d2c275a8c375d45e3fc9f/content/career.json",
+    "source": "https://github.com/tbraun96/tbraun96/blob/fa05ab073302804c6602ea40f757bb1ce3bbcee3/content/career.json",
     "website": "https://thomaspbraun.com"
   },
   "categories": [
@@ -39,7 +39,7 @@
       "title": "Security"
     },
     {
-      "count": 5,
+      "count": 6,
       "id": "performance",
       "subtitle": "Fast, pure-Rust and Node.js building blocks",
       "title": "Performance and systems"
@@ -56,10 +56,11 @@
   },
   "generated_from": {
     "Avarok-Cybersecurity/Citadel-Protocol": "1dcbbb81c0b195200930bce84b4a2d29c044b96a",
+    "Avarok-Cybersecurity/abacist": "3f09a87e0a133375b2ea82782dfae0e86eec808b",
     "Avarok-Cybersecurity/atlas": "eae65c07a0daa8073a9edff77199a45254bfa34a",
     "Avarok-Cybersecurity/atsgate": "fe89a9f5874d0fd0756816a4c6569adaa57a5fce",
     "Avarok-Cybersecurity/avocet": "9fb5c141e95b8f1a64b1c0ac4141874f3972cbb4",
-    "Avarok-Cybersecurity/billhook": "18f40ae345fdc02dca0fe2597590ec6fc0437bf6",
+    "Avarok-Cybersecurity/billhook": "284c30f5a3351cfa9824a0e9fd3033cf7305e2f4",
     "Avarok-Cybersecurity/ccox": "75f9c887a3b733f840b7dc6248c6187913664617",
     "Avarok-Cybersecurity/citadel-workspace": "433ba1c1aa98ff7aa091d9a2e734d819daff63a5",
     "Avarok-Cybersecurity/contourist": "744767cb9703bfa5dc79dacc2fe81029ca02eb88",
@@ -73,7 +74,7 @@
     "Avarok-Cybersecurity/hewstone": "8e631a9d67cdf8dd6cdaaf3602dd07ac076d7cda",
     "Avarok-Cybersecurity/hueline": "d4cfa6dc403dfb72cfa0db938be11c0d894deb4c",
     "Avarok-Cybersecurity/intersession-layer-messaging": "60b7f44ee1fe12e69cc9ecfd2971e92d46489fe5",
-    "Avarok-Cybersecurity/jsontint": "bc7411f4cc07357cdb047ca240f390870a5c7420",
+    "Avarok-Cybersecurity/jsontint": "306af1277d8023fb7cfc36bb9407baeeba48bd71",
     "Avarok-Cybersecurity/kyber-pke": "76fc305b05f8970278592152bfb06e585eb1288f",
     "Avarok-Cybersecurity/lattice-db": "6631a825178ec7cfd396e54b20552ee5b32d91cc",
     "Avarok-Cybersecurity/leafmark": "8fc08baceeef200f93f1fa4a414cc553cc4258f2",
@@ -3214,7 +3215,7 @@
       },
       "description": "Pretty-print JSON with terminal colours, in Rust. The output of colored_json 5.0 without dependencies. MIT OR Apache-2.0",
       "evidence": {
-        "deployed": false,
+        "deployed": true,
         "published": true,
         "released": true
       },
@@ -3223,7 +3224,7 @@
       "id": "jsontint",
       "last_commit": {
         "date": "2027-01-02",
-        "sha": "bc7411f4cc07357cdb047ca240f390870a5c7420"
+        "sha": "306af1277d8023fb7cfc36bb9407baeeba48bd71"
       },
       "latest_release": {
         "date": "2027-01-02",
@@ -3281,7 +3282,7 @@
         }
       ],
       "repo": "https://github.com/Avarok-Cybersecurity/jsontint",
-      "site": null,
+      "site": "https://jsontint.avarok.net",
       "site_design": {
         "density": "regular",
         "hero": "code",
@@ -3312,7 +3313,7 @@
       },
       "site_target": "https://jsontint.avarok.net",
       "status": "active",
-      "status_reason": "published, released; commit within 14 days",
+      "status_reason": "published, deployed, released; commit within 14 days",
       "status_source": "derived",
       "tagline": "coloured JSON for the terminal",
       "topics": [
@@ -3362,7 +3363,7 @@
       },
       "description": "Removes the edges of a Graphviz DOT graph that longer paths already imply (transitive reduction, the job of tred) and leaves the rest of the text as it was. A Rust program and library without dependencies or unsafe code.",
       "evidence": {
-        "deployed": false,
+        "deployed": true,
         "published": true,
         "released": true
       },
@@ -3371,7 +3372,7 @@
       "id": "billhook",
       "last_commit": {
         "date": "2027-01-02",
-        "sha": "18f40ae345fdc02dca0fe2597590ec6fc0437bf6"
+        "sha": "284c30f5a3351cfa9824a0e9fd3033cf7305e2f4"
       },
       "latest_release": {
         "date": "2027-01-02",
@@ -3424,7 +3425,7 @@
         }
       ],
       "repo": "https://github.com/Avarok-Cybersecurity/billhook",
-      "site": null,
+      "site": "https://billhook.avarok.net",
       "site_design": {
         "density": "regular",
         "hero": "chart",
@@ -3455,7 +3456,7 @@
       },
       "site_target": "https://billhook.avarok.net",
       "status": "active",
-      "status_reason": "published, released; commit within 14 days",
+      "status_reason": "published, deployed, released; commit within 14 days",
       "status_source": "derived",
       "tagline": "fewer arrows in DOT graphs",
       "topics": [
@@ -4231,6 +4232,150 @@
       "topics": []
     },
     {
+      "accent": "#7fdcc0",
+      "category": "performance",
+      "dependencies": {
+        "measured_at": "2027-01-02",
+        "other_targets": [],
+        "ours": {
+          "compiled_in": 0,
+          "installed": 0,
+          "name": "abacist",
+          "registry": "crates.io",
+          "total": 0,
+          "version": "0.1.1"
+        },
+        "platform": "x86_64-unknown-linux-gnu",
+        "summary": "dependencies: 0, evalexpr 0",
+        "target": {
+          "compiled_in": 0,
+          "installed": 0,
+          "name": "evalexpr",
+          "registry": "crates.io",
+          "total": 0,
+          "version": "11.3.1"
+        }
+      },
+      "description": "Evaluates formulas with numbers, strings, variables and functions in Rust: a drop-in replacement for evalexpr 11.3.1, its last MIT release, without dependencies or unsafe code. MIT OR Apache-2.0.",
+      "evidence": {
+        "deployed": true,
+        "published": true,
+        "released": true
+      },
+      "headline": "4.53× faster than evalexpr 11.3.1 filtering the earthquakes of a USGS catalog with one formula",
+      "headline_source": "https://github.com/Avarok-Cybersecurity/abacist/blob/3f09a87e0a133375b2ea82782dfae0e86eec808b/README.md",
+      "id": "abacist",
+      "last_commit": {
+        "date": "2027-01-02",
+        "sha": "3f09a87e0a133375b2ea82782dfae0e86eec808b"
+      },
+      "latest_release": {
+        "date": "2027-01-02",
+        "tag": "v0.1.1"
+      },
+      "logo": {
+        "media_type": "image/svg+xml",
+        "path": "assets/mark-ondark.svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" fill=\"none\" role=\"img\" aria-label=\"abacist\">\n  <title>abacist</title>\n  <rect x=\"7\" y=\"6\" width=\"50\" height=\"52\" rx=\"7\" stroke=\"#7fdcc0\" stroke-width=\"4\"/>\n  <path d=\"M7 17H57\" stroke=\"#7fdcc0\" stroke-width=\"2\"/>\n  <rect x=\"11\" y=\"11.5\" width=\"7\" height=\"11\" rx=\"3\" fill=\"#7fdcc0\"/>\n  <rect x=\"19.5\" y=\"11.5\" width=\"7\" height=\"11\" rx=\"3\" fill=\"#7fdcc0\"/>\n  <rect x=\"28\" y=\"11.5\" width=\"7\" height=\"11\" rx=\"3\" fill=\"#7fdcc0\"/>\n  <rect x=\"46\" y=\"11.5\" width=\"7\" height=\"11\" rx=\"3\" fill=\"#f7b27a\"/>\n  <path d=\"M7 32H57\" stroke=\"#7fdcc0\" stroke-width=\"2\"/>\n  <rect x=\"11\" y=\"26.5\" width=\"7\" height=\"11\" rx=\"3\" fill=\"#7fdcc0\"/>\n  <rect x=\"29\" y=\"26.5\" width=\"7\" height=\"11\" rx=\"3\" fill=\"#f7b27a\"/>\n  <rect x=\"37.5\" y=\"26.5\" width=\"7\" height=\"11\" rx=\"3\" fill=\"#f7b27a\"/>\n  <rect x=\"46\" y=\"26.5\" width=\"7\" height=\"11\" rx=\"3\" fill=\"#f7b27a\"/>\n  <path d=\"M7 47H57\" stroke=\"#7fdcc0\" stroke-width=\"2\"/>\n  <rect x=\"11\" y=\"41.5\" width=\"7\" height=\"11\" rx=\"3\" fill=\"#7fdcc0\"/>\n  <rect x=\"19.5\" y=\"41.5\" width=\"7\" height=\"11\" rx=\"3\" fill=\"#7fdcc0\"/>\n  <rect x=\"37.5\" y=\"41.5\" width=\"7\" height=\"11\" rx=\"3\" fill=\"#f7b27a\"/>\n  <rect x=\"46\" y=\"41.5\" width=\"7\" height=\"11\" rx=\"3\" fill=\"#f7b27a\"/>\n</svg>"
+      },
+      "name": "abacist",
+      "order": 6,
+      "packages": [
+        {
+          "date": "2027-01-02",
+          "name": "abacist",
+          "registry": "crates.io",
+          "url": "https://crates.io/crates/abacist",
+          "version": "0.1.1"
+        }
+      ],
+      "replaces": [
+        {
+          "benchmark": {
+            "headline": "4.53× faster filtering the earthquakes of a USGS catalog with one formula",
+            "source": "https://github.com/Avarok-Cybersecurity/abacist/blob/3f09a87e0a133375b2ea82782dfae0e86eec808b/README.md"
+          },
+          "license": "MIT (AGPL-3.0-only since 12.0.0)",
+          "name": "evalexpr",
+          "reasons_obsoleted": [
+            {
+              "kind": "license",
+              "source": "https://github.com/Avarok-Cybersecurity/abacist/blob/3f09a87e0a133375b2ea82782dfae0e86eec808b/README.md",
+              "text": "MIT OR Apache-2.0; evalexpr is AGPL-3.0-only since 12.0.0, and 11.3.1 was its last release under MIT"
+            },
+            {
+              "kind": "speed",
+              "source": "https://github.com/Avarok-Cybersecurity/abacist/blob/3f09a87e0a133375b2ea82782dfae0e86eec808b/README.md",
+              "text": "4.53× faster than evalexpr 11.3.1 filtering the earthquakes of a USGS catalog with one compiled formula (101 vs 457 ns per row), 2.15× without a code change"
+            },
+            {
+              "kind": "api-compat",
+              "source": "https://github.com/Avarok-Cybersecurity/abacist/blob/3f09a87e0a133375b2ea82782dfae0e86eec808b/README.md",
+              "text": "A drop-in replacement for evalexpr 11.3.1: rename the dependency, with its own 48 tests passing unmodified. It does not replace versions 12 to 14"
+            }
+          ],
+          "reference_version": "11.3.1",
+          "registry": "crates.io:evalexpr",
+          "url": "https://crates.io/crates/evalexpr"
+        }
+      ],
+      "repo": "https://github.com/Avarok-Cybersecurity/abacist",
+      "site": "https://abacist.avarok.net",
+      "site_design": {
+        "density": "regular",
+        "hero": "code",
+        "mode": "light",
+        "motion": "subtle",
+        "palette": {
+          "accent": {
+            "dark": "#7fdcc0",
+            "light": "#0f5f4f"
+          },
+          "brand": {
+            "dark": "#f7b27a",
+            "light": "#93420f"
+          },
+          "neutral": "warm"
+        },
+        "seed": 1846032977,
+        "shape": {
+          "border": "hairline",
+          "radius": "sharp"
+        },
+        "template": "gazette",
+        "texture": {
+          "field": "contour",
+          "grain": "fine"
+        },
+        "type": "newsreader"
+      },
+      "site_target": "https://abacist.avarok.net",
+      "status": "active",
+      "status_reason": "published, deployed, released; commit within 14 days",
+      "status_source": "derived",
+      "tagline": "formulas with variables",
+      "topics": [
+        "calculator",
+        "drop-in-replacement",
+        "evalexpr",
+        "expression-evaluator",
+        "expression-parser",
+        "formula",
+        "formula-evaluator",
+        "high-performance",
+        "interpreter",
+        "math-parser",
+        "mit-license",
+        "no-std",
+        "parser",
+        "rule-engine",
+        "rules",
+        "rust",
+        "rust-library",
+        "webassembly"
+      ]
+    },
+    {
       "accent": null,
       "category": "tools",
       "dependencies": null,
@@ -4377,9 +4522,9 @@
   "subtitle": "Open-source software from Avarok, by category",
   "title": "The Avarok portfolio",
   "totals": {
-    "active": 27,
+    "active": 28,
     "launched": 7,
     "pending": 4,
-    "projects": 38
+    "projects": 39
   }
 }

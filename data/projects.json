@@ -1683,7 +1683,7 @@
         }
       ],
       "repo": "https://github.com/Avarok-Cybersecurity/jsontint",
-      "site": null,
+      "site": "https://jsontint.avarok.net",
       "status": "active",
       "tagline": "coloured JSON for the terminal"
     },
@@ -1758,7 +1758,7 @@
         }
       ],
       "repo": "https://github.com/Avarok-Cybersecurity/billhook",
-      "site": null,
+      "site": "https://billhook.avarok.net",
       "status": "active",
       "tagline": "fewer arrows in DOT graphs"
     },
@@ -2118,6 +2118,81 @@
       "site": null,
       "status": "launched",
       "tagline": "small-frame lossless codec"
+    },
+    {
+      "category": "performance",
+      "dependencies": {
+        "measured_at": "2027-01-02",
+        "other_targets": [],
+        "ours": {
+          "compiled_in": 0,
+          "installed": 0,
+          "name": "abacist",
+          "registry": "crates.io",
+          "total": 0,
+          "version": "0.1.1"
+        },
+        "platform": "x86_64-unknown-linux-gnu",
+        "summary": "dependencies: 0, evalexpr 0",
+        "target": {
+          "compiled_in": 0,
+          "installed": 0,
+          "name": "evalexpr",
+          "registry": "crates.io",
+          "total": 0,
+          "version": "11.3.1"
+        }
+      },
+      "description": "Evaluates formulas with numbers, strings, variables and functions in Rust: a drop-in replacement for evalexpr 11.3.1, its last MIT release, without dependencies or unsafe code. MIT OR Apache-2.0.",
+      "headline": "4.53× faster than evalexpr 11.3.1 filtering the earthquakes of a USGS catalog with one formula",
+      "id": "abacist",
+      "latest_release": {
+        "date": "2027-01-02",
+        "tag": "v0.1.1"
+      },
+      "name": "abacist",
+      "packages": [
+        {
+          "name": "abacist",
+          "registry": "crates.io",
+          "url": "https://crates.io/crates/abacist",
+          "version": "0.1.1"
+        }
+      ],
+      "replaces": [
+        {
+          "benchmark": {
+            "headline": "4.53× faster filtering the earthquakes of a USGS catalog with one formula",
+            "source": "https://github.com/Avarok-Cybersecurity/abacist/blob/3f09a87e0a133375b2ea82782dfae0e86eec808b/README.md"
+          },
+          "license": "MIT (AGPL-3.0-only since 12.0.0)",
+          "name": "evalexpr",
+          "reasons_obsoleted": [
+            {
+              "kind": "license",
+              "source": "https://github.com/Avarok-Cybersecurity/abacist/blob/3f09a87e0a133375b2ea82782dfae0e86eec808b/README.md",
+              "text": "MIT OR Apache-2.0; evalexpr is AGPL-3.0-only since 12.0.0, and 11.3.1 was its last release under MIT"
+            },
+            {
+              "kind": "speed",
+              "source": "https://github.com/Avarok-Cybersecurity/abacist/blob/3f09a87e0a133375b2ea82782dfae0e86eec808b/README.md",
+              "text": "4.53× faster than evalexpr 11.3.1 filtering the earthquakes of a USGS catalog with one compiled formula (101 vs 457 ns per row), 2.15× without a code change"
+            },
+            {
+              "kind": "api-compat",
+              "source": "https://github.com/Avarok-Cybersecurity/abacist/blob/3f09a87e0a133375b2ea82782dfae0e86eec808b/README.md",
+              "text": "A drop-in replacement for evalexpr 11.3.1: rename the dependency, with its own 48 tests passing unmodified. It does not replace versions 12 to 14"
+            }
+          ],
+          "reference_version": "11.3.1",
+          "registry": "crates.io:evalexpr",
+          "url": "https://crates.io/crates/evalexpr"
+        }
+      ],
+      "repo": "https://github.com/Avarok-Cybersecurity/abacist",
+      "site": "https://abacist.avarok.net",
+      "status": "active",
+      "tagline": "formulas with variables"
     },
     {
       "category": "tools",

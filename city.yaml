@@ -1057,6 +1057,39 @@ projects:
     replaces: []
     site_design: null
 
+  - id: abacist
+    name: abacist
+    tagline: formulas with variables
+    repo: Avarok-Cybersecurity/abacist
+    site: null
+    category: performance
+    order: 6
+    status: null
+    headline:
+      text: "4.53× faster than evalexpr 11.3.1 filtering the earthquakes of a USGS catalog with one formula"
+      source: https://github.com/Avarok-Cybersecurity/abacist/blob/3f09a87e0a133375b2ea82782dfae0e86eec808b/README.md
+    packages: [{ registry: crates.io, name: abacist }]
+    replaces:
+      - name: "evalexpr"
+        url: https://crates.io/crates/evalexpr
+        registry: "crates.io:evalexpr"
+        license: "MIT (AGPL-3.0-only since 12.0.0)"
+        reference_version: "11.3.1"
+        benchmark:
+          headline: "4.53× faster filtering the earthquakes of a USGS catalog with one formula"
+          source: https://github.com/Avarok-Cybersecurity/abacist/blob/3f09a87e0a133375b2ea82782dfae0e86eec808b/README.md
+        reasons_obsoleted:
+          - kind: license
+            text: "MIT OR Apache-2.0; evalexpr is AGPL-3.0-only since 12.0.0, and 11.3.1 was its last release under MIT"
+            source: https://github.com/Avarok-Cybersecurity/abacist/blob/3f09a87e0a133375b2ea82782dfae0e86eec808b/README.md
+          - kind: speed
+            text: "4.53× faster than evalexpr 11.3.1 filtering the earthquakes of a USGS catalog with one compiled formula (101 vs 457 ns per row), 2.15× without a code change"
+            source: https://github.com/Avarok-Cybersecurity/abacist/blob/3f09a87e0a133375b2ea82782dfae0e86eec808b/README.md
+          - kind: api-compat
+            text: "A drop-in replacement for evalexpr 11.3.1: rename the dependency, with its own 48 tests passing unmodified. It does not replace versions 12 to 14"
+            source: https://github.com/Avarok-Cybersecurity/abacist/blob/3f09a87e0a133375b2ea82782dfae0e86eec808b/README.md
+    site_design: {"template": "gazette", "seed": 1846032977, "mode": "light", "palette": {"accent": {"light": "#0f5f4f", "dark": "#7fdcc0"}, "brand": {"light": "#93420f", "dark": "#f7b27a"}, "neutral": "warm"}, "type": "newsreader", "hero": "code", "texture": {"grain": "fine", "field": "contour"}, "shape": {"radius": "sharp", "border": "hairline"}, "density": "regular", "motion": "subtle"}
+
   # Developer tools
   - id: geoharness
     name: geoharness

@@ -179,14 +179,14 @@
       "headline": "7.86× faster than colored_json 5.0.0 at colouring 632 KB of real JSON text",
       "id": "jsontint",
       "name": "jsontint",
-      "site": "https://github.com/Avarok-Cybersecurity/jsontint",
+      "site": "https://jsontint.avarok.net",
       "tagline": "coloured JSON for the terminal"
     },
     {
       "headline": "1,716× faster than tred 16.1.2 on the commit graph of Git 2.47.0, and 1.88× on the graph that gains least",
       "id": "billhook",
       "name": "billhook",
-      "site": "https://github.com/Avarok-Cybersecurity/billhook",
+      "site": "https://billhook.avarok.net",
       "tagline": "fewer arrows in DOT graphs"
     },
     {
@@ -251,6 +251,13 @@
       "name": "rillz",
       "site": "https://github.com/Avarok-Cybersecurity/rillz",
       "tagline": "small-frame lossless codec"
+    },
+    {
+      "headline": "4.53× faster than evalexpr 11.3.1 filtering the earthquakes of a USGS catalog with one formula",
+      "id": "abacist",
+      "name": "abacist",
+      "site": "https://abacist.avarok.net",
+      "tagline": "formulas with variables"
     },
     {
       "headline": "Build, make agent-ready (markdown twins, robots/llms/sitemap), gate on Lighthouse 100 + GEO score, and deploy any site to Cloudflare on the free plan.",

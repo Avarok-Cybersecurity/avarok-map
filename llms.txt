@@ -29,8 +29,8 @@ Permissively licensed (MIT OR Apache-2.0) rewrites that outrun the copyleft orig
 - [hewstone](https://hewstone.avarok.net): 16.5× faster than @cdktf/hcl2json 0.21.0 on 268 files of three AWS modules, loading included. Launched, in active development; replaces @cdktf/hcl2json 0.21.0 · MPL-2.0; dependencies: 0, @cdktf/hcl2json 4; source: https://github.com/Avarok-Cybersecurity/hewstone.
 - [requote](https://requote.avarok.net): 19.72× faster than snailquote 0.3.1 at escaping 4,096 real commit titles. Launched, in active development; replaces snailquote 0.3.1 · GPL-3.0-only; dependencies: 0, snailquote 7; source: https://github.com/Avarok-Cybersecurity/requote.
 - [uasift](https://uasift.avarok.net): 9.55× faster than ua-parser-js 2.0.11 on 10,100 real user agents, with identical results. Launched, in active development; replaces ua-parser-js 2.0.11 · AGPL-3.0-or-later; dependencies: 0, ua-parser-js 3; source: https://github.com/Avarok-Cybersecurity/uasift.
-- [jsontint](https://github.com/Avarok-Cybersecurity/jsontint): 7.86× faster than colored_json 5.0.0 at colouring 632 KB of real JSON text. Launched, in active development; replaces colored_json 5.0.0 · EPL-2.0; dependencies: 0, colored_json 7.
-- [billhook](https://github.com/Avarok-Cybersecurity/billhook): 1,716× faster than tred 16.1.2 on the commit graph of Git 2.47.0, and 1.88× on the graph that gains least. Launched, in active development; replaces tred 16.1.2 · EPL-2.0; dependencies: 0, tred not counted.
+- [jsontint](https://jsontint.avarok.net): 7.86× faster than colored_json 5.0.0 at colouring 632 KB of real JSON text. Launched, in active development; replaces colored_json 5.0.0 · EPL-2.0; dependencies: 0, colored_json 7; source: https://github.com/Avarok-Cybersecurity/jsontint.
+- [billhook](https://billhook.avarok.net): 1,716× faster than tred 16.1.2 on the commit graph of Git 2.47.0, and 1.88× on the graph that gains least. Launched, in active development; replaces tred 16.1.2 · EPL-2.0; dependencies: 0, tred not counted; source: https://github.com/Avarok-Cybersecurity/billhook.
 
 ## AI / Inference
 
@@ -57,6 +57,7 @@ Fast, pure-Rust and Node.js building blocks
 - [rsadb](https://rsadb.avarok.net): Pure-Rust Android Debug Bridge (ADB) client: USB and TCP, no adb binary, no C. Launched, in active development; dependencies: 82; source: https://github.com/tbraun96/rsadb.
 - [lattice-db](https://avarok-cybersecurity.github.io/lattice-db/): Graph and vector database; 2-2.5x faster than Qdrant over HTTP. Launched; source: https://github.com/Avarok-Cybersecurity/lattice-db.
 - [rillz](https://github.com/Avarok-Cybersecurity/rillz): rillz: a no_std small-frame lossless codec for structured messages (CBOR, JSON, Yjs, markdown) — LZ77 over a trained dictionary + primed range coder; wasm32-unknown-unknown with zero imports. Launched; dependencies: 0.
+- [abacist](https://abacist.avarok.net): 4.53× faster than evalexpr 11.3.1 filtering the earthquakes of a USGS catalog with one formula. Launched, in active development; replaces evalexpr 11.3.1 · MIT (AGPL-3.0-only since 12.0.0); dependencies: 0, evalexpr 0; source: https://github.com/Avarok-Cybersecurity/abacist.
 
 ## Developer tools
 
