@@ -1396,7 +1396,7 @@
         "packages": [],
         "registry": "npm",
         "total": 0,
-        "version": "0.2.2"
+        "version": "0.2.3"
       },
       "platform": "x86_64-unknown-linux-gnu",
       "target": {

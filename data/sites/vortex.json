@@ -8,7 +8,7 @@
       "name": "@avarok/vortex",
       "registry": "npm",
       "total": 0,
-      "version": "0.2.2"
+      "version": "0.2.3"
     },
     "platform": "x86_64-unknown-linux-gnu",
     "summary": "dependencies: 0, piscina at least 2",
@@ -298,26 +298,26 @@
       "name": "@avarok/vortex",
       "registry": "npm",
       "url": "https://www.npmjs.com/package/@avarok/vortex",
-      "version": "0.2.2"
+      "version": "0.2.3"
     }
   ],
   "replaces": [
     {
       "benchmark": {
         "headline": "1.3–5.1× the throughput of piscina 5.4.0; the first pool of a process starts slower (0.78–0.99×)",
-        "source": "https://github.com/Avarok-Cybersecurity/vortex/blob/cb417f73065876e65dd6af5899bf3af604ce5412/README.md"
+        "source": "https://github.com/Avarok-Cybersecurity/vortex/blob/2635917c4a3b42b3c3a1bcfe41c29ad4ed081cf1/README.md"
       },
       "license": "MIT",
       "name": "piscina",
       "reasons_obsoleted": [
         {
           "kind": "speed",
-          "source": "https://github.com/Avarok-Cybersecurity/vortex/blob/cb417f73065876e65dd6af5899bf3af604ce5412/README.md",
+          "source": "https://github.com/Avarok-Cybersecurity/vortex/blob/2635917c4a3b42b3c3a1bcfe41c29ad4ed081cf1/README.md",
           "text": "1.3–5.1× the throughput of piscina 5.4.0; the first pool of a process starts slower (0.78–0.99×)"
         },
         {
           "kind": "api-compat",
-          "source": "https://github.com/Avarok-Cybersecurity/vortex/blob/cb417f73065876e65dd6af5899bf3af604ce5412/README.md",
+          "source": "https://github.com/Avarok-Cybersecurity/vortex/blob/2635917c4a3b42b3c3a1bcfe41c29ad4ed081cf1/README.md",
           "text": "Same API, options and events; piscina's own test suite runs against it unmodified and passes"
         },
         {

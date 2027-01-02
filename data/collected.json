@@ -1689,11 +1689,11 @@
       },
       "last_commit": {
         "date": "2027-01-02",
-        "sha": "cb417f73065876e65dd6af5899bf3af604ce5412"
+        "sha": "2635917c4a3b42b3c3a1bcfe41c29ad4ed081cf1"
       },
       "latest_release": {
         "date": "2027-01-02",
-        "tag": "v0.2.2"
+        "tag": "v0.2.3"
       },
       "logo": {
         "media_type": "image/svg+xml",
@@ -1706,7 +1706,7 @@
           "name": "@avarok/vortex",
           "registry": "npm",
           "url": "https://www.npmjs.com/package/@avarok/vortex",
-          "version": "0.2.2"
+          "version": "0.2.3"
         }
       ],
       "repo": "https://github.com/Avarok-Cybersecurity/vortex",
@@ -2693,7 +2693,7 @@
         "99.9%"
       ]
     },
-    "https://github.com/Avarok-Cybersecurity/vortex/blob/cb417f73065876e65dd6af5899bf3af604ce5412/README.md": {
+    "https://github.com/Avarok-Cybersecurity/vortex/blob/2635917c4a3b42b3c3a1bcfe41c29ad4ed081cf1/README.md": {
       "figures": [
         "0.69-0.87x",
         "0.78-0.99x",
