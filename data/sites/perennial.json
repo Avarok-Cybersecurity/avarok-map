@@ -239,7 +239,7 @@
       "tagline": "post-quantum encryption SDK"
     },
     {
-      "headline": "1.3–3.9× the throughput of piscina 5.4.0; a pool starts slower",
+      "headline": "1.3–5.1× the throughput of piscina 5.4.0; the first pool of a process starts slower (0.78–0.99×)",
       "id": "vortex",
       "name": "vortex",
       "site": "https://vortex.avarok.net",
