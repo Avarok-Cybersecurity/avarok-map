@@ -56,46 +56,46 @@
   },
   "generated_from": {
     "Avarok-Cybersecurity/Citadel-Protocol": "1dcbbb81c0b195200930bce84b4a2d29c044b96a",
-    "Avarok-Cybersecurity/abacist": "17565e54509a1e0704b5a5f422c9730d627b00da",
+    "Avarok-Cybersecurity/abacist": "d272c181669c0e78218d1ff9864902a59692033b",
     "Avarok-Cybersecurity/atlas": "eae65c07a0daa8073a9edff77199a45254bfa34a",
     "Avarok-Cybersecurity/atsgate": "fe89a9f5874d0fd0756816a4c6569adaa57a5fce",
     "Avarok-Cybersecurity/avocet": "cdc30dee86e57c528ac79b4060264bd150cdd7c9",
-    "Avarok-Cybersecurity/billhook": "284c30f5a3351cfa9824a0e9fd3033cf7305e2f4",
-    "Avarok-Cybersecurity/callgrove": "5d33e5133a319e79e52f361f8d069bd007f4725f",
+    "Avarok-Cybersecurity/billhook": "a2072e6c121c0499a0f3d4b83385331bfcd01be1",
+    "Avarok-Cybersecurity/callgrove": "618a48a20449a287fbea3f98c430d7d9f68b35ac",
     "Avarok-Cybersecurity/ccox": "75f9c887a3b733f840b7dc6248c6187913664617",
     "Avarok-Cybersecurity/citadel-workspace": "6d667e627f5b77de1cf43f6cccac7b2b13750bd2",
     "Avarok-Cybersecurity/contourist": "5539e7b7e1dd3fec3c4dbf5e7e1da634b1e216e4",
     "Avarok-Cybersecurity/dgx-vllm": "ead7ae7d321f9adafe4add2b72fd69c3445b1466",
     "Avarok-Cybersecurity/figtrim": "2bd81e5df94fc7274f9f3d7273dbb6e32404f955",
-    "Avarok-Cybersecurity/flintstack": "87d674bf0c50a4c69578f92338976c4044959dcc",
-    "Avarok-Cybersecurity/geocrumb": "4a85cced2da1d9c547d616cc95ec5f3fcc96bdac",
+    "Avarok-Cybersecurity/flintstack": "e8290cab6e9738e786a6eeeb9efaa6b0e0ba0181",
+    "Avarok-Cybersecurity/geocrumb": "2f7b23650fa82a64d57f1da7901b06f3912cbc52",
     "Avarok-Cybersecurity/geoharness": "253a3bf1190902313a0486164da05e54f4391cbf",
     "Avarok-Cybersecurity/glance": "ece968d433d36a9fb46d99c34cc3bd2de0925747",
     "Avarok-Cybersecurity/heapdex": "521275926b8f4de284f2cee2e94898d07bf7cbcc",
-    "Avarok-Cybersecurity/hewstone": "8e631a9d67cdf8dd6cdaaf3602dd07ac076d7cda",
-    "Avarok-Cybersecurity/hueline": "d4cfa6dc403dfb72cfa0db938be11c0d894deb4c",
+    "Avarok-Cybersecurity/hewstone": "234783fba77e57621c0114af06d3ab29d18cd4bd",
+    "Avarok-Cybersecurity/hueline": "364d0b756422d807a2fb23cd944ee249812a4d3c",
     "Avarok-Cybersecurity/intersession-layer-messaging": "60b7f44ee1fe12e69cc9ecfd2971e92d46489fe5",
-    "Avarok-Cybersecurity/jsontint": "306af1277d8023fb7cfc36bb9407baeeba48bd71",
+    "Avarok-Cybersecurity/jsontint": "2bc5dca87faacc503a3e013be4e3436c9db5d320",
     "Avarok-Cybersecurity/kyber-pke": "76fc305b05f8970278592152bfb06e585eb1288f",
     "Avarok-Cybersecurity/lattice-db": "6631a825178ec7cfd396e54b20552ee5b32d91cc",
-    "Avarok-Cybersecurity/leafmark": "1bd724e7e57e015b5279fa33616dcc4648bee794",
-    "Avarok-Cybersecurity/leaptick": "ddf1b7b18f5a454066e9ffe167b2f500c053b27f",
-    "Avarok-Cybersecurity/mailslit": "42de3ae30e94775a0d257d18e1a78c19b0868724",
+    "Avarok-Cybersecurity/leafmark": "583349349c18968ee151930105fd736cc134e460",
+    "Avarok-Cybersecurity/leaptick": "4e77826ed05eaba3c902f4dc1487178c6d899f33",
+    "Avarok-Cybersecurity/mailslit": "e7121e7890d0ff1ba32b46fd696f420d012dc044",
     "Avarok-Cybersecurity/perennial": "22e35714e554f5e569fc692f81efd4b8e55f1f13",
     "Avarok-Cybersecurity/portolan": "ded4e1c3a545adeefc213ec47182d14d6d624ec1",
-    "Avarok-Cybersecurity/requote": "309b82cc85d5ae9a39818d595e65866453ce1844",
+    "Avarok-Cybersecurity/requote": "086b5fd157a59d782b8a728bacfba4e1e1a591aa",
     "Avarok-Cybersecurity/rillz": "5c3160d2876a77a09b7fc9650b2236aebd7eed8f",
     "Avarok-Cybersecurity/scribal": "9fc3eea32911d7a99c5391cea997059b81b796ef",
-    "Avarok-Cybersecurity/spanwise": "d64ed1a5301f0b7194ad0aa9878dc235ec94ff4e",
+    "Avarok-Cybersecurity/spanwise": "c99cafc3eb85e880f06d9c62b1e06055fcd210b1",
     "Avarok-Cybersecurity/swath": "11a35a7adda073e315e3ddd31acace1a8590e29b",
     "Avarok-Cybersecurity/tinto": "a7b5237af122a6ec85e4cbde2d907bb1fe94afdc",
-    "Avarok-Cybersecurity/tuckpoint": "e25d47409e58ef58a86538d287aade5c6ebdf0a9",
-    "Avarok-Cybersecurity/uasift": "12b03a190ded5f79129eac6913d9a103bd14cdb7",
-    "Avarok-Cybersecurity/vortex": "de398fc227ea6f8e6775d5e709ee82c0fe7ecb0f",
-    "Avarok-Cybersecurity/vtgrid": "87e9a2de9d504189d109de0fd69003c81a9a479d",
+    "Avarok-Cybersecurity/tuckpoint": "05e31de7f4b3bf95dfc4b3dd7ae090d248013fe8",
+    "Avarok-Cybersecurity/uasift": "a02ff9f4ef594221c64006cefb853c26694d79aa",
+    "Avarok-Cybersecurity/vortex": "3e4653b7d4b9850a42c8a1dbc91060b4bec1385f",
+    "Avarok-Cybersecurity/vtgrid": "1f5f4c05f53120926898e50b097b67c4af9fb75d",
     "Avarok-Cybersecurity/wordsieve": "de539859c0e7546d7d831865a1fcb35a9cb9696e",
     "Avarok-Cybersecurity/zstd-rs": "1db46a8e3643b5cde232a69e3350b45aa48d1349",
-    "tbraun96/heic-rs": "093b7927dddbbb14fb607f254ee5d7a44a89df02",
+    "tbraun96/heic-rs": "95aef9a17d414eff93af1a9663011bc858e87468",
     "tbraun96/rsadb": "28ae296b54f02de1818724c42817c099ffd0d22a"
   },
   "live_stats": "https://city.avarok.net",
@@ -136,7 +136,7 @@
       "id": "leafmark",
       "last_commit": {
         "date": "2027-01-02",
-        "sha": "1bd724e7e57e015b5279fa33616dcc4648bee794"
+        "sha": "583349349c18968ee151930105fd736cc134e460"
       },
       "latest_release": {
         "date": "2027-01-02",
@@ -804,7 +804,7 @@
       "id": "heic-rs",
       "last_commit": {
         "date": "2027-01-02",
-        "sha": "093b7927dddbbb14fb607f254ee5d7a44a89df02"
+        "sha": "95aef9a17d414eff93af1a9663011bc858e87468"
       },
       "latest_release": {
         "date": "2027-01-02",
@@ -1815,8 +1815,8 @@
       "headline_source": "https://github.com/Avarok-Cybersecurity/hueline/blob/79a0674a41f7a0a16cd733d75866648783180ed4/README.md",
       "id": "hueline",
       "last_commit": {
-        "date": "2027-01-01",
-        "sha": "d4cfa6dc403dfb72cfa0db938be11c0d894deb4c"
+        "date": "2027-01-02",
+        "sha": "364d0b756422d807a2fb23cd944ee249812a4d3c"
       },
       "latest_release": {
         "date": "2026-12-28",
@@ -1939,8 +1939,8 @@
       "headline_source": "https://github.com/Avarok-Cybersecurity/spanwise/blob/d7bcfae5c0a7c07f016ac8145fa6f8e1b760307b/README.md",
       "id": "spanwise",
       "last_commit": {
-        "date": "2027-01-01",
-        "sha": "d64ed1a5301f0b7194ad0aa9878dc235ec94ff4e"
+        "date": "2027-01-02",
+        "sha": "c99cafc3eb85e880f06d9c62b1e06055fcd210b1"
       },
       "latest_release": null,
       "logo": {
@@ -2051,8 +2051,8 @@
       "headline_source": "https://github.com/Avarok-Cybersecurity/vtgrid/blob/c6e4d3a54c0b0faa1cf789219c8cc83d0b617fb9/README.md",
       "id": "vtgrid",
       "last_commit": {
-        "date": "2027-01-01",
-        "sha": "87e9a2de9d504189d109de0fd69003c81a9a479d"
+        "date": "2027-01-02",
+        "sha": "1f5f4c05f53120926898e50b097b67c4af9fb75d"
       },
       "latest_release": null,
       "logo": {
@@ -2163,8 +2163,8 @@
       "headline_source": "https://github.com/Avarok-Cybersecurity/geocrumb/blob/933b07a4e6ca3a02815ab461146a58a211b3822f/README.md",
       "id": "geocrumb",
       "last_commit": {
-        "date": "2027-01-01",
-        "sha": "4a85cced2da1d9c547d616cc95ec5f3fcc96bdac"
+        "date": "2027-01-02",
+        "sha": "2f7b23650fa82a64d57f1da7901b06f3912cbc52"
       },
       "latest_release": null,
       "logo": {
@@ -2296,8 +2296,8 @@
       "headline_source": "https://github.com/Avarok-Cybersecurity/flintstack/blob/97e9b9072ee1a91b001046a17c2e7ba378738356/README.md",
       "id": "flintstack",
       "last_commit": {
-        "date": "2027-01-01",
-        "sha": "87d674bf0c50a4c69578f92338976c4044959dcc"
+        "date": "2027-01-02",
+        "sha": "e8290cab6e9738e786a6eeeb9efaa6b0e0ba0181"
       },
       "latest_release": {
         "date": "2027-01-01",
@@ -2450,8 +2450,8 @@
       "headline_source": "https://github.com/Avarok-Cybersecurity/leaptick/blob/764e744c6f9a1247fc265fcf2f0844035f7d852b/README.md",
       "id": "leaptick",
       "last_commit": {
-        "date": "2027-01-01",
-        "sha": "ddf1b7b18f5a454066e9ffe167b2f500c053b27f"
+        "date": "2027-01-02",
+        "sha": "4e77826ed05eaba3c902f4dc1487178c6d899f33"
       },
       "latest_release": {
         "date": "2027-01-01",
@@ -2583,7 +2583,7 @@
           "name": "mailslit",
           "registry": "pypi",
           "total": 4,
-          "version": "0.2.0"
+          "version": "0.2.1"
         },
         "platform": "x86_64-unknown-linux-gnu",
         "summary": "dependencies: 4, extract-msg at least 21",
@@ -2606,12 +2606,12 @@
       "headline_source": "https://github.com/Avarok-Cybersecurity/mailslit/blob/084b96126f69c7dbef9dcc8b098c8b222457c40b/README.md",
       "id": "mailslit",
       "last_commit": {
-        "date": "2027-01-01",
-        "sha": "42de3ae30e94775a0d257d18e1a78c19b0868724"
+        "date": "2027-01-02",
+        "sha": "e7121e7890d0ff1ba32b46fd696f420d012dc044"
       },
       "latest_release": {
-        "date": "2027-01-01",
-        "tag": "v0.2.0"
+        "date": "2027-01-02",
+        "tag": "v0.2.1"
       },
       "logo": {
         "media_type": "image/svg+xml",
@@ -2622,18 +2622,18 @@
       "order": 18,
       "packages": [
         {
-          "date": "2027-01-01",
+          "date": "2027-01-02",
           "name": "mailslit",
           "registry": "crates.io",
           "url": "https://crates.io/crates/mailslit",
-          "version": "0.2.0"
+          "version": "0.2.1"
         },
         {
-          "date": "2027-01-01",
+          "date": "2027-01-02",
           "name": "mailslit",
           "registry": "pypi",
           "url": "https://pypi.org/project/mailslit/",
-          "version": "0.2.0"
+          "version": "0.2.1"
         }
       ],
       "replaces": [
@@ -2763,7 +2763,7 @@
       "id": "hewstone",
       "last_commit": {
         "date": "2027-01-02",
-        "sha": "8e631a9d67cdf8dd6cdaaf3602dd07ac076d7cda"
+        "sha": "234783fba77e57621c0114af06d3ab29d18cd4bd"
       },
       "latest_release": {
         "date": "2027-01-02",
@@ -2913,7 +2913,7 @@
       "id": "requote",
       "last_commit": {
         "date": "2027-01-02",
-        "sha": "309b82cc85d5ae9a39818d595e65866453ce1844"
+        "sha": "086b5fd157a59d782b8a728bacfba4e1e1a591aa"
       },
       "latest_release": {
         "date": "2027-01-02",
@@ -3066,7 +3066,7 @@
       "id": "uasift",
       "last_commit": {
         "date": "2027-01-02",
-        "sha": "12b03a190ded5f79129eac6913d9a103bd14cdb7"
+        "sha": "a02ff9f4ef594221c64006cefb853c26694d79aa"
       },
       "latest_release": {
         "date": "2027-01-02",
@@ -3227,7 +3227,7 @@
       "id": "jsontint",
       "last_commit": {
         "date": "2027-01-02",
-        "sha": "306af1277d8023fb7cfc36bb9407baeeba48bd71"
+        "sha": "2bc5dca87faacc503a3e013be4e3436c9db5d320"
       },
       "latest_release": {
         "date": "2027-01-02",
@@ -3375,7 +3375,7 @@
       "id": "billhook",
       "last_commit": {
         "date": "2027-01-02",
-        "sha": "284c30f5a3351cfa9824a0e9fd3033cf7305e2f4"
+        "sha": "a2072e6c121c0499a0f3d4b83385331bfcd01be1"
       },
       "latest_release": {
         "date": "2027-01-02",
@@ -3519,7 +3519,7 @@
       "id": "tuckpoint",
       "last_commit": {
         "date": "2027-01-02",
-        "sha": "e25d47409e58ef58a86538d287aade5c6ebdf0a9"
+        "sha": "05e31de7f4b3bf95dfc4b3dd7ae090d248013fe8"
       },
       "latest_release": {
         "date": "2027-01-02",
@@ -3668,7 +3668,7 @@
       "id": "callgrove",
       "last_commit": {
         "date": "2027-01-02",
-        "sha": "5d33e5133a319e79e52f361f8d069bd007f4725f"
+        "sha": "618a48a20449a287fbea3f98c430d7d9f68b35ac"
       },
       "latest_release": {
         "date": "2027-01-02",
@@ -4230,7 +4230,7 @@
       "id": "vortex",
       "last_commit": {
         "date": "2027-01-02",
-        "sha": "de398fc227ea6f8e6775d5e709ee82c0fe7ecb0f"
+        "sha": "3e4653b7d4b9850a42c8a1dbc91060b4bec1385f"
       },
       "latest_release": {
         "date": "2027-01-02",
@@ -4718,7 +4718,7 @@
       "id": "abacist",
       "last_commit": {
         "date": "2027-01-02",
-        "sha": "17565e54509a1e0704b5a5f422c9730d627b00da"
+        "sha": "d272c181669c0e78218d1ff9864902a59692033b"
       },
       "latest_release": {
         "date": "2027-01-02",

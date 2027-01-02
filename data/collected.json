@@ -30,7 +30,7 @@
       },
       "last_commit": {
         "date": "2027-01-02",
-        "sha": "17565e54509a1e0704b5a5f422c9730d627b00da"
+        "sha": "d272c181669c0e78218d1ff9864902a59692033b"
       },
       "latest_release": {
         "date": "2027-01-02",
@@ -164,7 +164,7 @@
       },
       "last_commit": {
         "date": "2027-01-02",
-        "sha": "284c30f5a3351cfa9824a0e9fd3033cf7305e2f4"
+        "sha": "a2072e6c121c0499a0f3d4b83385331bfcd01be1"
       },
       "latest_release": {
         "date": "2027-01-02",
@@ -217,7 +217,7 @@
       },
       "last_commit": {
         "date": "2027-01-02",
-        "sha": "5d33e5133a319e79e52f361f8d069bd007f4725f"
+        "sha": "618a48a20449a287fbea3f98c430d7d9f68b35ac"
       },
       "latest_release": {
         "date": "2027-01-02",
@@ -488,8 +488,8 @@
         "released": true
       },
       "last_commit": {
-        "date": "2027-01-01",
-        "sha": "87d674bf0c50a4c69578f92338976c4044959dcc"
+        "date": "2027-01-02",
+        "sha": "e8290cab6e9738e786a6eeeb9efaa6b0e0ba0181"
       },
       "latest_release": {
         "date": "2027-01-01",
@@ -541,8 +541,8 @@
         "released": false
       },
       "last_commit": {
-        "date": "2027-01-01",
-        "sha": "4a85cced2da1d9c547d616cc95ec5f3fcc96bdac"
+        "date": "2027-01-02",
+        "sha": "2f7b23650fa82a64d57f1da7901b06f3912cbc52"
       },
       "latest_release": null,
       "logo": {
@@ -711,7 +711,7 @@
       },
       "last_commit": {
         "date": "2027-01-02",
-        "sha": "093b7927dddbbb14fb607f254ee5d7a44a89df02"
+        "sha": "95aef9a17d414eff93af1a9663011bc858e87468"
       },
       "latest_release": {
         "date": "2027-01-02",
@@ -765,7 +765,7 @@
       },
       "last_commit": {
         "date": "2027-01-02",
-        "sha": "8e631a9d67cdf8dd6cdaaf3602dd07ac076d7cda"
+        "sha": "234783fba77e57621c0114af06d3ab29d18cd4bd"
       },
       "latest_release": {
         "date": "2027-01-02",
@@ -818,8 +818,8 @@
         "released": true
       },
       "last_commit": {
-        "date": "2027-01-01",
-        "sha": "d4cfa6dc403dfb72cfa0db938be11c0d894deb4c"
+        "date": "2027-01-02",
+        "sha": "364d0b756422d807a2fb23cd944ee249812a4d3c"
       },
       "latest_release": {
         "date": "2026-12-28",
@@ -892,7 +892,7 @@
       },
       "last_commit": {
         "date": "2027-01-02",
-        "sha": "306af1277d8023fb7cfc36bb9407baeeba48bd71"
+        "sha": "2bc5dca87faacc503a3e013be4e3436c9db5d320"
       },
       "latest_release": {
         "date": "2027-01-02",
@@ -985,7 +985,7 @@
       },
       "last_commit": {
         "date": "2027-01-02",
-        "sha": "1bd724e7e57e015b5279fa33616dcc4648bee794"
+        "sha": "583349349c18968ee151930105fd736cc134e460"
       },
       "latest_release": {
         "date": "2027-01-02",
@@ -1051,8 +1051,8 @@
         "released": true
       },
       "last_commit": {
-        "date": "2027-01-01",
-        "sha": "ddf1b7b18f5a454066e9ffe167b2f500c053b27f"
+        "date": "2027-01-02",
+        "sha": "4e77826ed05eaba3c902f4dc1487178c6d899f33"
       },
       "latest_release": {
         "date": "2027-01-01",
@@ -1106,12 +1106,12 @@
         "released": true
       },
       "last_commit": {
-        "date": "2027-01-01",
-        "sha": "42de3ae30e94775a0d257d18e1a78c19b0868724"
+        "date": "2027-01-02",
+        "sha": "e7121e7890d0ff1ba32b46fd696f420d012dc044"
       },
       "latest_release": {
-        "date": "2027-01-01",
-        "tag": "v0.2.0"
+        "date": "2027-01-02",
+        "tag": "v0.2.1"
       },
       "logo": {
         "media_type": "image/svg+xml",
@@ -1120,18 +1120,18 @@
       },
       "packages": [
         {
-          "date": "2027-01-01",
+          "date": "2027-01-02",
           "name": "mailslit",
           "registry": "crates.io",
           "url": "https://crates.io/crates/mailslit",
-          "version": "0.2.0"
+          "version": "0.2.1"
         },
         {
-          "date": "2027-01-01",
+          "date": "2027-01-02",
           "name": "mailslit",
           "registry": "pypi",
           "url": "https://pypi.org/project/mailslit/",
-          "version": "0.2.0"
+          "version": "0.2.1"
         }
       ],
       "repo": "https://github.com/Avarok-Cybersecurity/mailslit",
@@ -1239,7 +1239,7 @@
       },
       "last_commit": {
         "date": "2027-01-02",
-        "sha": "309b82cc85d5ae9a39818d595e65866453ce1844"
+        "sha": "086b5fd157a59d782b8a728bacfba4e1e1a591aa"
       },
       "latest_release": {
         "date": "2027-01-02",
@@ -1425,8 +1425,8 @@
         "released": false
       },
       "last_commit": {
-        "date": "2027-01-01",
-        "sha": "d64ed1a5301f0b7194ad0aa9878dc235ec94ff4e"
+        "date": "2027-01-02",
+        "sha": "c99cafc3eb85e880f06d9c62b1e06055fcd210b1"
       },
       "latest_release": null,
       "logo": {
@@ -1576,7 +1576,7 @@
       },
       "last_commit": {
         "date": "2027-01-02",
-        "sha": "e25d47409e58ef58a86538d287aade5c6ebdf0a9"
+        "sha": "05e31de7f4b3bf95dfc4b3dd7ae090d248013fe8"
       },
       "latest_release": {
         "date": "2027-01-02",
@@ -1629,7 +1629,7 @@
       },
       "last_commit": {
         "date": "2027-01-02",
-        "sha": "12b03a190ded5f79129eac6913d9a103bd14cdb7"
+        "sha": "a02ff9f4ef594221c64006cefb853c26694d79aa"
       },
       "latest_release": {
         "date": "2027-01-02",
@@ -1689,7 +1689,7 @@
       },
       "last_commit": {
         "date": "2027-01-02",
-        "sha": "de398fc227ea6f8e6775d5e709ee82c0fe7ecb0f"
+        "sha": "3e4653b7d4b9850a42c8a1dbc91060b4bec1385f"
       },
       "latest_release": {
         "date": "2027-01-02",
@@ -1742,8 +1742,8 @@
         "released": false
       },
       "last_commit": {
-        "date": "2027-01-01",
-        "sha": "87e9a2de9d504189d109de0fd69003c81a9a479d"
+        "date": "2027-01-02",
+        "sha": "1f5f4c05f53120926898e50b097b67c4af9fb75d"
       },
       "latest_release": null,
       "logo": {
