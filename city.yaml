@@ -733,6 +733,39 @@ projects:
     site_design: {"template": "blueprint", "seed": 1174620385, "mode": "auto", "palette": {"accent": {"light": "#3f5468", "dark": "#b6c9dc"}, "brand": {"light": "#4d7c0f", "dark": "#bef264"}, "neutral": "cool"}, "type": "martian", "hero": "code", "texture": {"grain": "fine", "field": "grid"}, "shape": {"radius": "sharp", "border": "hairline"}, "density": "regular", "motion": "subtle"}
 
   # AI / Inference
+  - id: requote
+    name: requote
+    tagline: string quoting and unquoting
+    repo: Avarok-Cybersecurity/requote
+    site: null
+    category: copyleft
+    order: 20
+    status: null
+    headline:
+      text: "19.72× faster than snailquote 0.3.1 at escaping 4,096 real commit titles"
+      source: https://github.com/Avarok-Cybersecurity/requote/blob/c353cbec049000f7ece79662b3c2e26731ab1646/README.md
+    packages: [{ registry: crates.io, name: requote }]
+    replaces:
+      - name: "snailquote"
+        url: https://crates.io/crates/snailquote
+        registry: "crates.io:snailquote"
+        license: "GPL-3.0-only"
+        reference_version: "0.3.1"
+        benchmark:
+          headline: "19.72× faster at escaping 4,096 real commit titles"
+          source: https://github.com/Avarok-Cybersecurity/requote/blob/c353cbec049000f7ece79662b3c2e26731ab1646/README.md
+        reasons_obsoleted:
+          - kind: license
+            text: "MIT OR Apache-2.0; snailquote is GPL-3.0-only"
+            source: https://github.com/Avarok-Cybersecurity/requote/blob/c353cbec049000f7ece79662b3c2e26731ab1646/README.md
+          - kind: speed
+            text: "19.72× faster than snailquote 0.3.1 at escaping 4,096 real commit titles (35.9 vs 707 ns); reading them back 1.88×, and 1.06× at the least"
+            source: https://github.com/Avarok-Cybersecurity/requote/blob/c353cbec049000f7ece79662b3c2e26731ab1646/README.md
+          - kind: api-compat
+            text: "A drop-in replacement: rename the dependency, with snailquote's own 6 tests passing unmodified"
+            source: https://github.com/Avarok-Cybersecurity/requote/blob/c353cbec049000f7ece79662b3c2e26731ab1646/README.md
+    site_design: {"template": "reeded", "seed": 1907345521, "mode": "auto", "palette": {"accent": {"light": "#8a4300", "dark": "#ffc98a"}, "brand": {"light": "#1e40af", "dark": "#9db8ff"}, "neutral": "warm"}, "type": "newsreader", "hero": "code", "texture": {"grain": "fine", "field": "contour"}, "glass": {"blur": "mid", "tint": "milk", "pattern": "frosted"}, "shape": {"radius": "round", "border": "hairline"}, "density": "regular", "motion": "subtle"}
+
   - id: atlas
     name: atlas
     tagline: LLM inference engine

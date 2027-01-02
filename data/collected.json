@@ -15,7 +15,7 @@
         "url": "https://blog.thomaspbraun.com/"
       }
     ],
-    "source": "https://github.com/tbraun96/tbraun96/blob/7c3d6cc1169a234a8ced44e33489acb7c5074693/content/career.json",
+    "source": "https://github.com/tbraun96/tbraun96/blob/2094543a9e5bba9e47af0cf27e72d294938e7691/content/career.json",
     "website": "https://thomaspbraun.com"
   },
   "live_stats_up": true,
@@ -170,12 +170,12 @@
         "released": true
       },
       "last_commit": {
-        "date": "2027-01-01",
-        "sha": "6b3a29dd2017f2c3e6f31089f28642fd794452c4"
+        "date": "2027-01-02",
+        "sha": "433ba1c1aa98ff7aa091d9a2e734d819daff63a5"
       },
       "latest_release": {
-        "date": "2027-01-01",
-        "tag": "agent-v0.15.47"
+        "date": "2027-01-02",
+        "tag": "agent-v0.15.48"
       },
       "logo": {
         "media_type": "image/svg+xml",
@@ -599,13 +599,13 @@
       "accent": "#b6c9dc",
       "description": "Terraform and HCL2 files to JSON, and syntax trees of expressions, for Node.js and browsers: the five functions of the archived @cdktf/hcl2json. Rust in WebAssembly, no dependencies, MIT OR Apache-2.0.",
       "evidence": {
-        "deployed": false,
+        "deployed": true,
         "published": true,
         "released": true
       },
       "last_commit": {
         "date": "2027-01-02",
-        "sha": "7c684fb28361be56aac2134e4e63071d1f23f532"
+        "sha": "8e631a9d67cdf8dd6cdaaf3602dd07ac076d7cda"
       },
       "latest_release": {
         "date": "2027-01-02",
@@ -1016,6 +1016,58 @@
       "repo": "https://github.com/Avarok-Cybersecurity/portolan",
       "site": null,
       "topics": []
+    },
+    "requote": {
+      "accent": "#ffc98a",
+      "description": "Quote and unquote strings the way a shell writes them: escape() and unescape() for Rust. A drop-in replacement for the snailquote crate with no dependencies and no unsafe. MIT OR Apache-2.0.",
+      "evidence": {
+        "deployed": false,
+        "published": true,
+        "released": true
+      },
+      "last_commit": {
+        "date": "2027-01-02",
+        "sha": "c353cbec049000f7ece79662b3c2e26731ab1646"
+      },
+      "latest_release": {
+        "date": "2027-01-02",
+        "tag": "v0.1.0"
+      },
+      "logo": {
+        "media_type": "image/svg+xml",
+        "path": "assets/mark-ondark.svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" fill=\"none\" role=\"img\" aria-label=\"requote\">\n  <title>requote</title>\n  <path d=\"M26 14 L40 54\" stroke=\"#9db8ff\" stroke-width=\"7\" stroke-linecap=\"round\"/>\n  <path d=\"M6.5 9 L17.5 9 L14.5 34 L9.5 34 Z\" fill=\"#ffc98a\" stroke=\"#ffc98a\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n  <path d=\"M46.5 9 L57.5 9 L54.5 34 L49.5 34 Z\" fill=\"#ffc98a\" stroke=\"#ffc98a\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n</svg>"
+      },
+      "packages": [
+        {
+          "date": "2027-01-02",
+          "name": "requote",
+          "registry": "crates.io",
+          "url": "https://crates.io/crates/requote",
+          "version": "0.1.0"
+        }
+      ],
+      "repo": "https://github.com/Avarok-Cybersecurity/requote",
+      "site": "https://requote.avarok.net",
+      "topics": [
+        "drop-in-replacement",
+        "escape",
+        "high-performance",
+        "no-std",
+        "parser",
+        "quote",
+        "quoting",
+        "rust",
+        "rust-library",
+        "shell",
+        "shell-escape",
+        "snailquote",
+        "string-escape",
+        "unescape",
+        "unicode",
+        "webassembly",
+        "zero-dependency"
+      ]
     },
     "rillz": {
       "accent": null,
@@ -1933,6 +1985,29 @@
         "8.41x",
         "8.4x",
         "8.96x",
+        "97%"
+      ]
+    },
+    "https://github.com/Avarok-Cybersecurity/requote/blob/c353cbec049000f7ece79662b3c2e26731ab1646/README.md": {
+      "figures": [
+        "0%",
+        "1.06x",
+        "1.43x",
+        "1.71x",
+        "1.88x",
+        "100%",
+        "13.54x",
+        "19.72%",
+        "19.72x",
+        "19.77x",
+        "2.17x",
+        "20.14x",
+        "28.89x",
+        "3%",
+        "4.22x",
+        "4.49x",
+        "4.80x",
+        "5.68x",
         "97%"
       ]
     },

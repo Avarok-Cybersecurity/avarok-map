@@ -1,0 +1,7 @@
+{
+ "url": "https://api.github.com/repos/Avarok-Cybersecurity/hewstone/contents/assets/mark-ondark.svg?ref=8e631a9d67cdf8dd6cdaaf3602dd07ac076d7cda",
+ "accept": "application/vnd.github.raw+json",
+ "status": 200,
+ "contentType": "application/vnd.github.raw+json; charset=utf-8",
+ "bodyBase64": "PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9Imhld3N0b25lIj4KICA8dGl0bGU+aGV3c3RvbmU8L3RpdGxlPgogIDxwYXRoIGQ9Ik02IDIxIEwyOS41IDM0IFY2MCBMNiA0NyBaIiBmaWxsPSIjYjZjOWRjIi8+CiAgPHBhdGggZD0iTTM0LjUgMzQgTDQwIDMxIEw1OCA0Mi41IFY0NyBMMzQuNSA2MCBaIiBmaWxsPSIjYjZjOWRjIi8+CiAgPHBhdGggZD0iTTMyIDQgTDQ2IDExLjcgTDM3LjUgMjYuNyBMMzIgMjkuOCBMOC41IDE3IFoiIGZpbGw9IiNiNmM5ZGMiLz4KICA8cGF0aCBkPSJNNTAuNSAxNC4yIEw1OCAxOC4zIFYzNi44IEw0MiAyNi42IFoiIGZpbGw9IiNiZWYyNjQiLz4KPC9zdmc+Cg=="
+}

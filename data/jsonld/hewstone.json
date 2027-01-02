@@ -1,6 +1,6 @@
 {
   "@context": "https://schema.org",
-  "@id": "https://github.com/Avarok-Cybersecurity/hewstone#software",
+  "@id": "https://hewstone.avarok.net#software",
   "@type": [
     "SoftwareApplication",
     "Product"
@@ -59,8 +59,9 @@
     "url": "https://avarok.net"
   },
   "sameAs": [
+    "https://github.com/Avarok-Cybersecurity/hewstone",
     "https://www.npmjs.com/package/@avarok/hewstone"
   ],
   "softwareVersion": "0.1.0",
-  "url": "https://github.com/Avarok-Cybersecurity/hewstone"
+  "url": "https://hewstone.avarok.net"
 }

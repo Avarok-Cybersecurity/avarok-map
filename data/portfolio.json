@@ -16,12 +16,12 @@
         "url": "https://blog.thomaspbraun.com/"
       }
     ],
-    "source": "https://github.com/tbraun96/tbraun96/blob/7c3d6cc1169a234a8ced44e33489acb7c5074693/content/career.json",
+    "source": "https://github.com/tbraun96/tbraun96/blob/2094543a9e5bba9e47af0cf27e72d294938e7691/content/career.json",
     "website": "https://thomaspbraun.com"
   },
   "categories": [
     {
-      "count": 19,
+      "count": 20,
       "id": "copyleft",
       "subtitle": "Permissively licensed (MIT OR Apache-2.0) rewrites that outrun the copyleft originals",
       "title": "Making things right: Copyleft is dead"
@@ -60,7 +60,7 @@
     "Avarok-Cybersecurity/atsgate": "fe89a9f5874d0fd0756816a4c6569adaa57a5fce",
     "Avarok-Cybersecurity/avocet": "9fb5c141e95b8f1a64b1c0ac4141874f3972cbb4",
     "Avarok-Cybersecurity/ccox": "75f9c887a3b733f840b7dc6248c6187913664617",
-    "Avarok-Cybersecurity/citadel-workspace": "6b3a29dd2017f2c3e6f31089f28642fd794452c4",
+    "Avarok-Cybersecurity/citadel-workspace": "433ba1c1aa98ff7aa091d9a2e734d819daff63a5",
     "Avarok-Cybersecurity/contourist": "744767cb9703bfa5dc79dacc2fe81029ca02eb88",
     "Avarok-Cybersecurity/dgx-vllm": "ead7ae7d321f9adafe4add2b72fd69c3445b1466",
     "Avarok-Cybersecurity/figtrim": "47ac5cc8a403dda0304ffa8f6e56fedaff88e3a1",
@@ -69,7 +69,7 @@
     "Avarok-Cybersecurity/geoharness": "253a3bf1190902313a0486164da05e54f4391cbf",
     "Avarok-Cybersecurity/glance": "ece968d433d36a9fb46d99c34cc3bd2de0925747",
     "Avarok-Cybersecurity/heapdex": "28d36f0eb3c287c4513941dc72ba429a2130317c",
-    "Avarok-Cybersecurity/hewstone": "7c684fb28361be56aac2134e4e63071d1f23f532",
+    "Avarok-Cybersecurity/hewstone": "8e631a9d67cdf8dd6cdaaf3602dd07ac076d7cda",
     "Avarok-Cybersecurity/hueline": "d4cfa6dc403dfb72cfa0db938be11c0d894deb4c",
     "Avarok-Cybersecurity/intersession-layer-messaging": "60b7f44ee1fe12e69cc9ecfd2971e92d46489fe5",
     "Avarok-Cybersecurity/kyber-pke": "76fc305b05f8970278592152bfb06e585eb1288f",
@@ -79,6 +79,7 @@
     "Avarok-Cybersecurity/mailslit": "42de3ae30e94775a0d257d18e1a78c19b0868724",
     "Avarok-Cybersecurity/perennial": "de93df3c60c38dcde84c179d2ab904dd60555872",
     "Avarok-Cybersecurity/portolan": "ded4e1c3a545adeefc213ec47182d14d6d624ec1",
+    "Avarok-Cybersecurity/requote": "c353cbec049000f7ece79662b3c2e26731ab1646",
     "Avarok-Cybersecurity/rillz": "5c3160d2876a77a09b7fc9650b2236aebd7eed8f",
     "Avarok-Cybersecurity/scribal": "73dc3b3de222b4166b513fbd856bfb5905bf52a6",
     "Avarok-Cybersecurity/spanwise": "d64ed1a5301f0b7194ad0aa9878dc235ec94ff4e",
@@ -2746,7 +2747,7 @@
       },
       "description": "Terraform and HCL2 files to JSON, and syntax trees of expressions, for Node.js and browsers: the five functions of the archived @cdktf/hcl2json. Rust in WebAssembly, no dependencies, MIT OR Apache-2.0.",
       "evidence": {
-        "deployed": false,
+        "deployed": true,
         "published": true,
         "released": true
       },
@@ -2755,7 +2756,7 @@
       "id": "hewstone",
       "last_commit": {
         "date": "2027-01-02",
-        "sha": "7c684fb28361be56aac2134e4e63071d1f23f532"
+        "sha": "8e631a9d67cdf8dd6cdaaf3602dd07ac076d7cda"
       },
       "latest_release": {
         "date": "2027-01-02",
@@ -2813,7 +2814,7 @@
         }
       ],
       "repo": "https://github.com/Avarok-Cybersecurity/hewstone",
-      "site": null,
+      "site": "https://hewstone.avarok.net",
       "site_design": {
         "density": "regular",
         "hero": "code",
@@ -2844,7 +2845,7 @@
       },
       "site_target": "https://hewstone.avarok.net",
       "status": "active",
-      "status_reason": "published, released; commit within 14 days",
+      "status_reason": "published, deployed, released; commit within 14 days",
       "status_source": "derived",
       "tagline": "Terraform files to JSON",
       "topics": [
@@ -2867,6 +2868,159 @@
         "wasm",
         "webassembly",
         "zero-dependencies"
+      ]
+    },
+    {
+      "accent": "#ffc98a",
+      "category": "copyleft",
+      "dependencies": {
+        "measured_at": "2027-01-02",
+        "other_targets": [],
+        "ours": {
+          "compiled_in": 0,
+          "installed": 0,
+          "name": "requote",
+          "registry": "crates.io",
+          "total": 0,
+          "version": "0.1.0"
+        },
+        "platform": "x86_64-unknown-linux-gnu",
+        "summary": "dependencies: 0, snailquote 7",
+        "target": {
+          "compiled_in": 0,
+          "installed": 7,
+          "name": "snailquote",
+          "registry": "crates.io",
+          "total": 7,
+          "version": "0.3.1"
+        }
+      },
+      "description": "Quote and unquote strings the way a shell writes them: escape() and unescape() for Rust. A drop-in replacement for the snailquote crate with no dependencies and no unsafe. MIT OR Apache-2.0.",
+      "evidence": {
+        "deployed": false,
+        "published": true,
+        "released": true
+      },
+      "headline": "19.72× faster than snailquote 0.3.1 at escaping 4,096 real commit titles",
+      "headline_source": "https://github.com/Avarok-Cybersecurity/requote/blob/c353cbec049000f7ece79662b3c2e26731ab1646/README.md",
+      "id": "requote",
+      "last_commit": {
+        "date": "2027-01-02",
+        "sha": "c353cbec049000f7ece79662b3c2e26731ab1646"
+      },
+      "latest_release": {
+        "date": "2027-01-02",
+        "tag": "v0.1.0"
+      },
+      "logo": {
+        "media_type": "image/svg+xml",
+        "path": "assets/mark-ondark.svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" fill=\"none\" role=\"img\" aria-label=\"requote\">\n  <title>requote</title>\n  <path d=\"M26 14 L40 54\" stroke=\"#9db8ff\" stroke-width=\"7\" stroke-linecap=\"round\"/>\n  <path d=\"M6.5 9 L17.5 9 L14.5 34 L9.5 34 Z\" fill=\"#ffc98a\" stroke=\"#ffc98a\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n  <path d=\"M46.5 9 L57.5 9 L54.5 34 L49.5 34 Z\" fill=\"#ffc98a\" stroke=\"#ffc98a\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n</svg>"
+      },
+      "name": "requote",
+      "order": 20,
+      "packages": [
+        {
+          "date": "2027-01-02",
+          "name": "requote",
+          "registry": "crates.io",
+          "url": "https://crates.io/crates/requote",
+          "version": "0.1.0"
+        }
+      ],
+      "replaces": [
+        {
+          "benchmark": {
+            "headline": "19.72× faster at escaping 4,096 real commit titles",
+            "source": "https://github.com/Avarok-Cybersecurity/requote/blob/c353cbec049000f7ece79662b3c2e26731ab1646/README.md"
+          },
+          "license": "GPL-3.0-only",
+          "name": "snailquote",
+          "reasons_obsoleted": [
+            {
+              "kind": "license",
+              "source": "https://github.com/Avarok-Cybersecurity/requote/blob/c353cbec049000f7ece79662b3c2e26731ab1646/README.md",
+              "text": "MIT OR Apache-2.0; snailquote is GPL-3.0-only"
+            },
+            {
+              "kind": "speed",
+              "source": "https://github.com/Avarok-Cybersecurity/requote/blob/c353cbec049000f7ece79662b3c2e26731ab1646/README.md",
+              "text": "19.72× faster than snailquote 0.3.1 at escaping 4,096 real commit titles (35.9 vs 707 ns); reading them back 1.88×, and 1.06× at the least"
+            },
+            {
+              "kind": "api-compat",
+              "source": "https://github.com/Avarok-Cybersecurity/requote/blob/c353cbec049000f7ece79662b3c2e26731ab1646/README.md",
+              "text": "A drop-in replacement: rename the dependency, with snailquote's own 6 tests passing unmodified"
+            },
+            {
+              "kind": "supply-chain",
+              "source": "https://github.com/Avarok-Cybersecurity/avarok-map/blob/main/data/dependencies.json",
+              "text": "0 dependencies on all levels; snailquote 0.3.1 has 7"
+            }
+          ],
+          "reference_version": "0.3.1",
+          "registry": "crates.io:snailquote",
+          "url": "https://crates.io/crates/snailquote"
+        }
+      ],
+      "repo": "https://github.com/Avarok-Cybersecurity/requote",
+      "site": null,
+      "site_design": {
+        "density": "regular",
+        "glass": {
+          "blur": "mid",
+          "pattern": "frosted",
+          "tint": "milk"
+        },
+        "hero": "code",
+        "mode": "auto",
+        "motion": "subtle",
+        "palette": {
+          "accent": {
+            "dark": "#ffc98a",
+            "light": "#8a4300"
+          },
+          "brand": {
+            "dark": "#9db8ff",
+            "light": "#1e40af"
+          },
+          "neutral": "warm"
+        },
+        "seed": 1907345521,
+        "shape": {
+          "border": "hairline",
+          "radius": "round"
+        },
+        "template": "reeded",
+        "texture": {
+          "field": "contour",
+          "grain": "fine"
+        },
+        "type": "newsreader"
+      },
+      "site_target": "https://requote.avarok.net",
+      "status": "active",
+      "status_reason": "published, released; commit within 14 days",
+      "status_source": "derived",
+      "tagline": "string quoting and unquoting",
+      "topics": [
+        "drop-in-replacement",
+        "escape",
+        "high-performance",
+        "no-std",
+        "parser",
+        "quote",
+        "quoting",
+        "rust",
+        "rust-library",
+        "shell",
+        "shell-escape",
+        "snailquote",
+        "string-escape",
+        "unescape",
+        "unicode",
+        "webassembly",
+        "zero-dependency"
       ]
     },
     {
@@ -2974,12 +3128,12 @@
       "headline_source": "https://github.com/Avarok-Cybersecurity/citadel-workspace/blob/1821ed2182e28fb995f9ed7edc738702c85ea7c2/README.md",
       "id": "citadel-workspace",
       "last_commit": {
-        "date": "2027-01-01",
-        "sha": "6b3a29dd2017f2c3e6f31089f28642fd794452c4"
+        "date": "2027-01-02",
+        "sha": "433ba1c1aa98ff7aa091d9a2e734d819daff63a5"
       },
       "latest_release": {
-        "date": "2027-01-01",
-        "tag": "agent-v0.15.47"
+        "date": "2027-01-02",
+        "tag": "agent-v0.15.48"
       },
       "logo": {
         "media_type": "image/svg+xml",
@@ -3767,9 +3921,9 @@
   "subtitle": "Open-source software from Avarok, by category",
   "title": "The Avarok portfolio",
   "totals": {
-    "active": 23,
+    "active": 24,
     "launched": 7,
     "pending": 4,
-    "projects": 34
+    "projects": 35
   }
 }

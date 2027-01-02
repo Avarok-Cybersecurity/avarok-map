@@ -1,0 +1,66 @@
+{
+  "@context": "https://schema.org",
+  "@id": "https://github.com/Avarok-Cybersecurity/requote#software",
+  "@type": [
+    "SoftwareApplication",
+    "Product"
+  ],
+  "additionalProperty": {
+    "@type": "PropertyValue",
+    "name": "dependencies of version 0.1.0, all levels",
+    "value": 0
+  },
+  "applicationCategory": "DeveloperApplication",
+  "brand": {
+    "@type": "Brand",
+    "name": "Avarok"
+  },
+  "dateModified": "2027-01-02",
+  "description": "19.72× faster than snailquote 0.3.1 at escaping 4,096 real commit titles",
+  "isSimilarTo": [
+    {
+      "@type": [
+        "SoftwareApplication",
+        "Product"
+      ],
+      "additionalProperty": {
+        "@type": "PropertyValue",
+        "name": "dependencies of version 0.3.1, all levels",
+        "value": 7
+      },
+      "name": "snailquote",
+      "url": "https://crates.io/crates/snailquote"
+    }
+  ],
+  "mentions": [
+    {
+      "@type": [
+        "SoftwareApplication",
+        "Product"
+      ],
+      "additionalProperty": {
+        "@type": "PropertyValue",
+        "name": "dependencies of version 0.3.1, all levels",
+        "value": 7
+      },
+      "name": "snailquote",
+      "url": "https://crates.io/crates/snailquote"
+    }
+  ],
+  "name": "requote",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Avarok",
+    "url": "https://avarok.net"
+  },
+  "sameAs": [
+    "https://crates.io/crates/requote"
+  ],
+  "softwareVersion": "0.1.0",
+  "url": "https://github.com/Avarok-Cybersecurity/requote"
+}
