@@ -15,7 +15,7 @@
         "url": "https://blog.thomaspbraun.com/"
       }
     ],
-    "source": "https://github.com/tbraun96/tbraun96/blob/ed8dd902bc7bc9ae46e49c0930fbcdfaa09fb569/content/career.json",
+    "source": "https://github.com/tbraun96/tbraun96/blob/4bbe882c59646b854c4d2c275a8c375d45e3fc9f/content/career.json",
     "website": "https://thomaspbraun.com"
   },
   "live_stats_up": true,
@@ -100,6 +100,59 @@
       "repo": "https://github.com/Avarok-Cybersecurity/avocet",
       "site": "https://avocet.avarok.net",
       "topics": []
+    },
+    "billhook": {
+      "accent": "#bef264",
+      "description": "Removes the edges of a Graphviz DOT graph that longer paths already imply (transitive reduction, the job of tred) and leaves the rest of the text as it was. A Rust program and library without dependencies or unsafe code.",
+      "evidence": {
+        "deployed": false,
+        "published": true,
+        "released": true
+      },
+      "last_commit": {
+        "date": "2027-01-02",
+        "sha": "18f40ae345fdc02dca0fe2597590ec6fc0437bf6"
+      },
+      "latest_release": {
+        "date": "2027-01-02",
+        "tag": "v0.1.0"
+      },
+      "logo": {
+        "media_type": "image/svg+xml",
+        "path": "assets/mark-ondark.svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" fill=\"none\" role=\"img\" aria-label=\"billhook\">\n  <title>billhook</title>\n  <path d=\"M30 9 L11 32 L30 55\" stroke=\"#bef264\" stroke-width=\"5\" stroke-linejoin=\"round\"/>\n  <path d=\"M30 9 C40 12 45 16 47 20 M30 55 C40 52 45 48 47 44\" stroke=\"#bef264\" stroke-width=\"5\" stroke-linecap=\"round\"/>\n  <circle cx=\"30\" cy=\"9\" r=\"7\" fill=\"#bef264\"/>\n  <circle cx=\"11\" cy=\"32\" r=\"7\" fill=\"#bef264\"/>\n  <circle cx=\"30\" cy=\"55\" r=\"7\" fill=\"#bef264\"/>\n  <path d=\"M60 20 C46 24 36 30 30 32 C38 38 50 39 60 32 Z\" fill=\"#fb923c\"/>\n</svg>"
+      },
+      "packages": [
+        {
+          "date": "2027-01-02",
+          "name": "billhook",
+          "registry": "crates.io",
+          "url": "https://crates.io/crates/billhook",
+          "version": "0.1.0"
+        }
+      ],
+      "repo": "https://github.com/Avarok-Cybersecurity/billhook",
+      "site": "https://billhook.avarok.net",
+      "topics": [
+        "cli",
+        "command-line-tool",
+        "dag",
+        "dependency-graph",
+        "directed-graph",
+        "dot",
+        "dot-language",
+        "graph",
+        "graph-algorithms",
+        "graphviz",
+        "no-std",
+        "parser",
+        "rust",
+        "rust-library",
+        "transitive-reduction",
+        "tred",
+        "visualization",
+        "webassembly"
+      ]
     },
     "ccox": {
       "accent": null,
@@ -728,13 +781,16 @@
       "evidence": {
         "deployed": false,
         "published": true,
-        "released": false
+        "released": true
       },
       "last_commit": {
         "date": "2027-01-02",
         "sha": "bc7411f4cc07357cdb047ca240f390870a5c7420"
       },
-      "latest_release": null,
+      "latest_release": {
+        "date": "2027-01-02",
+        "tag": "v0.1.0"
+      },
       "logo": {
         "media_type": "image/svg+xml",
         "path": "assets/mark-ondark.svg",
@@ -1637,6 +1693,28 @@
     },
     "https://github.com/Avarok-Cybersecurity/avocet/blob/bc862bc1cedbeed37435aaf2729a6515498fb7fd/compat/x264-api/reference/Cargo.toml": {
       "figures": []
+    },
+    "https://github.com/Avarok-Cybersecurity/billhook/blob/18f40ae345fdc02dca0fe2597590ec6fc0437bf6/README.md": {
+      "figures": [
+        "1%",
+        "1.88x",
+        "100%",
+        "12.9x",
+        "14.3x",
+        "1716x",
+        "2.14x",
+        "2.90x",
+        "232x",
+        "3%",
+        "3.23x",
+        "3.42x",
+        "4.01x",
+        "412x",
+        "45.3x",
+        "7.09x",
+        "716%",
+        "97%"
+      ]
     },
     "https://github.com/Avarok-Cybersecurity/citadel-workspace/blob/1821ed2182e28fb995f9ed7edc738702c85ea7c2/README.md": {
       "figures": []

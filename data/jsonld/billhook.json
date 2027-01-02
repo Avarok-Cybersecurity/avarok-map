@@ -1,0 +1,56 @@
+{
+  "@context": "https://schema.org",
+  "@id": "https://github.com/Avarok-Cybersecurity/billhook#software",
+  "@type": [
+    "SoftwareApplication",
+    "Product"
+  ],
+  "additionalProperty": {
+    "@type": "PropertyValue",
+    "name": "dependencies of version 0.1.0, all levels",
+    "value": 0
+  },
+  "applicationCategory": "DeveloperApplication",
+  "brand": {
+    "@type": "Brand",
+    "name": "Avarok"
+  },
+  "dateModified": "2027-01-02",
+  "description": "1,716× faster than tred 16.1.2 on the commit graph of Git 2.47.0, and 1.88× on the graph that gains least",
+  "isSimilarTo": [
+    {
+      "@type": [
+        "SoftwareApplication",
+        "Product"
+      ],
+      "name": "tred",
+      "url": "https://graphviz.org/docs/cli/tred/"
+    }
+  ],
+  "mentions": [
+    {
+      "@type": [
+        "SoftwareApplication",
+        "Product"
+      ],
+      "name": "tred",
+      "url": "https://graphviz.org/docs/cli/tred/"
+    }
+  ],
+  "name": "billhook",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Avarok",
+    "url": "https://avarok.net"
+  },
+  "sameAs": [
+    "https://crates.io/crates/billhook"
+  ],
+  "softwareVersion": "0.1.0",
+  "url": "https://github.com/Avarok-Cybersecurity/billhook"
+}

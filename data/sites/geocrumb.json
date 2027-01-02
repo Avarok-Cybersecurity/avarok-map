@@ -153,6 +153,13 @@
       "tagline": "coloured JSON for the terminal"
     },
     {
+      "headline": "1,716× faster than tred 16.1.2 on the commit graph of Git 2.47.0, and 1.88× on the graph that gains least",
+      "id": "billhook",
+      "name": "billhook",
+      "site": "https://github.com/Avarok-Cybersecurity/billhook",
+      "tagline": "fewer arrows in DOT graphs"
+    },
+    {
       "headline": "LLM inference engine in pure Rust and CUDA, with an OpenAI-compatible server",
       "id": "atlas",
       "name": "atlas",

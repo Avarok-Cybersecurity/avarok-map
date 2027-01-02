@@ -1,5 +1,28 @@
 {
   "projects": {
+    "billhook": {
+      "measured_at": "2027-01-02",
+      "other_targets": [],
+      "ours": {
+        "compiled_in": 0,
+        "installed": 0,
+        "name": "billhook",
+        "packages": [],
+        "registry": "crates.io",
+        "total": 0,
+        "version": "0.1.0"
+      },
+      "platform": "x86_64-unknown-linux-gnu",
+      "target": {
+        "compiled_in": null,
+        "installed": null,
+        "name": "graphviz/graphviz",
+        "packages": [],
+        "registry": "github",
+        "total": null,
+        "version": "16.1.2"
+      }
+    },
     "citadel-protocol": {
       "measured_at": "2027-01-01",
       "other_targets": [],

@@ -1634,7 +1634,10 @@
       "description": "Pretty-print JSON with terminal colours, in Rust. The output of colored_json 5.0 without dependencies. MIT OR Apache-2.0",
       "headline": "7.86× faster than colored_json 5.0.0 at colouring 632 KB of real JSON text",
       "id": "jsontint",
-      "latest_release": null,
+      "latest_release": {
+        "date": "2027-01-02",
+        "tag": "v0.1.0"
+      },
       "name": "jsontint",
       "packages": [
         {
@@ -1683,6 +1686,81 @@
       "site": null,
       "status": "active",
       "tagline": "coloured JSON for the terminal"
+    },
+    {
+      "category": "copyleft",
+      "dependencies": {
+        "measured_at": "2027-01-02",
+        "other_targets": [],
+        "ours": {
+          "compiled_in": 0,
+          "installed": 0,
+          "name": "billhook",
+          "registry": "crates.io",
+          "total": 0,
+          "version": "0.1.0"
+        },
+        "platform": "x86_64-unknown-linux-gnu",
+        "summary": "dependencies: 0, tred not counted",
+        "target": {
+          "compiled_in": null,
+          "installed": null,
+          "name": "graphviz/graphviz",
+          "registry": "github",
+          "total": null,
+          "version": "16.1.2"
+        }
+      },
+      "description": "Removes the edges of a Graphviz DOT graph that longer paths already imply (transitive reduction, the job of tred) and leaves the rest of the text as it was. A Rust program and library without dependencies or unsafe code.",
+      "headline": "1,716× faster than tred 16.1.2 on the commit graph of Git 2.47.0, and 1.88× on the graph that gains least",
+      "id": "billhook",
+      "latest_release": {
+        "date": "2027-01-02",
+        "tag": "v0.1.0"
+      },
+      "name": "billhook",
+      "packages": [
+        {
+          "name": "billhook",
+          "registry": "crates.io",
+          "url": "https://crates.io/crates/billhook",
+          "version": "0.1.0"
+        }
+      ],
+      "replaces": [
+        {
+          "benchmark": {
+            "headline": "1,716× faster on the commit graph of Git 2.47.0",
+            "source": "https://github.com/Avarok-Cybersecurity/billhook/blob/18f40ae345fdc02dca0fe2597590ec6fc0437bf6/README.md"
+          },
+          "license": "EPL-2.0",
+          "name": "tred",
+          "reasons_obsoleted": [
+            {
+              "kind": "license",
+              "source": "https://github.com/Avarok-Cybersecurity/billhook/blob/18f40ae345fdc02dca0fe2597590ec6fc0437bf6/README.md",
+              "text": "MIT OR Apache-2.0; Graphviz is EPL-2.0"
+            },
+            {
+              "kind": "speed",
+              "source": "https://github.com/Avarok-Cybersecurity/billhook/blob/18f40ae345fdc02dca0fe2597590ec6fc0437bf6/README.md",
+              "text": "1,716× faster than tred 16.1.2 on the commit graph of Git 2.47.0 (129 ms vs 221 s), 7.09× on the packages of Debian 12, and 1.88× at the least"
+            },
+            {
+              "kind": "api-compat",
+              "source": "https://github.com/Avarok-Cybersecurity/billhook/blob/18f40ae345fdc02dca0fe2597590ec6fc0437bf6/README.md",
+              "text": "The options of tred, and the same graph wherever there is no cycle; comments and layout stay. It does this one job of Graphviz and draws nothing"
+            }
+          ],
+          "reference_version": "16.1.2",
+          "registry": "github:graphviz/graphviz",
+          "url": "https://graphviz.org/docs/cli/tred/"
+        }
+      ],
+      "repo": "https://github.com/Avarok-Cybersecurity/billhook",
+      "site": null,
+      "status": "active",
+      "tagline": "fewer arrows in DOT graphs"
     },
     {
       "category": "ai",
