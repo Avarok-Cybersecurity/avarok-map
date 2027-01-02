@@ -123,7 +123,8 @@
 }
 
 * { box-sizing: border-box; }
-html { scroll-behavior: smooth; scroll-padding-top: 76px; }
+/* The scroll bar's place is kept, so the page does not step aside when the sections arrive. */
+html { scroll-behavior: smooth; scroll-padding-top: 76px; scrollbar-gutter: stable; }
 body {
   margin: 0;
   background: var(--bg);
@@ -243,7 +244,7 @@ section { margin-top: 40px; }
 .delta svg { width: 12px; height: 12px; }
 
 .load-error { color: var(--down); font-weight: 600; }
-/* Until the data arrives the sections are not laid out, so drawing them moves nothing already shown. */
-html:not(.ready) :is(.kpis, section:not(.why), footer) { display: none; }
+/* Until a section is drawn it is not laid out, so drawing it moves nothing already shown. */
+:is(.kpis, section:not(.why), footer):not(.drawn) { display: none; }
 /* The badges hold their place until their numbers are known. */
 html:not(.ready) .legend-status { visibility: hidden; }

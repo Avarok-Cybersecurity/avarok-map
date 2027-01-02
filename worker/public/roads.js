@@ -1,5 +1,6 @@
 // The roads into the city (what each building replaces) and where every number comes from.
 import { compact } from './charts.js';
+import { pieces } from './schedule.js';
 import { S, $, sum, REG, live, depCount, statusIcon, logo, esc } from './view.js';
 import { ageOf, sourceStatus } from './adapt.js';
 import { select } from './buildings.js';
@@ -24,7 +25,8 @@ const deps = (c) => { const n = depCount(c); return n === null ? '' : `<small cl
 const demand = (l) => (l.d30 > 0
   ? `<div class="demand"><div class="track"><i style="width:${((Math.log10(l.d30) / maxLog) * 100).toFixed(1)}%"></i></div><b>${compact(l.d30)}</b></div>`
   : `<div class="demand"><span class="na-tag">${l.registry === 'github' ? 'No registry counts' : 'No counts yet'}</span></div>`);
-$('roadmap').innerHTML = `<div class="road head"><span>Replaced package · downloads in the last 30 days (bar on a log scale)</span><span style="text-align:center">Why switch</span><span>Building</span><span></span><span>Depended on by</span></div>` + rows.map(({ l, p }) => {
+const ROADS_HEAD = `<div class="road head"><span>Replaced package · downloads in the last 30 days (bar on a log scale)</span><span style="text-align:center">Why switch</span><span>Building</span><span></span><span>Depended on by</span></div>`;
+function roadRow({ l, p }) {
   const pending = p.status === 'pending', firstRow = !seen.has(p.id); seen.add(p.id);
   const [laneCls, dep] = depNode(p, firstRow);
   const old = l ? `<div class="node old"><div class="t"><a href="${esc(l.url)}">${esc(l.name)}</a> <span class="chip"><i style="background:var(${regOf(l.registry).color})"></i>${regOf(l.registry).label}</span></div>
@@ -32,9 +34,17 @@ $('roadmap').innerHTML = `<div class="road head"><span>Replaced package · downl
   const lane = l ? `<div class="lane ${pending ? 'planned' : ''}">${pending ? '<span class="lic">Road under construction</span>' : `<span class="lic">to MIT OR Apache-2.0</span><div class="why">${l.reasons.filter((r) => r.kind !== 'license').map((r) => `<span class="chip" title="${esc(r.text)}">${KIND[r.kind] || esc(r.kind)}</span>`).join('')}</div>`}</div>` : '<div class="lane empty"></div>';
   const node = `<div class="node"><div class="t">${logo(p)}${pending ? esc(p.name) : `<a href="#project" data-go="${p.id}">${esc(p.name)}</a>`} ${statusIcon(p.status)}</div>${pending ? '<small>In development</small>' : `<small>${esc(l?.bench || p.headline || '')}</small>${deps(p.dependencies?.ours)}`}</div>`;
   return `<div class="road">${old}${lane}${node}<div class="lane ${laneCls}"></div>${dep}</div>`;
-}).join('');
+}
+export const roadsSteps = [
+  () => {
+    $('roadmap').innerHTML = ROADS_HEAD;
+    $('roadmap').style.setProperty('--rows', rows.length);
+  },
+  ...pieces(rows, 8).map((part) => () => $('roadmap').insertAdjacentHTML('beforeend', part.map(roadRow).join(''))),
+  () => { $('roadnote').textContent = ROADNOTE; },
+];
 $('roadmap').addEventListener('click', (e) => { const a = e.target.closest('[data-go]'); if (a) select(a.dataset.go, false); });
-$('roadnote').textContent = `${S.replaces.length} roads from ${new Set(S.replaces.map((l) => l.name)).size} packages. Together those packages were downloaded ${compact(sum(counted.map((l) => l.d30)))} times in the last 30 complete days, as counted by crates.io, npm and pypistats.org.`;
+const ROADNOTE = `${S.replaces.length} roads from ${new Set(S.replaces.map((l) => l.name)).size} packages. Together those packages were downloaded ${compact(sum(counted.map((l) => l.d30)))} times in the last 30 complete days, as counted by crates.io, npm and pypistats.org.`;
 
 // ---------- sources ----------
 // [source label in the API, task kind prefix, name, endpoint, what it gives,
@@ -54,8 +64,8 @@ const now = Date.now();
 const bySource = Object.fromEntries(S.sources.map((s) => [s.source, s]));
 // Breaks an endpoint only after a slash.
 const endpointHtml = (e) => (e === null ? '' : `<code class="ep">${esc(e).replaceAll('/', '/<wbr>')}</code>`);
-$('srcs').innerHTML = `<thead><tr><th scope="col">Source</th><th scope="col">What it gives</th><th scope="col">Gap</th><th scope="col">Age</th></tr></thead><tbody>${SRC.map(([label, kind, name, endpoint, gives, gap, names]) => {
+export const drawSources = () => { $('srcs').innerHTML = `<thead><tr><th scope="col">Source</th><th scope="col">What it gives</th><th scope="col">Gap</th><th scope="col">Age</th></tr></thead><tbody>${SRC.map(([label, kind, name, endpoint, gives, gap, names]) => {
   const status = label ? sourceStatus(bySource[label]?.kinds?.[kind], names, now) : '';
   const last = label ? bySource[label]?.last_ok : null;
   return `<tr><td><span class="src-name">${name}</span>${endpointHtml(endpoint)}</td><td data-l="Gives">${gives}</td><td data-l="Gap">${gap}${status ? ` <span class="src-status">${esc(status)}</span>` : ''}</td><td data-l="Age" class="num">${last ? ageOf(last, now) : label ? '—' : ''}</td></tr>`;
-}).join('')}</tbody>`;
+}).join('')}</tbody>`; };
