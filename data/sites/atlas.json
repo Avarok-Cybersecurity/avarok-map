@@ -181,6 +181,13 @@
       "tagline": "call graphs from profiles"
     },
     {
+      "headline": "21.77× faster than spellbook 0.4.2 at suggesting corrections for English misspellings",
+      "id": "wordsieve",
+      "name": "wordsieve",
+      "site": "https://wordsieve.avarok.net",
+      "tagline": "spell checking and suggestions"
+    },
+    {
       "headline": "A dedicated effort to make an optimized, bleeding edge vLLM image using Docker to support DGX comprehensively",
       "id": "dgx-vllm",
       "name": "dgx-vllm",

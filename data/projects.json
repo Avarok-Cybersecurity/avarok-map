@@ -1918,6 +1918,86 @@
       "tagline": "call graphs from profiles"
     },
     {
+      "category": "copyleft",
+      "dependencies": {
+        "measured_at": "2027-01-02",
+        "other_targets": [],
+        "ours": {
+          "compiled_in": 0,
+          "installed": 0,
+          "name": "wordsieve",
+          "registry": "crates.io",
+          "total": 0,
+          "version": "0.1.0"
+        },
+        "platform": "x86_64-unknown-linux-gnu",
+        "summary": "dependencies: 0, spellbook 2",
+        "target": {
+          "compiled_in": 0,
+          "installed": 2,
+          "name": "spellbook",
+          "registry": "crates.io",
+          "total": 2,
+          "version": "0.4.2"
+        }
+      },
+      "description": "Spell checking and fast suggestions with Hunspell dictionaries, in Rust. A drop-in replacement for the spellbook crate with no dependencies and no unsafe.",
+      "headline": "21.77× faster than spellbook 0.4.2 at suggesting corrections for English misspellings",
+      "id": "wordsieve",
+      "latest_release": {
+        "date": "2027-01-02",
+        "tag": "v0.1.0"
+      },
+      "name": "wordsieve",
+      "packages": [
+        {
+          "name": "wordsieve",
+          "registry": "crates.io",
+          "url": "https://crates.io/crates/wordsieve",
+          "version": "0.1.0"
+        }
+      ],
+      "replaces": [
+        {
+          "benchmark": {
+            "headline": "21.77× faster at suggesting corrections for English misspellings",
+            "source": "https://github.com/Avarok-Cybersecurity/wordsieve/blob/de539859c0e7546d7d831865a1fcb35a9cb9696e/README.md"
+          },
+          "license": "MPL-2.0",
+          "name": "spellbook",
+          "reasons_obsoleted": [
+            {
+              "kind": "license",
+              "source": "https://github.com/Avarok-Cybersecurity/wordsieve/blob/de539859c0e7546d7d831865a1fcb35a9cb9696e/README.md",
+              "text": "MIT OR Apache-2.0; spellbook is MPL-2.0"
+            },
+            {
+              "kind": "speed",
+              "source": "https://github.com/Avarok-Cybersecurity/wordsieve/blob/de539859c0e7546d7d831865a1fcb35a9cb9696e/README.md",
+              "text": "21.77× faster than spellbook 0.4.2 at suggesting corrections for English misspellings (0.70 ms against 15.1 ms), 1.13× at the least"
+            },
+            {
+              "kind": "api-compat",
+              "source": "https://github.com/Avarok-Cybersecurity/wordsieve/blob/de539859c0e7546d7d831865a1fcb35a9cb9696e/README.md",
+              "text": "A drop-in replacement: rename the dependency, with spellbook's own 136 tests passing unmodified"
+            },
+            {
+              "kind": "supply-chain",
+              "source": "https://github.com/Avarok-Cybersecurity/avarok-map/blob/main/data/dependencies.json",
+              "text": "0 dependencies on all levels; spellbook 0.4.2 has 2"
+            }
+          ],
+          "reference_version": "0.4.2",
+          "registry": "crates.io:spellbook",
+          "url": "https://crates.io/crates/spellbook"
+        }
+      ],
+      "repo": "https://github.com/Avarok-Cybersecurity/wordsieve",
+      "site": "https://wordsieve.avarok.net",
+      "status": "active",
+      "tagline": "spell checking and suggestions"
+    },
+    {
       "category": "ai",
       "dependencies": null,
       "description": "Pure Rust Inference Engine",
