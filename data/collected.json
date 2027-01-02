@@ -597,23 +597,34 @@
     },
     "hewstone": {
       "accent": "#b6c9dc",
-      "description": "Terraform and HCL2 files to JSON for Node.js and browsers: a replacement for parse and convertFiles of the archived @cdktf/hcl2json, with the same JSON and error messages. Rust in WebAssembly, no dependencies, MIT OR Apache-2.0.",
+      "description": "Terraform and HCL2 files to JSON, and syntax trees of expressions, for Node.js and browsers: the five functions of the archived @cdktf/hcl2json. Rust in WebAssembly, no dependencies, MIT OR Apache-2.0.",
       "evidence": {
         "deployed": false,
-        "published": false,
-        "released": false
+        "published": true,
+        "released": true
       },
       "last_commit": {
         "date": "2027-01-02",
-        "sha": "edf141d2de8bdc5eb1f339576a9bedf4316e714d"
+        "sha": "7c684fb28361be56aac2134e4e63071d1f23f532"
       },
-      "latest_release": null,
+      "latest_release": {
+        "date": "2027-01-02",
+        "tag": "v0.1.0"
+      },
       "logo": {
         "media_type": "image/svg+xml",
         "path": "assets/mark-ondark.svg",
         "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" role=\"img\" aria-label=\"hewstone\">\n  <title>hewstone</title>\n  <path d=\"M6 21 L29.5 34 V60 L6 47 Z\" fill=\"#b6c9dc\"/>\n  <path d=\"M34.5 34 L40 31 L58 42.5 V47 L34.5 60 Z\" fill=\"#b6c9dc\"/>\n  <path d=\"M32 4 L46 11.7 L37.5 26.7 L32 29.8 L8.5 17 Z\" fill=\"#b6c9dc\"/>\n  <path d=\"M50.5 14.2 L58 18.3 V36.8 L42 26.6 Z\" fill=\"#bef264\"/>\n</svg>"
       },
-      "packages": [],
+      "packages": [
+        {
+          "date": "2027-01-02",
+          "name": "@avarok/hewstone",
+          "registry": "npm",
+          "url": "https://www.npmjs.com/package/@avarok/hewstone",
+          "version": "0.1.0"
+        }
+      ],
       "repo": "https://github.com/Avarok-Cybersecurity/hewstone",
       "site": "https://hewstone.avarok.net",
       "topics": [

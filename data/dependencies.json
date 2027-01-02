@@ -709,6 +709,34 @@
         "version": "0.2.1"
       }
     },
+    "hewstone": {
+      "measured_at": "2027-01-02",
+      "other_targets": [],
+      "ours": {
+        "compiled_in": 0,
+        "installed": 0,
+        "name": "@avarok/hewstone",
+        "packages": [],
+        "registry": "npm",
+        "total": 0,
+        "version": "0.1.0"
+      },
+      "platform": "x86_64-unknown-linux-gnu",
+      "target": {
+        "compiled_in": 0,
+        "installed": 4,
+        "name": "@cdktf/hcl2json",
+        "packages": [
+          "fs-extra@11.3.0",
+          "graceful-fs@4.2.12",
+          "jsonfile@6.2.1",
+          "universalify@2.0.1"
+        ],
+        "registry": "npm",
+        "total": 4,
+        "version": "0.21.0"
+      }
+    },
     "hueline": {
       "measured_at": "2027-01-01",
       "other_targets": [],

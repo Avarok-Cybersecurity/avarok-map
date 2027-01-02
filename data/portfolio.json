@@ -69,7 +69,7 @@
     "Avarok-Cybersecurity/geoharness": "253a3bf1190902313a0486164da05e54f4391cbf",
     "Avarok-Cybersecurity/glance": "ece968d433d36a9fb46d99c34cc3bd2de0925747",
     "Avarok-Cybersecurity/heapdex": "28d36f0eb3c287c4513941dc72ba429a2130317c",
-    "Avarok-Cybersecurity/hewstone": "edf141d2de8bdc5eb1f339576a9bedf4316e714d",
+    "Avarok-Cybersecurity/hewstone": "7c684fb28361be56aac2134e4e63071d1f23f532",
     "Avarok-Cybersecurity/hueline": "d4cfa6dc403dfb72cfa0db938be11c0d894deb4c",
     "Avarok-Cybersecurity/intersession-layer-messaging": "60b7f44ee1fe12e69cc9ecfd2971e92d46489fe5",
     "Avarok-Cybersecurity/kyber-pke": "76fc305b05f8970278592152bfb06e585eb1288f",
@@ -2722,21 +2722,45 @@
     {
       "accent": "#b6c9dc",
       "category": "copyleft",
-      "dependencies": null,
-      "description": "Terraform and HCL2 files to JSON for Node.js and browsers: a replacement for parse and convertFiles of the archived @cdktf/hcl2json, with the same JSON and error messages. Rust in WebAssembly, no dependencies, MIT OR Apache-2.0.",
+      "dependencies": {
+        "measured_at": "2027-01-02",
+        "other_targets": [],
+        "ours": {
+          "compiled_in": 0,
+          "installed": 0,
+          "name": "@avarok/hewstone",
+          "registry": "npm",
+          "total": 0,
+          "version": "0.1.0"
+        },
+        "platform": "x86_64-unknown-linux-gnu",
+        "summary": "dependencies: 0, @cdktf/hcl2json 4",
+        "target": {
+          "compiled_in": 0,
+          "installed": 4,
+          "name": "@cdktf/hcl2json",
+          "registry": "npm",
+          "total": 4,
+          "version": "0.21.0"
+        }
+      },
+      "description": "Terraform and HCL2 files to JSON, and syntax trees of expressions, for Node.js and browsers: the five functions of the archived @cdktf/hcl2json. Rust in WebAssembly, no dependencies, MIT OR Apache-2.0.",
       "evidence": {
         "deployed": false,
-        "published": false,
-        "released": false
+        "published": true,
+        "released": true
       },
       "headline": "16.5× faster than @cdktf/hcl2json 0.21.0 on 268 files of three AWS modules, loading included",
       "headline_source": "https://github.com/Avarok-Cybersecurity/hewstone/blob/edf141d2de8bdc5eb1f339576a9bedf4316e714d/README.md",
       "id": "hewstone",
       "last_commit": {
         "date": "2027-01-02",
-        "sha": "edf141d2de8bdc5eb1f339576a9bedf4316e714d"
+        "sha": "7c684fb28361be56aac2134e4e63071d1f23f532"
       },
-      "latest_release": null,
+      "latest_release": {
+        "date": "2027-01-02",
+        "tag": "v0.1.0"
+      },
       "logo": {
         "media_type": "image/svg+xml",
         "path": "assets/mark-ondark.svg",
@@ -2744,7 +2768,15 @@
       },
       "name": "hewstone",
       "order": 19,
-      "packages": [],
+      "packages": [
+        {
+          "date": "2027-01-02",
+          "name": "@avarok/hewstone",
+          "registry": "npm",
+          "url": "https://www.npmjs.com/package/@avarok/hewstone",
+          "version": "0.1.0"
+        }
+      ],
       "replaces": [
         {
           "benchmark": {
@@ -2768,6 +2800,11 @@
               "kind": "api-compat",
               "source": "https://github.com/Avarok-Cybersecurity/hewstone/blob/edf141d2de8bdc5eb1f339576a9bedf4316e714d/README.md",
               "text": "all five functions keep their names, types, results and error messages; the small differences that are left are listed in docs/COMPAT.md"
+            },
+            {
+              "kind": "supply-chain",
+              "source": "https://github.com/Avarok-Cybersecurity/avarok-map/blob/main/data/dependencies.json",
+              "text": "0 dependencies on all levels; @cdktf/hcl2json 0.21.0 has 4"
             }
           ],
           "reference_version": "0.21.0",
@@ -2806,8 +2843,8 @@
         "type": "martian"
       },
       "site_target": "https://hewstone.avarok.net",
-      "status": "pending",
-      "status_reason": "not yet published, released or deployed",
+      "status": "active",
+      "status_reason": "published, released; commit within 14 days",
       "status_source": "derived",
       "tagline": "Terraform files to JSON",
       "topics": [
@@ -3730,9 +3767,9 @@
   "subtitle": "Open-source software from Avarok, by category",
   "title": "The Avarok portfolio",
   "totals": {
-    "active": 22,
+    "active": 23,
     "launched": 7,
-    "pending": 5,
+    "pending": 4,
     "projects": 34
   }
 }
