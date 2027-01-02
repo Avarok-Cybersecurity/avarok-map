@@ -7,9 +7,20 @@
 import { execFileSync } from 'node:child_process';
 import { readFileSync, writeFileSync, mkdirSync, existsSync, rmSync } from 'node:fs';
 import { dirname, resolve, join } from 'node:path';
+import { identity, refuseOtherAddresses } from '../lib/build/noreply.mjs';
 import { repoChanges } from '../lib/build/sync.mjs';
 
 const run = (cmd, args, opts = {}) => execFileSync(cmd, args, { encoding: 'utf8', stdio: ['ignore', 'pipe', 'inherit'], ...opts }).trim();
+
+// One commit of `paths` on the current branch, pushed only if every commit since
+// `base` has noreply addresses. `sign` is false in the tests alone.
+export function commitAndPush({ dir, base, branch, paths, message, sign }) {
+  const env = { ...process.env, ...identity() };
+  run('git', ['-C', dir, 'add', '--', ...paths]);
+  run('git', ['-C', dir, 'commit', '-q', sign ? '-S' : '--no-gpg-sign', '-m', message], { env });
+  refuseOtherAddresses(run('git', ['-C', dir, 'log', '--format=%H %ae %ce', `${base}..HEAD`]));
+  run('git', ['-C', dir, 'push', '-q', '-u', 'origin', branch]);
+}
 
 export function syncRepos({ root, workDir, argv }) {
   const apply = argv.includes('--apply');
@@ -40,15 +51,14 @@ export function syncRepos({ root, workDir, argv }) {
     process.stdout.write(`${p.id}: ${changes.length ? changes.map((c) => c.path).join(', ') : 'nothing to change'}\n`);
     if (!apply || changes.length === 0) continue;
     const branch = `city/sync-${head.slice(0, 12)}`;
+    const base = run('git', ['-C', dir, 'rev-parse', 'HEAD']);
     run('git', ['-C', dir, 'checkout', '-q', '-b', branch]);
     for (const c of changes) {
       mkdirSync(dirname(join(dir, c.path)), { recursive: true });
       writeFileSync(join(dir, c.path), c.text);
     }
-    run('git', ['-C', dir, 'add', '--', ...changes.map((c) => c.path)]);
-    const msg = `chore: sync site inputs and footer from avarok-map\n\nGenerated from city.yaml at Avarok-Cybersecurity/avarok-map@${head}.\nDo not edit these by hand; change city.yaml there.`;
-    run('git', ['-C', dir, 'commit', '-q', '-S', '-m', msg]);
-    run('git', ['-C', dir, 'push', '-q', '-u', 'origin', branch]);
+    const message = `chore: sync site inputs and footer from avarok-map\n\nGenerated from city.yaml at Avarok-Cybersecurity/avarok-map@${head}.\nDo not edit these by hand; change city.yaml there.`;
+    commitAndPush({ dir, base, branch, paths: changes.map((c) => c.path), message, sign: true });
     const url = run('gh', ['pr', 'create', '-R', slug, '--head', branch, '--title', 'Sync site inputs and footer from avarok-map',
       '--body', `Generated from \`city.yaml\` in Avarok-Cybersecurity/avarok-map at ${head}: ${changes.map((c) => `\`${c.path}\``).join(' and ')}. Do not edit by hand; change \`city.yaml\` there.`]);
     prs.push(url);
