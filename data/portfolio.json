@@ -16,7 +16,7 @@
         "url": "https://blog.thomaspbraun.com/"
       }
     ],
-    "source": "https://github.com/tbraun96/tbraun96/blob/659a48e329ddb7df86bebe832947ee818823be0c/content/career.json",
+    "source": "https://github.com/tbraun96/tbraun96/blob/d3fa0db4f55800ad9680d2ad05942a1d60b893c5/content/career.json",
     "website": "https://thomaspbraun.com"
   },
   "categories": [
@@ -63,7 +63,7 @@
     "Avarok-Cybersecurity/billhook": "284c30f5a3351cfa9824a0e9fd3033cf7305e2f4",
     "Avarok-Cybersecurity/callgrove": "5d33e5133a319e79e52f361f8d069bd007f4725f",
     "Avarok-Cybersecurity/ccox": "75f9c887a3b733f840b7dc6248c6187913664617",
-    "Avarok-Cybersecurity/citadel-workspace": "568c4afd35dc2ed9da32b76cfccc864822ce14fc",
+    "Avarok-Cybersecurity/citadel-workspace": "6d667e627f5b77de1cf43f6cccac7b2b13750bd2",
     "Avarok-Cybersecurity/contourist": "5539e7b7e1dd3fec3c4dbf5e7e1da634b1e216e4",
     "Avarok-Cybersecurity/dgx-vllm": "ead7ae7d321f9adafe4add2b72fd69c3445b1466",
     "Avarok-Cybersecurity/figtrim": "2bd81e5df94fc7274f9f3d7273dbb6e32404f955",
@@ -78,7 +78,7 @@
     "Avarok-Cybersecurity/jsontint": "306af1277d8023fb7cfc36bb9407baeeba48bd71",
     "Avarok-Cybersecurity/kyber-pke": "76fc305b05f8970278592152bfb06e585eb1288f",
     "Avarok-Cybersecurity/lattice-db": "6631a825178ec7cfd396e54b20552ee5b32d91cc",
-    "Avarok-Cybersecurity/leafmark": "8fc08baceeef200f93f1fa4a414cc553cc4258f2",
+    "Avarok-Cybersecurity/leafmark": "1bd724e7e57e015b5279fa33616dcc4648bee794",
     "Avarok-Cybersecurity/leaptick": "ddf1b7b18f5a454066e9ffe167b2f500c053b27f",
     "Avarok-Cybersecurity/mailslit": "42de3ae30e94775a0d257d18e1a78c19b0868724",
     "Avarok-Cybersecurity/perennial": "22e35714e554f5e569fc692f81efd4b8e55f1f13",
@@ -112,7 +112,7 @@
           "name": "leafmark",
           "registry": "pypi",
           "total": 36,
-          "version": "0.1.1"
+          "version": "0.1.2"
         },
         "platform": "x86_64-unknown-linux-gnu",
         "summary": "dependencies: 36, pymupdf4llm at least 11",
@@ -135,12 +135,12 @@
       "headline_source": "https://github.com/Avarok-Cybersecurity/leafmark/blob/48e44625577b97211c5154f98219be379bd02ddc/README.md",
       "id": "leafmark",
       "last_commit": {
-        "date": "2027-01-01",
-        "sha": "8fc08baceeef200f93f1fa4a414cc553cc4258f2"
+        "date": "2027-01-02",
+        "sha": "1bd724e7e57e015b5279fa33616dcc4648bee794"
       },
       "latest_release": {
-        "date": "2026-12-31",
-        "tag": "v0.1.1"
+        "date": "2027-01-02",
+        "tag": "v0.1.2"
       },
       "logo": {
         "media_type": "image/svg+xml",
@@ -151,25 +151,25 @@
       "order": 1,
       "packages": [
         {
-          "date": "2026-12-24",
+          "date": "2027-01-02",
           "name": "leafmark",
           "registry": "crates.io",
           "url": "https://crates.io/crates/leafmark",
-          "version": "0.1.1"
+          "version": "0.1.2"
         },
         {
-          "date": "2026-12-24",
+          "date": "2027-01-02",
           "name": "@avarok/leafmark",
           "registry": "npm",
           "url": "https://www.npmjs.com/package/@avarok/leafmark",
-          "version": "0.1.1"
+          "version": "0.1.2"
         },
         {
-          "date": "2026-12-24",
+          "date": "2027-01-02",
           "name": "leafmark",
           "registry": "pypi",
           "url": "https://pypi.org/project/leafmark/",
-          "version": "0.1.1"
+          "version": "0.1.2"
         }
       ],
       "replaces": [
@@ -4037,11 +4037,11 @@
       "id": "citadel-workspace",
       "last_commit": {
         "date": "2027-01-02",
-        "sha": "568c4afd35dc2ed9da32b76cfccc864822ce14fc"
+        "sha": "6d667e627f5b77de1cf43f6cccac7b2b13750bd2"
       },
       "latest_release": {
         "date": "2027-01-02",
-        "tag": "agent-v0.15.48"
+        "tag": "agent-v0.15.49"
       },
       "logo": {
         "media_type": "image/svg+xml",

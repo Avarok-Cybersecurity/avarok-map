@@ -13,7 +13,7 @@
           "name": "leafmark",
           "registry": "pypi",
           "total": 36,
-          "version": "0.1.1"
+          "version": "0.1.2"
         },
         "platform": "x86_64-unknown-linux-gnu",
         "summary": "dependencies: 36, pymupdf4llm at least 11",
@@ -30,8 +30,8 @@
       "headline": "106×–401× faster than pymupdf4llm 2.3 on one thread",
       "id": "leafmark",
       "latest_release": {
-        "date": "2026-12-31",
-        "tag": "v0.1.1"
+        "date": "2027-01-02",
+        "tag": "v0.1.2"
       },
       "name": "leafmark",
       "packages": [
@@ -39,19 +39,19 @@
           "name": "leafmark",
           "registry": "crates.io",
           "url": "https://crates.io/crates/leafmark",
-          "version": "0.1.1"
+          "version": "0.1.2"
         },
         {
           "name": "@avarok/leafmark",
           "registry": "npm",
           "url": "https://www.npmjs.com/package/@avarok/leafmark",
-          "version": "0.1.1"
+          "version": "0.1.2"
         },
         {
           "name": "leafmark",
           "registry": "pypi",
           "url": "https://pypi.org/project/leafmark/",
-          "version": "0.1.1"
+          "version": "0.1.2"
         }
       ],
       "replaces": [
@@ -2042,7 +2042,7 @@
       "id": "citadel-workspace",
       "latest_release": {
         "date": "2027-01-02",
-        "tag": "agent-v0.15.48"
+        "tag": "agent-v0.15.49"
       },
       "name": "Citadel Workspace",
       "packages": [],
