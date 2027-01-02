@@ -28,15 +28,17 @@ function niceScale(max) {
 }
 const tickLabel = (v, top) => (top >= 10000 ? compact(v) : full(v));
 
+// Draws at the host's width, and again when that changes. The host must be laid out.
 function onResize(host, draw) {
-  let w = 0;
+  let w = host.clientWidth;
+  draw();
   new ResizeObserver(() => { const n = host.clientWidth; if (n && Math.abs(n - w) > 1) { w = n; draw(); } }).observe(host);
 }
 
 /** cfg: { dates, series:[{name,color,values}], stacked, step, height, markers:[{i,label}], longRange, endLabels, label } */
 export function lineChart(host, cfg) {
   const draw = () => {
-    const W = Math.max(host.clientWidth || 600, 220), H = cfg.height || 240;
+    const W = Math.max(host.clientWidth, 220), H = cfg.height;
     const m = { l: 46, r: cfg.endLabels ? 56 : 14, t: cfg.markers?.length ? 26 : 12, b: 24 };
     const n = cfg.dates.length, pw = W - m.l - m.r, ph = H - m.t - m.b;
     const x = (i) => m.l + (n === 1 ? 0.5 : i / (n - 1)) * pw;
@@ -106,13 +108,13 @@ export function lineChart(host, cfg) {
       if (d) { e.preventDefault(); show(cur + d); } else if (e.key === 'Home') show(0); else if (e.key === 'End') show(n - 1);
     });
   };
-  draw(); onResize(host, draw);
+  onResize(host, draw);
 }
 
 /** cfg: { bars:[{label,value,sub}], color, emphasis:index, height, label } */
 export function columnChart(host, cfg) {
   const draw = () => {
-    const W = Math.max(host.clientWidth || 500, 220), H = cfg.height || 220, m = { l: 46, r: 10, t: 20, b: 24 };
+    const W = Math.max(host.clientWidth, 220), H = cfg.height, m = { l: 46, r: 10, t: 20, b: 24 };
     const n = cfg.bars.length, pw = W - m.l - m.r, ph = H - m.t - m.b, band = pw / n, bw = Math.min(24, band - 2);
     const { top, ticks } = niceScale(Math.max(...cfg.bars.map((b) => b.value)));
     const y = (v) => m.t + (1 - v / top) * ph;
@@ -139,7 +141,7 @@ export function columnChart(host, cfg) {
     });
     svg.addEventListener('pointerleave', () => { tip.hidden = true; });
   };
-  draw(); onResize(host, draw);
+  onResize(host, draw);
 }
 
 export function sparkline(values, color, w = 120, h = 32, label = '') {

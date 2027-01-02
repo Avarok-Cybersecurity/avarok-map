@@ -1,11 +1,13 @@
 #!/usr/bin/env node
 // node scripts/build-site.mjs <portfolio.json> <out-dir>
 // Copies public/ to <out-dir>, rendering the author link and structured data
-// into index.html from avarok-map's data/portfolio.json.
+// into index.html from avarok-map's data/portfolio.json, with what its
+// first view needs inside it, and a Brotli copy beside it, which src/page.mjs serves.
 import { cpSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { renderIndex, siteUrlOf } from './site.mjs';
+import { brotliCompressSync } from 'node:zlib';
+import { inlineFirstView, renderIndex, siteUrlOf } from './site.mjs';
 
 const [portfolioPath, outDir] = process.argv.slice(2);
 if (!portfolioPath || !outDir) {
@@ -19,5 +21,9 @@ const siteUrl = siteUrlOf(JSON.parse(readFileSync(resolve(here, 'wrangler.base.j
 rmSync(out, { recursive: true, force: true });
 cpSync(resolve(here, 'public'), out, { recursive: true });
 const index = resolve(out, 'index.html');
-writeFileSync(index, renderIndex(readFileSync(index, 'utf8'), { siteUrl, portfolio }));
+const read = (file) => readFileSync(resolve(out, file), 'utf8');
+const { html, headers } = inlineFirstView({ html: renderIndex(read('index.html'), { siteUrl, portfolio }), headers: read('_headers') }, read);
+writeFileSync(resolve(out, '_headers'), headers);
+writeFileSync(index, html);
+writeFileSync(`${index}.br`, brotliCompressSync(html));
 process.stdout.write(`built ${out}\n`);

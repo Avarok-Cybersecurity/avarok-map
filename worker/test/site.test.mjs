@@ -6,7 +6,9 @@ import { execFileSync } from 'node:child_process';
 import { existsSync, mkdtempSync, readFileSync, readdirSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join, resolve } from 'node:path';
-import { renderIndex, siteUrlOf } from '../scripts/site.mjs';
+import { createHash } from 'node:crypto';
+import { brotliDecompressSync } from 'node:zlib';
+import { inlineFirstView, renderIndex, siteUrlOf } from '../scripts/site.mjs';
 import { adapt, ageOf, sourceStatus } from '../public/adapt.js';
 import { readConfig } from '../src/collect.mjs';
 import * as store from '../src/store.mjs';
@@ -29,7 +31,28 @@ test('the build writes the author link and JSON-LD from portfolio.json', () => {
   assert.equal(ld.url, 'https://city.avarok.net/');
   assert.match(html, /<link rel="canonical" href="https:\/\/city\.avarok\.net\/">/);
   assert.doesNotMatch(html, /<!-- (author|json-ld|site-url) -->/);
-  assert.deepEqual(readdirSync(join(out, 'dist')).sort(), readdirSync(resolve(root, 'public')).sort());
+  assert.deepEqual(readdirSync(join(out, 'dist')).sort(), [...readdirSync(resolve(root, 'public')), 'index.html.br'].sort());
+  // The first view needs nothing but the page: no style sheet or script to wait for.
+  assert.doesNotMatch(html, /rel="stylesheet"|<script[^>]+src=/);
+  assert.equal(brotliDecompressSync(readFileSync(join(out, 'dist/index.html.br'))).toString(), html);
+  const script = /<script type="module">([\s\S]*?)<\/script>/.exec(html)[1];
+  const csp = /script-src ([^;]+);/.exec(readFileSync(join(out, 'dist/_headers'), 'utf8'))[1];
+  assert.equal(csp, `'self' 'sha256-${createHash('sha256').update(script).digest('base64')}'`);
+});
+
+test('a file that would end its own element, or a page with no place for one, fails the build', () => {
+  const headers = "script-src 'sha256-<start.js>'";
+  assert.throws(() => inlineFirstView({ html: template, headers }, () => '</style>'), /close its own <style>/);
+  assert.throws(() => inlineFirstView({ html: template, headers }, (f) => (f === 'start.js' ? '"</script>"' : '')), /close its own <script>/);
+  assert.throws(() => inlineFirstView({ html: '<html></html>', headers }, () => ''), /no style/);
+  assert.throws(() => inlineFirstView({ html: template, headers: '' }, () => ''), /exactly once/);
+});
+
+test('after the first paint every module is asked for at once, none found later', () => {
+  const start = readFileSync(resolve(root, 'public/start.js'), 'utf8');
+  const ahead = /for \(const name of \[([^\]]+)\]/.exec(start)[1].match(/\w+/g);
+  const modules = readdirSync(resolve(root, 'public')).filter((f) => f.endsWith('.js') && f !== 'start.js').map((f) => f.slice(0, -3));
+  assert.deepEqual(ahead.sort(), modules.sort());
 });
 
 test('the author must be there, and https; values are escaped', () => {

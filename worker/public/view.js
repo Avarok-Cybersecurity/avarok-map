@@ -13,8 +13,6 @@ export const S = await load().catch((e) => {
   document.getElementById('load-error').hidden = false;
   throw e;
 });
-// Every section draws in this same task, so none is shown half-drawn.
-document.documentElement.classList.add('ready');
 
 export const $ = (id) => document.getElementById(id);
 export const sum = (a) => a.reduce((x, y) => x + y, 0);

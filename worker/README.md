@@ -37,6 +37,13 @@ link and structured data from `data/portfolio.json`. The charts are hand-drawn
 SVG with a table behind each. The font is Bricolage Grotesque, served from
 `public/fonts/` under the SIL Open Font License (`public/fonts/OFL.txt`).
 
+The first view costs the same however many projects there are. The build writes
+the style sheets and `start.js` into the page, and a Brotli copy beside it that
+`src/page.mjs` serves (the page is `no-transform`, so Cloudflare does not
+compress it). The data and the other modules are asked for after the first paint,
+and drawn section by section, one step per task (`schedule.js`). The skyline, the
+table and the roads are laid out only when they come near the screen.
+
 ## Develop
 
 ```sh
@@ -46,7 +53,8 @@ npm run build
 ```
 
 `.github/workflows/worker.yml` tests every change, measures the page with
-Lighthouse (each category must reach 99 on mobile and desktop), and on `main`
+Lighthouse (each category must reach 99 on mobile and desktop) over a city of
+twice today's projects, and on `main`
 creates the D1 database if needed, applies migrations, deploys and measures the
 live page. Deploys happen only there.
 

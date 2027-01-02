@@ -1,12 +1,14 @@
-// Worker entry: the HTTP API and the scheduled collector. Wiring only; the
-// logic lives in api.mjs and collect.mjs.
+// Worker entry: the HTTP API, the page and the scheduled collector. Wiring
+// only; the logic lives in api.mjs, page.mjs and collect.mjs.
 import { serve } from './api.mjs';
 import { readConfig, runCollection } from './collect.mjs';
 import { cachedReader } from './document-cache.mjs';
+import { servePage } from './page.mjs';
 import { lastBuilt, readDocument } from './store.mjs';
 
 export default {
   async fetch(request, env, ctx) {
+    if (new URL(request.url).pathname === '/') return servePage(request, env.ASSETS);
     return serve(request, {
       readDocument: cachedReader((path) => readDocument(env.DB, path), {
         cache: caches.default,
