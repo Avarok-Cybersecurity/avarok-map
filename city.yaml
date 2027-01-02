@@ -898,6 +898,39 @@ projects:
             source: https://github.com/Avarok-Cybersecurity/tuckpoint/blob/1f632269a23dc19230b9db6ff0e7568c233fb4b4/README.md
     site_design: {"template": "gazette", "seed": 1126045317, "mode": "dark", "palette": {"accent": {"light": "#9f2241", "dark": "#ff8fa1"}, "brand": {"light": "#155e75", "dark": "#67e8f9"}, "neutral": "warm"}, "type": "sora", "hero": "code", "texture": {"grain": "fine", "field": "contour"}, "shape": {"radius": "sharp", "border": "hairline"}, "density": "regular", "motion": "subtle"}
 
+  - id: callgrove
+    name: callgrove
+    tagline: call graphs from profiles
+    repo: Avarok-Cybersecurity/callgrove
+    site: null
+    category: copyleft
+    order: 25
+    status: null
+    headline:
+      text: "10.8× faster than gprof2dot 2026.12.5 from the cProfile file of a Sphinx build to the graph"
+      source: https://github.com/Avarok-Cybersecurity/callgrove/blob/38ea7afd94badc704c29e2b8ad84c331ad6be0ab/README.md
+    packages: [{ registry: crates.io, name: callgrove }]
+    replaces:
+      - name: "gprof2dot"
+        url: https://pypi.org/project/gprof2dot/
+        registry: "pypi:gprof2dot"
+        license: "LGPL-3.0"
+        reference_version: "2026.12.5"
+        benchmark:
+          headline: "10.1× to 93.6× faster on 13 recorded profiles, Python's start included"
+          source: https://github.com/Avarok-Cybersecurity/callgrove/blob/38ea7afd94badc704c29e2b8ad84c331ad6be0ab/README.md
+        reasons_obsoleted:
+          - kind: license
+            text: "MIT OR Apache-2.0; gprof2dot is LGPL-3.0"
+            source: https://github.com/Avarok-Cybersecurity/callgrove/blob/38ea7afd94badc704c29e2b8ad84c331ad6be0ab/README.md
+          - kind: speed
+            text: "10.8× faster than gprof2dot 2026.12.5 from the cProfile file of a Sphinx build to the graph (13.0 ms against 139 ms), 10.1× at the least"
+            source: https://github.com/Avarok-Cybersecurity/callgrove/blob/38ea7afd94badc704c29e2b8ad84c331ad6be0ab/README.md
+          - kind: api-compat
+            text: "the same command line and the same Graphviz text for all nine formats; a program, not a Python module"
+            source: https://github.com/Avarok-Cybersecurity/callgrove/blob/38ea7afd94badc704c29e2b8ad84c331ad6be0ab/README.md
+    site_design: {"template": "blueprint", "seed": 3017745862, "mode": "auto", "palette": {"accent": {"light": "#3f6212", "dark": "#bef264"}, "brand": {"light": "#9d174d", "dark": "#f9a8d4"}, "neutral": "warm"}, "type": "martian", "hero": "chart", "texture": {"grain": "none", "field": "contour"}, "shape": {"radius": "soft", "border": "strong"}, "density": "regular", "motion": "subtle"}
+
   - id: atlas
     name: atlas
     tagline: LLM inference engine

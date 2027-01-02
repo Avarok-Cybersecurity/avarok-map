@@ -16,12 +16,12 @@
         "url": "https://blog.thomaspbraun.com/"
       }
     ],
-    "source": "https://github.com/tbraun96/tbraun96/blob/4901011d955dd4cd2097baf28cb53e563dfe08c3/content/career.json",
+    "source": "https://github.com/tbraun96/tbraun96/blob/e0b4c07ee2d098cdf6579be9ed407f752390c4b9/content/career.json",
     "website": "https://thomaspbraun.com"
   },
   "categories": [
     {
-      "count": 24,
+      "count": 25,
       "id": "copyleft",
       "subtitle": "Permissively licensed (MIT OR Apache-2.0) rewrites that outrun the copyleft originals",
       "title": "Making things right: Copyleft is dead"
@@ -56,11 +56,12 @@
   },
   "generated_from": {
     "Avarok-Cybersecurity/Citadel-Protocol": "1dcbbb81c0b195200930bce84b4a2d29c044b96a",
-    "Avarok-Cybersecurity/abacist": "19bf2add96d554a9feda681805c502a99d60a2e5",
+    "Avarok-Cybersecurity/abacist": "17565e54509a1e0704b5a5f422c9730d627b00da",
     "Avarok-Cybersecurity/atlas": "eae65c07a0daa8073a9edff77199a45254bfa34a",
     "Avarok-Cybersecurity/atsgate": "fe89a9f5874d0fd0756816a4c6569adaa57a5fce",
     "Avarok-Cybersecurity/avocet": "9fb5c141e95b8f1a64b1c0ac4141874f3972cbb4",
     "Avarok-Cybersecurity/billhook": "284c30f5a3351cfa9824a0e9fd3033cf7305e2f4",
+    "Avarok-Cybersecurity/callgrove": "38ea7afd94badc704c29e2b8ad84c331ad6be0ab",
     "Avarok-Cybersecurity/ccox": "75f9c887a3b733f840b7dc6248c6187913664617",
     "Avarok-Cybersecurity/citadel-workspace": "433ba1c1aa98ff7aa091d9a2e734d819daff63a5",
     "Avarok-Cybersecurity/contourist": "744767cb9703bfa5dc79dacc2fe81029ca02eb88",
@@ -88,7 +89,7 @@
     "Avarok-Cybersecurity/spanwise": "d64ed1a5301f0b7194ad0aa9878dc235ec94ff4e",
     "Avarok-Cybersecurity/swath": "7bfae108f6c4fbef2de6bc17fc191ff8aae50e9f",
     "Avarok-Cybersecurity/tinto": "0c868c710cc5b649508464b24631e3c10585e71f",
-    "Avarok-Cybersecurity/tuckpoint": "1f632269a23dc19230b9db6ff0e7568c233fb4b4",
+    "Avarok-Cybersecurity/tuckpoint": "e25d47409e58ef58a86538d287aade5c6ebdf0a9",
     "Avarok-Cybersecurity/uasift": "12b03a190ded5f79129eac6913d9a103bd14cdb7",
     "Avarok-Cybersecurity/vortex": "d26a28eb7fe2033c19ec02cefb07f6492f22f4c8",
     "Avarok-Cybersecurity/vtgrid": "87e9a2de9d504189d109de0fd69003c81a9a479d",
@@ -3508,7 +3509,7 @@
       },
       "description": "Reads and edits INI files from the shell and leaves comments, order and spacing as they were. The commands, results and exit codes of crudini without Python. A Rust program and library without dependencies or unsafe code.",
       "evidence": {
-        "deployed": false,
+        "deployed": true,
         "published": true,
         "released": true
       },
@@ -3517,7 +3518,7 @@
       "id": "tuckpoint",
       "last_commit": {
         "date": "2027-01-02",
-        "sha": "1f632269a23dc19230b9db6ff0e7568c233fb4b4"
+        "sha": "e25d47409e58ef58a86538d287aade5c6ebdf0a9"
       },
       "latest_release": {
         "date": "2027-01-02",
@@ -3575,7 +3576,7 @@
         }
       ],
       "repo": "https://github.com/Avarok-Cybersecurity/tuckpoint",
-      "site": null,
+      "site": "https://tuckpoint.avarok.net",
       "site_design": {
         "density": "regular",
         "hero": "code",
@@ -3606,7 +3607,7 @@
       },
       "site_target": "https://tuckpoint.avarok.net",
       "status": "active",
-      "status_reason": "published, released; commit within 14 days",
+      "status_reason": "published, deployed, released; commit within 14 days",
       "status_source": "derived",
       "tagline": "INI files from the shell",
       "topics": [
@@ -3628,6 +3629,151 @@
         "sysadmin",
         "webassembly",
         "zero-dependencies"
+      ]
+    },
+    {
+      "accent": "#bef264",
+      "category": "copyleft",
+      "dependencies": {
+        "measured_at": "2027-01-02",
+        "other_targets": [],
+        "ours": {
+          "compiled_in": 0,
+          "installed": 0,
+          "name": "callgrove",
+          "registry": "crates.io",
+          "total": 0,
+          "version": "0.1.0"
+        },
+        "platform": "x86_64-unknown-linux-gnu",
+        "summary": "dependencies: 0, gprof2dot 0",
+        "target": {
+          "compiled_in": 0,
+          "installed": 0,
+          "name": "gprof2dot",
+          "registry": "pypi",
+          "total": 0,
+          "version": "2026.12.5"
+        }
+      },
+      "description": "Call graphs from profiler output: a drop-in replacement for the gprof2dot 2026.12.5 command, written in Rust. Reads cProfile, perf, callgrind, gprof, folded stacks and more, writes the same Graphviz dot text. One program, no Python, no dependencies, no unsafe. MIT OR Apache-2.0.",
+      "evidence": {
+        "deployed": true,
+        "published": true,
+        "released": true
+      },
+      "headline": "10.8× faster than gprof2dot 2026.12.5 from the cProfile file of a Sphinx build to the graph",
+      "headline_source": "https://github.com/Avarok-Cybersecurity/callgrove/blob/38ea7afd94badc704c29e2b8ad84c331ad6be0ab/README.md",
+      "id": "callgrove",
+      "last_commit": {
+        "date": "2027-01-02",
+        "sha": "38ea7afd94badc704c29e2b8ad84c331ad6be0ab"
+      },
+      "latest_release": {
+        "date": "2027-01-02",
+        "tag": "v0.1.0"
+      },
+      "logo": {
+        "media_type": "image/svg+xml",
+        "path": "assets/mark-ondark.svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" role=\"img\" aria-label=\"callgrove\">\n  <title>callgrove</title>\n  <path d=\"M32 56 Q17 50 17 35\" fill=\"none\" stroke=\"#bef264\" stroke-width=\"3.5\" stroke-linecap=\"round\"/>\n  <path d=\"M17 35 Q8.5 29 8.5 13\" fill=\"none\" stroke=\"#bef264\" stroke-width=\"3.5\" stroke-linecap=\"round\"/>\n  <path d=\"M17 35 Q30 29 30 13\" fill=\"none\" stroke=\"#bef264\" stroke-width=\"3.5\" stroke-linecap=\"round\"/>\n  <path d=\"M46 36 Q30 30 30 13\" fill=\"none\" stroke=\"#bef264\" stroke-width=\"3.5\" stroke-linecap=\"round\"/>\n  <path d=\"M32 56 Q46 50 46 36\" fill=\"none\" stroke=\"#f9a8d4\" stroke-width=\"5\" stroke-linecap=\"round\"/>\n  <path d=\"M46 36 Q53 30 53 12\" fill=\"none\" stroke=\"#f9a8d4\" stroke-width=\"5\" stroke-linecap=\"round\"/>\n  <circle cx=\"32\" cy=\"56\" r=\"6\" fill=\"#bef264\"/>\n  <circle cx=\"17\" cy=\"35\" r=\"7\" fill=\"#bef264\"/>\n  <circle cx=\"46\" cy=\"36\" r=\"7\" fill=\"#f9a8d4\"/>\n  <circle cx=\"8.5\" cy=\"13\" r=\"6\" fill=\"#bef264\"/>\n  <circle cx=\"30\" cy=\"13\" r=\"7\" fill=\"#bef264\"/>\n  <circle cx=\"53\" cy=\"12\" r=\"9\" fill=\"#f9a8d4\"/>\n</svg>"
+      },
+      "name": "callgrove",
+      "order": 25,
+      "packages": [
+        {
+          "date": "2027-01-02",
+          "name": "callgrove",
+          "registry": "crates.io",
+          "url": "https://crates.io/crates/callgrove",
+          "version": "0.1.0"
+        }
+      ],
+      "replaces": [
+        {
+          "benchmark": {
+            "headline": "10.1× to 93.6× faster on 13 recorded profiles, Python's start included",
+            "source": "https://github.com/Avarok-Cybersecurity/callgrove/blob/38ea7afd94badc704c29e2b8ad84c331ad6be0ab/README.md"
+          },
+          "license": "LGPL-3.0",
+          "name": "gprof2dot",
+          "reasons_obsoleted": [
+            {
+              "kind": "license",
+              "source": "https://github.com/Avarok-Cybersecurity/callgrove/blob/38ea7afd94badc704c29e2b8ad84c331ad6be0ab/README.md",
+              "text": "MIT OR Apache-2.0; gprof2dot is LGPL-3.0"
+            },
+            {
+              "kind": "speed",
+              "source": "https://github.com/Avarok-Cybersecurity/callgrove/blob/38ea7afd94badc704c29e2b8ad84c331ad6be0ab/README.md",
+              "text": "10.8× faster than gprof2dot 2026.12.5 from the cProfile file of a Sphinx build to the graph (13.0 ms against 139 ms), 10.1× at the least"
+            },
+            {
+              "kind": "api-compat",
+              "source": "https://github.com/Avarok-Cybersecurity/callgrove/blob/38ea7afd94badc704c29e2b8ad84c331ad6be0ab/README.md",
+              "text": "the same command line and the same Graphviz text for all nine formats; a program, not a Python module"
+            }
+          ],
+          "reference_version": "2026.12.5",
+          "registry": "pypi:gprof2dot",
+          "url": "https://pypi.org/project/gprof2dot/"
+        }
+      ],
+      "repo": "https://github.com/Avarok-Cybersecurity/callgrove",
+      "site": "https://callgrove.avarok.net",
+      "site_design": {
+        "density": "regular",
+        "hero": "chart",
+        "mode": "auto",
+        "motion": "subtle",
+        "palette": {
+          "accent": {
+            "dark": "#bef264",
+            "light": "#3f6212"
+          },
+          "brand": {
+            "dark": "#f9a8d4",
+            "light": "#9d174d"
+          },
+          "neutral": "warm"
+        },
+        "seed": 3017745862,
+        "shape": {
+          "border": "strong",
+          "radius": "soft"
+        },
+        "template": "blueprint",
+        "texture": {
+          "field": "contour",
+          "grain": "none"
+        },
+        "type": "martian"
+      },
+      "site_target": "https://callgrove.avarok.net",
+      "status": "active",
+      "status_reason": "published, deployed, released; commit within 14 days",
+      "status_source": "derived",
+      "tagline": "call graphs from profiles",
+      "topics": [
+        "call-graph",
+        "callgrind",
+        "command-line-tool",
+        "cprofile",
+        "dot",
+        "flamegraph",
+        "gprof",
+        "gprof2dot",
+        "graphviz",
+        "no-std",
+        "perf",
+        "performance",
+        "profiler",
+        "profiling",
+        "pstats",
+        "python",
+        "rust",
+        "valgrind",
+        "webassembly"
       ]
     },
     {
@@ -4417,7 +4563,7 @@
       "id": "abacist",
       "last_commit": {
         "date": "2027-01-02",
-        "sha": "19bf2add96d554a9feda681805c502a99d60a2e5"
+        "sha": "17565e54509a1e0704b5a5f422c9730d627b00da"
       },
       "latest_release": {
         "date": "2027-01-02",
@@ -4672,9 +4818,9 @@
   "subtitle": "Open-source software from Avarok, by category",
   "title": "The Avarok portfolio",
   "totals": {
-    "active": 29,
+    "active": 30,
     "launched": 7,
     "pending": 4,
-    "projects": 40
+    "projects": 41
   }
 }

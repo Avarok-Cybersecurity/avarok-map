@@ -15,7 +15,7 @@
         "url": "https://blog.thomaspbraun.com/"
       }
     ],
-    "source": "https://github.com/tbraun96/tbraun96/blob/4901011d955dd4cd2097baf28cb53e563dfe08c3/content/career.json",
+    "source": "https://github.com/tbraun96/tbraun96/blob/e0b4c07ee2d098cdf6579be9ed407f752390c4b9/content/career.json",
     "website": "https://thomaspbraun.com"
   },
   "live_stats_up": true,
@@ -30,7 +30,7 @@
       },
       "last_commit": {
         "date": "2027-01-02",
-        "sha": "19bf2add96d554a9feda681805c502a99d60a2e5"
+        "sha": "17565e54509a1e0704b5a5f422c9730d627b00da"
       },
       "latest_release": {
         "date": "2027-01-02",
@@ -204,6 +204,60 @@
         "transitive-reduction",
         "tred",
         "visualization",
+        "webassembly"
+      ]
+    },
+    "callgrove": {
+      "accent": "#bef264",
+      "description": "Call graphs from profiler output: a drop-in replacement for the gprof2dot 2026.12.5 command, written in Rust. Reads cProfile, perf, callgrind, gprof, folded stacks and more, writes the same Graphviz dot text. One program, no Python, no dependencies, no unsafe. MIT OR Apache-2.0.",
+      "evidence": {
+        "deployed": true,
+        "published": true,
+        "released": true
+      },
+      "last_commit": {
+        "date": "2027-01-02",
+        "sha": "38ea7afd94badc704c29e2b8ad84c331ad6be0ab"
+      },
+      "latest_release": {
+        "date": "2027-01-02",
+        "tag": "v0.1.0"
+      },
+      "logo": {
+        "media_type": "image/svg+xml",
+        "path": "assets/mark-ondark.svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" role=\"img\" aria-label=\"callgrove\">\n  <title>callgrove</title>\n  <path d=\"M32 56 Q17 50 17 35\" fill=\"none\" stroke=\"#bef264\" stroke-width=\"3.5\" stroke-linecap=\"round\"/>\n  <path d=\"M17 35 Q8.5 29 8.5 13\" fill=\"none\" stroke=\"#bef264\" stroke-width=\"3.5\" stroke-linecap=\"round\"/>\n  <path d=\"M17 35 Q30 29 30 13\" fill=\"none\" stroke=\"#bef264\" stroke-width=\"3.5\" stroke-linecap=\"round\"/>\n  <path d=\"M46 36 Q30 30 30 13\" fill=\"none\" stroke=\"#bef264\" stroke-width=\"3.5\" stroke-linecap=\"round\"/>\n  <path d=\"M32 56 Q46 50 46 36\" fill=\"none\" stroke=\"#f9a8d4\" stroke-width=\"5\" stroke-linecap=\"round\"/>\n  <path d=\"M46 36 Q53 30 53 12\" fill=\"none\" stroke=\"#f9a8d4\" stroke-width=\"5\" stroke-linecap=\"round\"/>\n  <circle cx=\"32\" cy=\"56\" r=\"6\" fill=\"#bef264\"/>\n  <circle cx=\"17\" cy=\"35\" r=\"7\" fill=\"#bef264\"/>\n  <circle cx=\"46\" cy=\"36\" r=\"7\" fill=\"#f9a8d4\"/>\n  <circle cx=\"8.5\" cy=\"13\" r=\"6\" fill=\"#bef264\"/>\n  <circle cx=\"30\" cy=\"13\" r=\"7\" fill=\"#bef264\"/>\n  <circle cx=\"53\" cy=\"12\" r=\"9\" fill=\"#f9a8d4\"/>\n</svg>"
+      },
+      "packages": [
+        {
+          "date": "2027-01-02",
+          "name": "callgrove",
+          "registry": "crates.io",
+          "url": "https://crates.io/crates/callgrove",
+          "version": "0.1.0"
+        }
+      ],
+      "repo": "https://github.com/Avarok-Cybersecurity/callgrove",
+      "site": "https://callgrove.avarok.net",
+      "topics": [
+        "call-graph",
+        "callgrind",
+        "command-line-tool",
+        "cprofile",
+        "dot",
+        "flamegraph",
+        "gprof",
+        "gprof2dot",
+        "graphviz",
+        "no-std",
+        "perf",
+        "performance",
+        "profiler",
+        "profiling",
+        "pstats",
+        "python",
+        "rust",
+        "valgrind",
         "webassembly"
       ]
     },
@@ -1516,13 +1570,13 @@
       "accent": "#ffa8b5",
       "description": "Reads and edits INI files from the shell and leaves comments, order and spacing as they were. The commands, results and exit codes of crudini without Python. A Rust program and library without dependencies or unsafe code.",
       "evidence": {
-        "deployed": false,
+        "deployed": true,
         "published": true,
         "released": true
       },
       "last_commit": {
         "date": "2027-01-02",
-        "sha": "1f632269a23dc19230b9db6ff0e7568c233fb4b4"
+        "sha": "e25d47409e58ef58a86538d287aade5c6ebdf0a9"
       },
       "latest_release": {
         "date": "2027-01-02",
@@ -1861,6 +1915,32 @@
         "45.3x",
         "7.09x",
         "716%",
+        "97%"
+      ]
+    },
+    "https://github.com/Avarok-Cybersecurity/callgrove/blob/38ea7afd94badc704c29e2b8ad84c331ad6be0ab/README.md": {
+      "figures": [
+        "0.1%",
+        "0.5%",
+        "10.1x",
+        "10.8%",
+        "10.8x",
+        "100%",
+        "11.8x",
+        "11.9x",
+        "12.9x",
+        "13.6x",
+        "15.8x",
+        "15.9x",
+        "20.0x",
+        "25.7x",
+        "3%",
+        "33.4x",
+        "43.1x",
+        "44.8x",
+        "60.00%",
+        "92.8x",
+        "93.6x",
         "97%"
       ]
     },

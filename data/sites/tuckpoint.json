@@ -188,6 +188,13 @@
       "tagline": "fewer arrows in DOT graphs"
     },
     {
+      "headline": "10.8× faster than gprof2dot 2026.12.5 from the cProfile file of a Sphinx build to the graph",
+      "id": "callgrove",
+      "name": "callgrove",
+      "site": "https://callgrove.avarok.net",
+      "tagline": "call graphs from profiles"
+    },
+    {
       "headline": "LLM inference engine in pure Rust and CUDA, with an OpenAI-compatible server",
       "id": "atlas",
       "name": "atlas",
