@@ -799,6 +799,39 @@ projects:
             source: https://github.com/Avarok-Cybersecurity/uasift/blob/4ba143c23ea3c459202fcfcc33bb2d734721181a/docs/design/04-proof.md
     site_design: {"template": "reeded", "seed": 1530927164, "mode": "auto", "palette": {"accent": {"light": "#6d28d9", "dark": "#c4b5fd"}, "brand": {"light": "#4d7c0f", "dark": "#bef264"}, "neutral": "cool"}, "type": "sora", "hero": "code", "texture": {"grain": "fine", "field": "grid"}, "glass": {"blur": "mid", "tint": "milk", "pattern": "frosted"}, "shape": {"radius": "round", "border": "hairline"}, "density": "regular", "motion": "subtle"}
 
+  - id: jsontint
+    name: jsontint
+    tagline: coloured JSON for the terminal
+    repo: Avarok-Cybersecurity/jsontint
+    site: null
+    category: copyleft
+    order: 22
+    status: null
+    headline:
+      text: "7.86× faster than colored_json 5.0.0 at colouring 632 KB of real JSON text"
+      source: https://github.com/Avarok-Cybersecurity/jsontint/blob/bc7411f4cc07357cdb047ca240f390870a5c7420/README.md
+    packages: [{ registry: crates.io, name: jsontint }]
+    replaces:
+      - name: "colored_json"
+        url: https://crates.io/crates/colored_json
+        registry: "crates.io:colored_json"
+        license: "EPL-2.0"
+        reference_version: "5.0.0"
+        benchmark:
+          headline: "7.86× faster at colouring 632 KB of real JSON text"
+          source: https://github.com/Avarok-Cybersecurity/jsontint/blob/bc7411f4cc07357cdb047ca240f390870a5c7420/README.md
+        reasons_obsoleted:
+          - kind: license
+            text: "MIT OR Apache-2.0; colored_json is EPL-2.0"
+            source: https://github.com/Avarok-Cybersecurity/jsontint/blob/bc7411f4cc07357cdb047ca240f390870a5c7420/README.md
+          - kind: speed
+            text: "7.86× faster than colored_json 5.0.0 at colouring 632 KB of real JSON text (1.30 vs 10.2 ms); values 2.47× to 5.00×, and a document of long decimal numbers 1.85×, the least"
+            source: https://github.com/Avarok-Cybersecurity/jsontint/blob/bc7411f4cc07357cdb047ca240f390870a5c7420/README.md
+          - kind: api-compat
+            text: "The same names and the same output, byte for byte, with colored_json's own 11 integration tests passing unmodified; serde values need a feature"
+            source: https://github.com/Avarok-Cybersecurity/jsontint/blob/bc7411f4cc07357cdb047ca240f390870a5c7420/README.md
+    site_design: {"template": "gazette", "seed": 2718440193, "mode": "auto", "palette": {"accent": {"light": "#0b6b4f", "dark": "#7ce8b9"}, "brand": {"light": "#5b2bb5", "dark": "#c3a6ff"}, "neutral": "cool"}, "type": "unbounded", "hero": "code", "texture": {"grain": "fine", "field": "rays"}, "shape": {"radius": "soft", "border": "hairline"}, "density": "regular", "motion": "subtle"}
+
   - id: atlas
     name: atlas
     tagline: LLM inference engine

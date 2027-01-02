@@ -167,6 +167,13 @@
       "tagline": "string quoting and unquoting"
     },
     {
+      "headline": "7.86× faster than colored_json 5.0.0 at colouring 632 KB of real JSON text",
+      "id": "jsontint",
+      "name": "jsontint",
+      "site": "https://github.com/Avarok-Cybersecurity/jsontint",
+      "tagline": "coloured JSON for the terminal"
+    },
+    {
       "headline": "LLM inference engine in pure Rust and CUDA, with an OpenAI-compatible server",
       "id": "atlas",
       "name": "atlas",

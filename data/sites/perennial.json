@@ -172,8 +172,15 @@
       "headline": "9.55× faster than ua-parser-js 2.0.11 on 10,100 real user agents, with identical results",
       "id": "uasift",
       "name": "uasift",
-      "site": "https://github.com/Avarok-Cybersecurity/uasift",
+      "site": "https://uasift.avarok.net",
       "tagline": "user-agent parser"
+    },
+    {
+      "headline": "7.86× faster than colored_json 5.0.0 at colouring 632 KB of real JSON text",
+      "id": "jsontint",
+      "name": "jsontint",
+      "site": "https://github.com/Avarok-Cybersecurity/jsontint",
+      "tagline": "coloured JSON for the terminal"
     },
     {
       "headline": "LLM inference engine in pure Rust and CUDA, with an OpenAI-compatible server",
