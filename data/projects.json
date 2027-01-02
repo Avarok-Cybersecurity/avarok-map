@@ -1918,6 +1918,50 @@
       "tagline": "call graphs from profiles"
     },
     {
+      "category": "copyleft",
+      "dependencies": null,
+      "description": "Spell checking and fast suggestions with Hunspell dictionaries, in Rust. A drop-in replacement for the spellbook crate with no dependencies and no unsafe.",
+      "headline": "21.77× faster than spellbook 0.4.2 at suggesting corrections for English misspellings",
+      "id": "wordsieve",
+      "latest_release": null,
+      "name": "wordsieve",
+      "packages": [],
+      "replaces": [
+        {
+          "benchmark": {
+            "headline": "21.77× faster at suggesting corrections for English misspellings",
+            "source": "https://github.com/Avarok-Cybersecurity/wordsieve/blob/057952da1812bd392f2848555939a1d7cde68dd2/README.md"
+          },
+          "license": "MPL-2.0",
+          "name": "spellbook",
+          "reasons_obsoleted": [
+            {
+              "kind": "license",
+              "source": "https://github.com/Avarok-Cybersecurity/wordsieve/blob/057952da1812bd392f2848555939a1d7cde68dd2/README.md",
+              "text": "MIT OR Apache-2.0; spellbook is MPL-2.0"
+            },
+            {
+              "kind": "speed",
+              "source": "https://github.com/Avarok-Cybersecurity/wordsieve/blob/057952da1812bd392f2848555939a1d7cde68dd2/README.md",
+              "text": "21.77× faster than spellbook 0.4.2 at suggesting corrections for English misspellings (0.70 ms against 15.1 ms), 1.13× at the least"
+            },
+            {
+              "kind": "api-compat",
+              "source": "https://github.com/Avarok-Cybersecurity/wordsieve/blob/057952da1812bd392f2848555939a1d7cde68dd2/README.md",
+              "text": "A drop-in replacement: rename the dependency, with spellbook's own 136 tests passing unmodified"
+            }
+          ],
+          "reference_version": "0.4.2",
+          "registry": "crates.io:spellbook",
+          "url": "https://crates.io/crates/spellbook"
+        }
+      ],
+      "repo": "https://github.com/Avarok-Cybersecurity/wordsieve",
+      "site": null,
+      "status": "pending",
+      "tagline": "spell checking and suggestions"
+    },
+    {
       "category": "ai",
       "dependencies": null,
       "description": "Pure Rust Inference Engine",

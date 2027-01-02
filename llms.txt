@@ -33,6 +33,7 @@ Permissively licensed (MIT OR Apache-2.0) rewrites that outrun the copyleft orig
 - [billhook](https://billhook.avarok.net): 1,716× faster than tred 16.1.2 on the commit graph of Git 2.47.0, and 1.88× on the graph that gains least. Launched, in active development; replaces tred 16.1.2 · EPL-2.0; dependencies: 0, tred not counted; source: https://github.com/Avarok-Cybersecurity/billhook.
 - [tuckpoint](https://tuckpoint.avarok.net): 27.6× faster than crudini 0.9.6 in a shell script that sets 100 options in PHP's php.ini, and 11.2× with all changes in one call. Launched, in active development; replaces crudini 0.9.6 · GPL-2.0-only; dependencies: 0, crudini 1; source: https://github.com/Avarok-Cybersecurity/tuckpoint.
 - [callgrove](https://callgrove.avarok.net): 10.8× faster than gprof2dot 2026.12.5 from the cProfile file of a Sphinx build to the graph. Launched, in active development; replaces gprof2dot 2026.12.5 · LGPL-3.0; dependencies: 0, gprof2dot 0; source: https://github.com/Avarok-Cybersecurity/callgrove.
+- [wordsieve](https://github.com/Avarok-Cybersecurity/wordsieve): 21.77× faster than spellbook 0.4.2 at suggesting corrections for English misspellings. In development; replaces spellbook 0.4.2 · MPL-2.0.
 
 ## AI / Inference
 

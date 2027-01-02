@@ -931,6 +931,39 @@ projects:
             source: https://github.com/Avarok-Cybersecurity/callgrove/blob/38ea7afd94badc704c29e2b8ad84c331ad6be0ab/README.md
     site_design: {"template": "blueprint", "seed": 3017745862, "mode": "auto", "palette": {"accent": {"light": "#3f6212", "dark": "#bef264"}, "brand": {"light": "#9d174d", "dark": "#f9a8d4"}, "neutral": "warm"}, "type": "martian", "hero": "chart", "texture": {"grain": "none", "field": "contour"}, "shape": {"radius": "soft", "border": "strong"}, "density": "regular", "motion": "subtle"}
 
+  - id: wordsieve
+    name: wordsieve
+    tagline: spell checking and suggestions
+    repo: Avarok-Cybersecurity/wordsieve
+    site: null
+    category: copyleft
+    order: 26
+    status: null
+    headline:
+      text: "21.77× faster than spellbook 0.4.2 at suggesting corrections for English misspellings"
+      source: https://github.com/Avarok-Cybersecurity/wordsieve/blob/057952da1812bd392f2848555939a1d7cde68dd2/README.md
+    packages: [{ registry: crates.io, name: wordsieve }]
+    replaces:
+      - name: "spellbook"
+        url: https://crates.io/crates/spellbook
+        registry: "crates.io:spellbook"
+        license: "MPL-2.0"
+        reference_version: "0.4.2"
+        benchmark:
+          headline: "21.77× faster at suggesting corrections for English misspellings"
+          source: https://github.com/Avarok-Cybersecurity/wordsieve/blob/057952da1812bd392f2848555939a1d7cde68dd2/README.md
+        reasons_obsoleted:
+          - kind: license
+            text: "MIT OR Apache-2.0; spellbook is MPL-2.0"
+            source: https://github.com/Avarok-Cybersecurity/wordsieve/blob/057952da1812bd392f2848555939a1d7cde68dd2/README.md
+          - kind: speed
+            text: "21.77× faster than spellbook 0.4.2 at suggesting corrections for English misspellings (0.70 ms against 15.1 ms), 1.13× at the least"
+            source: https://github.com/Avarok-Cybersecurity/wordsieve/blob/057952da1812bd392f2848555939a1d7cde68dd2/README.md
+          - kind: api-compat
+            text: "A drop-in replacement: rename the dependency, with spellbook's own 136 tests passing unmodified"
+            source: https://github.com/Avarok-Cybersecurity/wordsieve/blob/057952da1812bd392f2848555939a1d7cde68dd2/README.md
+    site_design: {"template": "reeded", "seed": 1327790461, "mode": "auto", "palette": {"accent": {"light": "#0b5d6b", "dark": "#67d3e8"}, "brand": {"light": "#a32f4b", "dark": "#ff9fb2"}, "neutral": "warm"}, "type": "newsreader", "hero": "number", "texture": {"grain": "fine", "field": "contour"}, "glass": {"blur": "mid", "tint": "milk", "pattern": "reeded"}, "shape": {"radius": "round", "border": "hairline"}, "density": "airy", "motion": "subtle"}
+
   - id: atlas
     name: atlas
     tagline: LLM inference engine

@@ -1775,6 +1775,48 @@
         "xterm"
       ]
     },
+    "wordsieve": {
+      "accent": "#67d3e8",
+      "description": "Spell checking and fast suggestions with Hunspell dictionaries, in Rust. A drop-in replacement for the spellbook crate with no dependencies and no unsafe.",
+      "evidence": {
+        "deployed": false,
+        "published": false,
+        "released": false
+      },
+      "last_commit": {
+        "date": "2027-01-02",
+        "sha": "f8c2fa2253bedf12f3be6cb63989737866c8d572"
+      },
+      "latest_release": null,
+      "logo": {
+        "media_type": "image/svg+xml",
+        "path": "assets/mark-ondark.svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" fill=\"none\" role=\"img\" aria-label=\"wordsieve\">\n  <title>wordsieve</title>\n  <circle cx=\"8\" cy=\"9\" r=\"5.6\" fill=\"#67d3e8\"/>\n  <circle cx=\"24\" cy=\"9\" r=\"5.6\" fill=\"#67d3e8\"/>\n  <circle cx=\"40\" cy=\"9\" r=\"5.6\" fill=\"#67d3e8\"/>\n  <circle cx=\"56\" cy=\"9\" r=\"5.6\" fill=\"#67d3e8\"/>\n  <circle cx=\"16\" cy=\"24\" r=\"5.6\" fill=\"#67d3e8\"/>\n  <circle cx=\"32\" cy=\"24\" r=\"5.6\" fill=\"#67d3e8\"/>\n  <circle cx=\"48\" cy=\"24\" r=\"5.6\" fill=\"#67d3e8\"/>\n  <circle cx=\"24\" cy=\"39\" r=\"5.6\" fill=\"#67d3e8\"/>\n  <circle cx=\"40\" cy=\"39\" r=\"5.6\" fill=\"#67d3e8\"/>\n  <circle cx=\"32\" cy=\"54\" r=\"7\" fill=\"#ff8fa6\"/>\n</svg>"
+      },
+      "packages": [],
+      "repo": "https://github.com/Avarok-Cybersecurity/wordsieve",
+      "site": "https://wordsieve.avarok.net",
+      "topics": [
+        "autocorrect",
+        "dictionary",
+        "hunspell",
+        "hunspell-dictionaries",
+        "libreoffice",
+        "nlp",
+        "no-std",
+        "rust",
+        "rust-library",
+        "spell-checker",
+        "spellbook",
+        "spellcheck",
+        "spelling",
+        "spelling-correction",
+        "suggestions",
+        "text-processing",
+        "wasm",
+        "webassembly"
+      ]
+    },
     "zstd-rs": {
       "accent": "#fb923c",
       "description": "Pure-Rust, no_std, wasm32-ready Zstandard (RFC 8878) compressor and decompressor with dictionary support; interoperates with the reference C zstd in both directions",
@@ -2672,6 +2714,28 @@
     },
     "https://github.com/Avarok-Cybersecurity/vtgrid/blob/c6e4d3a54c0b0faa1cf789219c8cc83d0b617fb9/docs/COMPAT.md": {
       "figures": []
+    },
+    "https://github.com/Avarok-Cybersecurity/wordsieve/blob/057952da1812bd392f2848555939a1d7cde68dd2/README.md": {
+      "figures": [
+        "0%",
+        "1.13x",
+        "1.22x",
+        "1.40x",
+        "1.58x",
+        "1.72x",
+        "1.98x",
+        "10.25x",
+        "10.65x",
+        "100%",
+        "2.01x",
+        "2.12x",
+        "2.13x",
+        "21.77%",
+        "21.77x",
+        "3%",
+        "7.32x",
+        "97%"
+      ]
     },
     "https://github.com/Avarok-Cybersecurity/zstd-rs/blob/3d276a737b3e248d9e08c2c8abe08e27bd42e446/README.md": {
       "figures": [
