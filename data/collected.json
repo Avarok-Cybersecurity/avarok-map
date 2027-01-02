@@ -15,7 +15,7 @@
         "url": "https://blog.thomaspbraun.com/"
       }
     ],
-    "source": "https://github.com/tbraun96/tbraun96/blob/fa05ab073302804c6602ea40f757bb1ce3bbcee3/content/career.json",
+    "source": "https://github.com/tbraun96/tbraun96/blob/4901011d955dd4cd2097baf28cb53e563dfe08c3/content/career.json",
     "website": "https://thomaspbraun.com"
   },
   "live_stats_up": true,
@@ -30,7 +30,7 @@
       },
       "last_commit": {
         "date": "2027-01-02",
-        "sha": "3f09a87e0a133375b2ea82782dfae0e86eec808b"
+        "sha": "19bf2add96d554a9feda681805c502a99d60a2e5"
       },
       "latest_release": {
         "date": "2027-01-02",
@@ -1512,6 +1512,59 @@
         "zero-allocation"
       ]
     },
+    "tuckpoint": {
+      "accent": "#ffa8b5",
+      "description": "Reads and edits INI files from the shell and leaves comments, order and spacing as they were. The commands, results and exit codes of crudini without Python. A Rust program and library without dependencies or unsafe code.",
+      "evidence": {
+        "deployed": false,
+        "published": true,
+        "released": true
+      },
+      "last_commit": {
+        "date": "2027-01-02",
+        "sha": "1f632269a23dc19230b9db6ff0e7568c233fb4b4"
+      },
+      "latest_release": {
+        "date": "2027-01-02",
+        "tag": "v0.1.0"
+      },
+      "logo": {
+        "media_type": "image/svg+xml",
+        "path": "assets/mark-ondark.svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" fill=\"none\" role=\"img\" aria-label=\"tuckpoint\">\n  <title>tuckpoint</title>\n  <path d=\"M20 7 H8 V57 H20\" stroke=\"#ff8fa1\" stroke-width=\"7\" stroke-linejoin=\"round\"/>\n  <path d=\"M44 7 H56 V57 H44\" stroke=\"#ff8fa1\" stroke-width=\"7\" stroke-linejoin=\"round\"/>\n  <rect x=\"21\" y=\"17\" width=\"22\" height=\"6\" rx=\"2\" fill=\"#6f6878\"/>\n  <rect x=\"21\" y=\"28\" width=\"22\" height=\"8\" rx=\"2\" fill=\"#67e8f9\"/>\n  <rect x=\"21\" y=\"41\" width=\"14\" height=\"6\" rx=\"2\" fill=\"#6f6878\"/>\n</svg>"
+      },
+      "packages": [
+        {
+          "date": "2027-01-02",
+          "name": "tuckpoint",
+          "registry": "crates.io",
+          "url": "https://crates.io/crates/tuckpoint",
+          "version": "0.1.0"
+        }
+      ],
+      "repo": "https://github.com/Avarok-Cybersecurity/tuckpoint",
+      "site": "https://tuckpoint.avarok.net",
+      "topics": [
+        "cli",
+        "command-line-tool",
+        "config-editor",
+        "config-management",
+        "configuration",
+        "crudini",
+        "devops",
+        "docker",
+        "dotfiles",
+        "ini",
+        "ini-file",
+        "ini-parser",
+        "no-std",
+        "rust",
+        "shell-script",
+        "sysadmin",
+        "webassembly",
+        "zero-dependencies"
+      ]
+    },
     "uasift": {
       "accent": "#c4b5fd",
       "description": "User-agent parser for Node.js, browsers and Rust: a drop-in replacement for ua-parser-js 2.0.11, 9.6x faster, without dependencies. MIT OR Apache-2.0.",
@@ -2445,6 +2498,22 @@
         "6.64x",
         "6.66x",
         "92%",
+        "97%"
+      ]
+    },
+    "https://github.com/Avarok-Cybersecurity/tuckpoint/blob/1f632269a23dc19230b9db6ff0e7568c233fb4b4/README.md": {
+      "figures": [
+        "100%",
+        "11.2x",
+        "27.2x",
+        "27.6%",
+        "27.6x",
+        "3%",
+        "38.0x",
+        "39.6x",
+        "43.5x",
+        "43.9x",
+        "9.6%",
         "97%"
       ]
     },

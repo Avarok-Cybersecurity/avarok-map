@@ -16,12 +16,12 @@
         "url": "https://blog.thomaspbraun.com/"
       }
     ],
-    "source": "https://github.com/tbraun96/tbraun96/blob/fa05ab073302804c6602ea40f757bb1ce3bbcee3/content/career.json",
+    "source": "https://github.com/tbraun96/tbraun96/blob/4901011d955dd4cd2097baf28cb53e563dfe08c3/content/career.json",
     "website": "https://thomaspbraun.com"
   },
   "categories": [
     {
-      "count": 23,
+      "count": 24,
       "id": "copyleft",
       "subtitle": "Permissively licensed (MIT OR Apache-2.0) rewrites that outrun the copyleft originals",
       "title": "Making things right: Copyleft is dead"
@@ -56,7 +56,7 @@
   },
   "generated_from": {
     "Avarok-Cybersecurity/Citadel-Protocol": "1dcbbb81c0b195200930bce84b4a2d29c044b96a",
-    "Avarok-Cybersecurity/abacist": "3f09a87e0a133375b2ea82782dfae0e86eec808b",
+    "Avarok-Cybersecurity/abacist": "19bf2add96d554a9feda681805c502a99d60a2e5",
     "Avarok-Cybersecurity/atlas": "eae65c07a0daa8073a9edff77199a45254bfa34a",
     "Avarok-Cybersecurity/atsgate": "fe89a9f5874d0fd0756816a4c6569adaa57a5fce",
     "Avarok-Cybersecurity/avocet": "9fb5c141e95b8f1a64b1c0ac4141874f3972cbb4",
@@ -88,6 +88,7 @@
     "Avarok-Cybersecurity/spanwise": "d64ed1a5301f0b7194ad0aa9878dc235ec94ff4e",
     "Avarok-Cybersecurity/swath": "7bfae108f6c4fbef2de6bc17fc191ff8aae50e9f",
     "Avarok-Cybersecurity/tinto": "0c868c710cc5b649508464b24631e3c10585e71f",
+    "Avarok-Cybersecurity/tuckpoint": "1f632269a23dc19230b9db6ff0e7568c233fb4b4",
     "Avarok-Cybersecurity/uasift": "12b03a190ded5f79129eac6913d9a103bd14cdb7",
     "Avarok-Cybersecurity/vortex": "d26a28eb7fe2033c19ec02cefb07f6492f22f4c8",
     "Avarok-Cybersecurity/vtgrid": "87e9a2de9d504189d109de0fd69003c81a9a479d",
@@ -3481,6 +3482,155 @@
       ]
     },
     {
+      "accent": "#ffa8b5",
+      "category": "copyleft",
+      "dependencies": {
+        "measured_at": "2027-01-02",
+        "other_targets": [],
+        "ours": {
+          "compiled_in": 0,
+          "installed": 0,
+          "name": "tuckpoint",
+          "registry": "crates.io",
+          "total": 0,
+          "version": "0.1.0"
+        },
+        "platform": "x86_64-unknown-linux-gnu",
+        "summary": "dependencies: 0, crudini 1",
+        "target": {
+          "compiled_in": 0,
+          "installed": 1,
+          "name": "crudini",
+          "registry": "pypi",
+          "total": 1,
+          "version": "0.9.6"
+        }
+      },
+      "description": "Reads and edits INI files from the shell and leaves comments, order and spacing as they were. The commands, results and exit codes of crudini without Python. A Rust program and library without dependencies or unsafe code.",
+      "evidence": {
+        "deployed": false,
+        "published": true,
+        "released": true
+      },
+      "headline": "27.6× faster than crudini 0.9.6 in a shell script that sets 100 options in PHP's php.ini, and 11.2× with all changes in one call",
+      "headline_source": "https://github.com/Avarok-Cybersecurity/tuckpoint/blob/1f632269a23dc19230b9db6ff0e7568c233fb4b4/README.md",
+      "id": "tuckpoint",
+      "last_commit": {
+        "date": "2027-01-02",
+        "sha": "1f632269a23dc19230b9db6ff0e7568c233fb4b4"
+      },
+      "latest_release": {
+        "date": "2027-01-02",
+        "tag": "v0.1.0"
+      },
+      "logo": {
+        "media_type": "image/svg+xml",
+        "path": "assets/mark-ondark.svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" fill=\"none\" role=\"img\" aria-label=\"tuckpoint\">\n  <title>tuckpoint</title>\n  <path d=\"M20 7 H8 V57 H20\" stroke=\"#ff8fa1\" stroke-width=\"7\" stroke-linejoin=\"round\"/>\n  <path d=\"M44 7 H56 V57 H44\" stroke=\"#ff8fa1\" stroke-width=\"7\" stroke-linejoin=\"round\"/>\n  <rect x=\"21\" y=\"17\" width=\"22\" height=\"6\" rx=\"2\" fill=\"#6f6878\"/>\n  <rect x=\"21\" y=\"28\" width=\"22\" height=\"8\" rx=\"2\" fill=\"#67e8f9\"/>\n  <rect x=\"21\" y=\"41\" width=\"14\" height=\"6\" rx=\"2\" fill=\"#6f6878\"/>\n</svg>"
+      },
+      "name": "tuckpoint",
+      "order": 24,
+      "packages": [
+        {
+          "date": "2027-01-02",
+          "name": "tuckpoint",
+          "registry": "crates.io",
+          "url": "https://crates.io/crates/tuckpoint",
+          "version": "0.1.0"
+        }
+      ],
+      "replaces": [
+        {
+          "benchmark": {
+            "headline": "27.6× faster in a shell script that sets 100 options in PHP's php.ini",
+            "source": "https://github.com/Avarok-Cybersecurity/tuckpoint/blob/1f632269a23dc19230b9db6ff0e7568c233fb4b4/README.md"
+          },
+          "license": "GPL-2.0-only",
+          "name": "crudini",
+          "reasons_obsoleted": [
+            {
+              "kind": "license",
+              "source": "https://github.com/Avarok-Cybersecurity/tuckpoint/blob/1f632269a23dc19230b9db6ff0e7568c233fb4b4/README.md",
+              "text": "MIT OR Apache-2.0; crudini is GPL-2.0-only"
+            },
+            {
+              "kind": "speed",
+              "source": "https://github.com/Avarok-Cybersecurity/tuckpoint/blob/1f632269a23dc19230b9db6ff0e7568c233fb4b4/README.md",
+              "text": "27.6× faster than crudini 0.9.6 in a shell script that sets 100 options in php.ini (1.55 vs 42.6 ms a call), because no Python starts; 11.2× at the least, with all changes in one call"
+            },
+            {
+              "kind": "api-compat",
+              "source": "https://github.com/Avarok-Cybersecurity/tuckpoint/blob/1f632269a23dc19230b9db6ff0e7568c233fb4b4/README.md",
+              "text": "The same command line, with crudini's own 158 tests passing unmodified. It is no Python module"
+            },
+            {
+              "kind": "supply-chain",
+              "source": "https://github.com/Avarok-Cybersecurity/avarok-map/blob/main/data/dependencies.json",
+              "text": "0 dependencies on all levels; crudini 0.9.6 has 1"
+            }
+          ],
+          "reference_version": "0.9.6",
+          "registry": "pypi:crudini",
+          "url": "https://github.com/pixelb/crudini"
+        }
+      ],
+      "repo": "https://github.com/Avarok-Cybersecurity/tuckpoint",
+      "site": null,
+      "site_design": {
+        "density": "regular",
+        "hero": "code",
+        "mode": "dark",
+        "motion": "subtle",
+        "palette": {
+          "accent": {
+            "dark": "#ff8fa1",
+            "light": "#9f2241"
+          },
+          "brand": {
+            "dark": "#67e8f9",
+            "light": "#155e75"
+          },
+          "neutral": "warm"
+        },
+        "seed": 1126045317,
+        "shape": {
+          "border": "hairline",
+          "radius": "sharp"
+        },
+        "template": "gazette",
+        "texture": {
+          "field": "contour",
+          "grain": "fine"
+        },
+        "type": "sora"
+      },
+      "site_target": "https://tuckpoint.avarok.net",
+      "status": "active",
+      "status_reason": "published, released; commit within 14 days",
+      "status_source": "derived",
+      "tagline": "INI files from the shell",
+      "topics": [
+        "cli",
+        "command-line-tool",
+        "config-editor",
+        "config-management",
+        "configuration",
+        "crudini",
+        "devops",
+        "docker",
+        "dotfiles",
+        "ini",
+        "ini-file",
+        "ini-parser",
+        "no-std",
+        "rust",
+        "shell-script",
+        "sysadmin",
+        "webassembly",
+        "zero-dependencies"
+      ]
+    },
+    {
       "accent": null,
       "category": "ai",
       "dependencies": null,
@@ -4267,7 +4417,7 @@
       "id": "abacist",
       "last_commit": {
         "date": "2027-01-02",
-        "sha": "3f09a87e0a133375b2ea82782dfae0e86eec808b"
+        "sha": "19bf2add96d554a9feda681805c502a99d60a2e5"
       },
       "latest_release": {
         "date": "2027-01-02",
@@ -4522,9 +4672,9 @@
   "subtitle": "Open-source software from Avarok, by category",
   "title": "The Avarok portfolio",
   "totals": {
-    "active": 28,
+    "active": 29,
     "launched": 7,
     "pending": 4,
-    "projects": 39
+    "projects": 40
   }
 }

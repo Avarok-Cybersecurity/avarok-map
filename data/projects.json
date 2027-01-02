@@ -1763,6 +1763,86 @@
       "tagline": "fewer arrows in DOT graphs"
     },
     {
+      "category": "copyleft",
+      "dependencies": {
+        "measured_at": "2027-01-02",
+        "other_targets": [],
+        "ours": {
+          "compiled_in": 0,
+          "installed": 0,
+          "name": "tuckpoint",
+          "registry": "crates.io",
+          "total": 0,
+          "version": "0.1.0"
+        },
+        "platform": "x86_64-unknown-linux-gnu",
+        "summary": "dependencies: 0, crudini 1",
+        "target": {
+          "compiled_in": 0,
+          "installed": 1,
+          "name": "crudini",
+          "registry": "pypi",
+          "total": 1,
+          "version": "0.9.6"
+        }
+      },
+      "description": "Reads and edits INI files from the shell and leaves comments, order and spacing as they were. The commands, results and exit codes of crudini without Python. A Rust program and library without dependencies or unsafe code.",
+      "headline": "27.6× faster than crudini 0.9.6 in a shell script that sets 100 options in PHP's php.ini, and 11.2× with all changes in one call",
+      "id": "tuckpoint",
+      "latest_release": {
+        "date": "2027-01-02",
+        "tag": "v0.1.0"
+      },
+      "name": "tuckpoint",
+      "packages": [
+        {
+          "name": "tuckpoint",
+          "registry": "crates.io",
+          "url": "https://crates.io/crates/tuckpoint",
+          "version": "0.1.0"
+        }
+      ],
+      "replaces": [
+        {
+          "benchmark": {
+            "headline": "27.6× faster in a shell script that sets 100 options in PHP's php.ini",
+            "source": "https://github.com/Avarok-Cybersecurity/tuckpoint/blob/1f632269a23dc19230b9db6ff0e7568c233fb4b4/README.md"
+          },
+          "license": "GPL-2.0-only",
+          "name": "crudini",
+          "reasons_obsoleted": [
+            {
+              "kind": "license",
+              "source": "https://github.com/Avarok-Cybersecurity/tuckpoint/blob/1f632269a23dc19230b9db6ff0e7568c233fb4b4/README.md",
+              "text": "MIT OR Apache-2.0; crudini is GPL-2.0-only"
+            },
+            {
+              "kind": "speed",
+              "source": "https://github.com/Avarok-Cybersecurity/tuckpoint/blob/1f632269a23dc19230b9db6ff0e7568c233fb4b4/README.md",
+              "text": "27.6× faster than crudini 0.9.6 in a shell script that sets 100 options in php.ini (1.55 vs 42.6 ms a call), because no Python starts; 11.2× at the least, with all changes in one call"
+            },
+            {
+              "kind": "api-compat",
+              "source": "https://github.com/Avarok-Cybersecurity/tuckpoint/blob/1f632269a23dc19230b9db6ff0e7568c233fb4b4/README.md",
+              "text": "The same command line, with crudini's own 158 tests passing unmodified. It is no Python module"
+            },
+            {
+              "kind": "supply-chain",
+              "source": "https://github.com/Avarok-Cybersecurity/avarok-map/blob/main/data/dependencies.json",
+              "text": "0 dependencies on all levels; crudini 0.9.6 has 1"
+            }
+          ],
+          "reference_version": "0.9.6",
+          "registry": "pypi:crudini",
+          "url": "https://github.com/pixelb/crudini"
+        }
+      ],
+      "repo": "https://github.com/Avarok-Cybersecurity/tuckpoint",
+      "site": null,
+      "status": "active",
+      "tagline": "INI files from the shell"
+    },
+    {
       "category": "ai",
       "dependencies": null,
       "description": "Pure Rust Inference Engine",

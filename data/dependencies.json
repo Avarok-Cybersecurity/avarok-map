@@ -1311,6 +1311,31 @@
         "version": "3.1.1"
       }
     },
+    "tuckpoint": {
+      "measured_at": "2027-01-02",
+      "other_targets": [],
+      "ours": {
+        "compiled_in": 0,
+        "installed": 0,
+        "name": "tuckpoint",
+        "packages": [],
+        "registry": "crates.io",
+        "total": 0,
+        "version": "0.1.0"
+      },
+      "platform": "x86_64-unknown-linux-gnu",
+      "target": {
+        "compiled_in": 0,
+        "installed": 1,
+        "name": "crudini",
+        "packages": [
+          "iniparse@0.5.3"
+        ],
+        "registry": "pypi",
+        "total": 1,
+        "version": "0.9.6"
+      }
+    },
     "uasift": {
       "measured_at": "2027-01-02",
       "other_targets": [],
