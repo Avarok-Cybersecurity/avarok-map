@@ -70,7 +70,7 @@
       }
     },
     "citadel-protocol": {
-      "measured_at": "2027-01-01",
+      "measured_at": "2027-01-02",
       "other_targets": [],
       "ours": {
         "compiled_in": 0,
@@ -368,9 +368,9 @@
           "sysinfo@0.29.11",
           "tap@1.0.1",
           "thiserror-impl@1.0.69",
-          "thiserror-impl@2.0.30",
+          "thiserror-impl@2.0.32",
           "thiserror@1.0.69",
-          "thiserror@2.0.30",
+          "thiserror@2.0.32",
           "thread_local@1.1.10",
           "time-core@0.1.9",
           "time-macros@0.2.32",
@@ -436,7 +436,7 @@
       "target": null
     },
     "contourist": {
-      "measured_at": "2027-01-01",
+      "measured_at": "2027-01-02",
       "other_targets": [],
       "ours": {
         "compiled_in": 0,
@@ -536,7 +536,7 @@
       }
     },
     "figtrim": {
-      "measured_at": "2027-01-01",
+      "measured_at": "2027-01-02",
       "other_targets": [],
       "ours": {
         "compiled_in": 0,
@@ -561,7 +561,7 @@
       }
     },
     "flintstack": {
-      "measured_at": "2027-01-01",
+      "measured_at": "2027-01-02",
       "other_targets": [],
       "ours": {
         "compiled_in": 0,
@@ -635,7 +635,7 @@
       }
     },
     "glance": {
-      "measured_at": "2027-01-01",
+      "measured_at": "2027-01-02",
       "other_targets": [],
       "ours": {
         "compiled_in": 16,
@@ -697,7 +697,7 @@
       }
     },
     "heapdex": {
-      "measured_at": "2027-01-01",
+      "measured_at": "2027-01-02",
       "other_targets": [],
       "ours": {
         "compiled_in": 0,
@@ -724,7 +724,7 @@
       }
     },
     "heic-rs": {
-      "measured_at": "2027-01-01",
+      "measured_at": "2027-01-02",
       "other_targets": [],
       "ours": {
         "compiled_in": 0,
@@ -740,7 +740,7 @@
         ],
         "registry": "crates.io",
         "total": 6,
-        "version": "0.2.2"
+        "version": "0.2.3"
       },
       "platform": "x86_64-unknown-linux-gnu",
       "target": {
@@ -807,7 +807,7 @@
       }
     },
     "hueline": {
-      "measured_at": "2027-01-01",
+      "measured_at": "2027-01-02",
       "other_targets": [],
       "ours": {
         "compiled_in": 5,
@@ -867,7 +867,7 @@
       }
     },
     "leafmark": {
-      "measured_at": "2027-01-01",
+      "measured_at": "2027-01-02",
       "other_targets": [],
       "ours": {
         "compiled_in": 36,
@@ -939,7 +939,7 @@
       }
     },
     "leaptick": {
-      "measured_at": "2027-01-01",
+      "measured_at": "2027-01-02",
       "other_targets": [],
       "ours": {
         "compiled_in": 0,
@@ -982,7 +982,7 @@
       }
     },
     "mailslit": {
-      "measured_at": "2027-01-01",
+      "measured_at": "2027-01-02",
       "other_targets": [],
       "ours": {
         "compiled_in": 4,
@@ -1032,7 +1032,7 @@
       }
     },
     "perennial": {
-      "measured_at": "2027-01-01",
+      "measured_at": "2027-01-02",
       "other_targets": [
         {
           "compiled_in": 0,
@@ -1110,7 +1110,7 @@
       }
     },
     "rillz": {
-      "measured_at": "2027-01-01",
+      "measured_at": "2027-01-02",
       "other_targets": [],
       "ours": {
         "compiled_in": 0,
@@ -1125,7 +1125,7 @@
       "target": null
     },
     "rsadb": {
-      "measured_at": "2027-01-01",
+      "measured_at": "2027-01-02",
       "other_targets": [],
       "ours": {
         "compiled_in": 0,
@@ -1201,8 +1201,8 @@
           "strsim@0.11.1",
           "subtle@2.6.1",
           "syn@3.0.15",
-          "thiserror-impl@2.0.30",
-          "thiserror@2.0.30",
+          "thiserror-impl@2.0.32",
+          "thiserror@2.0.32",
           "tokio-macros@2.7.2",
           "tokio@1.55.1",
           "tracing-attributes@0.1.32",
@@ -1223,7 +1223,7 @@
       "target": null
     },
     "scribal": {
-      "measured_at": "2027-01-01",
+      "measured_at": "2027-01-02",
       "other_targets": [],
       "ours": {
         "compiled_in": 5,
@@ -1238,7 +1238,7 @@
         ],
         "registry": "pypi",
         "total": 5,
-        "version": "0.1.1"
+        "version": "0.1.2"
       },
       "platform": "x86_64-unknown-linux-gnu",
       "target": {
@@ -1252,7 +1252,7 @@
       }
     },
     "swath": {
-      "measured_at": "2027-01-01",
+      "measured_at": "2027-01-02",
       "other_targets": [],
       "ours": {
         "compiled_in": 0,
@@ -1312,7 +1312,7 @@
       }
     },
     "tinto": {
-      "measured_at": "2027-01-01",
+      "measured_at": "2027-01-02",
       "other_targets": [],
       "ours": {
         "compiled_in": 0,
@@ -1387,7 +1387,7 @@
       }
     },
     "vortex": {
-      "measured_at": "2027-01-01",
+      "measured_at": "2027-01-02",
       "other_targets": [],
       "ours": {
         "compiled_in": 0,
@@ -1439,7 +1439,7 @@
       }
     },
     "zstd-rs": {
-      "measured_at": "2027-01-01",
+      "measured_at": "2027-01-02",
       "other_targets": [],
       "ours": {
         "compiled_in": 0,

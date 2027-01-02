@@ -16,7 +16,7 @@
         "url": "https://blog.thomaspbraun.com/"
       }
     ],
-    "source": "https://github.com/tbraun96/tbraun96/blob/e0b4c07ee2d098cdf6579be9ed407f752390c4b9/content/career.json",
+    "source": "https://github.com/tbraun96/tbraun96/blob/659a48e329ddb7df86bebe832947ee818823be0c/content/career.json",
     "website": "https://thomaspbraun.com"
   },
   "categories": [
@@ -59,19 +59,19 @@
     "Avarok-Cybersecurity/abacist": "17565e54509a1e0704b5a5f422c9730d627b00da",
     "Avarok-Cybersecurity/atlas": "eae65c07a0daa8073a9edff77199a45254bfa34a",
     "Avarok-Cybersecurity/atsgate": "fe89a9f5874d0fd0756816a4c6569adaa57a5fce",
-    "Avarok-Cybersecurity/avocet": "9fb5c141e95b8f1a64b1c0ac4141874f3972cbb4",
+    "Avarok-Cybersecurity/avocet": "cdc30dee86e57c528ac79b4060264bd150cdd7c9",
     "Avarok-Cybersecurity/billhook": "284c30f5a3351cfa9824a0e9fd3033cf7305e2f4",
-    "Avarok-Cybersecurity/callgrove": "38ea7afd94badc704c29e2b8ad84c331ad6be0ab",
+    "Avarok-Cybersecurity/callgrove": "5d33e5133a319e79e52f361f8d069bd007f4725f",
     "Avarok-Cybersecurity/ccox": "75f9c887a3b733f840b7dc6248c6187913664617",
-    "Avarok-Cybersecurity/citadel-workspace": "433ba1c1aa98ff7aa091d9a2e734d819daff63a5",
-    "Avarok-Cybersecurity/contourist": "744767cb9703bfa5dc79dacc2fe81029ca02eb88",
+    "Avarok-Cybersecurity/citadel-workspace": "568c4afd35dc2ed9da32b76cfccc864822ce14fc",
+    "Avarok-Cybersecurity/contourist": "5539e7b7e1dd3fec3c4dbf5e7e1da634b1e216e4",
     "Avarok-Cybersecurity/dgx-vllm": "ead7ae7d321f9adafe4add2b72fd69c3445b1466",
-    "Avarok-Cybersecurity/figtrim": "47ac5cc8a403dda0304ffa8f6e56fedaff88e3a1",
+    "Avarok-Cybersecurity/figtrim": "2bd81e5df94fc7274f9f3d7273dbb6e32404f955",
     "Avarok-Cybersecurity/flintstack": "87d674bf0c50a4c69578f92338976c4044959dcc",
     "Avarok-Cybersecurity/geocrumb": "4a85cced2da1d9c547d616cc95ec5f3fcc96bdac",
     "Avarok-Cybersecurity/geoharness": "253a3bf1190902313a0486164da05e54f4391cbf",
     "Avarok-Cybersecurity/glance": "ece968d433d36a9fb46d99c34cc3bd2de0925747",
-    "Avarok-Cybersecurity/heapdex": "28d36f0eb3c287c4513941dc72ba429a2130317c",
+    "Avarok-Cybersecurity/heapdex": "521275926b8f4de284f2cee2e94898d07bf7cbcc",
     "Avarok-Cybersecurity/hewstone": "8e631a9d67cdf8dd6cdaaf3602dd07ac076d7cda",
     "Avarok-Cybersecurity/hueline": "d4cfa6dc403dfb72cfa0db938be11c0d894deb4c",
     "Avarok-Cybersecurity/intersession-layer-messaging": "60b7f44ee1fe12e69cc9ecfd2971e92d46489fe5",
@@ -81,21 +81,21 @@
     "Avarok-Cybersecurity/leafmark": "8fc08baceeef200f93f1fa4a414cc553cc4258f2",
     "Avarok-Cybersecurity/leaptick": "ddf1b7b18f5a454066e9ffe167b2f500c053b27f",
     "Avarok-Cybersecurity/mailslit": "42de3ae30e94775a0d257d18e1a78c19b0868724",
-    "Avarok-Cybersecurity/perennial": "de93df3c60c38dcde84c179d2ab904dd60555872",
+    "Avarok-Cybersecurity/perennial": "22e35714e554f5e569fc692f81efd4b8e55f1f13",
     "Avarok-Cybersecurity/portolan": "ded4e1c3a545adeefc213ec47182d14d6d624ec1",
     "Avarok-Cybersecurity/requote": "309b82cc85d5ae9a39818d595e65866453ce1844",
     "Avarok-Cybersecurity/rillz": "5c3160d2876a77a09b7fc9650b2236aebd7eed8f",
-    "Avarok-Cybersecurity/scribal": "73dc3b3de222b4166b513fbd856bfb5905bf52a6",
+    "Avarok-Cybersecurity/scribal": "9fc3eea32911d7a99c5391cea997059b81b796ef",
     "Avarok-Cybersecurity/spanwise": "d64ed1a5301f0b7194ad0aa9878dc235ec94ff4e",
     "Avarok-Cybersecurity/swath": "7bfae108f6c4fbef2de6bc17fc191ff8aae50e9f",
-    "Avarok-Cybersecurity/tinto": "0c868c710cc5b649508464b24631e3c10585e71f",
+    "Avarok-Cybersecurity/tinto": "a7b5237af122a6ec85e4cbde2d907bb1fe94afdc",
     "Avarok-Cybersecurity/tuckpoint": "e25d47409e58ef58a86538d287aade5c6ebdf0a9",
     "Avarok-Cybersecurity/uasift": "12b03a190ded5f79129eac6913d9a103bd14cdb7",
     "Avarok-Cybersecurity/vortex": "d26a28eb7fe2033c19ec02cefb07f6492f22f4c8",
     "Avarok-Cybersecurity/vtgrid": "87e9a2de9d504189d109de0fd69003c81a9a479d",
     "Avarok-Cybersecurity/wordsieve": "de539859c0e7546d7d831865a1fcb35a9cb9696e",
     "Avarok-Cybersecurity/zstd-rs": "1db46a8e3643b5cde232a69e3350b45aa48d1349",
-    "tbraun96/heic-rs": "4481943d97f766c2ad373e645efd05b0daf3a15d",
+    "tbraun96/heic-rs": "093b7927dddbbb14fb607f254ee5d7a44a89df02",
     "tbraun96/rsadb": "28ae296b54f02de1818724c42817c099ffd0d22a"
   },
   "live_stats": "https://city.avarok.net",
@@ -104,7 +104,7 @@
       "accent": "#a3e635",
       "category": "copyleft",
       "dependencies": {
-        "measured_at": "2027-01-01",
+        "measured_at": "2027-01-02",
         "other_targets": [],
         "ours": {
           "compiled_in": 36,
@@ -272,7 +272,7 @@
       "accent": "#f0abfc",
       "category": "copyleft",
       "dependencies": {
-        "measured_at": "2027-01-01",
+        "measured_at": "2027-01-02",
         "other_targets": [],
         "ours": {
           "compiled_in": 5,
@@ -280,7 +280,7 @@
           "name": "scribal-md",
           "registry": "pypi",
           "total": 5,
-          "version": "0.1.1"
+          "version": "0.1.2"
         },
         "platform": "x86_64-unknown-linux-gnu",
         "summary": "dependencies: 5, html2text 0",
@@ -303,12 +303,12 @@
       "headline_source": "https://github.com/Avarok-Cybersecurity/scribal/blob/4ffb20dd361ba9de76476ddcbb8d589d71096707/README.md",
       "id": "scribal",
       "last_commit": {
-        "date": "2027-01-01",
-        "sha": "73dc3b3de222b4166b513fbd856bfb5905bf52a6"
+        "date": "2027-01-02",
+        "sha": "9fc3eea32911d7a99c5391cea997059b81b796ef"
       },
       "latest_release": {
-        "date": "2026-12-31",
-        "tag": "v0.1.1"
+        "date": "2027-01-02",
+        "tag": "v0.1.2"
       },
       "logo": {
         "media_type": "image/svg+xml",
@@ -319,11 +319,11 @@
       "order": 2,
       "packages": [
         {
-          "date": "2026-12-24",
+          "date": "2027-01-02",
           "name": "scribal-md",
           "registry": "pypi",
           "url": "https://pypi.org/project/scribal-md/",
-          "version": "0.1.1"
+          "version": "0.1.2"
         }
       ],
       "replaces": [
@@ -415,7 +415,7 @@
       "accent": "#fb7f91",
       "category": "copyleft",
       "dependencies": {
-        "measured_at": "2027-01-01",
+        "measured_at": "2027-01-02",
         "other_targets": [
           {
             "compiled_in": 0,
@@ -455,8 +455,8 @@
       "headline_source": "https://github.com/Avarok-Cybersecurity/perennial/blob/bd50b85c865d514dcd4ac3b9b07a27315ef5597b/README.md",
       "id": "perennial",
       "last_commit": {
-        "date": "2027-01-01",
-        "sha": "de93df3c60c38dcde84c179d2ab904dd60555872"
+        "date": "2027-01-02",
+        "sha": "22e35714e554f5e569fc692f81efd4b8e55f1f13"
       },
       "latest_release": {
         "date": "2026-12-02",
@@ -623,7 +623,7 @@
       "accent": "#7aa2ff",
       "category": "copyleft",
       "dependencies": {
-        "measured_at": "2027-01-01",
+        "measured_at": "2027-01-02",
         "other_targets": [],
         "ours": {
           "compiled_in": 0,
@@ -654,8 +654,8 @@
       "headline_source": "https://github.com/Avarok-Cybersecurity/tinto/blob/d041ea607db707e3538005f69354161832fb2ffc/README.md",
       "id": "tinto",
       "last_commit": {
-        "date": "2027-01-01",
-        "sha": "0c868c710cc5b649508464b24631e3c10585e71f"
+        "date": "2027-01-02",
+        "sha": "a7b5237af122a6ec85e4cbde2d907bb1fe94afdc"
       },
       "latest_release": {
         "date": "2026-12-31",
@@ -772,7 +772,7 @@
       "accent": null,
       "category": "copyleft",
       "dependencies": {
-        "measured_at": "2027-01-01",
+        "measured_at": "2027-01-02",
         "other_targets": [],
         "ours": {
           "compiled_in": 0,
@@ -780,7 +780,7 @@
           "name": "heic-rs",
           "registry": "crates.io",
           "total": 6,
-          "version": "0.2.2"
+          "version": "0.2.3"
         },
         "platform": "x86_64-unknown-linux-gnu",
         "summary": "dependencies: 6, heic 24",
@@ -803,12 +803,12 @@
       "headline_source": "https://github.com/tbraun96/heic-rs/blob/6d786a2a549c0427406063467ad2cd9ca629ed55/README.md",
       "id": "heic-rs",
       "last_commit": {
-        "date": "2027-01-01",
-        "sha": "4481943d97f766c2ad373e645efd05b0daf3a15d"
+        "date": "2027-01-02",
+        "sha": "093b7927dddbbb14fb607f254ee5d7a44a89df02"
       },
       "latest_release": {
-        "date": "2027-01-01",
-        "tag": "v0.2.2"
+        "date": "2027-01-02",
+        "tag": "v0.2.3"
       },
       "logo": {
         "media_type": "image/svg+xml",
@@ -819,11 +819,11 @@
       "order": 5,
       "packages": [
         {
-          "date": "2027-01-01",
+          "date": "2027-01-02",
           "name": "heic-rs",
           "registry": "crates.io",
           "url": "https://crates.io/crates/heic-rs",
-          "version": "0.2.2"
+          "version": "0.2.3"
         }
       ],
       "replaces": [
@@ -924,7 +924,7 @@
       "accent": "#fcaab6",
       "category": "copyleft",
       "dependencies": {
-        "measured_at": "2027-01-01",
+        "measured_at": "2027-01-02",
         "other_targets": [],
         "ours": {
           "compiled_in": 0,
@@ -955,8 +955,8 @@
       "headline_source": "https://github.com/Avarok-Cybersecurity/heapdex/blob/beac6259228788b8b8384b5f46033646dc8185f7/README.md",
       "id": "heapdex",
       "last_commit": {
-        "date": "2027-01-01",
-        "sha": "28d36f0eb3c287c4513941dc72ba429a2130317c"
+        "date": "2027-01-02",
+        "sha": "521275926b8f4de284f2cee2e94898d07bf7cbcc"
       },
       "latest_release": {
         "date": "2027-01-01",
@@ -1078,7 +1078,7 @@
       "accent": "#fbbf24",
       "category": "copyleft",
       "dependencies": {
-        "measured_at": "2027-01-01",
+        "measured_at": "2027-01-02",
         "other_targets": [],
         "ours": {
           "compiled_in": 16,
@@ -1239,7 +1239,7 @@
       "accent": "#22d3ee",
       "category": "copyleft",
       "dependencies": {
-        "measured_at": "2027-01-01",
+        "measured_at": "2027-01-02",
         "other_targets": [],
         "ours": {
           "compiled_in": 0,
@@ -1410,8 +1410,8 @@
       "headline_source": "https://github.com/Avarok-Cybersecurity/avocet",
       "id": "avocet",
       "last_commit": {
-        "date": "2027-01-01",
-        "sha": "9fb5c141e95b8f1a64b1c0ac4141874f3972cbb4"
+        "date": "2027-01-02",
+        "sha": "cdc30dee86e57c528ac79b4060264bd150cdd7c9"
       },
       "latest_release": null,
       "logo": {
@@ -1490,7 +1490,7 @@
       "accent": "#f0e68c",
       "category": "copyleft",
       "dependencies": {
-        "measured_at": "2027-01-01",
+        "measured_at": "2027-01-02",
         "other_targets": [],
         "ours": {
           "compiled_in": 0,
@@ -1521,8 +1521,8 @@
       "headline_source": "https://github.com/Avarok-Cybersecurity/contourist",
       "id": "contourist",
       "last_commit": {
-        "date": "2027-01-01",
-        "sha": "744767cb9703bfa5dc79dacc2fe81029ca02eb88"
+        "date": "2027-01-02",
+        "sha": "5539e7b7e1dd3fec3c4dbf5e7e1da634b1e216e4"
       },
       "latest_release": {
         "date": "2027-01-01",
@@ -1630,7 +1630,7 @@
       "accent": "#a5b4fc",
       "category": "copyleft",
       "dependencies": {
-        "measured_at": "2027-01-01",
+        "measured_at": "2027-01-02",
         "other_targets": [],
         "ours": {
           "compiled_in": 0,
@@ -1661,8 +1661,8 @@
       "headline_source": "https://github.com/Avarok-Cybersecurity/figtrim/blob/57a1fdaaa80b94b903cc8e6271fa90e1e432e004/README.md",
       "id": "figtrim",
       "last_commit": {
-        "date": "2027-01-01",
-        "sha": "47ac5cc8a403dda0304ffa8f6e56fedaff88e3a1"
+        "date": "2027-01-02",
+        "sha": "2bd81e5df94fc7274f9f3d7273dbb6e32404f955"
       },
       "latest_release": {
         "date": "2026-12-24",
@@ -1784,7 +1784,7 @@
       "accent": "#fdba74",
       "category": "copyleft",
       "dependencies": {
-        "measured_at": "2027-01-01",
+        "measured_at": "2027-01-02",
         "other_targets": [],
         "ours": {
           "compiled_in": 5,
@@ -2265,7 +2265,7 @@
       "accent": "#ff9f85",
       "category": "copyleft",
       "dependencies": {
-        "measured_at": "2027-01-01",
+        "measured_at": "2027-01-02",
         "other_targets": [],
         "ours": {
           "compiled_in": 0,
@@ -2419,7 +2419,7 @@
       "accent": "#a5b4fc",
       "category": "copyleft",
       "dependencies": {
-        "measured_at": "2027-01-01",
+        "measured_at": "2027-01-02",
         "other_targets": [],
         "ours": {
           "compiled_in": 0,
@@ -2575,7 +2575,7 @@
       "accent": "#ff9ec4",
       "category": "copyleft",
       "dependencies": {
-        "measured_at": "2027-01-01",
+        "measured_at": "2027-01-02",
         "other_targets": [],
         "ours": {
           "compiled_in": 4,
@@ -3668,7 +3668,7 @@
       "id": "callgrove",
       "last_commit": {
         "date": "2027-01-02",
-        "sha": "38ea7afd94badc704c29e2b8ad84c331ad6be0ab"
+        "sha": "5d33e5133a319e79e52f361f8d069bd007f4725f"
       },
       "latest_release": {
         "date": "2027-01-02",
@@ -4037,7 +4037,7 @@
       "id": "citadel-workspace",
       "last_commit": {
         "date": "2027-01-02",
-        "sha": "433ba1c1aa98ff7aa091d9a2e734d819daff63a5"
+        "sha": "568c4afd35dc2ed9da32b76cfccc864822ce14fc"
       },
       "latest_release": {
         "date": "2027-01-02",
@@ -4066,7 +4066,7 @@
       "accent": null,
       "category": "security",
       "dependencies": {
-        "measured_at": "2027-01-01",
+        "measured_at": "2027-01-02",
         "other_targets": [],
         "ours": {
           "compiled_in": 0,
@@ -4198,7 +4198,7 @@
       "accent": null,
       "category": "performance",
       "dependencies": {
-        "measured_at": "2027-01-01",
+        "measured_at": "2027-01-02",
         "other_targets": [],
         "ours": {
           "compiled_in": 0,
@@ -4348,7 +4348,7 @@
       "accent": "#fb923c",
       "category": "performance",
       "dependencies": {
-        "measured_at": "2027-01-01",
+        "measured_at": "2027-01-02",
         "other_targets": [],
         "ours": {
           "compiled_in": 0,
@@ -4484,7 +4484,7 @@
       "accent": "#f47cc7",
       "category": "performance",
       "dependencies": {
-        "measured_at": "2027-01-01",
+        "measured_at": "2027-01-02",
         "other_targets": [],
         "ours": {
           "compiled_in": 0,
@@ -4628,7 +4628,7 @@
       "accent": null,
       "category": "performance",
       "dependencies": {
-        "measured_at": "2027-01-01",
+        "measured_at": "2027-01-02",
         "other_targets": [],
         "ours": {
           "compiled_in": 0,

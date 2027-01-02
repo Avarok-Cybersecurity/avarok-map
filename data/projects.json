@@ -5,7 +5,7 @@
     {
       "category": "copyleft",
       "dependencies": {
-        "measured_at": "2027-01-01",
+        "measured_at": "2027-01-02",
         "other_targets": [],
         "ours": {
           "compiled_in": 36,
@@ -102,7 +102,7 @@
     {
       "category": "copyleft",
       "dependencies": {
-        "measured_at": "2027-01-01",
+        "measured_at": "2027-01-02",
         "other_targets": [],
         "ours": {
           "compiled_in": 5,
@@ -110,7 +110,7 @@
           "name": "scribal-md",
           "registry": "pypi",
           "total": 5,
-          "version": "0.1.1"
+          "version": "0.1.2"
         },
         "platform": "x86_64-unknown-linux-gnu",
         "summary": "dependencies: 5, html2text 0",
@@ -127,8 +127,8 @@
       "headline": "15.8× faster than html2text 2025.4.15 on one thread",
       "id": "scribal",
       "latest_release": {
-        "date": "2026-12-31",
-        "tag": "v0.1.1"
+        "date": "2027-01-02",
+        "tag": "v0.1.2"
       },
       "name": "scribal",
       "packages": [
@@ -136,7 +136,7 @@
           "name": "scribal-md",
           "registry": "pypi",
           "url": "https://pypi.org/project/scribal-md/",
-          "version": "0.1.1"
+          "version": "0.1.2"
         }
       ],
       "replaces": [
@@ -177,7 +177,7 @@
     {
       "category": "copyleft",
       "dependencies": {
-        "measured_at": "2027-01-01",
+        "measured_at": "2027-01-02",
         "other_targets": [
           {
             "compiled_in": 0,
@@ -311,7 +311,7 @@
     {
       "category": "copyleft",
       "dependencies": {
-        "measured_at": "2027-01-01",
+        "measured_at": "2027-01-02",
         "other_targets": [],
         "ours": {
           "compiled_in": 0,
@@ -386,7 +386,7 @@
     {
       "category": "copyleft",
       "dependencies": {
-        "measured_at": "2027-01-01",
+        "measured_at": "2027-01-02",
         "other_targets": [],
         "ours": {
           "compiled_in": 0,
@@ -394,7 +394,7 @@
           "name": "heic-rs",
           "registry": "crates.io",
           "total": 6,
-          "version": "0.2.2"
+          "version": "0.2.3"
         },
         "platform": "x86_64-unknown-linux-gnu",
         "summary": "dependencies: 6, heic 24",
@@ -411,8 +411,8 @@
       "headline": "Pure-Rust HEIC, in the browser 2.4× faster than libheif-js on a 2048×1536 image",
       "id": "heic-rs",
       "latest_release": {
-        "date": "2027-01-01",
-        "tag": "v0.2.2"
+        "date": "2027-01-02",
+        "tag": "v0.2.3"
       },
       "name": "heic-rs",
       "packages": [
@@ -420,7 +420,7 @@
           "name": "heic-rs",
           "registry": "crates.io",
           "url": "https://crates.io/crates/heic-rs",
-          "version": "0.2.2"
+          "version": "0.2.3"
         }
       ],
       "replaces": [
@@ -463,7 +463,7 @@
     {
       "category": "copyleft",
       "dependencies": {
-        "measured_at": "2027-01-01",
+        "measured_at": "2027-01-02",
         "other_targets": [],
         "ours": {
           "compiled_in": 0,
@@ -548,7 +548,7 @@
     {
       "category": "copyleft",
       "dependencies": {
-        "measured_at": "2027-01-01",
+        "measured_at": "2027-01-02",
         "other_targets": [],
         "ours": {
           "compiled_in": 16,
@@ -633,7 +633,7 @@
     {
       "category": "copyleft",
       "dependencies": {
-        "measured_at": "2027-01-01",
+        "measured_at": "2027-01-02",
         "other_targets": [],
         "ours": {
           "compiled_in": 0,
@@ -754,7 +754,7 @@
     {
       "category": "copyleft",
       "dependencies": {
-        "measured_at": "2027-01-01",
+        "measured_at": "2027-01-02",
         "other_targets": [],
         "ours": {
           "compiled_in": 0,
@@ -826,7 +826,7 @@
     {
       "category": "copyleft",
       "dependencies": {
-        "measured_at": "2027-01-01",
+        "measured_at": "2027-01-02",
         "other_targets": [],
         "ours": {
           "compiled_in": 0,
@@ -911,7 +911,7 @@
     {
       "category": "copyleft",
       "dependencies": {
-        "measured_at": "2027-01-01",
+        "measured_at": "2027-01-02",
         "other_targets": [],
         "ours": {
           "compiled_in": 5,
@@ -1118,7 +1118,7 @@
     {
       "category": "copyleft",
       "dependencies": {
-        "measured_at": "2027-01-01",
+        "measured_at": "2027-01-02",
         "other_targets": [],
         "ours": {
           "compiled_in": 0,
@@ -1198,7 +1198,7 @@
     {
       "category": "copyleft",
       "dependencies": {
-        "measured_at": "2027-01-01",
+        "measured_at": "2027-01-02",
         "other_targets": [],
         "ours": {
           "compiled_in": 0,
@@ -1278,7 +1278,7 @@
     {
       "category": "copyleft",
       "dependencies": {
-        "measured_at": "2027-01-01",
+        "measured_at": "2027-01-02",
         "other_targets": [],
         "ours": {
           "compiled_in": 4,
@@ -2055,7 +2055,7 @@
     {
       "category": "security",
       "dependencies": {
-        "measured_at": "2027-01-01",
+        "measured_at": "2027-01-02",
         "other_targets": [],
         "ours": {
           "compiled_in": 0,
@@ -2124,7 +2124,7 @@
     {
       "category": "performance",
       "dependencies": {
-        "measured_at": "2027-01-01",
+        "measured_at": "2027-01-02",
         "other_targets": [],
         "ours": {
           "compiled_in": 0,
@@ -2199,7 +2199,7 @@
     {
       "category": "performance",
       "dependencies": {
-        "measured_at": "2027-01-01",
+        "measured_at": "2027-01-02",
         "other_targets": [],
         "ours": {
           "compiled_in": 0,
@@ -2261,7 +2261,7 @@
     {
       "category": "performance",
       "dependencies": {
-        "measured_at": "2027-01-01",
+        "measured_at": "2027-01-02",
         "other_targets": [],
         "ours": {
           "compiled_in": 0,
@@ -2318,7 +2318,7 @@
     {
       "category": "performance",
       "dependencies": {
-        "measured_at": "2027-01-01",
+        "measured_at": "2027-01-02",
         "other_targets": [],
         "ours": {
           "compiled_in": 0,

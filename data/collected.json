@@ -15,7 +15,7 @@
         "url": "https://blog.thomaspbraun.com/"
       }
     ],
-    "source": "https://github.com/tbraun96/tbraun96/blob/e0b4c07ee2d098cdf6579be9ed407f752390c4b9/content/career.json",
+    "source": "https://github.com/tbraun96/tbraun96/blob/659a48e329ddb7df86bebe832947ee818823be0c/content/career.json",
     "website": "https://thomaspbraun.com"
   },
   "live_stats_up": true,
@@ -140,8 +140,8 @@
         "released": false
       },
       "last_commit": {
-        "date": "2027-01-01",
-        "sha": "9fb5c141e95b8f1a64b1c0ac4141874f3972cbb4"
+        "date": "2027-01-02",
+        "sha": "cdc30dee86e57c528ac79b4060264bd150cdd7c9"
       },
       "latest_release": null,
       "logo": {
@@ -217,7 +217,7 @@
       },
       "last_commit": {
         "date": "2027-01-02",
-        "sha": "38ea7afd94badc704c29e2b8ad84c331ad6be0ab"
+        "sha": "5d33e5133a319e79e52f361f8d069bd007f4725f"
       },
       "latest_release": {
         "date": "2027-01-02",
@@ -331,7 +331,7 @@
       },
       "last_commit": {
         "date": "2027-01-02",
-        "sha": "433ba1c1aa98ff7aa091d9a2e734d819daff63a5"
+        "sha": "568c4afd35dc2ed9da32b76cfccc864822ce14fc"
       },
       "latest_release": {
         "date": "2027-01-02",
@@ -356,8 +356,8 @@
         "released": true
       },
       "last_commit": {
-        "date": "2027-01-01",
-        "sha": "744767cb9703bfa5dc79dacc2fe81029ca02eb88"
+        "date": "2027-01-02",
+        "sha": "5539e7b7e1dd3fec3c4dbf5e7e1da634b1e216e4"
       },
       "latest_release": {
         "date": "2027-01-01",
@@ -435,8 +435,8 @@
         "released": true
       },
       "last_commit": {
-        "date": "2027-01-01",
-        "sha": "47ac5cc8a403dda0304ffa8f6e56fedaff88e3a1"
+        "date": "2027-01-02",
+        "sha": "2bd81e5df94fc7274f9f3d7273dbb6e32404f955"
       },
       "latest_release": {
         "date": "2026-12-24",
@@ -657,8 +657,8 @@
         "released": true
       },
       "last_commit": {
-        "date": "2027-01-01",
-        "sha": "28d36f0eb3c287c4513941dc72ba429a2130317c"
+        "date": "2027-01-02",
+        "sha": "521275926b8f4de284f2cee2e94898d07bf7cbcc"
       },
       "latest_release": {
         "date": "2027-01-01",
@@ -710,12 +710,12 @@
         "released": true
       },
       "last_commit": {
-        "date": "2027-01-01",
-        "sha": "4481943d97f766c2ad373e645efd05b0daf3a15d"
+        "date": "2027-01-02",
+        "sha": "093b7927dddbbb14fb607f254ee5d7a44a89df02"
       },
       "latest_release": {
-        "date": "2027-01-01",
-        "tag": "v0.2.2"
+        "date": "2027-01-02",
+        "tag": "v0.2.3"
       },
       "logo": {
         "media_type": "image/svg+xml",
@@ -724,11 +724,11 @@
       },
       "packages": [
         {
-          "date": "2027-01-01",
+          "date": "2027-01-02",
           "name": "heic-rs",
           "registry": "crates.io",
           "url": "https://crates.io/crates/heic-rs",
-          "version": "0.2.2"
+          "version": "0.2.3"
         }
       ],
       "repo": "https://github.com/tbraun96/heic-rs",
@@ -1166,8 +1166,8 @@
         "released": true
       },
       "last_commit": {
-        "date": "2027-01-01",
-        "sha": "de93df3c60c38dcde84c179d2ab904dd60555872"
+        "date": "2027-01-02",
+        "sha": "22e35714e554f5e569fc692f81efd4b8e55f1f13"
       },
       "latest_release": {
         "date": "2026-12-02",
@@ -1373,12 +1373,12 @@
         "released": true
       },
       "last_commit": {
-        "date": "2027-01-01",
-        "sha": "73dc3b3de222b4166b513fbd856bfb5905bf52a6"
+        "date": "2027-01-02",
+        "sha": "9fc3eea32911d7a99c5391cea997059b81b796ef"
       },
       "latest_release": {
-        "date": "2026-12-31",
-        "tag": "v0.1.1"
+        "date": "2027-01-02",
+        "tag": "v0.1.2"
       },
       "logo": {
         "media_type": "image/svg+xml",
@@ -1387,11 +1387,11 @@
       },
       "packages": [
         {
-          "date": "2026-12-24",
+          "date": "2027-01-02",
           "name": "scribal-md",
           "registry": "pypi",
           "url": "https://pypi.org/project/scribal-md/",
-          "version": "0.1.1"
+          "version": "0.1.2"
         }
       ],
       "repo": "https://github.com/Avarok-Cybersecurity/scribal",
@@ -1522,8 +1522,8 @@
         "released": true
       },
       "last_commit": {
-        "date": "2027-01-01",
-        "sha": "0c868c710cc5b649508464b24631e3c10585e71f"
+        "date": "2027-01-02",
+        "sha": "a7b5237af122a6ec85e4cbde2d907bb1fe94afdc"
       },
       "latest_release": {
         "date": "2026-12-31",

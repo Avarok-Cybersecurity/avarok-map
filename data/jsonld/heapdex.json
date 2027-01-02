@@ -15,7 +15,7 @@
     "@type": "Brand",
     "name": "Avarok"
   },
-  "dateModified": "2027-01-01",
+  "dateModified": "2027-01-02",
   "description": "pop 3.38× faster than priority-queue 2.7.0 at one million elements",
   "isSimilarTo": [
     {

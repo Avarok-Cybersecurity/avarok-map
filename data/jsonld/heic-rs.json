@@ -7,7 +7,7 @@
   ],
   "additionalProperty": {
     "@type": "PropertyValue",
-    "name": "dependencies of version 0.2.2, all levels",
+    "name": "dependencies of version 0.2.3, all levels",
     "value": 6
   },
   "applicationCategory": "DeveloperApplication",
@@ -15,7 +15,7 @@
     "@type": "Brand",
     "name": "Avarok"
   },
-  "dateModified": "2027-01-01",
+  "dateModified": "2027-01-02",
   "description": "Pure-Rust HEIC, in the browser 2.4× faster than libheif-js on a 2048×1536 image",
   "isSimilarTo": [
     {
@@ -62,6 +62,6 @@
     "https://github.com/tbraun96/heic-rs",
     "https://crates.io/crates/heic-rs"
   ],
-  "softwareVersion": "0.2.2",
+  "softwareVersion": "0.2.3",
   "url": "https://heic-rs.avarok.net"
 }
