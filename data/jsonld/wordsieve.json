@@ -1,10 +1,15 @@
 {
   "@context": "https://schema.org",
-  "@id": "https://github.com/Avarok-Cybersecurity/wordsieve#software",
+  "@id": "https://wordsieve.avarok.net#software",
   "@type": [
     "SoftwareApplication",
     "Product"
   ],
+  "additionalProperty": {
+    "@type": "PropertyValue",
+    "name": "dependencies of version 0.1.0, all levels",
+    "value": 0
+  },
   "applicationCategory": "DeveloperApplication",
   "brand": {
     "@type": "Brand",
@@ -18,6 +23,11 @@
         "SoftwareApplication",
         "Product"
       ],
+      "additionalProperty": {
+        "@type": "PropertyValue",
+        "name": "dependencies of version 0.4.2, all levels",
+        "value": 2
+      },
       "name": "spellbook",
       "url": "https://crates.io/crates/spellbook"
     }
@@ -28,6 +38,11 @@
         "SoftwareApplication",
         "Product"
       ],
+      "additionalProperty": {
+        "@type": "PropertyValue",
+        "name": "dependencies of version 0.4.2, all levels",
+        "value": 2
+      },
       "name": "spellbook",
       "url": "https://crates.io/crates/spellbook"
     }
@@ -43,5 +58,10 @@
     "name": "Avarok",
     "url": "https://avarok.net"
   },
-  "url": "https://github.com/Avarok-Cybersecurity/wordsieve"
+  "sameAs": [
+    "https://github.com/Avarok-Cybersecurity/wordsieve",
+    "https://crates.io/crates/wordsieve"
+  ],
+  "softwareVersion": "0.1.0",
+  "url": "https://wordsieve.avarok.net"
 }

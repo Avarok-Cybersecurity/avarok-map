@@ -1,0 +1,7 @@
+{
+ "url": "https://api.github.com/repos/Avarok-Cybersecurity/wordsieve/contents/assets/palette.json?ref=491b4d1bf3d956436c8dbe806df981bc89dbc0dd",
+ "accept": "application/vnd.github.raw+json",
+ "status": 200,
+ "contentType": "application/vnd.github.raw+json; charset=utf-8",
+ "bodyBase64": "ewogICJuYW1lIjogIndvcmRzaWV2ZSIsCiAgImFjY2VudCI6IHsgImxpZ2h0IjogIiMwYjVkNmIiLCAiZGFyayI6ICIjNjdkM2U4IiB9LAogICJicmFuZCI6IHsgImxpZ2h0IjogIiNhMzJmNGIiLCAiZGFyayI6ICIjZmY5ZmIyIiB9LAogICJtYXJrIjogewogICAgImxpZ2h0IjogeyAibWVzaCI6ICIjMGI1ZDZiIiwgIndvcmQiOiAiI2M5M2E1YSIgfSwKICAgICJkYXJrIjogeyAibWVzaCI6ICIjNjdkM2U4IiwgIndvcmQiOiAiI2ZmOGZhNiIgfQogIH0KfQo="
+}

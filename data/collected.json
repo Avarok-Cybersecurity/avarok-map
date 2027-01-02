@@ -1779,21 +1779,32 @@
       "accent": "#67d3e8",
       "description": "Spell checking and fast suggestions with Hunspell dictionaries, in Rust. A drop-in replacement for the spellbook crate with no dependencies and no unsafe.",
       "evidence": {
-        "deployed": false,
-        "published": false,
-        "released": false
+        "deployed": true,
+        "published": true,
+        "released": true
       },
       "last_commit": {
         "date": "2027-01-02",
-        "sha": "f8c2fa2253bedf12f3be6cb63989737866c8d572"
+        "sha": "de539859c0e7546d7d831865a1fcb35a9cb9696e"
       },
-      "latest_release": null,
+      "latest_release": {
+        "date": "2027-01-02",
+        "tag": "v0.1.0"
+      },
       "logo": {
         "media_type": "image/svg+xml",
         "path": "assets/mark-ondark.svg",
         "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" fill=\"none\" role=\"img\" aria-label=\"wordsieve\">\n  <title>wordsieve</title>\n  <circle cx=\"8\" cy=\"9\" r=\"5.6\" fill=\"#67d3e8\"/>\n  <circle cx=\"24\" cy=\"9\" r=\"5.6\" fill=\"#67d3e8\"/>\n  <circle cx=\"40\" cy=\"9\" r=\"5.6\" fill=\"#67d3e8\"/>\n  <circle cx=\"56\" cy=\"9\" r=\"5.6\" fill=\"#67d3e8\"/>\n  <circle cx=\"16\" cy=\"24\" r=\"5.6\" fill=\"#67d3e8\"/>\n  <circle cx=\"32\" cy=\"24\" r=\"5.6\" fill=\"#67d3e8\"/>\n  <circle cx=\"48\" cy=\"24\" r=\"5.6\" fill=\"#67d3e8\"/>\n  <circle cx=\"24\" cy=\"39\" r=\"5.6\" fill=\"#67d3e8\"/>\n  <circle cx=\"40\" cy=\"39\" r=\"5.6\" fill=\"#67d3e8\"/>\n  <circle cx=\"32\" cy=\"54\" r=\"7\" fill=\"#ff8fa6\"/>\n</svg>"
       },
-      "packages": [],
+      "packages": [
+        {
+          "date": "2027-01-02",
+          "name": "wordsieve",
+          "registry": "crates.io",
+          "url": "https://crates.io/crates/wordsieve",
+          "version": "0.1.0"
+        }
+      ],
       "repo": "https://github.com/Avarok-Cybersecurity/wordsieve",
       "site": "https://wordsieve.avarok.net",
       "topics": [
@@ -2715,7 +2726,7 @@
     "https://github.com/Avarok-Cybersecurity/vtgrid/blob/c6e4d3a54c0b0faa1cf789219c8cc83d0b617fb9/docs/COMPAT.md": {
       "figures": []
     },
-    "https://github.com/Avarok-Cybersecurity/wordsieve/blob/057952da1812bd392f2848555939a1d7cde68dd2/README.md": {
+    "https://github.com/Avarok-Cybersecurity/wordsieve/blob/de539859c0e7546d7d831865a1fcb35a9cb9696e/README.md": {
       "figures": [
         "0%",
         "1.13x",

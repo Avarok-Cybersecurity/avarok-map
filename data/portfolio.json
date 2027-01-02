@@ -93,7 +93,7 @@
     "Avarok-Cybersecurity/uasift": "12b03a190ded5f79129eac6913d9a103bd14cdb7",
     "Avarok-Cybersecurity/vortex": "d26a28eb7fe2033c19ec02cefb07f6492f22f4c8",
     "Avarok-Cybersecurity/vtgrid": "87e9a2de9d504189d109de0fd69003c81a9a479d",
-    "Avarok-Cybersecurity/wordsieve": "f8c2fa2253bedf12f3be6cb63989737866c8d572",
+    "Avarok-Cybersecurity/wordsieve": "de539859c0e7546d7d831865a1fcb35a9cb9696e",
     "Avarok-Cybersecurity/zstd-rs": "1db46a8e3643b5cde232a69e3350b45aa48d1349",
     "tbraun96/heic-rs": "4481943d97f766c2ad373e645efd05b0daf3a15d",
     "tbraun96/rsadb": "28ae296b54f02de1818724c42817c099ffd0d22a"
@@ -3780,21 +3780,45 @@
     {
       "accent": "#67d3e8",
       "category": "copyleft",
-      "dependencies": null,
+      "dependencies": {
+        "measured_at": "2027-01-02",
+        "other_targets": [],
+        "ours": {
+          "compiled_in": 0,
+          "installed": 0,
+          "name": "wordsieve",
+          "registry": "crates.io",
+          "total": 0,
+          "version": "0.1.0"
+        },
+        "platform": "x86_64-unknown-linux-gnu",
+        "summary": "dependencies: 0, spellbook 2",
+        "target": {
+          "compiled_in": 0,
+          "installed": 2,
+          "name": "spellbook",
+          "registry": "crates.io",
+          "total": 2,
+          "version": "0.4.2"
+        }
+      },
       "description": "Spell checking and fast suggestions with Hunspell dictionaries, in Rust. A drop-in replacement for the spellbook crate with no dependencies and no unsafe.",
       "evidence": {
-        "deployed": false,
-        "published": false,
-        "released": false
+        "deployed": true,
+        "published": true,
+        "released": true
       },
       "headline": "21.77× faster than spellbook 0.4.2 at suggesting corrections for English misspellings",
-      "headline_source": "https://github.com/Avarok-Cybersecurity/wordsieve/blob/057952da1812bd392f2848555939a1d7cde68dd2/README.md",
+      "headline_source": "https://github.com/Avarok-Cybersecurity/wordsieve/blob/de539859c0e7546d7d831865a1fcb35a9cb9696e/README.md",
       "id": "wordsieve",
       "last_commit": {
         "date": "2027-01-02",
-        "sha": "f8c2fa2253bedf12f3be6cb63989737866c8d572"
+        "sha": "de539859c0e7546d7d831865a1fcb35a9cb9696e"
       },
-      "latest_release": null,
+      "latest_release": {
+        "date": "2027-01-02",
+        "tag": "v0.1.0"
+      },
       "logo": {
         "media_type": "image/svg+xml",
         "path": "assets/mark-ondark.svg",
@@ -3802,30 +3826,43 @@
       },
       "name": "wordsieve",
       "order": 26,
-      "packages": [],
+      "packages": [
+        {
+          "date": "2027-01-02",
+          "name": "wordsieve",
+          "registry": "crates.io",
+          "url": "https://crates.io/crates/wordsieve",
+          "version": "0.1.0"
+        }
+      ],
       "replaces": [
         {
           "benchmark": {
             "headline": "21.77× faster at suggesting corrections for English misspellings",
-            "source": "https://github.com/Avarok-Cybersecurity/wordsieve/blob/057952da1812bd392f2848555939a1d7cde68dd2/README.md"
+            "source": "https://github.com/Avarok-Cybersecurity/wordsieve/blob/de539859c0e7546d7d831865a1fcb35a9cb9696e/README.md"
           },
           "license": "MPL-2.0",
           "name": "spellbook",
           "reasons_obsoleted": [
             {
               "kind": "license",
-              "source": "https://github.com/Avarok-Cybersecurity/wordsieve/blob/057952da1812bd392f2848555939a1d7cde68dd2/README.md",
+              "source": "https://github.com/Avarok-Cybersecurity/wordsieve/blob/de539859c0e7546d7d831865a1fcb35a9cb9696e/README.md",
               "text": "MIT OR Apache-2.0; spellbook is MPL-2.0"
             },
             {
               "kind": "speed",
-              "source": "https://github.com/Avarok-Cybersecurity/wordsieve/blob/057952da1812bd392f2848555939a1d7cde68dd2/README.md",
+              "source": "https://github.com/Avarok-Cybersecurity/wordsieve/blob/de539859c0e7546d7d831865a1fcb35a9cb9696e/README.md",
               "text": "21.77× faster than spellbook 0.4.2 at suggesting corrections for English misspellings (0.70 ms against 15.1 ms), 1.13× at the least"
             },
             {
               "kind": "api-compat",
-              "source": "https://github.com/Avarok-Cybersecurity/wordsieve/blob/057952da1812bd392f2848555939a1d7cde68dd2/README.md",
+              "source": "https://github.com/Avarok-Cybersecurity/wordsieve/blob/de539859c0e7546d7d831865a1fcb35a9cb9696e/README.md",
               "text": "A drop-in replacement: rename the dependency, with spellbook's own 136 tests passing unmodified"
+            },
+            {
+              "kind": "supply-chain",
+              "source": "https://github.com/Avarok-Cybersecurity/avarok-map/blob/main/data/dependencies.json",
+              "text": "0 dependencies on all levels; spellbook 0.4.2 has 2"
             }
           ],
           "reference_version": "0.4.2",
@@ -3834,7 +3871,7 @@
         }
       ],
       "repo": "https://github.com/Avarok-Cybersecurity/wordsieve",
-      "site": null,
+      "site": "https://wordsieve.avarok.net",
       "site_design": {
         "density": "airy",
         "glass": {
@@ -3869,8 +3906,8 @@
         "type": "newsreader"
       },
       "site_target": "https://wordsieve.avarok.net",
-      "status": "pending",
-      "status_reason": "not yet published, released or deployed",
+      "status": "active",
+      "status_reason": "published, deployed, released; commit within 14 days",
       "status_source": "derived",
       "tagline": "spell checking and suggestions",
       "topics": [
@@ -4936,9 +4973,9 @@
   "subtitle": "Open-source software from Avarok, by category",
   "title": "The Avarok portfolio",
   "totals": {
-    "active": 30,
+    "active": 31,
     "launched": 7,
-    "pending": 5,
+    "pending": 4,
     "projects": 42
   }
 }
