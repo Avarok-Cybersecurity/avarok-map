@@ -15,7 +15,7 @@
         "url": "https://blog.thomaspbraun.com/"
       }
     ],
-    "source": "https://github.com/tbraun96/tbraun96/blob/2094543a9e5bba9e47af0cf27e72d294938e7691/content/career.json",
+    "source": "https://github.com/tbraun96/tbraun96/blob/9190dc357b1a63e77fa1d63c1d147046d70a0564/content/career.json",
     "website": "https://thomaspbraun.com"
   },
   "live_stats_up": true,
@@ -1021,13 +1021,13 @@
       "accent": "#ffc98a",
       "description": "Quote and unquote strings the way a shell writes them: escape() and unescape() for Rust. A drop-in replacement for the snailquote crate with no dependencies and no unsafe. MIT OR Apache-2.0.",
       "evidence": {
-        "deployed": false,
+        "deployed": true,
         "published": true,
         "released": true
       },
       "last_commit": {
         "date": "2027-01-02",
-        "sha": "c353cbec049000f7ece79662b3c2e26731ab1646"
+        "sha": "309b82cc85d5ae9a39818d595e65866453ce1844"
       },
       "latest_release": {
         "date": "2027-01-02",
@@ -1352,6 +1352,66 @@
         "text-styling",
         "truecolor",
         "zero-allocation"
+      ]
+    },
+    "uasift": {
+      "accent": "#c4b5fd",
+      "description": "User-agent parser for Node.js, browsers and Rust: a drop-in replacement for ua-parser-js 2.0.11, 9.5x faster, without dependencies. MIT OR Apache-2.0.",
+      "evidence": {
+        "deployed": false,
+        "published": true,
+        "released": true
+      },
+      "last_commit": {
+        "date": "2027-01-02",
+        "sha": "4ba143c23ea3c459202fcfcc33bb2d734721181a"
+      },
+      "latest_release": {
+        "date": "2027-01-02",
+        "tag": "v0.1.0"
+      },
+      "logo": {
+        "media_type": "image/svg+xml",
+        "path": "assets/mark-ondark.svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" role=\"img\" aria-label=\"uasift\">\n  <title>uasift</title>\n  <rect x=\"6\" y=\"8\" width=\"52\" height=\"7\" rx=\"3.5\" fill=\"#bef264\"/>\n  <rect x=\"14\" y=\"21\" width=\"36\" height=\"7\" rx=\"3.5\" fill=\"#bef264\"/>\n  <rect x=\"22\" y=\"34\" width=\"20\" height=\"7\" rx=\"3.5\" fill=\"#bef264\"/>\n  <circle cx=\"32\" cy=\"52\" r=\"7\" fill=\"#c4b5fd\"/>\n</svg>"
+      },
+      "packages": [
+        {
+          "date": "2027-01-02",
+          "name": "uasift",
+          "registry": "crates.io",
+          "url": "https://crates.io/crates/uasift",
+          "version": "0.1.0"
+        },
+        {
+          "date": "2027-01-02",
+          "name": "@avarok/uasift",
+          "registry": "npm",
+          "url": "https://www.npmjs.com/package/@avarok/uasift",
+          "version": "0.1.0"
+        }
+      ],
+      "repo": "https://github.com/Avarok-Cybersecurity/uasift",
+      "site": "https://uasift.avarok.net",
+      "topics": [
+        "ai-crawlers",
+        "bot-detection",
+        "browser-detection",
+        "client-hints",
+        "crawler-detection",
+        "device-detection",
+        "drop-in-replacement",
+        "javascript",
+        "no-std",
+        "nodejs",
+        "rust",
+        "typescript",
+        "ua-parser",
+        "ua-parser-js",
+        "user-agent",
+        "user-agent-parser",
+        "useragent",
+        "wasm"
       ]
     },
     "vortex": {
@@ -2145,6 +2205,49 @@
         "6.66x",
         "92%",
         "97%"
+      ]
+    },
+    "https://github.com/Avarok-Cybersecurity/uasift/blob/4ba143c23ea3c459202fcfcc33bb2d734721181a/README.md": {
+      "figures": [
+        "0%",
+        "0.35x",
+        "0.52x",
+        "0.65x",
+        "0.68x",
+        "0.97x",
+        "065%",
+        "1.06x",
+        "1.79x",
+        "1.89x",
+        "100%",
+        "11.38x",
+        "12.60x",
+        "127%",
+        "1x",
+        "2%",
+        "2.16x",
+        "2.22x",
+        "2.30x",
+        "2.40x",
+        "202%",
+        "25%",
+        "26%",
+        "3%",
+        "4.09x",
+        "4.38x",
+        "567%",
+        "6.02x",
+        "6.37x",
+        "70%",
+        "9.5%",
+        "9.55x",
+        "97%",
+        "99.8%"
+      ]
+    },
+    "https://github.com/Avarok-Cybersecurity/uasift/blob/4ba143c23ea3c459202fcfcc33bb2d734721181a/docs/design/04-proof.md": {
+      "figures": [
+        "99.9%"
       ]
     },
     "https://github.com/Avarok-Cybersecurity/vortex/blob/895208c845b71ce5ac0f11c45336b618858e92ef/README.md": {

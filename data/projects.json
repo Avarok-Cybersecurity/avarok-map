@@ -1517,9 +1517,95 @@
         }
       ],
       "repo": "https://github.com/Avarok-Cybersecurity/requote",
-      "site": null,
+      "site": "https://requote.avarok.net",
       "status": "active",
       "tagline": "string quoting and unquoting"
+    },
+    {
+      "category": "copyleft",
+      "dependencies": {
+        "measured_at": "2027-01-02",
+        "other_targets": [],
+        "ours": {
+          "compiled_in": 0,
+          "installed": 0,
+          "name": "@avarok/uasift",
+          "registry": "npm",
+          "total": 0,
+          "version": "0.1.0"
+        },
+        "platform": "x86_64-unknown-linux-gnu",
+        "summary": "dependencies: 0, ua-parser-js 3",
+        "target": {
+          "compiled_in": 0,
+          "installed": 3,
+          "name": "ua-parser-js",
+          "registry": "npm",
+          "total": 3,
+          "version": "2.0.11"
+        }
+      },
+      "description": "User-agent parser for Node.js, browsers and Rust: a drop-in replacement for ua-parser-js 2.0.11, 9.5x faster, without dependencies. MIT OR Apache-2.0.",
+      "headline": "9.55× faster than ua-parser-js 2.0.11 on 10,100 real user agents, with identical results",
+      "id": "uasift",
+      "latest_release": {
+        "date": "2027-01-02",
+        "tag": "v0.1.0"
+      },
+      "name": "uasift",
+      "packages": [
+        {
+          "name": "uasift",
+          "registry": "crates.io",
+          "url": "https://crates.io/crates/uasift",
+          "version": "0.1.0"
+        },
+        {
+          "name": "@avarok/uasift",
+          "registry": "npm",
+          "url": "https://www.npmjs.com/package/@avarok/uasift",
+          "version": "0.1.0"
+        }
+      ],
+      "replaces": [
+        {
+          "benchmark": {
+            "headline": "9.55× faster on 10,100 real user agents, and 2.40× faster than the MIT line 1.0.42",
+            "source": "https://github.com/Avarok-Cybersecurity/uasift/blob/4ba143c23ea3c459202fcfcc33bb2d734721181a/README.md"
+          },
+          "license": "AGPL-3.0-or-later",
+          "name": "ua-parser-js",
+          "reasons_obsoleted": [
+            {
+              "kind": "license",
+              "source": "https://github.com/Avarok-Cybersecurity/uasift/blob/4ba143c23ea3c459202fcfcc33bb2d734721181a/README.md",
+              "text": "MIT OR Apache-2.0; ua-parser-js 2 is AGPL-3.0-or-later, and 1.x is MIT"
+            },
+            {
+              "kind": "speed",
+              "source": "https://github.com/Avarok-Cybersecurity/uasift/blob/4ba143c23ea3c459202fcfcc33bb2d734721181a/README.md",
+              "text": "9.55× faster than ua-parser-js 2.0.11 on 10,100 real user agents (4.21 µs against 40.3 µs); loading it and parsing once 1.06×"
+            },
+            {
+              "kind": "api-compat",
+              "source": "https://github.com/Avarok-Cybersecurity/uasift/blob/4ba143c23ea3c459202fcfcc33bb2d734721181a/docs/design/04-proof.md",
+              "text": "the same interface and, for 26,526 of 26,567 user agents it was not written from, the same results"
+            },
+            {
+              "kind": "supply-chain",
+              "source": "https://github.com/Avarok-Cybersecurity/avarok-map/blob/main/data/dependencies.json",
+              "text": "0 dependencies on all levels; ua-parser-js 2.0.11 has 3"
+            }
+          ],
+          "reference_version": "2.0.11",
+          "registry": "npm:ua-parser-js",
+          "url": "https://www.npmjs.com/package/ua-parser-js"
+        }
+      ],
+      "repo": "https://github.com/Avarok-Cybersecurity/uasift",
+      "site": null,
+      "status": "active",
+      "tagline": "user-agent parser"
     },
     {
       "category": "ai",

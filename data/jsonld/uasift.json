@@ -1,0 +1,67 @@
+{
+  "@context": "https://schema.org",
+  "@id": "https://github.com/Avarok-Cybersecurity/uasift#software",
+  "@type": [
+    "SoftwareApplication",
+    "Product"
+  ],
+  "additionalProperty": {
+    "@type": "PropertyValue",
+    "name": "dependencies of version 0.1.0, all levels",
+    "value": 0
+  },
+  "applicationCategory": "DeveloperApplication",
+  "brand": {
+    "@type": "Brand",
+    "name": "Avarok"
+  },
+  "dateModified": "2027-01-02",
+  "description": "9.55× faster than ua-parser-js 2.0.11 on 10,100 real user agents, with identical results",
+  "isSimilarTo": [
+    {
+      "@type": [
+        "SoftwareApplication",
+        "Product"
+      ],
+      "additionalProperty": {
+        "@type": "PropertyValue",
+        "name": "dependencies of version 2.0.11, all levels",
+        "value": 3
+      },
+      "name": "ua-parser-js",
+      "url": "https://www.npmjs.com/package/ua-parser-js"
+    }
+  ],
+  "mentions": [
+    {
+      "@type": [
+        "SoftwareApplication",
+        "Product"
+      ],
+      "additionalProperty": {
+        "@type": "PropertyValue",
+        "name": "dependencies of version 2.0.11, all levels",
+        "value": 3
+      },
+      "name": "ua-parser-js",
+      "url": "https://www.npmjs.com/package/ua-parser-js"
+    }
+  ],
+  "name": "uasift",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Avarok",
+    "url": "https://avarok.net"
+  },
+  "sameAs": [
+    "https://crates.io/crates/uasift",
+    "https://www.npmjs.com/package/@avarok/uasift"
+  ],
+  "softwareVersion": "0.1.0",
+  "url": "https://github.com/Avarok-Cybersecurity/uasift"
+}

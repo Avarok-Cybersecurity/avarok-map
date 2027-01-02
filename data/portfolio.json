@@ -16,12 +16,12 @@
         "url": "https://blog.thomaspbraun.com/"
       }
     ],
-    "source": "https://github.com/tbraun96/tbraun96/blob/2094543a9e5bba9e47af0cf27e72d294938e7691/content/career.json",
+    "source": "https://github.com/tbraun96/tbraun96/blob/9190dc357b1a63e77fa1d63c1d147046d70a0564/content/career.json",
     "website": "https://thomaspbraun.com"
   },
   "categories": [
     {
-      "count": 20,
+      "count": 21,
       "id": "copyleft",
       "subtitle": "Permissively licensed (MIT OR Apache-2.0) rewrites that outrun the copyleft originals",
       "title": "Making things right: Copyleft is dead"
@@ -79,12 +79,13 @@
     "Avarok-Cybersecurity/mailslit": "42de3ae30e94775a0d257d18e1a78c19b0868724",
     "Avarok-Cybersecurity/perennial": "de93df3c60c38dcde84c179d2ab904dd60555872",
     "Avarok-Cybersecurity/portolan": "ded4e1c3a545adeefc213ec47182d14d6d624ec1",
-    "Avarok-Cybersecurity/requote": "c353cbec049000f7ece79662b3c2e26731ab1646",
+    "Avarok-Cybersecurity/requote": "309b82cc85d5ae9a39818d595e65866453ce1844",
     "Avarok-Cybersecurity/rillz": "5c3160d2876a77a09b7fc9650b2236aebd7eed8f",
     "Avarok-Cybersecurity/scribal": "73dc3b3de222b4166b513fbd856bfb5905bf52a6",
     "Avarok-Cybersecurity/spanwise": "d64ed1a5301f0b7194ad0aa9878dc235ec94ff4e",
     "Avarok-Cybersecurity/swath": "7bfae108f6c4fbef2de6bc17fc191ff8aae50e9f",
     "Avarok-Cybersecurity/tinto": "0c868c710cc5b649508464b24631e3c10585e71f",
+    "Avarok-Cybersecurity/uasift": "4ba143c23ea3c459202fcfcc33bb2d734721181a",
     "Avarok-Cybersecurity/vortex": "d26a28eb7fe2033c19ec02cefb07f6492f22f4c8",
     "Avarok-Cybersecurity/vtgrid": "87e9a2de9d504189d109de0fd69003c81a9a479d",
     "Avarok-Cybersecurity/zstd-rs": "1db46a8e3643b5cde232a69e3350b45aa48d1349",
@@ -2897,7 +2898,7 @@
       },
       "description": "Quote and unquote strings the way a shell writes them: escape() and unescape() for Rust. A drop-in replacement for the snailquote crate with no dependencies and no unsafe. MIT OR Apache-2.0.",
       "evidence": {
-        "deployed": false,
+        "deployed": true,
         "published": true,
         "released": true
       },
@@ -2906,7 +2907,7 @@
       "id": "requote",
       "last_commit": {
         "date": "2027-01-02",
-        "sha": "c353cbec049000f7ece79662b3c2e26731ab1646"
+        "sha": "309b82cc85d5ae9a39818d595e65866453ce1844"
       },
       "latest_release": {
         "date": "2027-01-02",
@@ -2964,7 +2965,7 @@
         }
       ],
       "repo": "https://github.com/Avarok-Cybersecurity/requote",
-      "site": null,
+      "site": "https://requote.avarok.net",
       "site_design": {
         "density": "regular",
         "glass": {
@@ -3000,7 +3001,7 @@
       },
       "site_target": "https://requote.avarok.net",
       "status": "active",
-      "status_reason": "published, released; commit within 14 days",
+      "status_reason": "published, deployed, released; commit within 14 days",
       "status_source": "derived",
       "tagline": "string quoting and unquoting",
       "topics": [
@@ -3021,6 +3022,167 @@
         "unicode",
         "webassembly",
         "zero-dependency"
+      ]
+    },
+    {
+      "accent": "#c4b5fd",
+      "category": "copyleft",
+      "dependencies": {
+        "measured_at": "2027-01-02",
+        "other_targets": [],
+        "ours": {
+          "compiled_in": 0,
+          "installed": 0,
+          "name": "@avarok/uasift",
+          "registry": "npm",
+          "total": 0,
+          "version": "0.1.0"
+        },
+        "platform": "x86_64-unknown-linux-gnu",
+        "summary": "dependencies: 0, ua-parser-js 3",
+        "target": {
+          "compiled_in": 0,
+          "installed": 3,
+          "name": "ua-parser-js",
+          "registry": "npm",
+          "total": 3,
+          "version": "2.0.11"
+        }
+      },
+      "description": "User-agent parser for Node.js, browsers and Rust: a drop-in replacement for ua-parser-js 2.0.11, 9.5x faster, without dependencies. MIT OR Apache-2.0.",
+      "evidence": {
+        "deployed": false,
+        "published": true,
+        "released": true
+      },
+      "headline": "9.55× faster than ua-parser-js 2.0.11 on 10,100 real user agents, with identical results",
+      "headline_source": "https://github.com/Avarok-Cybersecurity/uasift/blob/4ba143c23ea3c459202fcfcc33bb2d734721181a/README.md",
+      "id": "uasift",
+      "last_commit": {
+        "date": "2027-01-02",
+        "sha": "4ba143c23ea3c459202fcfcc33bb2d734721181a"
+      },
+      "latest_release": {
+        "date": "2027-01-02",
+        "tag": "v0.1.0"
+      },
+      "logo": {
+        "media_type": "image/svg+xml",
+        "path": "assets/mark-ondark.svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" role=\"img\" aria-label=\"uasift\">\n  <title>uasift</title>\n  <rect x=\"6\" y=\"8\" width=\"52\" height=\"7\" rx=\"3.5\" fill=\"#bef264\"/>\n  <rect x=\"14\" y=\"21\" width=\"36\" height=\"7\" rx=\"3.5\" fill=\"#bef264\"/>\n  <rect x=\"22\" y=\"34\" width=\"20\" height=\"7\" rx=\"3.5\" fill=\"#bef264\"/>\n  <circle cx=\"32\" cy=\"52\" r=\"7\" fill=\"#c4b5fd\"/>\n</svg>"
+      },
+      "name": "uasift",
+      "order": 21,
+      "packages": [
+        {
+          "date": "2027-01-02",
+          "name": "uasift",
+          "registry": "crates.io",
+          "url": "https://crates.io/crates/uasift",
+          "version": "0.1.0"
+        },
+        {
+          "date": "2027-01-02",
+          "name": "@avarok/uasift",
+          "registry": "npm",
+          "url": "https://www.npmjs.com/package/@avarok/uasift",
+          "version": "0.1.0"
+        }
+      ],
+      "replaces": [
+        {
+          "benchmark": {
+            "headline": "9.55× faster on 10,100 real user agents, and 2.40× faster than the MIT line 1.0.42",
+            "source": "https://github.com/Avarok-Cybersecurity/uasift/blob/4ba143c23ea3c459202fcfcc33bb2d734721181a/README.md"
+          },
+          "license": "AGPL-3.0-or-later",
+          "name": "ua-parser-js",
+          "reasons_obsoleted": [
+            {
+              "kind": "license",
+              "source": "https://github.com/Avarok-Cybersecurity/uasift/blob/4ba143c23ea3c459202fcfcc33bb2d734721181a/README.md",
+              "text": "MIT OR Apache-2.0; ua-parser-js 2 is AGPL-3.0-or-later, and 1.x is MIT"
+            },
+            {
+              "kind": "speed",
+              "source": "https://github.com/Avarok-Cybersecurity/uasift/blob/4ba143c23ea3c459202fcfcc33bb2d734721181a/README.md",
+              "text": "9.55× faster than ua-parser-js 2.0.11 on 10,100 real user agents (4.21 µs against 40.3 µs); loading it and parsing once 1.06×"
+            },
+            {
+              "kind": "api-compat",
+              "source": "https://github.com/Avarok-Cybersecurity/uasift/blob/4ba143c23ea3c459202fcfcc33bb2d734721181a/docs/design/04-proof.md",
+              "text": "the same interface and, for 26,526 of 26,567 user agents it was not written from, the same results"
+            },
+            {
+              "kind": "supply-chain",
+              "source": "https://github.com/Avarok-Cybersecurity/avarok-map/blob/main/data/dependencies.json",
+              "text": "0 dependencies on all levels; ua-parser-js 2.0.11 has 3"
+            }
+          ],
+          "reference_version": "2.0.11",
+          "registry": "npm:ua-parser-js",
+          "url": "https://www.npmjs.com/package/ua-parser-js"
+        }
+      ],
+      "repo": "https://github.com/Avarok-Cybersecurity/uasift",
+      "site": null,
+      "site_design": {
+        "density": "regular",
+        "glass": {
+          "blur": "mid",
+          "pattern": "frosted",
+          "tint": "milk"
+        },
+        "hero": "code",
+        "mode": "auto",
+        "motion": "subtle",
+        "palette": {
+          "accent": {
+            "dark": "#c4b5fd",
+            "light": "#6d28d9"
+          },
+          "brand": {
+            "dark": "#bef264",
+            "light": "#4d7c0f"
+          },
+          "neutral": "cool"
+        },
+        "seed": 1530927164,
+        "shape": {
+          "border": "hairline",
+          "radius": "round"
+        },
+        "template": "reeded",
+        "texture": {
+          "field": "grid",
+          "grain": "fine"
+        },
+        "type": "sora"
+      },
+      "site_target": "https://uasift.avarok.net",
+      "status": "active",
+      "status_reason": "published, released; commit within 14 days",
+      "status_source": "derived",
+      "tagline": "user-agent parser",
+      "topics": [
+        "ai-crawlers",
+        "bot-detection",
+        "browser-detection",
+        "client-hints",
+        "crawler-detection",
+        "device-detection",
+        "drop-in-replacement",
+        "javascript",
+        "no-std",
+        "nodejs",
+        "rust",
+        "typescript",
+        "ua-parser",
+        "ua-parser-js",
+        "user-agent",
+        "user-agent-parser",
+        "useragent",
+        "wasm"
       ]
     },
     {
@@ -3921,9 +4083,9 @@
   "subtitle": "Open-source software from Avarok, by category",
   "title": "The Avarok portfolio",
   "totals": {
-    "active": 24,
+    "active": 25,
     "launched": 7,
     "pending": 4,
-    "projects": 35
+    "projects": 36
   }
 }
