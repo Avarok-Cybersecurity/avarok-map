@@ -46,6 +46,29 @@
         "version": "16.1.2"
       }
     },
+    "callgrove": {
+      "measured_at": "2027-01-02",
+      "other_targets": [],
+      "ours": {
+        "compiled_in": 0,
+        "installed": 0,
+        "name": "callgrove",
+        "packages": [],
+        "registry": "crates.io",
+        "total": 0,
+        "version": "0.1.0"
+      },
+      "platform": "x86_64-unknown-linux-gnu",
+      "target": {
+        "compiled_in": 0,
+        "installed": 0,
+        "name": "gprof2dot",
+        "packages": [],
+        "registry": "pypi",
+        "total": 0,
+        "version": "2026.12.5"
+      }
+    },
     "citadel-protocol": {
       "measured_at": "2027-01-01",
       "other_targets": [],

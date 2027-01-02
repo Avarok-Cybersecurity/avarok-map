@@ -1,0 +1,7 @@
+{
+ "url": "https://api.github.com/repos/Avarok-Cybersecurity/callgrove/contents/assets/palette.json?ref=38ea7afd94badc704c29e2b8ad84c331ad6be0ab",
+ "accept": "application/vnd.github.raw+json",
+ "status": 200,
+ "contentType": "application/vnd.github.raw+json; charset=utf-8",
+ "bodyBase64": "ewogICJuYW1lIjogImNhbGxncm92ZSIsCiAgImFjY2VudCI6IHsgImxpZ2h0IjogIiMzZjYyMTIiLCAiZGFyayI6ICIjYmVmMjY0IiB9LAogICJicmFuZCI6IHsgImxpZ2h0IjogIiM5ZDE3NGQiLCAiZGFyayI6ICIjZjlhOGQ0IiB9LAogICJtYXJrIjogewogICAgImxpZ2h0IjogeyAidHJlZSI6ICIjNGQ3YzBmIiwgImhvdCI6ICIjYmUxODVkIiB9LAogICAgImRhcmsiOiB7ICJ0cmVlIjogIiNiZWYyNjQiLCAiaG90IjogIiNmOWE4ZDQiIH0KICB9Cn0K"
+}

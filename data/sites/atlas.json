@@ -170,8 +170,15 @@
       "headline": "27.6× faster than crudini 0.9.6 in a shell script that sets 100 options in PHP's php.ini, and 11.2× with all changes in one call",
       "id": "tuckpoint",
       "name": "tuckpoint",
-      "site": "https://github.com/Avarok-Cybersecurity/tuckpoint",
+      "site": "https://tuckpoint.avarok.net",
       "tagline": "INI files from the shell"
+    },
+    {
+      "headline": "10.8× faster than gprof2dot 2026.12.5 from the cProfile file of a Sphinx build to the graph",
+      "id": "callgrove",
+      "name": "callgrove",
+      "site": "https://callgrove.avarok.net",
+      "tagline": "call graphs from profiles"
     },
     {
       "headline": "A dedicated effort to make an optimized, bleeding edge vLLM image using Docker to support DGX comprehensively",

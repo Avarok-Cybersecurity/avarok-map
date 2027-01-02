@@ -1838,9 +1838,84 @@
         }
       ],
       "repo": "https://github.com/Avarok-Cybersecurity/tuckpoint",
-      "site": null,
+      "site": "https://tuckpoint.avarok.net",
       "status": "active",
       "tagline": "INI files from the shell"
+    },
+    {
+      "category": "copyleft",
+      "dependencies": {
+        "measured_at": "2027-01-02",
+        "other_targets": [],
+        "ours": {
+          "compiled_in": 0,
+          "installed": 0,
+          "name": "callgrove",
+          "registry": "crates.io",
+          "total": 0,
+          "version": "0.1.0"
+        },
+        "platform": "x86_64-unknown-linux-gnu",
+        "summary": "dependencies: 0, gprof2dot 0",
+        "target": {
+          "compiled_in": 0,
+          "installed": 0,
+          "name": "gprof2dot",
+          "registry": "pypi",
+          "total": 0,
+          "version": "2026.12.5"
+        }
+      },
+      "description": "Call graphs from profiler output: a drop-in replacement for the gprof2dot 2026.12.5 command, written in Rust. Reads cProfile, perf, callgrind, gprof, folded stacks and more, writes the same Graphviz dot text. One program, no Python, no dependencies, no unsafe. MIT OR Apache-2.0.",
+      "headline": "10.8× faster than gprof2dot 2026.12.5 from the cProfile file of a Sphinx build to the graph",
+      "id": "callgrove",
+      "latest_release": {
+        "date": "2027-01-02",
+        "tag": "v0.1.0"
+      },
+      "name": "callgrove",
+      "packages": [
+        {
+          "name": "callgrove",
+          "registry": "crates.io",
+          "url": "https://crates.io/crates/callgrove",
+          "version": "0.1.0"
+        }
+      ],
+      "replaces": [
+        {
+          "benchmark": {
+            "headline": "10.1× to 93.6× faster on 13 recorded profiles, Python's start included",
+            "source": "https://github.com/Avarok-Cybersecurity/callgrove/blob/38ea7afd94badc704c29e2b8ad84c331ad6be0ab/README.md"
+          },
+          "license": "LGPL-3.0",
+          "name": "gprof2dot",
+          "reasons_obsoleted": [
+            {
+              "kind": "license",
+              "source": "https://github.com/Avarok-Cybersecurity/callgrove/blob/38ea7afd94badc704c29e2b8ad84c331ad6be0ab/README.md",
+              "text": "MIT OR Apache-2.0; gprof2dot is LGPL-3.0"
+            },
+            {
+              "kind": "speed",
+              "source": "https://github.com/Avarok-Cybersecurity/callgrove/blob/38ea7afd94badc704c29e2b8ad84c331ad6be0ab/README.md",
+              "text": "10.8× faster than gprof2dot 2026.12.5 from the cProfile file of a Sphinx build to the graph (13.0 ms against 139 ms), 10.1× at the least"
+            },
+            {
+              "kind": "api-compat",
+              "source": "https://github.com/Avarok-Cybersecurity/callgrove/blob/38ea7afd94badc704c29e2b8ad84c331ad6be0ab/README.md",
+              "text": "the same command line and the same Graphviz text for all nine formats; a program, not a Python module"
+            }
+          ],
+          "reference_version": "2026.12.5",
+          "registry": "pypi:gprof2dot",
+          "url": "https://pypi.org/project/gprof2dot/"
+        }
+      ],
+      "repo": "https://github.com/Avarok-Cybersecurity/callgrove",
+      "site": "https://callgrove.avarok.net",
+      "status": "active",
+      "tagline": "call graphs from profiles"
     },
     {
       "category": "ai",

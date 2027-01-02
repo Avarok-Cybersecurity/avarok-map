@@ -1,0 +1,7 @@
+{
+ "url": "https://api.github.com/repos/Avarok-Cybersecurity/tuckpoint/contents/assets/palette.json?ref=e25d47409e58ef58a86538d287aade5c6ebdf0a9",
+ "accept": "application/vnd.github.raw+json",
+ "status": 200,
+ "contentType": "application/vnd.github.raw+json; charset=utf-8",
+ "bodyBase64": "ewogICJuYW1lIjogInR1Y2twb2ludCIsCiAgImFjY2VudCI6IHsgImxpZ2h0IjogIiM5ZjIyNDEiLCAiZGFyayI6ICIjZmZhOGI1IiB9LAogICJicmFuZCI6IHsgImxpZ2h0IjogIiMxNTVlNzUiLCAiZGFyayI6ICIjN2RkY2VmIiB9LAogICJtYXJrIjogewogICAgImxpZ2h0IjogeyAiYnJhY2tldCI6ICIjOWYyMjQxIiwgImxpbmUiOiAiIzlhOTNhMCIsICJqb2ludCI6ICIjMGU3NDkwIiB9LAogICAgImRhcmsiOiB7ICJicmFja2V0IjogIiNmZjhmYTEiLCAibGluZSI6ICIjNmY2ODc4IiwgImpvaW50IjogIiM2N2U4ZjkiIH0KICB9Cn0K"
+}
