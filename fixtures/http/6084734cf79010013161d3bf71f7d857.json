@@ -1,0 +1,7 @@
+{
+ "url": "https://api.github.com/repos/Avarok-Cybersecurity/billhook/contents/assets/palette.json?ref=18f40ae345fdc02dca0fe2597590ec6fc0437bf6",
+ "accept": "application/vnd.github.raw+json",
+ "status": 200,
+ "contentType": "application/vnd.github.raw+json; charset=utf-8",
+ "bodyBase64": "ewogICJuYW1lIjogImJpbGxob29rIiwKICAiYWNjZW50IjogeyAibGlnaHQiOiAiIzNmNjIxMiIsICJkYXJrIjogIiNiZWYyNjQiIH0sCiAgImJyYW5kIjogeyAibGlnaHQiOiAiIzlhMzQxMiIsICJkYXJrIjogIiNmZGJhNzQiIH0sCiAgIm1hcmsiOiB7CiAgICAibGlnaHQiOiB7ICJwYXRoIjogIiMzZjYyMTIiLCAiYmxhZGUiOiAiI2MyNDEwYyIgfSwKICAgICJkYXJrIjogeyAicGF0aCI6ICIjYmVmMjY0IiwgImJsYWRlIjogIiNmYjkyM2MiIH0KICB9Cn0K"
+}

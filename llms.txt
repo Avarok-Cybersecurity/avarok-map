@@ -30,6 +30,7 @@ Permissively licensed (MIT OR Apache-2.0) rewrites that outrun the copyleft orig
 - [requote](https://requote.avarok.net): 19.72× faster than snailquote 0.3.1 at escaping 4,096 real commit titles. Launched, in active development; replaces snailquote 0.3.1 · GPL-3.0-only; dependencies: 0, snailquote 7; source: https://github.com/Avarok-Cybersecurity/requote.
 - [uasift](https://uasift.avarok.net): 9.55× faster than ua-parser-js 2.0.11 on 10,100 real user agents, with identical results. Launched, in active development; replaces ua-parser-js 2.0.11 · AGPL-3.0-or-later; dependencies: 0, ua-parser-js 3; source: https://github.com/Avarok-Cybersecurity/uasift.
 - [jsontint](https://github.com/Avarok-Cybersecurity/jsontint): 7.86× faster than colored_json 5.0.0 at colouring 632 KB of real JSON text. Launched, in active development; replaces colored_json 5.0.0 · EPL-2.0; dependencies: 0, colored_json 7.
+- [billhook](https://github.com/Avarok-Cybersecurity/billhook): 1,716× faster than tred 16.1.2 on the commit graph of Git 2.47.0, and 1.88× on the graph that gains least. Launched, in active development; replaces tred 16.1.2 · EPL-2.0; dependencies: 0, tred not counted.
 
 ## AI / Inference
 

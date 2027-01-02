@@ -16,12 +16,12 @@
         "url": "https://blog.thomaspbraun.com/"
       }
     ],
-    "source": "https://github.com/tbraun96/tbraun96/blob/ed8dd902bc7bc9ae46e49c0930fbcdfaa09fb569/content/career.json",
+    "source": "https://github.com/tbraun96/tbraun96/blob/4bbe882c59646b854c4d2c275a8c375d45e3fc9f/content/career.json",
     "website": "https://thomaspbraun.com"
   },
   "categories": [
     {
-      "count": 22,
+      "count": 23,
       "id": "copyleft",
       "subtitle": "Permissively licensed (MIT OR Apache-2.0) rewrites that outrun the copyleft originals",
       "title": "Making things right: Copyleft is dead"
@@ -59,6 +59,7 @@
     "Avarok-Cybersecurity/atlas": "eae65c07a0daa8073a9edff77199a45254bfa34a",
     "Avarok-Cybersecurity/atsgate": "fe89a9f5874d0fd0756816a4c6569adaa57a5fce",
     "Avarok-Cybersecurity/avocet": "9fb5c141e95b8f1a64b1c0ac4141874f3972cbb4",
+    "Avarok-Cybersecurity/billhook": "18f40ae345fdc02dca0fe2597590ec6fc0437bf6",
     "Avarok-Cybersecurity/ccox": "75f9c887a3b733f840b7dc6248c6187913664617",
     "Avarok-Cybersecurity/citadel-workspace": "433ba1c1aa98ff7aa091d9a2e734d819daff63a5",
     "Avarok-Cybersecurity/contourist": "744767cb9703bfa5dc79dacc2fe81029ca02eb88",
@@ -3215,7 +3216,7 @@
       "evidence": {
         "deployed": false,
         "published": true,
-        "released": false
+        "released": true
       },
       "headline": "7.86× faster than colored_json 5.0.0 at colouring 632 KB of real JSON text",
       "headline_source": "https://github.com/Avarok-Cybersecurity/jsontint/blob/bc7411f4cc07357cdb047ca240f390870a5c7420/README.md",
@@ -3224,7 +3225,10 @@
         "date": "2027-01-02",
         "sha": "bc7411f4cc07357cdb047ca240f390870a5c7420"
       },
-      "latest_release": null,
+      "latest_release": {
+        "date": "2027-01-02",
+        "tag": "v0.1.0"
+      },
       "logo": {
         "media_type": "image/svg+xml",
         "path": "assets/mark-ondark.svg",
@@ -3308,7 +3312,7 @@
       },
       "site_target": "https://jsontint.avarok.net",
       "status": "active",
-      "status_reason": "published; commit within 14 days",
+      "status_reason": "published, released; commit within 14 days",
       "status_source": "derived",
       "tagline": "coloured JSON for the terminal",
       "topics": [
@@ -3329,6 +3333,150 @@
         "terminal-colors",
         "webassembly",
         "zero-dependency"
+      ]
+    },
+    {
+      "accent": "#bef264",
+      "category": "copyleft",
+      "dependencies": {
+        "measured_at": "2027-01-02",
+        "other_targets": [],
+        "ours": {
+          "compiled_in": 0,
+          "installed": 0,
+          "name": "billhook",
+          "registry": "crates.io",
+          "total": 0,
+          "version": "0.1.0"
+        },
+        "platform": "x86_64-unknown-linux-gnu",
+        "summary": "dependencies: 0, tred not counted",
+        "target": {
+          "compiled_in": null,
+          "installed": null,
+          "name": "graphviz/graphviz",
+          "registry": "github",
+          "total": null,
+          "version": "16.1.2"
+        }
+      },
+      "description": "Removes the edges of a Graphviz DOT graph that longer paths already imply (transitive reduction, the job of tred) and leaves the rest of the text as it was. A Rust program and library without dependencies or unsafe code.",
+      "evidence": {
+        "deployed": false,
+        "published": true,
+        "released": true
+      },
+      "headline": "1,716× faster than tred 16.1.2 on the commit graph of Git 2.47.0, and 1.88× on the graph that gains least",
+      "headline_source": "https://github.com/Avarok-Cybersecurity/billhook/blob/18f40ae345fdc02dca0fe2597590ec6fc0437bf6/README.md",
+      "id": "billhook",
+      "last_commit": {
+        "date": "2027-01-02",
+        "sha": "18f40ae345fdc02dca0fe2597590ec6fc0437bf6"
+      },
+      "latest_release": {
+        "date": "2027-01-02",
+        "tag": "v0.1.0"
+      },
+      "logo": {
+        "media_type": "image/svg+xml",
+        "path": "assets/mark-ondark.svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" fill=\"none\" role=\"img\" aria-label=\"billhook\">\n  <title>billhook</title>\n  <path d=\"M30 9 L11 32 L30 55\" stroke=\"#bef264\" stroke-width=\"5\" stroke-linejoin=\"round\"/>\n  <path d=\"M30 9 C40 12 45 16 47 20 M30 55 C40 52 45 48 47 44\" stroke=\"#bef264\" stroke-width=\"5\" stroke-linecap=\"round\"/>\n  <circle cx=\"30\" cy=\"9\" r=\"7\" fill=\"#bef264\"/>\n  <circle cx=\"11\" cy=\"32\" r=\"7\" fill=\"#bef264\"/>\n  <circle cx=\"30\" cy=\"55\" r=\"7\" fill=\"#bef264\"/>\n  <path d=\"M60 20 C46 24 36 30 30 32 C38 38 50 39 60 32 Z\" fill=\"#fb923c\"/>\n</svg>"
+      },
+      "name": "billhook",
+      "order": 23,
+      "packages": [
+        {
+          "date": "2027-01-02",
+          "name": "billhook",
+          "registry": "crates.io",
+          "url": "https://crates.io/crates/billhook",
+          "version": "0.1.0"
+        }
+      ],
+      "replaces": [
+        {
+          "benchmark": {
+            "headline": "1,716× faster on the commit graph of Git 2.47.0",
+            "source": "https://github.com/Avarok-Cybersecurity/billhook/blob/18f40ae345fdc02dca0fe2597590ec6fc0437bf6/README.md"
+          },
+          "license": "EPL-2.0",
+          "name": "tred",
+          "reasons_obsoleted": [
+            {
+              "kind": "license",
+              "source": "https://github.com/Avarok-Cybersecurity/billhook/blob/18f40ae345fdc02dca0fe2597590ec6fc0437bf6/README.md",
+              "text": "MIT OR Apache-2.0; Graphviz is EPL-2.0"
+            },
+            {
+              "kind": "speed",
+              "source": "https://github.com/Avarok-Cybersecurity/billhook/blob/18f40ae345fdc02dca0fe2597590ec6fc0437bf6/README.md",
+              "text": "1,716× faster than tred 16.1.2 on the commit graph of Git 2.47.0 (129 ms vs 221 s), 7.09× on the packages of Debian 12, and 1.88× at the least"
+            },
+            {
+              "kind": "api-compat",
+              "source": "https://github.com/Avarok-Cybersecurity/billhook/blob/18f40ae345fdc02dca0fe2597590ec6fc0437bf6/README.md",
+              "text": "The options of tred, and the same graph wherever there is no cycle; comments and layout stay. It does this one job of Graphviz and draws nothing"
+            }
+          ],
+          "reference_version": "16.1.2",
+          "registry": "github:graphviz/graphviz",
+          "url": "https://graphviz.org/docs/cli/tred/"
+        }
+      ],
+      "repo": "https://github.com/Avarok-Cybersecurity/billhook",
+      "site": null,
+      "site_design": {
+        "density": "regular",
+        "hero": "chart",
+        "mode": "light",
+        "motion": "subtle",
+        "palette": {
+          "accent": {
+            "dark": "#bef264",
+            "light": "#3f6212"
+          },
+          "brand": {
+            "dark": "#fdba74",
+            "light": "#9a3412"
+          },
+          "neutral": "warm"
+        },
+        "seed": 1328199869,
+        "shape": {
+          "border": "hairline",
+          "radius": "sharp"
+        },
+        "template": "blueprint",
+        "texture": {
+          "field": "contour",
+          "grain": "fine"
+        },
+        "type": "sora"
+      },
+      "site_target": "https://billhook.avarok.net",
+      "status": "active",
+      "status_reason": "published, released; commit within 14 days",
+      "status_source": "derived",
+      "tagline": "fewer arrows in DOT graphs",
+      "topics": [
+        "cli",
+        "command-line-tool",
+        "dag",
+        "dependency-graph",
+        "directed-graph",
+        "dot",
+        "dot-language",
+        "graph",
+        "graph-algorithms",
+        "graphviz",
+        "no-std",
+        "parser",
+        "rust",
+        "rust-library",
+        "transitive-reduction",
+        "tred",
+        "visualization",
+        "webassembly"
       ]
     },
     {
@@ -4229,9 +4377,9 @@
   "subtitle": "Open-source software from Avarok, by category",
   "title": "The Avarok portfolio",
   "totals": {
-    "active": 26,
+    "active": 27,
     "launched": 7,
     "pending": 4,
-    "projects": 37
+    "projects": 38
   }
 }

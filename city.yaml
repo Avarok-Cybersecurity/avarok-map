@@ -832,6 +832,39 @@ projects:
             source: https://github.com/Avarok-Cybersecurity/jsontint/blob/bc7411f4cc07357cdb047ca240f390870a5c7420/README.md
     site_design: {"template": "gazette", "seed": 2718440193, "mode": "auto", "palette": {"accent": {"light": "#0b6b4f", "dark": "#7ce8b9"}, "brand": {"light": "#5b2bb5", "dark": "#c3a6ff"}, "neutral": "cool"}, "type": "unbounded", "hero": "code", "texture": {"grain": "fine", "field": "rays"}, "shape": {"radius": "soft", "border": "hairline"}, "density": "regular", "motion": "subtle"}
 
+  - id: billhook
+    name: billhook
+    tagline: fewer arrows in DOT graphs
+    repo: Avarok-Cybersecurity/billhook
+    site: null
+    category: copyleft
+    order: 23
+    status: null
+    headline:
+      text: "1,716× faster than tred 16.1.2 on the commit graph of Git 2.47.0, and 1.88× on the graph that gains least"
+      source: https://github.com/Avarok-Cybersecurity/billhook/blob/18f40ae345fdc02dca0fe2597590ec6fc0437bf6/README.md
+    packages: [{ registry: crates.io, name: billhook }]
+    replaces:
+      - name: "tred"
+        url: https://graphviz.org/docs/cli/tred/
+        registry: "github:graphviz/graphviz"
+        license: "EPL-2.0"
+        reference_version: "16.1.2"
+        benchmark:
+          headline: "1,716× faster on the commit graph of Git 2.47.0"
+          source: https://github.com/Avarok-Cybersecurity/billhook/blob/18f40ae345fdc02dca0fe2597590ec6fc0437bf6/README.md
+        reasons_obsoleted:
+          - kind: license
+            text: "MIT OR Apache-2.0; Graphviz is EPL-2.0"
+            source: https://github.com/Avarok-Cybersecurity/billhook/blob/18f40ae345fdc02dca0fe2597590ec6fc0437bf6/README.md
+          - kind: speed
+            text: "1,716× faster than tred 16.1.2 on the commit graph of Git 2.47.0 (129 ms vs 221 s), 7.09× on the packages of Debian 12, and 1.88× at the least"
+            source: https://github.com/Avarok-Cybersecurity/billhook/blob/18f40ae345fdc02dca0fe2597590ec6fc0437bf6/README.md
+          - kind: api-compat
+            text: "The options of tred, and the same graph wherever there is no cycle; comments and layout stay. It does this one job of Graphviz and draws nothing"
+            source: https://github.com/Avarok-Cybersecurity/billhook/blob/18f40ae345fdc02dca0fe2597590ec6fc0437bf6/README.md
+    site_design: {"template": "blueprint", "seed": 1328199869, "mode": "light", "palette": {"accent": {"light": "#3f6212", "dark": "#bef264"}, "brand": {"light": "#9a3412", "dark": "#fdba74"}, "neutral": "warm"}, "type": "sora", "hero": "chart", "texture": {"grain": "fine", "field": "contour"}, "shape": {"radius": "sharp", "border": "hairline"}, "density": "regular", "motion": "subtle"}
+
   - id: atlas
     name: atlas
     tagline: LLM inference engine
