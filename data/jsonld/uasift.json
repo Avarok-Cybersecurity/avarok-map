@@ -1,6 +1,6 @@
 {
   "@context": "https://schema.org",
-  "@id": "https://github.com/Avarok-Cybersecurity/uasift#software",
+  "@id": "https://uasift.avarok.net#software",
   "@type": [
     "SoftwareApplication",
     "Product"
@@ -59,9 +59,10 @@
     "url": "https://avarok.net"
   },
   "sameAs": [
+    "https://github.com/Avarok-Cybersecurity/uasift",
     "https://crates.io/crates/uasift",
     "https://www.npmjs.com/package/@avarok/uasift"
   ],
   "softwareVersion": "0.1.0",
-  "url": "https://github.com/Avarok-Cybersecurity/uasift"
+  "url": "https://uasift.avarok.net"
 }

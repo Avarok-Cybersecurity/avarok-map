@@ -16,12 +16,12 @@
         "url": "https://blog.thomaspbraun.com/"
       }
     ],
-    "source": "https://github.com/tbraun96/tbraun96/blob/9190dc357b1a63e77fa1d63c1d147046d70a0564/content/career.json",
+    "source": "https://github.com/tbraun96/tbraun96/blob/ed8dd902bc7bc9ae46e49c0930fbcdfaa09fb569/content/career.json",
     "website": "https://thomaspbraun.com"
   },
   "categories": [
     {
-      "count": 21,
+      "count": 22,
       "id": "copyleft",
       "subtitle": "Permissively licensed (MIT OR Apache-2.0) rewrites that outrun the copyleft originals",
       "title": "Making things right: Copyleft is dead"
@@ -72,6 +72,7 @@
     "Avarok-Cybersecurity/hewstone": "8e631a9d67cdf8dd6cdaaf3602dd07ac076d7cda",
     "Avarok-Cybersecurity/hueline": "d4cfa6dc403dfb72cfa0db938be11c0d894deb4c",
     "Avarok-Cybersecurity/intersession-layer-messaging": "60b7f44ee1fe12e69cc9ecfd2971e92d46489fe5",
+    "Avarok-Cybersecurity/jsontint": "bc7411f4cc07357cdb047ca240f390870a5c7420",
     "Avarok-Cybersecurity/kyber-pke": "76fc305b05f8970278592152bfb06e585eb1288f",
     "Avarok-Cybersecurity/lattice-db": "6631a825178ec7cfd396e54b20552ee5b32d91cc",
     "Avarok-Cybersecurity/leafmark": "8fc08baceeef200f93f1fa4a414cc553cc4258f2",
@@ -85,7 +86,7 @@
     "Avarok-Cybersecurity/spanwise": "d64ed1a5301f0b7194ad0aa9878dc235ec94ff4e",
     "Avarok-Cybersecurity/swath": "7bfae108f6c4fbef2de6bc17fc191ff8aae50e9f",
     "Avarok-Cybersecurity/tinto": "0c868c710cc5b649508464b24631e3c10585e71f",
-    "Avarok-Cybersecurity/uasift": "4ba143c23ea3c459202fcfcc33bb2d734721181a",
+    "Avarok-Cybersecurity/uasift": "12b03a190ded5f79129eac6913d9a103bd14cdb7",
     "Avarok-Cybersecurity/vortex": "d26a28eb7fe2033c19ec02cefb07f6492f22f4c8",
     "Avarok-Cybersecurity/vtgrid": "87e9a2de9d504189d109de0fd69003c81a9a479d",
     "Avarok-Cybersecurity/zstd-rs": "1db46a8e3643b5cde232a69e3350b45aa48d1349",
@@ -3049,9 +3050,9 @@
           "version": "2.0.11"
         }
       },
-      "description": "User-agent parser for Node.js, browsers and Rust: a drop-in replacement for ua-parser-js 2.0.11, 9.5x faster, without dependencies. MIT OR Apache-2.0.",
+      "description": "User-agent parser for Node.js, browsers and Rust: a drop-in replacement for ua-parser-js 2.0.11, 9.6x faster, without dependencies. MIT OR Apache-2.0.",
       "evidence": {
-        "deployed": false,
+        "deployed": true,
         "published": true,
         "released": true
       },
@@ -3060,7 +3061,7 @@
       "id": "uasift",
       "last_commit": {
         "date": "2027-01-02",
-        "sha": "4ba143c23ea3c459202fcfcc33bb2d734721181a"
+        "sha": "12b03a190ded5f79129eac6913d9a103bd14cdb7"
       },
       "latest_release": {
         "date": "2027-01-02",
@@ -3125,7 +3126,7 @@
         }
       ],
       "repo": "https://github.com/Avarok-Cybersecurity/uasift",
-      "site": null,
+      "site": "https://uasift.avarok.net",
       "site_design": {
         "density": "regular",
         "glass": {
@@ -3161,7 +3162,7 @@
       },
       "site_target": "https://uasift.avarok.net",
       "status": "active",
-      "status_reason": "published, released; commit within 14 days",
+      "status_reason": "published, deployed, released; commit within 14 days",
       "status_source": "derived",
       "tagline": "user-agent parser",
       "topics": [
@@ -3183,6 +3184,151 @@
         "user-agent-parser",
         "useragent",
         "wasm"
+      ]
+    },
+    {
+      "accent": "#7ce8b9",
+      "category": "copyleft",
+      "dependencies": {
+        "measured_at": "2027-01-02",
+        "other_targets": [],
+        "ours": {
+          "compiled_in": 0,
+          "installed": 0,
+          "name": "jsontint",
+          "registry": "crates.io",
+          "total": 0,
+          "version": "0.1.0"
+        },
+        "platform": "x86_64-unknown-linux-gnu",
+        "summary": "dependencies: 0, colored_json 7",
+        "target": {
+          "compiled_in": 0,
+          "installed": 7,
+          "name": "colored_json",
+          "registry": "crates.io",
+          "total": 7,
+          "version": "5.0.0"
+        }
+      },
+      "description": "Pretty-print JSON with terminal colours, in Rust. The output of colored_json 5.0 without dependencies. MIT OR Apache-2.0",
+      "evidence": {
+        "deployed": false,
+        "published": true,
+        "released": false
+      },
+      "headline": "7.86× faster than colored_json 5.0.0 at colouring 632 KB of real JSON text",
+      "headline_source": "https://github.com/Avarok-Cybersecurity/jsontint/blob/bc7411f4cc07357cdb047ca240f390870a5c7420/README.md",
+      "id": "jsontint",
+      "last_commit": {
+        "date": "2027-01-02",
+        "sha": "bc7411f4cc07357cdb047ca240f390870a5c7420"
+      },
+      "latest_release": null,
+      "logo": {
+        "media_type": "image/svg+xml",
+        "path": "assets/mark-ondark.svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" fill=\"none\" role=\"img\" aria-label=\"jsontint\">\n  <title>jsontint</title>\n  <path d=\"M21 8 H19 Q12 8 12 15 V25 Q12 32 6 32 Q12 32 12 39 V49 Q12 56 19 56 H21\" stroke=\"#d7dce6\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  <path d=\"M21 8 H19 Q12 8 12 15 V25 Q12 32 6 32 Q12 32 12 39 V49 Q12 56 19 56 H21\" stroke=\"#d7dce6\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" transform=\"matrix(-1 0 0 1 64 0)\"/>\n  <path d=\"M22 32 L28 32\" stroke=\"#c3a6ff\" stroke-width=\"9\" stroke-linecap=\"round\"/>\n  <path d=\"M41 32 L42 32\" stroke=\"#7ce8b9\" stroke-width=\"9\" stroke-linecap=\"round\"/>\n</svg>"
+      },
+      "name": "jsontint",
+      "order": 22,
+      "packages": [
+        {
+          "date": "2027-01-02",
+          "name": "jsontint",
+          "registry": "crates.io",
+          "url": "https://crates.io/crates/jsontint",
+          "version": "0.1.0"
+        }
+      ],
+      "replaces": [
+        {
+          "benchmark": {
+            "headline": "7.86× faster at colouring 632 KB of real JSON text",
+            "source": "https://github.com/Avarok-Cybersecurity/jsontint/blob/bc7411f4cc07357cdb047ca240f390870a5c7420/README.md"
+          },
+          "license": "EPL-2.0",
+          "name": "colored_json",
+          "reasons_obsoleted": [
+            {
+              "kind": "license",
+              "source": "https://github.com/Avarok-Cybersecurity/jsontint/blob/bc7411f4cc07357cdb047ca240f390870a5c7420/README.md",
+              "text": "MIT OR Apache-2.0; colored_json is EPL-2.0"
+            },
+            {
+              "kind": "speed",
+              "source": "https://github.com/Avarok-Cybersecurity/jsontint/blob/bc7411f4cc07357cdb047ca240f390870a5c7420/README.md",
+              "text": "7.86× faster than colored_json 5.0.0 at colouring 632 KB of real JSON text (1.30 vs 10.2 ms); values 2.47× to 5.00×, and a document of long decimal numbers 1.85×, the least"
+            },
+            {
+              "kind": "api-compat",
+              "source": "https://github.com/Avarok-Cybersecurity/jsontint/blob/bc7411f4cc07357cdb047ca240f390870a5c7420/README.md",
+              "text": "The same names and the same output, byte for byte, with colored_json's own 11 integration tests passing unmodified; serde values need a feature"
+            },
+            {
+              "kind": "supply-chain",
+              "source": "https://github.com/Avarok-Cybersecurity/avarok-map/blob/main/data/dependencies.json",
+              "text": "0 dependencies on all levels; colored_json 5.0.0 has 7"
+            }
+          ],
+          "reference_version": "5.0.0",
+          "registry": "crates.io:colored_json",
+          "url": "https://crates.io/crates/colored_json"
+        }
+      ],
+      "repo": "https://github.com/Avarok-Cybersecurity/jsontint",
+      "site": null,
+      "site_design": {
+        "density": "regular",
+        "hero": "code",
+        "mode": "auto",
+        "motion": "subtle",
+        "palette": {
+          "accent": {
+            "dark": "#7ce8b9",
+            "light": "#0b6b4f"
+          },
+          "brand": {
+            "dark": "#c3a6ff",
+            "light": "#5b2bb5"
+          },
+          "neutral": "cool"
+        },
+        "seed": 2718440193,
+        "shape": {
+          "border": "hairline",
+          "radius": "soft"
+        },
+        "template": "gazette",
+        "texture": {
+          "field": "rays",
+          "grain": "fine"
+        },
+        "type": "unbounded"
+      },
+      "site_target": "https://jsontint.avarok.net",
+      "status": "active",
+      "status_reason": "published; commit within 14 days",
+      "status_source": "derived",
+      "tagline": "coloured JSON for the terminal",
+      "topics": [
+        "ansi",
+        "ansi-colors",
+        "cli",
+        "colored-json",
+        "drop-in-replacement",
+        "json",
+        "json-formatter",
+        "no-std",
+        "pretty-print",
+        "rust",
+        "rust-library",
+        "serde-json",
+        "syntax-highlighting",
+        "terminal",
+        "terminal-colors",
+        "webassembly",
+        "zero-dependency"
       ]
     },
     {
@@ -4083,9 +4229,9 @@
   "subtitle": "Open-source software from Avarok, by category",
   "title": "The Avarok portfolio",
   "totals": {
-    "active": 25,
+    "active": 26,
     "launched": 7,
     "pending": 4,
-    "projects": 36
+    "projects": 37
   }
 }

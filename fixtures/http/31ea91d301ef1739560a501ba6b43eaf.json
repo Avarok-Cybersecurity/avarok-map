@@ -1,0 +1,7 @@
+{
+ "url": "https://api.github.com/repos/Avarok-Cybersecurity/uasift/contents/assets/palette.json?ref=12b03a190ded5f79129eac6913d9a103bd14cdb7",
+ "accept": "application/vnd.github.raw+json",
+ "status": 200,
+ "contentType": "application/vnd.github.raw+json; charset=utf-8",
+ "bodyBase64": "ewogICJuYW1lIjogInVhc2lmdCIsCiAgImFjY2VudCI6IHsgImxpZ2h0IjogIiM2ZDI4ZDkiLCAiZGFyayI6ICIjYzRiNWZkIiB9LAogICJicmFuZCI6IHsgImxpZ2h0IjogIiM0ZDdjMGYiLCAiZGFyayI6ICIjYmVmMjY0IiB9LAogICJtYXJrIjogewogICAgImxpZ2h0IjogeyAiaW5rIjogIiM0ZDdjMGYiLCAiZHllIjogIiM2ZDI4ZDkiIH0sCiAgICAiZGFyayI6IHsgImluayI6ICIjYmVmMjY0IiwgImR5ZSI6ICIjYzRiNWZkIiB9CiAgfQp9Cg=="
+}

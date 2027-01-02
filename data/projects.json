@@ -1545,7 +1545,7 @@
           "version": "2.0.11"
         }
       },
-      "description": "User-agent parser for Node.js, browsers and Rust: a drop-in replacement for ua-parser-js 2.0.11, 9.5x faster, without dependencies. MIT OR Apache-2.0.",
+      "description": "User-agent parser for Node.js, browsers and Rust: a drop-in replacement for ua-parser-js 2.0.11, 9.6x faster, without dependencies. MIT OR Apache-2.0.",
       "headline": "9.55× faster than ua-parser-js 2.0.11 on 10,100 real user agents, with identical results",
       "id": "uasift",
       "latest_release": {
@@ -1603,9 +1603,86 @@
         }
       ],
       "repo": "https://github.com/Avarok-Cybersecurity/uasift",
-      "site": null,
+      "site": "https://uasift.avarok.net",
       "status": "active",
       "tagline": "user-agent parser"
+    },
+    {
+      "category": "copyleft",
+      "dependencies": {
+        "measured_at": "2027-01-02",
+        "other_targets": [],
+        "ours": {
+          "compiled_in": 0,
+          "installed": 0,
+          "name": "jsontint",
+          "registry": "crates.io",
+          "total": 0,
+          "version": "0.1.0"
+        },
+        "platform": "x86_64-unknown-linux-gnu",
+        "summary": "dependencies: 0, colored_json 7",
+        "target": {
+          "compiled_in": 0,
+          "installed": 7,
+          "name": "colored_json",
+          "registry": "crates.io",
+          "total": 7,
+          "version": "5.0.0"
+        }
+      },
+      "description": "Pretty-print JSON with terminal colours, in Rust. The output of colored_json 5.0 without dependencies. MIT OR Apache-2.0",
+      "headline": "7.86× faster than colored_json 5.0.0 at colouring 632 KB of real JSON text",
+      "id": "jsontint",
+      "latest_release": null,
+      "name": "jsontint",
+      "packages": [
+        {
+          "name": "jsontint",
+          "registry": "crates.io",
+          "url": "https://crates.io/crates/jsontint",
+          "version": "0.1.0"
+        }
+      ],
+      "replaces": [
+        {
+          "benchmark": {
+            "headline": "7.86× faster at colouring 632 KB of real JSON text",
+            "source": "https://github.com/Avarok-Cybersecurity/jsontint/blob/bc7411f4cc07357cdb047ca240f390870a5c7420/README.md"
+          },
+          "license": "EPL-2.0",
+          "name": "colored_json",
+          "reasons_obsoleted": [
+            {
+              "kind": "license",
+              "source": "https://github.com/Avarok-Cybersecurity/jsontint/blob/bc7411f4cc07357cdb047ca240f390870a5c7420/README.md",
+              "text": "MIT OR Apache-2.0; colored_json is EPL-2.0"
+            },
+            {
+              "kind": "speed",
+              "source": "https://github.com/Avarok-Cybersecurity/jsontint/blob/bc7411f4cc07357cdb047ca240f390870a5c7420/README.md",
+              "text": "7.86× faster than colored_json 5.0.0 at colouring 632 KB of real JSON text (1.30 vs 10.2 ms); values 2.47× to 5.00×, and a document of long decimal numbers 1.85×, the least"
+            },
+            {
+              "kind": "api-compat",
+              "source": "https://github.com/Avarok-Cybersecurity/jsontint/blob/bc7411f4cc07357cdb047ca240f390870a5c7420/README.md",
+              "text": "The same names and the same output, byte for byte, with colored_json's own 11 integration tests passing unmodified; serde values need a feature"
+            },
+            {
+              "kind": "supply-chain",
+              "source": "https://github.com/Avarok-Cybersecurity/avarok-map/blob/main/data/dependencies.json",
+              "text": "0 dependencies on all levels; colored_json 5.0.0 has 7"
+            }
+          ],
+          "reference_version": "5.0.0",
+          "registry": "crates.io:colored_json",
+          "url": "https://crates.io/crates/colored_json"
+        }
+      ],
+      "repo": "https://github.com/Avarok-Cybersecurity/jsontint",
+      "site": null,
+      "status": "active",
+      "tagline": "coloured JSON for the terminal"
     },
     {
       "category": "ai",
