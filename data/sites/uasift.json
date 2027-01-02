@@ -1,0 +1,336 @@
+{
+  "dependencies": {
+    "measured_at": "2027-01-02",
+    "other_targets": [],
+    "ours": {
+      "compiled_in": 0,
+      "installed": 0,
+      "name": "@avarok/uasift",
+      "registry": "npm",
+      "total": 0,
+      "version": "0.1.0"
+    },
+    "platform": "x86_64-unknown-linux-gnu",
+    "summary": "dependencies: 0, ua-parser-js 3",
+    "target": {
+      "compiled_in": 0,
+      "installed": 3,
+      "name": "ua-parser-js",
+      "registry": "npm",
+      "total": 3,
+      "version": "2.0.11"
+    }
+  },
+  "generated": "Generated from city.yaml in https://github.com/Avarok-Cybersecurity/avarok-map. Do not edit; open a pull request there.",
+  "identity": {
+    "category": {
+      "id": "copyleft",
+      "title": "Making things right: Copyleft is dead"
+    },
+    "id": "uasift",
+    "name": "uasift",
+    "repo": "https://github.com/Avarok-Cybersecurity/uasift",
+    "site": "https://uasift.avarok.net"
+  },
+  "network": [
+    {
+      "headline": "106×–401× faster than pymupdf4llm 2.3 on one thread",
+      "id": "leafmark",
+      "name": "leafmark",
+      "site": "https://leafmark.avarok.net",
+      "tagline": "PDF to Markdown"
+    },
+    {
+      "headline": "15.8× faster than html2text 2025.4.15 on one thread",
+      "id": "scribal",
+      "name": "scribal",
+      "site": "https://scribal.avarok.net",
+      "tagline": "HTML to Markdown"
+    },
+    {
+      "headline": "Vector concatenation 28.7× faster than imbl 7.0.2 and 41.5× faster than im-rc 15.1.0",
+      "id": "perennial",
+      "name": "perennial",
+      "site": "https://perennial.avarok.net",
+      "tagline": "persistent collections"
+    },
+    {
+      "headline": "5.11× faster than colored 3.1.1 on one thread",
+      "id": "tinto",
+      "name": "tinto",
+      "site": "https://tinto.avarok.net",
+      "tagline": "terminal colours"
+    },
+    {
+      "headline": "Pure-Rust HEIC, in the browser 2.4× faster than libheif-js on a 2048×1536 image",
+      "id": "heic-rs",
+      "name": "heic-rs",
+      "site": "https://heic-rs.avarok.net",
+      "tagline": "HEIC codec"
+    },
+    {
+      "headline": "pop 3.38× faster than priority-queue 2.7.0 at one million elements",
+      "id": "heapdex",
+      "name": "heapdex",
+      "site": "https://heapdex.avarok.net",
+      "tagline": "indexed priority queue"
+    },
+    {
+      "headline": "axe.run 1.4–3.0× faster than axe-core 4.14.1",
+      "id": "glance",
+      "name": "glance",
+      "site": "https://glance.avarok.net/",
+      "tagline": "accessibility checker"
+    },
+    {
+      "headline": "1.17×–2.21× faster than libvips 8.19 on one thread",
+      "id": "swath",
+      "name": "swath",
+      "site": "https://swath.avarok.net",
+      "tagline": "image processing"
+    },
+    {
+      "headline": "Bitmap to SVG tracing for JavaScript, compatible with potrace 2.1 (work in progress).",
+      "id": "contourist",
+      "name": "contourist",
+      "site": "https://contourist.avarok.net",
+      "tagline": "bitmap to SVG tracing"
+    },
+    {
+      "headline": "2.13× faster than dtoa-short 0.4.0 on random f32 values, with identical output",
+      "id": "figtrim",
+      "name": "figtrim",
+      "site": "https://figtrim.avarok.net",
+      "tagline": "short float formatting"
+    },
+    {
+      "headline": "37.0× faster than ansi2html 1.9.5 on a 1 MB coloured log, one thread, with identical output",
+      "id": "hueline",
+      "name": "hueline",
+      "site": "https://hueline.avarok.net",
+      "tagline": "ANSI to HTML"
+    },
+    {
+      "headline": "13.7× faster than portion 2.6.4 on 2,000 incremental unions, with identical results",
+      "id": "spanwise",
+      "name": "spanwise",
+      "site": "https://spanwise.avarok.net",
+      "tagline": "intervals for Python"
+    },
+    {
+      "headline": "70.0× faster than pyte 0.8.2 on a 1 MB terminal recording, ending in the same screen",
+      "id": "vtgrid",
+      "name": "vtgrid",
+      "site": "https://vtgrid.avarok.net",
+      "tagline": "terminal screen for Python"
+    },
+    {
+      "headline": "84.6× faster than geohash2 1.1 at encoding a point, with identical strings",
+      "id": "geocrumb",
+      "name": "geocrumb",
+      "site": "https://geocrumb.avarok.net",
+      "tagline": "geohashes for Python"
+    },
+    {
+      "headline": "2.30× faster than inferno 0.12.8 from a recording of the Rust compiler to the finished flame graph",
+      "id": "flintstack",
+      "name": "flintstack",
+      "site": "https://flintstack.avarok.net",
+      "tagline": "flame graphs"
+    },
+    {
+      "headline": "15.65× faster than hifitime 4.3.3 from the epoch of a satellite navigation record to its GPS week",
+      "id": "leaptick",
+      "name": "leaptick",
+      "site": "https://leaptick.avarok.net",
+      "tagline": "time scales and epochs"
+    },
+    {
+      "headline": "454× faster than extract-msg 0.60.2 on 153 public mails, and 6.56× on the one that gains least",
+      "id": "mailslit",
+      "name": "mailslit",
+      "site": "https://mailslit.avarok.net",
+      "tagline": "Outlook .msg files for Python"
+    },
+    {
+      "headline": "16.5× faster than @cdktf/hcl2json 0.21.0 on 268 files of three AWS modules, loading included",
+      "id": "hewstone",
+      "name": "hewstone",
+      "site": "https://hewstone.avarok.net",
+      "tagline": "Terraform files to JSON"
+    },
+    {
+      "headline": "19.72× faster than snailquote 0.3.1 at escaping 4,096 real commit titles",
+      "id": "requote",
+      "name": "requote",
+      "site": "https://requote.avarok.net",
+      "tagline": "string quoting and unquoting"
+    },
+    {
+      "headline": "LLM inference engine in pure Rust and CUDA, with an OpenAI-compatible server",
+      "id": "atlas",
+      "name": "atlas",
+      "site": "https://atlasinference.io",
+      "tagline": "LLM inference engine"
+    },
+    {
+      "headline": "A dedicated effort to make an optimized, bleeding edge vLLM image using Docker to support DGX comprehensively",
+      "id": "dgx-vllm",
+      "name": "dgx-vllm",
+      "site": "https://github.com/Avarok-Cybersecurity/dgx-vllm",
+      "tagline": "vLLM for DGX"
+    },
+    {
+      "headline": "A post-quantum, peer-to-peer collaborative workspace",
+      "id": "citadel-workspace",
+      "name": "Citadel Workspace",
+      "site": "https://work.avarok.net",
+      "tagline": "post-quantum workspace"
+    },
+    {
+      "headline": "Post-quantum endpoint-to-endpoint encryption for messaging, file-sharing, and secret remote file storage SDK",
+      "id": "citadel-protocol",
+      "name": "Citadel Protocol SDK",
+      "site": "https://avarok.net",
+      "tagline": "post-quantum encryption SDK"
+    },
+    {
+      "headline": "Throughput 1.3–5.2× piscina 5.3.2's in every benchmark cell",
+      "id": "vortex",
+      "name": "vortex",
+      "site": "https://vortex.avarok.net",
+      "tagline": "worker pool"
+    },
+    {
+      "headline": "Pure-Rust, no_std Zstandard; level 1 compresses 2.8-7x faster than ruzstd",
+      "id": "zstd-rs",
+      "name": "zstd-rs",
+      "site": "https://zstd-rs.avarok.net",
+      "tagline": "Zstandard codec"
+    },
+    {
+      "headline": "Pure-Rust Android Debug Bridge (ADB) client: USB and TCP, no adb binary, no C",
+      "id": "rsadb",
+      "name": "rsadb",
+      "site": "https://rsadb.avarok.net",
+      "tagline": "Android Debug Bridge client"
+    },
+    {
+      "headline": "Graph and vector database; 2-2.5x faster than Qdrant over HTTP",
+      "id": "lattice-db",
+      "name": "lattice-db",
+      "site": "https://avarok-cybersecurity.github.io/lattice-db/",
+      "tagline": "graph and vector database"
+    },
+    {
+      "headline": "rillz: a no_std small-frame lossless codec for structured messages (CBOR, JSON, Yjs, markdown) — LZ77 over a trained dictionary + primed range coder; wasm32-unknown-unknown with zero imports",
+      "id": "rillz",
+      "name": "rillz",
+      "site": "https://github.com/Avarok-Cybersecurity/rillz",
+      "tagline": "small-frame lossless codec"
+    },
+    {
+      "headline": "Build, make agent-ready (markdown twins, robots/llms/sitemap), gate on Lighthouse 100 + GEO score, and deploy any site to Cloudflare on the free plan.",
+      "id": "geoharness",
+      "name": "geoharness",
+      "site": "https://geo.avarok.net",
+      "tagline": "site build and deploy"
+    },
+    {
+      "headline": "CCOX, the Code Compliance Oracle: a GitHub Action that checks a PR diff against Markdown compliance definitions with an LLM and fails on violations.",
+      "id": "ccox",
+      "name": "ccox",
+      "site": "https://github.com/Avarok-Cybersecurity/ccox",
+      "tagline": "code compliance checks"
+    },
+    {
+      "headline": "Deterministic, evidence-carrying resume scorer in pure Rust, shipped as a GitHub Action. Docs: ats.express",
+      "id": "atsgate",
+      "name": "atsgate",
+      "site": "https://ats.express",
+      "tagline": "resume scorer"
+    }
+  ],
+  "packages": [
+    {
+      "name": "uasift",
+      "registry": "crates.io",
+      "url": "https://crates.io/crates/uasift",
+      "version": "0.1.0"
+    },
+    {
+      "name": "@avarok/uasift",
+      "registry": "npm",
+      "url": "https://www.npmjs.com/package/@avarok/uasift",
+      "version": "0.1.0"
+    }
+  ],
+  "replaces": [
+    {
+      "benchmark": {
+        "headline": "9.55× faster on 10,100 real user agents, and 2.40× faster than the MIT line 1.0.42",
+        "source": "https://github.com/Avarok-Cybersecurity/uasift/blob/4ba143c23ea3c459202fcfcc33bb2d734721181a/README.md"
+      },
+      "license": "AGPL-3.0-or-later",
+      "name": "ua-parser-js",
+      "reasons_obsoleted": [
+        {
+          "kind": "license",
+          "source": "https://github.com/Avarok-Cybersecurity/uasift/blob/4ba143c23ea3c459202fcfcc33bb2d734721181a/README.md",
+          "text": "MIT OR Apache-2.0; ua-parser-js 2 is AGPL-3.0-or-later, and 1.x is MIT"
+        },
+        {
+          "kind": "speed",
+          "source": "https://github.com/Avarok-Cybersecurity/uasift/blob/4ba143c23ea3c459202fcfcc33bb2d734721181a/README.md",
+          "text": "9.55× faster than ua-parser-js 2.0.11 on 10,100 real user agents (4.21 µs against 40.3 µs); loading it and parsing once 1.06×"
+        },
+        {
+          "kind": "api-compat",
+          "source": "https://github.com/Avarok-Cybersecurity/uasift/blob/4ba143c23ea3c459202fcfcc33bb2d734721181a/docs/design/04-proof.md",
+          "text": "the same interface and, for 26,526 of 26,567 user agents it was not written from, the same results"
+        },
+        {
+          "kind": "supply-chain",
+          "source": "https://github.com/Avarok-Cybersecurity/avarok-map/blob/main/data/dependencies.json",
+          "text": "0 dependencies on all levels; ua-parser-js 2.0.11 has 3"
+        }
+      ],
+      "reference_version": "2.0.11",
+      "registry": "npm:ua-parser-js",
+      "url": "https://www.npmjs.com/package/ua-parser-js"
+    }
+  ],
+  "site_design": {
+    "density": "regular",
+    "glass": {
+      "blur": "mid",
+      "pattern": "frosted",
+      "tint": "milk"
+    },
+    "hero": "code",
+    "mode": "auto",
+    "motion": "subtle",
+    "palette": {
+      "accent": {
+        "dark": "#c4b5fd",
+        "light": "#6d28d9"
+      },
+      "brand": {
+        "dark": "#bef264",
+        "light": "#4d7c0f"
+      },
+      "neutral": "cool"
+    },
+    "seed": 1530927164,
+    "shape": {
+      "border": "hairline",
+      "radius": "round"
+    },
+    "template": "reeded",
+    "texture": {
+      "field": "grid",
+      "grain": "fine"
+    },
+    "type": "sora"
+  }
+}

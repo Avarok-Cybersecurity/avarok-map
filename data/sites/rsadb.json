@@ -156,8 +156,15 @@
       "headline": "19.72× faster than snailquote 0.3.1 at escaping 4,096 real commit titles",
       "id": "requote",
       "name": "requote",
-      "site": "https://github.com/Avarok-Cybersecurity/requote",
+      "site": "https://requote.avarok.net",
       "tagline": "string quoting and unquoting"
+    },
+    {
+      "headline": "9.55× faster than ua-parser-js 2.0.11 on 10,100 real user agents, with identical results",
+      "id": "uasift",
+      "name": "uasift",
+      "site": "https://github.com/Avarok-Cybersecurity/uasift",
+      "tagline": "user-agent parser"
     },
     {
       "headline": "LLM inference engine in pure Rust and CUDA, with an OpenAI-compatible server",
