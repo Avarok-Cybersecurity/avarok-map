@@ -146,6 +146,13 @@
       "tagline": "Outlook .msg files for Python"
     },
     {
+      "headline": "16.5× faster than @cdktf/hcl2json 0.21.0 on 268 files of three AWS modules, loading included",
+      "id": "hewstone",
+      "name": "hewstone",
+      "site": "https://github.com/Avarok-Cybersecurity/hewstone",
+      "tagline": "Terraform files to JSON"
+    },
+    {
       "headline": "LLM inference engine in pure Rust and CUDA, with an OpenAI-compatible server",
       "id": "atlas",
       "name": "atlas",

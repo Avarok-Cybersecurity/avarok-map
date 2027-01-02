@@ -699,6 +699,39 @@ projects:
             source: https://github.com/Avarok-Cybersecurity/mailslit/blob/084b96126f69c7dbef9dcc8b098c8b222457c40b/README.md
     site_design: {"template": "gazette", "seed": 2874100963, "mode": "auto", "palette": {"accent": {"light": "#9d174d", "dark": "#ff9ec4"}, "brand": {"light": "#115e59", "dark": "#7ee8d4"}, "neutral": "warm"}, "type": "bricolage", "hero": "code", "texture": {"grain": "fine", "field": "contour"}, "shape": {"radius": "soft", "border": "hairline"}, "density": "airy", "motion": "subtle"}
 
+  - id: hewstone
+    name: hewstone
+    tagline: Terraform files to JSON
+    repo: Avarok-Cybersecurity/hewstone
+    site: null
+    category: copyleft
+    order: 19
+    status: null
+    headline:
+      text: "16.5× faster than @cdktf/hcl2json 0.21.0 on 268 files of three AWS modules, loading included"
+      source: https://github.com/Avarok-Cybersecurity/hewstone/blob/edf141d2de8bdc5eb1f339576a9bedf4316e714d/README.md
+    packages: [{ registry: npm, name: "@avarok/hewstone" }]
+    replaces:
+      - name: "@cdktf/hcl2json"
+        url: https://www.npmjs.com/package/@cdktf/hcl2json
+        registry: "npm:@cdktf/hcl2json"
+        license: "MPL-2.0"
+        reference_version: "0.21.0"
+        benchmark:
+          headline: "16.5× faster on 268 files of three AWS modules, and 12.3× on one file"
+          source: https://github.com/Avarok-Cybersecurity/hewstone/blob/edf141d2de8bdc5eb1f339576a9bedf4316e714d/README.md
+        reasons_obsoleted:
+          - kind: license
+            text: "MIT OR Apache-2.0; @cdktf/hcl2json is MPL-2.0"
+            source: https://github.com/Avarok-Cybersecurity/hewstone/blob/edf141d2de8bdc5eb1f339576a9bedf4316e714d/README.md
+          - kind: speed
+            text: "16.5× faster than @cdktf/hcl2json 0.21.0 on 268 files of three AWS modules (39.7 ms against 656 ms), with 72 MB of memory against 170 MB"
+            source: https://github.com/Avarok-Cybersecurity/hewstone/blob/edf141d2de8bdc5eb1f339576a9bedf4316e714d/README.md
+          - kind: api-compat
+            text: "all five functions keep their names, types, results and error messages; the small differences that are left are listed in docs/COMPAT.md"
+            source: https://github.com/Avarok-Cybersecurity/hewstone/blob/edf141d2de8bdc5eb1f339576a9bedf4316e714d/README.md
+    site_design: {"template": "blueprint", "seed": 1174620385, "mode": "auto", "palette": {"accent": {"light": "#3f5468", "dark": "#b6c9dc"}, "brand": {"light": "#4d7c0f", "dark": "#bef264"}, "neutral": "cool"}, "type": "martian", "hero": "code", "texture": {"grain": "fine", "field": "grid"}, "shape": {"radius": "sharp", "border": "hairline"}, "density": "regular", "motion": "subtle"}
+
   # AI / Inference
   - id: atlas
     name: atlas

@@ -1,0 +1,7 @@
+{
+ "url": "https://crates.io/api/v1/crates/hewstone",
+ "accept": "application/json",
+ "status": 404,
+ "contentType": "application/json",
+ "bodyBase64": "eyJlcnJvcnMiOlt7ImRldGFpbCI6ImNyYXRlIGBoZXdzdG9uZWAgZG9lcyBub3QgZXhpc3QifV19"
+}

@@ -15,7 +15,7 @@
         "url": "https://blog.thomaspbraun.com/"
       }
     ],
-    "source": "https://github.com/tbraun96/tbraun96/blob/5c862de6c9b533a6b061c2e62280817d5244dfa2/content/career.json",
+    "source": "https://github.com/tbraun96/tbraun96/blob/7c3d6cc1169a234a8ced44e33489acb7c5074693/content/career.json",
     "website": "https://thomaspbraun.com"
   },
   "live_stats_up": true,
@@ -171,11 +171,11 @@
       },
       "last_commit": {
         "date": "2027-01-01",
-        "sha": "bc55eb41f86694082dd11629385557d715f0cfeb"
+        "sha": "6b3a29dd2017f2c3e6f31089f28642fd794452c4"
       },
       "latest_release": {
         "date": "2027-01-01",
-        "tag": "agent-v0.15.46"
+        "tag": "agent-v0.15.47"
       },
       "logo": {
         "media_type": "image/svg+xml",
@@ -424,7 +424,7 @@
       },
       "last_commit": {
         "date": "2027-01-01",
-        "sha": "7a069033b4f4656dc770d8139a8b2840cd04cb8f"
+        "sha": "253a3bf1190902313a0486164da05e54f4391cbf"
       },
       "latest_release": null,
       "logo": null,
@@ -551,7 +551,7 @@
       },
       "last_commit": {
         "date": "2027-01-01",
-        "sha": "ba0badd5de0428642998c035c9ca7d9532e7cf7e"
+        "sha": "4481943d97f766c2ad373e645efd05b0daf3a15d"
       },
       "latest_release": {
         "date": "2027-01-01",
@@ -593,6 +593,60 @@
         "rust",
         "wasm",
         "webassembly"
+      ]
+    },
+    "hewstone": {
+      "accent": "#b6c9dc",
+      "description": "Terraform and HCL2 files to JSON, and syntax trees of expressions, for Node.js and browsers: the five functions of the archived @cdktf/hcl2json. Rust in WebAssembly, no dependencies, MIT OR Apache-2.0.",
+      "evidence": {
+        "deployed": false,
+        "published": true,
+        "released": true
+      },
+      "last_commit": {
+        "date": "2027-01-02",
+        "sha": "7c684fb28361be56aac2134e4e63071d1f23f532"
+      },
+      "latest_release": {
+        "date": "2027-01-02",
+        "tag": "v0.1.0"
+      },
+      "logo": {
+        "media_type": "image/svg+xml",
+        "path": "assets/mark-ondark.svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" role=\"img\" aria-label=\"hewstone\">\n  <title>hewstone</title>\n  <path d=\"M6 21 L29.5 34 V60 L6 47 Z\" fill=\"#b6c9dc\"/>\n  <path d=\"M34.5 34 L40 31 L58 42.5 V47 L34.5 60 Z\" fill=\"#b6c9dc\"/>\n  <path d=\"M32 4 L46 11.7 L37.5 26.7 L32 29.8 L8.5 17 Z\" fill=\"#b6c9dc\"/>\n  <path d=\"M50.5 14.2 L58 18.3 V36.8 L42 26.6 Z\" fill=\"#bef264\"/>\n</svg>"
+      },
+      "packages": [
+        {
+          "date": "2027-01-02",
+          "name": "@avarok/hewstone",
+          "registry": "npm",
+          "url": "https://www.npmjs.com/package/@avarok/hewstone",
+          "version": "0.1.0"
+        }
+      ],
+      "repo": "https://github.com/Avarok-Cybersecurity/hewstone",
+      "site": "https://hewstone.avarok.net",
+      "topics": [
+        "cdktf",
+        "converter",
+        "drop-in-replacement",
+        "hcl",
+        "hcl2",
+        "hcl2json",
+        "infrastructure-as-code",
+        "json",
+        "no-std",
+        "nodejs",
+        "opentofu",
+        "parser",
+        "rust",
+        "terraform",
+        "terragrunt",
+        "typescript",
+        "wasm",
+        "webassembly",
+        "zero-dependencies"
       ]
     },
     "hueline": {
@@ -841,7 +895,7 @@
       },
       "last_commit": {
         "date": "2027-01-01",
-        "sha": "084b96126f69c7dbef9dcc8b098c8b222457c40b"
+        "sha": "42de3ae30e94775a0d257d18e1a78c19b0868724"
       },
       "latest_release": {
         "date": "2027-01-01",
@@ -1592,6 +1646,32 @@
         "3.38%",
         "3.38x",
         "97%"
+      ]
+    },
+    "https://github.com/Avarok-Cybersecurity/hewstone/blob/edf141d2de8bdc5eb1f339576a9bedf4316e714d/README.md": {
+      "figures": [
+        "0%",
+        "0.22x",
+        "0.25x",
+        "0.40x",
+        "0.54x",
+        "0.94x",
+        "1.00x",
+        "1.11x",
+        "1.16x",
+        "100%",
+        "12.3x",
+        "16.5%",
+        "16.5x",
+        "19.8x",
+        "22.7x",
+        "3%",
+        "4.52x",
+        "4.59x",
+        "48%",
+        "9.04x",
+        "97%",
+        "970%"
       ]
     },
     "https://github.com/Avarok-Cybersecurity/hueline/blob/79a0674a41f7a0a16cd733d75866648783180ed4/README.md": {
