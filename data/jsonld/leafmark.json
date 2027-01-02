@@ -7,7 +7,7 @@
   ],
   "additionalProperty": {
     "@type": "PropertyValue",
-    "name": "dependencies of version 0.1.1, all levels",
+    "name": "dependencies of version 0.1.2, all levels",
     "value": 36
   },
   "applicationCategory": "DeveloperApplication",
@@ -15,7 +15,7 @@
     "@type": "Brand",
     "name": "Avarok"
   },
-  "dateModified": "2027-01-01",
+  "dateModified": "2027-01-02",
   "description": "106×–401× faster than pymupdf4llm 2.3 on one thread",
   "isSimilarTo": [
     {
@@ -54,6 +54,6 @@
     "https://www.npmjs.com/package/@avarok/leafmark",
     "https://pypi.org/project/leafmark/"
   ],
-  "softwareVersion": "0.1.1",
+  "softwareVersion": "0.1.2",
   "url": "https://leafmark.avarok.net"
 }

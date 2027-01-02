@@ -15,7 +15,7 @@
         "url": "https://blog.thomaspbraun.com/"
       }
     ],
-    "source": "https://github.com/tbraun96/tbraun96/blob/659a48e329ddb7df86bebe832947ee818823be0c/content/career.json",
+    "source": "https://github.com/tbraun96/tbraun96/blob/d3fa0db4f55800ad9680d2ad05942a1d60b893c5/content/career.json",
     "website": "https://thomaspbraun.com"
   },
   "live_stats_up": true,
@@ -331,11 +331,11 @@
       },
       "last_commit": {
         "date": "2027-01-02",
-        "sha": "568c4afd35dc2ed9da32b76cfccc864822ce14fc"
+        "sha": "6d667e627f5b77de1cf43f6cccac7b2b13750bd2"
       },
       "latest_release": {
         "date": "2027-01-02",
-        "tag": "agent-v0.15.48"
+        "tag": "agent-v0.15.49"
       },
       "logo": {
         "media_type": "image/svg+xml",
@@ -984,12 +984,12 @@
         "released": true
       },
       "last_commit": {
-        "date": "2027-01-01",
-        "sha": "8fc08baceeef200f93f1fa4a414cc553cc4258f2"
+        "date": "2027-01-02",
+        "sha": "1bd724e7e57e015b5279fa33616dcc4648bee794"
       },
       "latest_release": {
-        "date": "2026-12-31",
-        "tag": "v0.1.1"
+        "date": "2027-01-02",
+        "tag": "v0.1.2"
       },
       "logo": {
         "media_type": "image/svg+xml",
@@ -998,25 +998,25 @@
       },
       "packages": [
         {
-          "date": "2026-12-24",
+          "date": "2027-01-02",
           "name": "leafmark",
           "registry": "crates.io",
           "url": "https://crates.io/crates/leafmark",
-          "version": "0.1.1"
+          "version": "0.1.2"
         },
         {
-          "date": "2026-12-24",
+          "date": "2027-01-02",
           "name": "@avarok/leafmark",
           "registry": "npm",
           "url": "https://www.npmjs.com/package/@avarok/leafmark",
-          "version": "0.1.1"
+          "version": "0.1.2"
         },
         {
-          "date": "2026-12-24",
+          "date": "2027-01-02",
           "name": "leafmark",
           "registry": "pypi",
           "url": "https://pypi.org/project/leafmark/",
-          "version": "0.1.1"
+          "version": "0.1.2"
         }
       ],
       "repo": "https://github.com/Avarok-Cybersecurity/leafmark",
