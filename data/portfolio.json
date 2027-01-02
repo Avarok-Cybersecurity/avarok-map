@@ -87,11 +87,11 @@
     "Avarok-Cybersecurity/rillz": "5c3160d2876a77a09b7fc9650b2236aebd7eed8f",
     "Avarok-Cybersecurity/scribal": "9fc3eea32911d7a99c5391cea997059b81b796ef",
     "Avarok-Cybersecurity/spanwise": "d64ed1a5301f0b7194ad0aa9878dc235ec94ff4e",
-    "Avarok-Cybersecurity/swath": "7bfae108f6c4fbef2de6bc17fc191ff8aae50e9f",
+    "Avarok-Cybersecurity/swath": "11a35a7adda073e315e3ddd31acace1a8590e29b",
     "Avarok-Cybersecurity/tinto": "a7b5237af122a6ec85e4cbde2d907bb1fe94afdc",
     "Avarok-Cybersecurity/tuckpoint": "e25d47409e58ef58a86538d287aade5c6ebdf0a9",
     "Avarok-Cybersecurity/uasift": "12b03a190ded5f79129eac6913d9a103bd14cdb7",
-    "Avarok-Cybersecurity/vortex": "d26a28eb7fe2033c19ec02cefb07f6492f22f4c8",
+    "Avarok-Cybersecurity/vortex": "de398fc227ea6f8e6775d5e709ee82c0fe7ecb0f",
     "Avarok-Cybersecurity/vtgrid": "87e9a2de9d504189d109de0fd69003c81a9a479d",
     "Avarok-Cybersecurity/wordsieve": "de539859c0e7546d7d831865a1fcb35a9cb9696e",
     "Avarok-Cybersecurity/zstd-rs": "1db46a8e3643b5cde232a69e3350b45aa48d1349",
@@ -1270,8 +1270,8 @@
       "headline_source": "https://github.com/Avarok-Cybersecurity/swath/blob/ae8c0d0fb42a17643e63c8b13d758e8cb6a8ea9e/README.md",
       "id": "swath",
       "last_commit": {
-        "date": "2027-01-01",
-        "sha": "7bfae108f6c4fbef2de6bc17fc191ff8aae50e9f"
+        "date": "2027-01-02",
+        "sha": "11a35a7adda073e315e3ddd31acace1a8590e29b"
       },
       "latest_release": {
         "date": "2026-12-31",
@@ -4206,7 +4206,7 @@
           "name": "@avarok/vortex",
           "registry": "npm",
           "total": 0,
-          "version": "0.2.0"
+          "version": "0.2.1"
         },
         "platform": "x86_64-unknown-linux-gnu",
         "summary": "dependencies: 0, piscina at least 2",
@@ -4216,7 +4216,7 @@
           "name": "piscina",
           "registry": "npm",
           "total": 2,
-          "version": "5.3.2"
+          "version": "5.4.0"
         }
       },
       "description": "Drop-in replacement for piscina 5.3.2: a Node.js worker thread pool with a lock-free shared-memory core, in plain JS (default) or Rust/WebAssembly, passing piscina's own test suite unmodified.",
@@ -4225,16 +4225,16 @@
         "published": true,
         "released": true
       },
-      "headline": "Throughput 1.3–5.2× piscina 5.3.2's in every benchmark cell",
-      "headline_source": "https://github.com/Avarok-Cybersecurity/vortex/blob/895208c845b71ce5ac0f11c45336b618858e92ef/README.md",
+      "headline": "1.3–3.9× the throughput of piscina 5.4.0; a pool starts slower",
+      "headline_source": "https://github.com/Avarok-Cybersecurity/vortex/blob/de398fc227ea6f8e6775d5e709ee82c0fe7ecb0f/README.md",
       "id": "vortex",
       "last_commit": {
-        "date": "2027-01-01",
-        "sha": "d26a28eb7fe2033c19ec02cefb07f6492f22f4c8"
+        "date": "2027-01-02",
+        "sha": "de398fc227ea6f8e6775d5e709ee82c0fe7ecb0f"
       },
       "latest_release": {
-        "date": "2027-01-01",
-        "tag": "v0.2.0"
+        "date": "2027-01-02",
+        "tag": "v0.2.1"
       },
       "logo": {
         "media_type": "image/svg+xml",
@@ -4245,39 +4245,39 @@
       "order": 1,
       "packages": [
         {
-          "date": "2027-01-01",
+          "date": "2027-01-02",
           "name": "@avarok/vortex",
           "registry": "npm",
           "url": "https://www.npmjs.com/package/@avarok/vortex",
-          "version": "0.2.0"
+          "version": "0.2.1"
         }
       ],
       "replaces": [
         {
           "benchmark": {
-            "headline": "Throughput 1.3–5.2× piscina 5.3.2's in every benchmark cell",
-            "source": "https://github.com/Avarok-Cybersecurity/vortex/blob/895208c845b71ce5ac0f11c45336b618858e92ef/README.md"
+            "headline": "1.3–3.9× the throughput of piscina 5.4.0; a pool starts slower",
+            "source": "https://github.com/Avarok-Cybersecurity/vortex/blob/de398fc227ea6f8e6775d5e709ee82c0fe7ecb0f/README.md"
           },
           "license": "MIT",
           "name": "piscina",
           "reasons_obsoleted": [
             {
               "kind": "speed",
-              "source": "https://github.com/Avarok-Cybersecurity/vortex/blob/895208c845b71ce5ac0f11c45336b618858e92ef/README.md",
-              "text": "Throughput 1.3–5.2× piscina's in every benchmark cell"
+              "source": "https://github.com/Avarok-Cybersecurity/vortex/blob/de398fc227ea6f8e6775d5e709ee82c0fe7ecb0f/README.md",
+              "text": "1.3–3.9× the throughput of piscina 5.4.0; a pool starts slower"
             },
             {
               "kind": "api-compat",
-              "source": "https://github.com/Avarok-Cybersecurity/vortex/blob/895208c845b71ce5ac0f11c45336b618858e92ef/README.md",
+              "source": "https://github.com/Avarok-Cybersecurity/vortex/blob/de398fc227ea6f8e6775d5e709ee82c0fe7ecb0f/README.md",
               "text": "Same API, options and events; piscina's own test suite runs against it unmodified and passes"
             },
             {
               "kind": "supply-chain",
               "source": "https://github.com/Avarok-Cybersecurity/avarok-map/blob/main/data/dependencies.json",
-              "text": "0 dependencies on all levels; piscina 5.3.2 has at least 2"
+              "text": "0 dependencies on all levels; piscina 5.4.0 has at least 2"
             }
           ],
-          "reference_version": "5.3.2",
+          "reference_version": "5.4.0",
           "registry": "npm:piscina",
           "url": "https://www.npmjs.com/package/piscina"
         }
