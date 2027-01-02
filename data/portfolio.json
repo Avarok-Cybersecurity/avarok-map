@@ -63,14 +63,14 @@
     "Avarok-Cybersecurity/billhook": "a2072e6c121c0499a0f3d4b83385331bfcd01be1",
     "Avarok-Cybersecurity/callgrove": "618a48a20449a287fbea3f98c430d7d9f68b35ac",
     "Avarok-Cybersecurity/ccox": "75f9c887a3b733f840b7dc6248c6187913664617",
-    "Avarok-Cybersecurity/citadel-workspace": "6d667e627f5b77de1cf43f6cccac7b2b13750bd2",
+    "Avarok-Cybersecurity/citadel-workspace": "254bb8313b621f5c70e0e32923a4549fcc63cf6b",
     "Avarok-Cybersecurity/contourist": "5539e7b7e1dd3fec3c4dbf5e7e1da634b1e216e4",
     "Avarok-Cybersecurity/dgx-vllm": "ead7ae7d321f9adafe4add2b72fd69c3445b1466",
     "Avarok-Cybersecurity/figtrim": "2bd81e5df94fc7274f9f3d7273dbb6e32404f955",
     "Avarok-Cybersecurity/flintstack": "e8290cab6e9738e786a6eeeb9efaa6b0e0ba0181",
     "Avarok-Cybersecurity/geocrumb": "2f7b23650fa82a64d57f1da7901b06f3912cbc52",
     "Avarok-Cybersecurity/geoharness": "253a3bf1190902313a0486164da05e54f4391cbf",
-    "Avarok-Cybersecurity/glance": "ece968d433d36a9fb46d99c34cc3bd2de0925747",
+    "Avarok-Cybersecurity/glance": "fab08f3ce7ecf2cadcd81d93c72c987ffba35d02",
     "Avarok-Cybersecurity/heapdex": "521275926b8f4de284f2cee2e94898d07bf7cbcc",
     "Avarok-Cybersecurity/hewstone": "234783fba77e57621c0114af06d3ab29d18cd4bd",
     "Avarok-Cybersecurity/hueline": "364d0b756422d807a2fb23cd944ee249812a4d3c",
@@ -80,12 +80,12 @@
     "Avarok-Cybersecurity/lattice-db": "6631a825178ec7cfd396e54b20552ee5b32d91cc",
     "Avarok-Cybersecurity/leafmark": "583349349c18968ee151930105fd736cc134e460",
     "Avarok-Cybersecurity/leaptick": "4e77826ed05eaba3c902f4dc1487178c6d899f33",
-    "Avarok-Cybersecurity/mailslit": "e7121e7890d0ff1ba32b46fd696f420d012dc044",
+    "Avarok-Cybersecurity/mailslit": "f69ceed891780c23b525acdfd79b902d7beaafb5",
     "Avarok-Cybersecurity/perennial": "22e35714e554f5e569fc692f81efd4b8e55f1f13",
     "Avarok-Cybersecurity/portolan": "ded4e1c3a545adeefc213ec47182d14d6d624ec1",
     "Avarok-Cybersecurity/requote": "086b5fd157a59d782b8a728bacfba4e1e1a591aa",
     "Avarok-Cybersecurity/rillz": "5c3160d2876a77a09b7fc9650b2236aebd7eed8f",
-    "Avarok-Cybersecurity/scribal": "9fc3eea32911d7a99c5391cea997059b81b796ef",
+    "Avarok-Cybersecurity/scribal": "28a4c31d0a9d84486f5292f18a525342eab4b2ff",
     "Avarok-Cybersecurity/spanwise": "c99cafc3eb85e880f06d9c62b1e06055fcd210b1",
     "Avarok-Cybersecurity/swath": "11a35a7adda073e315e3ddd31acace1a8590e29b",
     "Avarok-Cybersecurity/tinto": "a7b5237af122a6ec85e4cbde2d907bb1fe94afdc",
@@ -280,7 +280,7 @@
           "name": "scribal-md",
           "registry": "pypi",
           "total": 5,
-          "version": "0.1.2"
+          "version": "0.1.3"
         },
         "platform": "x86_64-unknown-linux-gnu",
         "summary": "dependencies: 5, html2text 0",
@@ -304,11 +304,11 @@
       "id": "scribal",
       "last_commit": {
         "date": "2027-01-02",
-        "sha": "9fc3eea32911d7a99c5391cea997059b81b796ef"
+        "sha": "28a4c31d0a9d84486f5292f18a525342eab4b2ff"
       },
       "latest_release": {
         "date": "2027-01-02",
-        "tag": "v0.1.2"
+        "tag": "v0.1.3"
       },
       "logo": {
         "media_type": "image/svg+xml",
@@ -323,7 +323,7 @@
           "name": "scribal-md",
           "registry": "pypi",
           "url": "https://pypi.org/project/scribal-md/",
-          "version": "0.1.2"
+          "version": "0.1.3"
         }
       ],
       "replaces": [
@@ -1109,8 +1109,8 @@
       "headline_source": "https://github.com/Avarok-Cybersecurity/glance/blob/af598657cb42dd477c04d44193487eb7f23b5faf/README.md",
       "id": "glance",
       "last_commit": {
-        "date": "2027-01-01",
-        "sha": "ece968d433d36a9fb46d99c34cc3bd2de0925747"
+        "date": "2027-01-02",
+        "sha": "fab08f3ce7ecf2cadcd81d93c72c987ffba35d02"
       },
       "latest_release": {
         "date": "2026-12-31",
@@ -2607,7 +2607,7 @@
       "id": "mailslit",
       "last_commit": {
         "date": "2027-01-02",
-        "sha": "e7121e7890d0ff1ba32b46fd696f420d012dc044"
+        "sha": "f69ceed891780c23b525acdfd79b902d7beaafb5"
       },
       "latest_release": {
         "date": "2027-01-02",
@@ -4037,7 +4037,7 @@
       "id": "citadel-workspace",
       "last_commit": {
         "date": "2027-01-02",
-        "sha": "6d667e627f5b77de1cf43f6cccac7b2b13750bd2"
+        "sha": "254bb8313b621f5c70e0e32923a4549fcc63cf6b"
       },
       "latest_release": {
         "date": "2027-01-02",

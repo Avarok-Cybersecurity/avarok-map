@@ -331,7 +331,7 @@
       },
       "last_commit": {
         "date": "2027-01-02",
-        "sha": "6d667e627f5b77de1cf43f6cccac7b2b13750bd2"
+        "sha": "254bb8313b621f5c70e0e32923a4549fcc63cf6b"
       },
       "latest_release": {
         "date": "2027-01-02",
@@ -602,8 +602,8 @@
         "released": true
       },
       "last_commit": {
-        "date": "2027-01-01",
-        "sha": "ece968d433d36a9fb46d99c34cc3bd2de0925747"
+        "date": "2027-01-02",
+        "sha": "fab08f3ce7ecf2cadcd81d93c72c987ffba35d02"
       },
       "latest_release": {
         "date": "2026-12-31",
@@ -1107,7 +1107,7 @@
       },
       "last_commit": {
         "date": "2027-01-02",
-        "sha": "e7121e7890d0ff1ba32b46fd696f420d012dc044"
+        "sha": "f69ceed891780c23b525acdfd79b902d7beaafb5"
       },
       "latest_release": {
         "date": "2027-01-02",
@@ -1374,11 +1374,11 @@
       },
       "last_commit": {
         "date": "2027-01-02",
-        "sha": "9fc3eea32911d7a99c5391cea997059b81b796ef"
+        "sha": "28a4c31d0a9d84486f5292f18a525342eab4b2ff"
       },
       "latest_release": {
         "date": "2027-01-02",
-        "tag": "v0.1.2"
+        "tag": "v0.1.3"
       },
       "logo": {
         "media_type": "image/svg+xml",
@@ -1391,7 +1391,7 @@
           "name": "scribal-md",
           "registry": "pypi",
           "url": "https://pypi.org/project/scribal-md/",
-          "version": "0.1.2"
+          "version": "0.1.3"
         }
       ],
       "repo": "https://github.com/Avarok-Cybersecurity/scribal",
