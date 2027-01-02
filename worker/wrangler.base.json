@@ -37,7 +37,7 @@
     "enabled": true
   },
   "vars": {
-    "AVAROK_MAP_REF": "19e11b17f4bf0cc1ffe57ba4e67e0106c0efb7ab",
+    "AVAROK_MAP_REF": "a798a8b99f53b1538e212cca7d828dc59199f3a2",
     "USER_AGENT": "avarok-city (+https://city.avarok.net)",
     "SUBREQUEST_LIMIT": "50",
     "D1_QUERY_LIMIT": "50"
