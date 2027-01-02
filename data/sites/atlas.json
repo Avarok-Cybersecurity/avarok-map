@@ -135,8 +135,15 @@
       "headline": "16.5× faster than @cdktf/hcl2json 0.21.0 on 268 files of three AWS modules, loading included",
       "id": "hewstone",
       "name": "hewstone",
-      "site": "https://github.com/Avarok-Cybersecurity/hewstone",
+      "site": "https://hewstone.avarok.net",
       "tagline": "Terraform files to JSON"
+    },
+    {
+      "headline": "19.72× faster than snailquote 0.3.1 at escaping 4,096 real commit titles",
+      "id": "requote",
+      "name": "requote",
+      "site": "https://github.com/Avarok-Cybersecurity/requote",
+      "tagline": "string quoting and unquoting"
     },
     {
       "headline": "A dedicated effort to make an optimized, bleeding edge vLLM image using Docker to support DGX comprehensively",

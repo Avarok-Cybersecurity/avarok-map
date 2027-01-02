@@ -1437,9 +1437,89 @@
         }
       ],
       "repo": "https://github.com/Avarok-Cybersecurity/hewstone",
-      "site": null,
+      "site": "https://hewstone.avarok.net",
       "status": "active",
       "tagline": "Terraform files to JSON"
+    },
+    {
+      "category": "copyleft",
+      "dependencies": {
+        "measured_at": "2027-01-02",
+        "other_targets": [],
+        "ours": {
+          "compiled_in": 0,
+          "installed": 0,
+          "name": "requote",
+          "registry": "crates.io",
+          "total": 0,
+          "version": "0.1.0"
+        },
+        "platform": "x86_64-unknown-linux-gnu",
+        "summary": "dependencies: 0, snailquote 7",
+        "target": {
+          "compiled_in": 0,
+          "installed": 7,
+          "name": "snailquote",
+          "registry": "crates.io",
+          "total": 7,
+          "version": "0.3.1"
+        }
+      },
+      "description": "Quote and unquote strings the way a shell writes them: escape() and unescape() for Rust. A drop-in replacement for the snailquote crate with no dependencies and no unsafe. MIT OR Apache-2.0.",
+      "headline": "19.72× faster than snailquote 0.3.1 at escaping 4,096 real commit titles",
+      "id": "requote",
+      "latest_release": {
+        "date": "2027-01-02",
+        "tag": "v0.1.0"
+      },
+      "name": "requote",
+      "packages": [
+        {
+          "name": "requote",
+          "registry": "crates.io",
+          "url": "https://crates.io/crates/requote",
+          "version": "0.1.0"
+        }
+      ],
+      "replaces": [
+        {
+          "benchmark": {
+            "headline": "19.72× faster at escaping 4,096 real commit titles",
+            "source": "https://github.com/Avarok-Cybersecurity/requote/blob/c353cbec049000f7ece79662b3c2e26731ab1646/README.md"
+          },
+          "license": "GPL-3.0-only",
+          "name": "snailquote",
+          "reasons_obsoleted": [
+            {
+              "kind": "license",
+              "source": "https://github.com/Avarok-Cybersecurity/requote/blob/c353cbec049000f7ece79662b3c2e26731ab1646/README.md",
+              "text": "MIT OR Apache-2.0; snailquote is GPL-3.0-only"
+            },
+            {
+              "kind": "speed",
+              "source": "https://github.com/Avarok-Cybersecurity/requote/blob/c353cbec049000f7ece79662b3c2e26731ab1646/README.md",
+              "text": "19.72× faster than snailquote 0.3.1 at escaping 4,096 real commit titles (35.9 vs 707 ns); reading them back 1.88×, and 1.06× at the least"
+            },
+            {
+              "kind": "api-compat",
+              "source": "https://github.com/Avarok-Cybersecurity/requote/blob/c353cbec049000f7ece79662b3c2e26731ab1646/README.md",
+              "text": "A drop-in replacement: rename the dependency, with snailquote's own 6 tests passing unmodified"
+            },
+            {
+              "kind": "supply-chain",
+              "source": "https://github.com/Avarok-Cybersecurity/avarok-map/blob/main/data/dependencies.json",
+              "text": "0 dependencies on all levels; snailquote 0.3.1 has 7"
+            }
+          ],
+          "reference_version": "0.3.1",
+          "registry": "crates.io:snailquote",
+          "url": "https://crates.io/crates/snailquote"
+        }
+      ],
+      "repo": "https://github.com/Avarok-Cybersecurity/requote",
+      "site": null,
+      "status": "active",
+      "tagline": "string quoting and unquoting"
     },
     {
       "category": "ai",
@@ -1485,8 +1565,8 @@
       "headline": "A post-quantum, peer-to-peer collaborative workspace",
       "id": "citadel-workspace",
       "latest_release": {
-        "date": "2027-01-01",
-        "tag": "agent-v0.15.47"
+        "date": "2027-01-02",
+        "tag": "agent-v0.15.48"
       },
       "name": "Citadel Workspace",
       "packages": [],

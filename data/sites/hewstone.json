@@ -153,6 +153,13 @@
       "tagline": "Outlook .msg files for Python"
     },
     {
+      "headline": "19.72× faster than snailquote 0.3.1 at escaping 4,096 real commit titles",
+      "id": "requote",
+      "name": "requote",
+      "site": "https://github.com/Avarok-Cybersecurity/requote",
+      "tagline": "string quoting and unquoting"
+    },
+    {
       "headline": "LLM inference engine in pure Rust and CUDA, with an OpenAI-compatible server",
       "id": "atlas",
       "name": "atlas",
