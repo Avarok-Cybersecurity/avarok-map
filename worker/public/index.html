@@ -10,8 +10,6 @@
 <meta name="theme-color" content="#070a17" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="/fonts/bricolage-grotesque-latin-wght.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/api/city" as="fetch" crossorigin>
-<link rel="modulepreload" href="/view.js">
 <link rel="stylesheet" href="/theme.css">
 <link rel="stylesheet" href="/parts.css">
 <!-- json-ld -->
@@ -118,14 +116,14 @@
         <h2 id="h-sky">Skyline</h2>
         <p>One building per project, grouped by district. Height is all-time downloads and pulls on a log scale. Projects without a registry package stand as a plaza; projects in development are an empty lot. Select a building to open it.</p>
       </header>
-      <div class="skyscroll" tabindex="0" role="group" aria-label="Skyline, scrolls sideways on small screens"><svg class="skyline" id="sky" role="group" aria-label="Skyline of projects"></svg></div>
+      <div class="skyscroll far" tabindex="0" role="group" aria-label="Skyline, scrolls sideways on small screens"><svg class="skyline" id="sky" role="group" aria-label="Skyline of projects"></svg></div>
     </div>
   </section>
 
   <section id="projects" aria-labelledby="h-projects">
     <div class="glass card">
       <header><h2 id="h-projects">Every building</h2><p>Sparklines show daily downloads over 90 days, each on its own scale. Projects in development are listed by name only.</p></header>
-      <div style="overflow-x:auto"><table class="ptable" id="ptable"></table></div>
+      <div class="ptablewrap far"><table class="ptable" id="ptable"></table></div>
     </div>
   </section>
 
@@ -145,7 +143,7 @@
         <h2 id="h-roads">Roads into the city</h2>
         <p>Each road runs from a package people already look for to the building that replaces it, and on to the crates that depend on that building. Reasons and licences are quoted from each project's README.</p>
       </header>
-      <div class="roads" id="roadmap"></div>
+      <div class="roads far" id="roadmap"></div>
       <p class="roadnote" id="roadnote"></p>
     </div>
   </section>
@@ -157,11 +155,11 @@
     </div>
   </section>
 
-  <footer>
+  <footer id="footer">
     <span id="foot-left"></span>
     <span>Data: <a href="/api">read-only API</a> · <a href="https://github.com/Avarok-Cybersecurity/avarok-map">source</a> · font: Bricolage Grotesque (<a href="/fonts/OFL.txt">OFL</a>) · by <!-- author --></span>
   </footer>
 </div>
-<script type="module" src="/app.js"></script>
+<script type="module" src="/start.js"></script>
 </body>
 </html>
