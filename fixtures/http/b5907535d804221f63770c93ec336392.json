@@ -1,0 +1,7 @@
+{
+ "url": "https://api.github.com/repos/Avarok-Cybersecurity/hewstone/contents/assets/palette.json?ref=edf141d2de8bdc5eb1f339576a9bedf4316e714d",
+ "accept": "application/vnd.github.raw+json",
+ "status": 200,
+ "contentType": "application/vnd.github.raw+json; charset=utf-8",
+ "bodyBase64": "ewogICJuYW1lIjogImhld3N0b25lIiwKICAiYWNjZW50IjogeyAibGlnaHQiOiAiIzNmNTQ2OCIsICJkYXJrIjogIiNiNmM5ZGMiIH0sCiAgImJyYW5kIjogeyAibGlnaHQiOiAiIzRkN2MwZiIsICJkYXJrIjogIiNiZWYyNjQiIH0sCiAgIm1hcmsiOiB7CiAgICAibGlnaHQiOiB7ICJzdG9uZSI6ICIjM2Y1NDY4IiwgImZhY2UiOiAiIzRkN2MwZiIgfSwKICAgICJkYXJrIjogeyAic3RvbmUiOiAiI2I2YzlkYyIsICJmYWNlIjogIiNiZWYyNjQiIH0KICB9Cn0K"
+}

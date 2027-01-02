@@ -1,5 +1,5 @@
 {
-  "as_of": "2027-01-01",
+  "as_of": "2027-01-02",
   "author": {
     "name": "Thomas Braun",
     "profiles": [
@@ -16,12 +16,12 @@
         "url": "https://blog.thomaspbraun.com/"
       }
     ],
-    "source": "https://github.com/tbraun96/tbraun96/blob/5c862de6c9b533a6b061c2e62280817d5244dfa2/content/career.json",
+    "source": "https://github.com/tbraun96/tbraun96/blob/7c3d6cc1169a234a8ced44e33489acb7c5074693/content/career.json",
     "website": "https://thomaspbraun.com"
   },
   "categories": [
     {
-      "count": 18,
+      "count": 19,
       "id": "copyleft",
       "subtitle": "Permissively licensed (MIT OR Apache-2.0) rewrites that outrun the copyleft originals",
       "title": "Making things right: Copyleft is dead"
@@ -60,22 +60,23 @@
     "Avarok-Cybersecurity/atsgate": "fe89a9f5874d0fd0756816a4c6569adaa57a5fce",
     "Avarok-Cybersecurity/avocet": "9fb5c141e95b8f1a64b1c0ac4141874f3972cbb4",
     "Avarok-Cybersecurity/ccox": "75f9c887a3b733f840b7dc6248c6187913664617",
-    "Avarok-Cybersecurity/citadel-workspace": "bc55eb41f86694082dd11629385557d715f0cfeb",
+    "Avarok-Cybersecurity/citadel-workspace": "6b3a29dd2017f2c3e6f31089f28642fd794452c4",
     "Avarok-Cybersecurity/contourist": "744767cb9703bfa5dc79dacc2fe81029ca02eb88",
     "Avarok-Cybersecurity/dgx-vllm": "ead7ae7d321f9adafe4add2b72fd69c3445b1466",
     "Avarok-Cybersecurity/figtrim": "47ac5cc8a403dda0304ffa8f6e56fedaff88e3a1",
     "Avarok-Cybersecurity/flintstack": "87d674bf0c50a4c69578f92338976c4044959dcc",
     "Avarok-Cybersecurity/geocrumb": "4a85cced2da1d9c547d616cc95ec5f3fcc96bdac",
-    "Avarok-Cybersecurity/geoharness": "7a069033b4f4656dc770d8139a8b2840cd04cb8f",
+    "Avarok-Cybersecurity/geoharness": "253a3bf1190902313a0486164da05e54f4391cbf",
     "Avarok-Cybersecurity/glance": "ece968d433d36a9fb46d99c34cc3bd2de0925747",
     "Avarok-Cybersecurity/heapdex": "28d36f0eb3c287c4513941dc72ba429a2130317c",
+    "Avarok-Cybersecurity/hewstone": "edf141d2de8bdc5eb1f339576a9bedf4316e714d",
     "Avarok-Cybersecurity/hueline": "d4cfa6dc403dfb72cfa0db938be11c0d894deb4c",
     "Avarok-Cybersecurity/intersession-layer-messaging": "60b7f44ee1fe12e69cc9ecfd2971e92d46489fe5",
     "Avarok-Cybersecurity/kyber-pke": "76fc305b05f8970278592152bfb06e585eb1288f",
     "Avarok-Cybersecurity/lattice-db": "6631a825178ec7cfd396e54b20552ee5b32d91cc",
     "Avarok-Cybersecurity/leafmark": "8fc08baceeef200f93f1fa4a414cc553cc4258f2",
     "Avarok-Cybersecurity/leaptick": "ddf1b7b18f5a454066e9ffe167b2f500c053b27f",
-    "Avarok-Cybersecurity/mailslit": "084b96126f69c7dbef9dcc8b098c8b222457c40b",
+    "Avarok-Cybersecurity/mailslit": "42de3ae30e94775a0d257d18e1a78c19b0868724",
     "Avarok-Cybersecurity/perennial": "de93df3c60c38dcde84c179d2ab904dd60555872",
     "Avarok-Cybersecurity/portolan": "ded4e1c3a545adeefc213ec47182d14d6d624ec1",
     "Avarok-Cybersecurity/rillz": "5c3160d2876a77a09b7fc9650b2236aebd7eed8f",
@@ -86,7 +87,7 @@
     "Avarok-Cybersecurity/vortex": "d26a28eb7fe2033c19ec02cefb07f6492f22f4c8",
     "Avarok-Cybersecurity/vtgrid": "87e9a2de9d504189d109de0fd69003c81a9a479d",
     "Avarok-Cybersecurity/zstd-rs": "1db46a8e3643b5cde232a69e3350b45aa48d1349",
-    "tbraun96/heic-rs": "ba0badd5de0428642998c035c9ca7d9532e7cf7e",
+    "tbraun96/heic-rs": "4481943d97f766c2ad373e645efd05b0daf3a15d",
     "tbraun96/rsadb": "28ae296b54f02de1818724c42817c099ffd0d22a"
   },
   "live_stats": "https://city.avarok.net",
@@ -795,7 +796,7 @@
       "id": "heic-rs",
       "last_commit": {
         "date": "2027-01-01",
-        "sha": "ba0badd5de0428642998c035c9ca7d9532e7cf7e"
+        "sha": "4481943d97f766c2ad373e645efd05b0daf3a15d"
       },
       "latest_release": {
         "date": "2027-01-01",
@@ -2598,7 +2599,7 @@
       "id": "mailslit",
       "last_commit": {
         "date": "2027-01-01",
-        "sha": "084b96126f69c7dbef9dcc8b098c8b222457c40b"
+        "sha": "42de3ae30e94775a0d257d18e1a78c19b0868724"
       },
       "latest_release": {
         "date": "2027-01-01",
@@ -2719,6 +2720,119 @@
       ]
     },
     {
+      "accent": "#b6c9dc",
+      "category": "copyleft",
+      "dependencies": null,
+      "description": "Terraform and HCL2 files to JSON for Node.js and browsers: a replacement for parse and convertFiles of the archived @cdktf/hcl2json, with the same JSON and error messages. Rust in WebAssembly, no dependencies, MIT OR Apache-2.0.",
+      "evidence": {
+        "deployed": false,
+        "published": false,
+        "released": false
+      },
+      "headline": "16.5× faster than @cdktf/hcl2json 0.21.0 on 268 files of three AWS modules, loading included",
+      "headline_source": "https://github.com/Avarok-Cybersecurity/hewstone/blob/edf141d2de8bdc5eb1f339576a9bedf4316e714d/README.md",
+      "id": "hewstone",
+      "last_commit": {
+        "date": "2027-01-02",
+        "sha": "edf141d2de8bdc5eb1f339576a9bedf4316e714d"
+      },
+      "latest_release": null,
+      "logo": {
+        "media_type": "image/svg+xml",
+        "path": "assets/mark-ondark.svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" role=\"img\" aria-label=\"hewstone\">\n  <title>hewstone</title>\n  <path d=\"M6 21 L29.5 34 V60 L6 47 Z\" fill=\"#b6c9dc\"/>\n  <path d=\"M34.5 34 L40 31 L58 42.5 V47 L34.5 60 Z\" fill=\"#b6c9dc\"/>\n  <path d=\"M32 4 L46 11.7 L37.5 26.7 L32 29.8 L8.5 17 Z\" fill=\"#b6c9dc\"/>\n  <path d=\"M50.5 14.2 L58 18.3 V36.8 L42 26.6 Z\" fill=\"#bef264\"/>\n</svg>"
+      },
+      "name": "hewstone",
+      "order": 19,
+      "packages": [],
+      "replaces": [
+        {
+          "benchmark": {
+            "headline": "16.5× faster on 268 files of three AWS modules, and 12.3× on one file",
+            "source": "https://github.com/Avarok-Cybersecurity/hewstone/blob/edf141d2de8bdc5eb1f339576a9bedf4316e714d/README.md"
+          },
+          "license": "MPL-2.0",
+          "name": "@cdktf/hcl2json",
+          "reasons_obsoleted": [
+            {
+              "kind": "license",
+              "source": "https://github.com/Avarok-Cybersecurity/hewstone/blob/edf141d2de8bdc5eb1f339576a9bedf4316e714d/README.md",
+              "text": "MIT OR Apache-2.0; @cdktf/hcl2json is MPL-2.0"
+            },
+            {
+              "kind": "speed",
+              "source": "https://github.com/Avarok-Cybersecurity/hewstone/blob/edf141d2de8bdc5eb1f339576a9bedf4316e714d/README.md",
+              "text": "16.5× faster than @cdktf/hcl2json 0.21.0 on 268 files of three AWS modules (39.7 ms against 656 ms), with 72 MB of memory against 170 MB"
+            },
+            {
+              "kind": "api-compat",
+              "source": "https://github.com/Avarok-Cybersecurity/hewstone/blob/edf141d2de8bdc5eb1f339576a9bedf4316e714d/README.md",
+              "text": "all five functions keep their names, types, results and error messages; the small differences that are left are listed in docs/COMPAT.md"
+            }
+          ],
+          "reference_version": "0.21.0",
+          "registry": "npm:@cdktf/hcl2json",
+          "url": "https://www.npmjs.com/package/@cdktf/hcl2json"
+        }
+      ],
+      "repo": "https://github.com/Avarok-Cybersecurity/hewstone",
+      "site": null,
+      "site_design": {
+        "density": "regular",
+        "hero": "code",
+        "mode": "auto",
+        "motion": "subtle",
+        "palette": {
+          "accent": {
+            "dark": "#b6c9dc",
+            "light": "#3f5468"
+          },
+          "brand": {
+            "dark": "#bef264",
+            "light": "#4d7c0f"
+          },
+          "neutral": "cool"
+        },
+        "seed": 1174620385,
+        "shape": {
+          "border": "hairline",
+          "radius": "sharp"
+        },
+        "template": "blueprint",
+        "texture": {
+          "field": "grid",
+          "grain": "fine"
+        },
+        "type": "martian"
+      },
+      "site_target": "https://hewstone.avarok.net",
+      "status": "pending",
+      "status_reason": "not yet published, released or deployed",
+      "status_source": "derived",
+      "tagline": "Terraform files to JSON",
+      "topics": [
+        "cdktf",
+        "converter",
+        "drop-in-replacement",
+        "hcl",
+        "hcl2",
+        "hcl2json",
+        "infrastructure-as-code",
+        "json",
+        "no-std",
+        "nodejs",
+        "opentofu",
+        "parser",
+        "rust",
+        "terraform",
+        "terragrunt",
+        "typescript",
+        "wasm",
+        "webassembly",
+        "zero-dependencies"
+      ]
+    },
+    {
       "accent": null,
       "category": "ai",
       "dependencies": null,
@@ -2824,11 +2938,11 @@
       "id": "citadel-workspace",
       "last_commit": {
         "date": "2027-01-01",
-        "sha": "bc55eb41f86694082dd11629385557d715f0cfeb"
+        "sha": "6b3a29dd2017f2c3e6f31089f28642fd794452c4"
       },
       "latest_release": {
         "date": "2027-01-01",
-        "tag": "agent-v0.15.46"
+        "tag": "agent-v0.15.47"
       },
       "logo": {
         "media_type": "image/svg+xml",
@@ -3484,7 +3598,7 @@
       "id": "geoharness",
       "last_commit": {
         "date": "2027-01-01",
-        "sha": "7a069033b4f4656dc770d8139a8b2840cd04cb8f"
+        "sha": "253a3bf1190902313a0486164da05e54f4391cbf"
       },
       "latest_release": null,
       "logo": null,
@@ -3618,7 +3732,7 @@
   "totals": {
     "active": 22,
     "launched": 7,
-    "pending": 4,
-    "projects": 33
+    "pending": 5,
+    "projects": 34
   }
 }

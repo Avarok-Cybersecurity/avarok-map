@@ -1,5 +1,5 @@
 {
-  "as_of": "2027-01-01",
+  "as_of": "2027-01-02",
   "live_stats": "https://city.avarok.net",
   "projects": [
     {
@@ -1362,6 +1362,50 @@
       "tagline": "Outlook .msg files for Python"
     },
     {
+      "category": "copyleft",
+      "dependencies": null,
+      "description": "Terraform and HCL2 files to JSON for Node.js and browsers: a replacement for parse and convertFiles of the archived @cdktf/hcl2json, with the same JSON and error messages. Rust in WebAssembly, no dependencies, MIT OR Apache-2.0.",
+      "headline": "16.5× faster than @cdktf/hcl2json 0.21.0 on 268 files of three AWS modules, loading included",
+      "id": "hewstone",
+      "latest_release": null,
+      "name": "hewstone",
+      "packages": [],
+      "replaces": [
+        {
+          "benchmark": {
+            "headline": "16.5× faster on 268 files of three AWS modules, and 12.3× on one file",
+            "source": "https://github.com/Avarok-Cybersecurity/hewstone/blob/edf141d2de8bdc5eb1f339576a9bedf4316e714d/README.md"
+          },
+          "license": "MPL-2.0",
+          "name": "@cdktf/hcl2json",
+          "reasons_obsoleted": [
+            {
+              "kind": "license",
+              "source": "https://github.com/Avarok-Cybersecurity/hewstone/blob/edf141d2de8bdc5eb1f339576a9bedf4316e714d/README.md",
+              "text": "MIT OR Apache-2.0; @cdktf/hcl2json is MPL-2.0"
+            },
+            {
+              "kind": "speed",
+              "source": "https://github.com/Avarok-Cybersecurity/hewstone/blob/edf141d2de8bdc5eb1f339576a9bedf4316e714d/README.md",
+              "text": "16.5× faster than @cdktf/hcl2json 0.21.0 on 268 files of three AWS modules (39.7 ms against 656 ms), with 72 MB of memory against 170 MB"
+            },
+            {
+              "kind": "api-compat",
+              "source": "https://github.com/Avarok-Cybersecurity/hewstone/blob/edf141d2de8bdc5eb1f339576a9bedf4316e714d/README.md",
+              "text": "all five functions keep their names, types, results and error messages; the small differences that are left are listed in docs/COMPAT.md"
+            }
+          ],
+          "reference_version": "0.21.0",
+          "registry": "npm:@cdktf/hcl2json",
+          "url": "https://www.npmjs.com/package/@cdktf/hcl2json"
+        }
+      ],
+      "repo": "https://github.com/Avarok-Cybersecurity/hewstone",
+      "site": null,
+      "status": "pending",
+      "tagline": "Terraform files to JSON"
+    },
+    {
       "category": "ai",
       "dependencies": null,
       "description": "Pure Rust Inference Engine",
@@ -1406,7 +1450,7 @@
       "id": "citadel-workspace",
       "latest_release": {
         "date": "2027-01-01",
-        "tag": "agent-v0.15.46"
+        "tag": "agent-v0.15.47"
       },
       "name": "Citadel Workspace",
       "packages": [],
