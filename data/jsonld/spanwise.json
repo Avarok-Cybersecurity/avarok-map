@@ -10,7 +10,7 @@
     "@type": "Brand",
     "name": "Avarok"
   },
-  "dateModified": "2027-01-01",
+  "dateModified": "2027-01-02",
   "description": "13.7× faster than portion 2.6.4 on 2,000 incremental unions, with identical results",
   "isSimilarTo": [
     {

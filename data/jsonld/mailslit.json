@@ -7,7 +7,7 @@
   ],
   "additionalProperty": {
     "@type": "PropertyValue",
-    "name": "dependencies of version 0.2.0, all levels",
+    "name": "dependencies of version 0.2.1, all levels",
     "value": 4
   },
   "applicationCategory": "DeveloperApplication",
@@ -15,7 +15,7 @@
     "@type": "Brand",
     "name": "Avarok"
   },
-  "dateModified": "2027-01-01",
+  "dateModified": "2027-01-02",
   "description": "454× faster than extract-msg 0.60.2 on 153 public mails, and 6.56× on the one that gains least",
   "isSimilarTo": [
     {
@@ -53,6 +53,6 @@
     "https://crates.io/crates/mailslit",
     "https://pypi.org/project/mailslit/"
   ],
-  "softwareVersion": "0.2.0",
+  "softwareVersion": "0.2.1",
   "url": "https://mailslit.avarok.net"
 }

@@ -15,7 +15,7 @@
     "@type": "Brand",
     "name": "Avarok"
   },
-  "dateModified": "2027-01-01",
+  "dateModified": "2027-01-02",
   "description": "2.30× faster than inferno 0.12.8 from a recording of the Rust compiler to the finished flame graph",
   "isSimilarTo": [
     {

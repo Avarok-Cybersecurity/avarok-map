@@ -80,7 +80,7 @@
           "aead@0.5.2",
           "aes-gcm@0.10.3",
           "aes@0.8.4",
-          "anyhow@1.0.106",
+          "anyhow@1.0.107",
           "arrayvec@0.7.9",
           "ascon-aead@0.4.4",
           "ascon-core@0.4.1",
@@ -520,7 +520,7 @@
           "pngjs@3.4.0",
           "process@0.11.10",
           "regenerator-runtime@0.13.11",
-          "sax@1.8.1",
+          "sax@2.0.1",
           "timm@1.7.1",
           "tinycolor2@1.6.0",
           "utif@2.0.1",
@@ -996,7 +996,7 @@
         ],
         "registry": "pypi",
         "total": 4,
-        "version": "0.2.0"
+        "version": "0.2.1"
       },
       "platform": "x86_64-unknown-linux-gnu",
       "target": {
